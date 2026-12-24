@@ -3,6 +3,7 @@
 #include "app/menu.h"
 
 void install_modsd_sound();
+bool picture_4_3();
 
 const app::GameInfo app::kGame = {
     .title = L"Harvest Moon: A Wonderful Life",
@@ -22,5 +23,9 @@ const app::GameInfo app::kGame = {
     .ui = app::menu::Draw,
     .pad = app::menu::ApplyPad,
     .rumble = nullptr,
+    .widescreen_2d = true,
+    .picture_4_3 = picture_4_3,
     .storage_folder = "HMAWL",
+    .choices = {{"aspect_mode", "ASPECT RATIO", "PICTURE", &app::Get().aspect_mode, 2,
+                 {"4:3", "16:9", "WINDOW", "16:10", "21:9", "32:9"}}}, // in the SDK's order
 };

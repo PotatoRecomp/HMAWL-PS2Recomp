@@ -25,6 +25,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 
 ### Display
 - **Display Mode** - Switch between Fullscreen, Borderless, and Windowed.
+- **Widescreen** - The 3D camera shows more to the sides, up to 32:9, and the HUD keeps its shape. Follows the window by default, or pick `4:3`, `16:9`, `16:10`, `21:9`, or `32:9`. The bag, map, title, and other full-screen menus stay 4:3.
 - **Render Scale** - Internal PS2 resolution from 0.75x to 6x.
 - **V-Sync, Frame Skip & Frame Rate Cap** - Toggle V-Sync and frame skip, and set an FPS cap.
 - **Debug Overlay** - FPS and speed, or a full view with frametime graph, VRAM, and GS/VU load.
@@ -92,6 +93,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 | `src/common/game_info.cpp` | Title, disc check, and hooks into the SDK app |
 | `src/common/modsd_sound.cpp` | The game's sound driver on top of the SDK synthesizer |
 | `src/game/movie.cpp` | Sofdec movies: FFmpeg behind the game's own movie library calls |
+| `src/game/widescreen.cpp` | Widescreen: the camera, what it culls, and the 2D sky effects |
 | `tools/` | Disc extractor, symbol finder, and smoke test |
 
 ## Community & Support
