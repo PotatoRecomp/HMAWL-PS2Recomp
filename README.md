@@ -1,0 +1,113 @@
+# Harvest Moon: A Wonderful Life - PS2 Recomp
+
+An unofficial native PC (Windows x64) port of the PlayStation 2 version of **Harvest Moon: A Wonderful Life - Special Edition**, with higher internal resolution scaling, anti-aliasing, three graphics backends, rebindable keyboard controls, and other enhancements.
+
+This port was created using the [PS2 ELF Recomp](https://github.com/PotatoRecomp/PS2-ELFRecomp) SDK.
+
+> [!IMPORTANT]
+> This project is in early development. The opening story and the first days on the farm are playable, with music, movies, and saves. Festivals and later chapters have not been played yet, so expect bugs. See [STATUS.md](STATUS.md) for what has been tested and what has not.
+
+> [!NOTE]
+> This project does not include any game assets. You must provide the files from your own legally acquired NTSC-U copy of the game (`.iso` or `.chd`, `SLUS_211.71`) to build and play.
+
+## Installation
+
+There are no prebuilt releases yet. See [Building](#building).
+
+### Windows
+- Put your NTSC-U game `.iso` or `.chd` in the `assets` folder.
+- Run `HMAWL.exe`.
+- Settings can be adjusted at any time through the Settings overlay, opened with <kbd>F10</kbd>, or in `settings.toml` beside the exe.
+
+## Features
+
+Most display, graphics, and texture options come from the SDK. Not every combination has been tried with this game.
+
+### Display
+- **Display Mode** - Switch between Fullscreen, Borderless, and Windowed.
+- **Render Scale** - Internal PS2 resolution from 0.75x to 6x.
+- **V-Sync, Frame Skip & Frame Rate Cap** - Toggle V-Sync and frame skip, and set an FPS cap.
+- **Debug Overlay** - FPS and speed, or a full view with frametime graph, VRAM, and GS/VU load.
+
+### Graphics
+- **Multiple Backends** - Native Vulkan, Direct3D 12, and Direct3D 11 hardware GS renderers, with distance fog on all three.
+- **Anti-Aliasing** - `Off`, `FXAA`, `SMAA`, `MSAA 2x`, `MSAA 4x`, `MSAA 2x + FXAA`, and `MSAA 4x + SMAA`.
+- **Scaling Filter (AMD FidelityFX)** - `Nearest`, `Bilinear`, `CAS` (Contrast Adaptive Sharpening), and `FSR 1` (EASU + RCAS).
+
+### Audio and Video
+- **Music & Voices** - ADX streams decoded natively and mixed at 48 kHz.
+- **Sound Effects** - The game's own IOP sound driver (`MODSD.IRX`) reimplemented on top of the SDK synthesizer.
+- **Sofdec Movies** - Title demo, dreams, and staff roll, drawn where the game places them on screen.
+
+### Textures and Modding
+- **Custom Textures & Dumping** - Texture replacement and texture dumping.
+- **Custom User Patches (`.pnach`)** - Import and toggle `patch=1,EE,...` patches from the Settings overlay.
+
+### Input
+- **Keyboard** - Rebindable in the Settings overlay (<kbd>F10</kbd>).
+- **Controller** - SDL3 support for Xbox, PlayStation, and Switch controllers. Not tested with this game yet.
+
+| PS2 | Default keys |
+|---|---|
+| D-Pad and Left Stick | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrow keys |
+| Cross | <kbd>Z</kbd> or <kbd>Space</kbd> |
+| Circle | <kbd>X</kbd> or <kbd>Backspace</kbd> |
+| Square | <kbd>C</kbd> or <kbd>J</kbd> |
+| Triangle | <kbd>V</kbd> or <kbd>K</kbd> |
+| L1 / R1 | <kbd>Q</kbd> / <kbd>E</kbd> or <kbd>U</kbd> / <kbd>O</kbd> |
+| L2 / R2 | <kbd>1</kbd> / <kbd>3</kbd> or <kbd>I</kbd> / <kbd>P</kbd> |
+| Start | <kbd>Enter</kbd> |
+| Select | <kbd>Tab</kbd> or <kbd>Right Shift</kbd> |
+
+### General
+- **Persistent Saves** - Memory card saves in `memcards/mc0/`, with memory card import and export.
+- **Diagnostic Report** - <kbd>F9</kbd> saves logs, settings, and a screenshot to `reports/`. Nothing is uploaded.
+- **Pause On Focus Loss** - Pauses the game and audio when the window loses focus.
+
+## System Requirements
+
+### Windows (Minimum)
+- **OS**: Windows 10 64-bit
+- **CPU**: 64-bit x86-64 processor with SSE2 support
+- **GPU**: Vulkan 1.1, Direct3D 12, or Direct3D 11 capable GPU
+- **Memory**: 4 GB RAM
+- **Storage**: 5 GB for the game disc image, compiled code, and saves
+
+## Building
+
+> [!WARNING]
+> This port needs SDK changes that are not part of the SDK repository yet (sound driver support, fog, and texture fixes). Until they are, the code in this repository does not build with an unmodified SDK.
+
+### Windows
+1. Place the `PS2-ELFRecomp` SDK inside this repository as `sdk/`.
+2. Put your NTSC-U game `.iso` or `.chd` in the `assets/` folder.
+3. Install Visual Studio 2022+ with **Desktop development with C++**, **C++ Clang tools for Windows** (or LLVM for Windows), and **C++ CMake tools for Windows** (plus Ninja).
+4. Run `build.bat` (or `build.bat debug` for a debug build). It takes `SLUS_211.71` out of the disc image, checks its hash, recompiles it, and builds `out/build/release/HMAWL.exe`. After that, `build_pc.bat` is enough for later builds.
+
+### Layout
+
+| Path | Contents |
+|---|---|
+| `config/game.toml` | Recompiler input: symbols, extra functions, jump table hints |
+| `src/common/game_info.cpp` | Title, disc check, and hooks into the SDK app |
+| `src/common/modsd_sound.cpp` | The game's sound driver on top of the SDK synthesizer |
+| `src/game/movie.cpp` | Sofdec movies: FFmpeg behind the game's own movie library calls |
+| `tools/` | Disc extractor, symbol finder, and smoke test |
+
+## Community & Support
+
+- **Donate / Support**: https://sociabuzz.com/chizuui/tribe
+- **Discord (Potato Recomp)**: https://discord.gg/QUMGWeJDbr
+- **Telegram Chat**: https://t.me/indonesiarecompcomunity
+- **Telegram Channel**: https://t.me/potatorecomp
+
+## Credits
+
+- [PS2 ELF Recomp](https://github.com/PotatoRecomp/PS2-ELFRecomp): the recompiler and runtime this port is built on.
+- [FFmpeg](https://ffmpeg.org/) (LGPL): Sofdec movie decoding.
+
+## License
+
+GPL-3.0, see [LICENSE](LICENSE). The SDK under `sdk/` keeps its own license.
+
+This is an unofficial project, unaffiliated with Marvelous or Natsume.

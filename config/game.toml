@@ -1,0 +1,113 @@
+# Recompiler input for SLUS_211.71
+
+[elf]
+path = "assets/SLUS_211.71"
+entry = 0x00100008
+out = "generated/game"
+library = "HMAWL.dll"  # <exe>.dll, which the executable loads
+partitions = 64
+data_ranges = [
+    [0x00464680, 0x00581800], # VU microcode, constants, vtables, strings, kernel patch code
+    [0x005b7040, 0x0085d580], # static constructor table, small data, bss
+]
+
+[functions]
+# virtual functions right behind a `jr $t9` tail call (vtables at 0x005BB5F0)
+"0x00294ce0" = 0
+"0x00294e00" = 0
+# callback behind a `jr $v0` tail call, installed by the lui/addiu at 0x0010B5B0
+"0x0010b5e0" = 0
+
+[symbols]
+sceSifInitRpc = 0x004469a8
+sceSifExitRpc = 0x00446b48
+sceSifBindRpc = 0x00447018
+sceSifCallRpc = 0x004471e8
+sceSifCheckStatRpc = 0x004473d8
+sceSifInitIopHeap = 0x0044afb0
+sceSifAllocIopHeap = 0x0044b038
+sceSifAllocSysMemory = 0x0044b0a8
+sceSifFreeIopHeap = 0x0044b128
+sceSifLoadFileInit = 0x0044b500
+sceSifLoadModuleBuffer = 0x0044bc98
+sceSifLoadModule = 0x0044bf00
+sceSifSyncIop = 0x0044c3c8
+sceSifRebootIop = 0x0044c400
+
+sceOpen = 0x00448210
+sceClose = 0x00448498
+sceLseek = 0x00448618
+sceRead = 0x00448850
+sceWrite = 0x00448ac0
+
+sceCdLayerSearchFile = 0x004565f0
+sceCdSearchFile = 0x00456908
+sceCdSync = 0x00456b30
+sceCdSyncS = 0x00456bd0
+sceCdInit = 0x00456db0
+sceCdDiskReady = 0x00457090
+sceCdMmode = 0x00457288
+sceCdRead = 0x00457350
+sceCdSeek = 0x00457530
+sceCdGetError = 0x00457600
+sceCdBreak = 0x00457698
+
+scePadInit = 0x00457868
+scePadEnd = 0x00457a48
+scePadPortOpen = 0x00457ac8
+scePadPortClose = 0x00457cb0
+scePadGetFrameCount = 0x00457dc8
+scePadRead = 0x00457e18
+scePadGetState = 0x00457e98
+scePadGetReqState = 0x00457fb0
+scePadInfoAct = 0x00458038
+scePadInfoComb = 0x00458158
+scePadInfoMode = 0x00458278
+scePadSetMainMode = 0x004583b0
+scePadSetActDirect = 0x00458468
+scePadSetActAlign = 0x00458528
+scePadGetButtonMask = 0x00458600
+scePadSetButtonInfo = 0x004586b8
+scePadInfoPressMode = 0x00458768
+scePadEnterPressMode = 0x004587c8
+scePadExitPressMode = 0x00458820
+scePadGetPortMax = 0x00458948
+scePadGetSlotMax = 0x004589b0
+
+sceMcInit = 0x00458ae8
+sceMcChangeThreadPriority = 0x00458d10
+sceMcGetSlotMax = 0x00458dc8
+sceMcOpen = 0x00458e88
+sceMcMkdir = 0x00458fc0
+sceMcClose = 0x00458ff8
+sceMcSeek = 0x004590b0
+sceMcRead = 0x00459218
+sceMcWrite = 0x00459338
+sceMcSync = 0x00459528
+sceMcGetInfo = 0x00459660
+sceMcGetDir = 0x00459858
+sceMcChdir = 0x00459a38
+sceMcFormat = 0x00459b88
+sceMcDelete = 0x00459c50
+sceMcFlush = 0x00459d78
+sceMcSetFileInfo = 0x00459e30
+sceMcRename = 0x0045a008
+sceMcGetEntSpace = 0x0045a238
+
+ADXF_LoadPartitionNw = 0x001180a0
+ADXF_LoadPartitionAfsNw = 0x001180c8
+ADXF_LoadPartition = 0x00118000
+ADXT_Destroy = 0x00120f48
+ADXT_Stop = 0x00121478
+ADXT_SetOutVol = 0x00121df8
+ADXT_SetLpFlg = 0x001223d0
+ADXT_Pause = 0x00122490
+ADXT_StartAfs = 0x00122b00
+ADXT_StartFname = 0x00122bf8
+ADXT_StartMem2 = 0x00122cb0
+ADXT_StartMemIdx = 0x00122d90
+
+# The compiler spills the table address to the stack between the lui/addiu and the lw, which hides the table.
+[[switch]]
+address = 0x002c0e04
+table = 0x00544e00
