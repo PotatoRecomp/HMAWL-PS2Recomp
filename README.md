@@ -17,9 +17,24 @@ There are no prebuilt releases yet. See [Building](#building).
 ### Windows
 - Put your NTSC-U game `.iso` or `.chd` in the `assets` folder.
 - Run `HMAWL.exe`.
-- Settings can be adjusted at any time through the Settings overlay, opened with <kbd>F10</kbd>, or in `settings.toml` beside the exe.
+- Settings can be adjusted at any time in the in-game menu, opened with <kbd>F10</kbd> or L3 + R3, or in `settings.toml` beside the exe.
 
 ## Features
+
+### Settings menu
+- **In the game's own look** - Drawn by the game itself, with its window, cursor, font, and sounds, while the world stands still. Display, graphics, sound, and cheats.
+- **More Settings** - Opens the SDK's overlay for the rest: keyboard setup, patches, textures, memory card import and export, and the debug overlay. The same overlay opens during movies.
+
+### Cheats
+All off by default, on the Cheats page of the menu.
+- **Infinite Gold** - Nothing you pay for takes gold. You still need enough to buy it.
+- **Never Tired / Never Hungry** - Stamina and fullness stay full.
+- **Happy Animals** - Affection, condition, and health of all your animals stay full.
+- **Time** - `Normal`, `Half` speed, or `Stopped`. A stopped day lasts until you go to bed.
+- **Get Max Gold, Get All Tools, Master All Tools, Befriend Everyone** - Done once, each time you choose them.
+
+> [!WARNING]
+> What a cheat has changed is saved with the game and stays after you turn it off. Keep a separate save if you want to go back.
 
 Most display, graphics, and texture options come from the SDK. Not every combination has been tried with this game.
 
@@ -42,10 +57,10 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 
 ### Textures and Modding
 - **Custom Textures & Dumping** - Texture replacement and texture dumping.
-- **Custom User Patches (`.pnach`)** - Import and toggle `patch=1,EE,...` patches from the Settings overlay.
+- **Custom User Patches (`.pnach`)** - Import and toggle `patch=1,EE,...` patches from More Settings.
 
 ### Input
-- **Keyboard** - Rebindable in the Settings overlay (<kbd>F10</kbd>).
+- **Keyboard** - Rebindable in More Settings.
 - **Controller** - SDL3 support for Xbox, PlayStation, and Switch controllers. Not tested with this game yet.
 
 | PS2 | Default keys |
@@ -94,6 +109,8 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 | `src/common/modsd_sound.cpp` | The game's sound driver on top of the SDK synthesizer |
 | `src/game/movie.cpp` | Sofdec movies: FFmpeg behind the game's own movie library calls |
 | `src/game/widescreen.cpp` | Widescreen: the camera, what it culls, and the 2D sky effects |
+| `src/game/settings_menu.cpp` | The in-game settings menu |
+| `src/game/cheats.cpp` | The cheats |
 | `tools/` | Disc extractor, symbol finder, and smoke test |
 
 ## Community & Support

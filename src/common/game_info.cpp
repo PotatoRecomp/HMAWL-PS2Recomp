@@ -1,6 +1,8 @@
 #include "app/app.h"
 #include "app/keys.h"
 #include "app/menu.h"
+#include "cheats.h"
+#include "settings_menu.h"
 
 void install_modsd_sound();
 bool picture_4_3();
@@ -19,13 +21,18 @@ const app::GameInfo app::kGame = {
     .init = install_modsd_sound,
     .loaded = nullptr,
     .window = nullptr,
-    .message = app::menu::HandleMessage,
+    .message = settings_message,
     .ui = app::menu::Draw,
-    .pad = app::menu::ApplyPad,
+    .pad = settings_pad,
     .rumble = nullptr,
     .widescreen_2d = true,
     .picture_4_3 = picture_4_3,
     .storage_folder = "HMAWL",
-    .choices = {{"aspect_mode", "ASPECT RATIO", "PICTURE", &app::Get().aspect_mode, 2,
+    .toggles = {{"infinite_gold", "INFINITE GOLD", "CHEATS", &cheats.infinite_gold, false},
+                {"never_tired", "NEVER TIRED", "CHEATS", &cheats.never_tired, false},
+                {"never_hungry", "NEVER HUNGRY", "CHEATS", &cheats.never_hungry, false},
+                {"happy_animals", "HAPPY ANIMALS", "CHEATS", &cheats.happy_animals, false}},
+    .choices = {{"clock", "TIME", "CHEATS", &cheats.time, 0, {"NORMAL", "HALF", "STOPPED"}},
+                {"aspect_mode", "ASPECT RATIO", "PICTURE", &app::Get().aspect_mode, 2,
                  {"4:3", "16:9", "WINDOW", "16:10", "21:9", "32:9"}}}, // in the SDK's order
 };

@@ -13,6 +13,7 @@ extern "C" {
 }
 
 #include <algorithm>
+#include <atomic>
 #include <chrono>
 #include <memory>
 
@@ -161,11 +162,14 @@ struct Sofdec {
     }
 };
 std::unique_ptr<Sofdec> movie; // the game never has two
+std::atomic<bool> showing = false; // for other threads
 
 Sofdec* find(const ps2::CpuContext& ctx) {
     return movie && movie->handle == ctx.gpr[4].u32[0] ? movie.get() : nullptr;
 }
 }
+
+bool movie_showing() { return showing; }
 
 EE_FUNC(sub_00146160) { // mwPlyCreateSofdec(cprm)
     const uint32_t cprm = ctx.gpr[4].u32[0];
@@ -176,6 +180,7 @@ EE_FUNC(sub_00146160) { // mwPlyCreateSofdec(cprm)
     if (!work) return;
     ps2::mem::write32(ctx, handle, kMwPlyVtable);
     movie.reset(new Sofdec{*ctx.rt, handle, handle + 64, work + size});
+    showing = true;
     ctx.gpr[2].u64[0] = handle;
 }
 
@@ -216,5 +221,7 @@ EE_FUNC(sub_00148868) { // mwPlyStop(handle)
 }
 
 EE_FUNC(sub_001466B0) { // mwPlyDestroy(handle)
-    if (find(ctx)) movie.reset();
+    if (!find(ctx)) return;
+    movie.reset();
+    showing = false;
 }

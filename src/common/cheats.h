@@ -1,0 +1,22 @@
+#pragma once
+
+#include <cstdint>
+
+namespace ps2 {
+struct CpuContext;
+}
+
+// What the cheats page of the settings menu turns on. Kept in settings.toml.
+struct Cheats {
+    bool infinite_gold = false, never_tired = false, never_hungry = false, happy_animals = false;
+    uint32_t time = 0; // the clock: 0 normal, 1 half speed, 2 stopped
+};
+extern Cheats cheats;
+
+void apply_cheats(ps2::CpuContext& ctx); // once a frame
+
+// Done once. Saving the game keeps what they did.
+void max_gold(ps2::CpuContext& ctx);
+void max_friendship(ps2::CpuContext& ctx);
+void all_tools(ps2::CpuContext& ctx);
+void master_tools(ps2::CpuContext& ctx);
