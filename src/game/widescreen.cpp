@@ -97,7 +97,7 @@ EE_FUNC(sub_00111950) { // set the distance to the projection plane: once or mor
     __imp__sub_00111950(ctx);
 }
 
-// The sun, the moon's glow and the rain are 2D, drawn where this puts them: undo the camera's narrowing, the SDK does its own.
+// The sun and the rain are 2D, drawn where this puts them: undo the camera's narrowing, the SDK does its own.
 EE_FUNC(sub_00111A80) { // world to picture(out, position)
     const uint32_t out = ctx.gpr[4].u32[0];
     __imp__sub_00111A80(ctx);
