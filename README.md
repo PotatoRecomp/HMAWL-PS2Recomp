@@ -1,6 +1,6 @@
 # Harvest Moon: A Wonderful Life - PS2 Recomp
 
-An unofficial native PC (Windows x64) and Android (ARM64) port of the PlayStation 2 version of **Harvest Moon: A Wonderful Life - Special Edition**, with higher internal resolution scaling, anti-aliasing, three graphics backends, on-screen touch controls, rebindable keyboard controls, and other enhancements.
+An unofficial native PC (Windows x64) and Android (ARM64) port of the PlayStation 2 version of **Harvest Moon: A Wonderful Life - Special Edition**, with higher internal resolution scaling, anti-aliasing, three graphics backends, touch controls made for this game, rebindable keyboard controls, and other enhancements.
 
 This port was created using the [PS2 ELF Recomp](https://github.com/PotatoRecomp/PS2-ELFRecomp) SDK.
 
@@ -22,16 +22,19 @@ There are no prebuilt releases yet. See [Building](#building).
 ### Android
 - Install the APK you built, and put your NTSC-U game `.iso` or `.chd` in the `HMAWL` folder of the phone's shared storage.
 - Start the game and allow it to use that folder.
-- Settings can be adjusted at any time with the settings button at the top of the screen or the phone's Back button.
+- Settings can be adjusted at any time with the gear button or the phone's Back button.
 
 ## Features
 
 ### Touch controls (Android)
-The SDK's on-screen PlayStation 2 pad: both sticks, the D-pad and every button. It goes away while a gamepad is used.
-- **Layout editor** - Move, resize, and hide each button. `L3` and `R3` are hidden at first; show them to open the in-game settings menu with both.
-- **Opacity, floating stick, vibration** - In the settings.
-
-Touch controls made for this game, with buttons that say what they do and menus that are tapped, are on the [`android-touch-ui`](https://github.com/PotatoRecomp/HMAWL-PS2Recomp/tree/android-touch-ui) branch.
+Not a gamepad drawn over the picture: the game itself says what can be done, and only that is on the screen.
+- **Buttons that say what they do** - `Talk`, `Pick Up`, `Harvest`, `Milk`, `Ride`, `Put Down`. They come and go with what is in front of you and in your hands. Each has its own picture, a solid black and white shape, and a small badge with its button on the PS2 pad, because the texts of the game call them by it.
+- **Menus by touch** - Tap an item, a category, a shelf, what a shop sells, a line of a choice, a letter of a name, a page of the ledger, a day, a diary, or a place on the map, and it is chosen. Hold a finger on an item to read about it. How many to buy is set with `-10`, `-1`, `+1`, `+10`.
+- **Fishing** - `Reel` grows and the phone vibrates when a fish bites. Hold it to bring the fish in.
+- **Walk and look** - A stick at the lower left that stays where it is. Drag anywhere else to turn the camera.
+- **At the top** - Settings, bag, map, look around, and a whistle each for the dog and the horse, once you have them.
+- **Talking and scenes** - Tap anywhere to go on.
+- **Gamepads and keyboards** - Use one, and the touch controls make way for the game's own button board until you touch the screen again.
 
 ### Settings menu
 - **In the game's own look** - Drawn by the game itself, with its window, cursor, font, and sounds, while the world stands still. Display, graphics, sound, and cheats.
@@ -135,6 +138,8 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 | `src/game/widescreen.cpp` | Widescreen: the camera, what it culls, and the 2D sky effects |
 | `src/game/settings_menu.cpp` | The in-game settings menu |
 | `src/game/cheats.cpp` | The cheats |
+| `src/game/touch_ui.cpp` | The touch controls |
+| `src/game/touch_icons/` | Their pictures, as SVG. After changing one, run `python tools/make_touch_icons.py` and build again |
 | `android/` | The Android app around the SDK's |
 | `tools/` | Disc extractor, symbol finder, and smoke test |
 
@@ -150,6 +155,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 - [PS2 ELF Recomp](https://github.com/PotatoRecomp/PS2-ELFRecomp): the recompiler and runtime this port is built on.
 - [FFmpeg](https://ffmpeg.org/) (LGPL): Sofdec movie decoding.
 - libmpeg2 (GPL): Sofdec movie decoding on Android.
+- [Poppins](https://github.com/itfoundry/Poppins) (SIL Open Font License 1.1), reduced to a few letters: the labels of the touch controls.
 
 ## License
 

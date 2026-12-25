@@ -4,6 +4,7 @@
 #include "../common/cheats.h"
 #include "../common/guest_call.h"
 #include "../common/settings_menu.h"
+#include "../common/touch_ui.h"
 #include "app/app.h"
 #include "app/menu.h"
 #include "core/input.h"
@@ -20,6 +21,7 @@
 #endif
 
 #include <algorithm>
+#include <array>
 #include <atomic>
 #include <bit>
 #include <chrono>
@@ -38,6 +40,8 @@ std::atomic<bool> toggle = false, back = false; // asked for with a key or the s
 std::atomic<bool> shown = false;
 std::atomic<uint16_t> held = 0;     // buttons, and the left stick as the D-pad
 std::atomic<uint16_t> presses = 0;  // since the menu last looked: a quick tap can be over within a frame of the game's
+std::atomic<bool> tapped = false;
+std::atomic<float> tap_x = 0, tap_y = 0;
 std::atomic<uint64_t> frame_ms = 0; // when the game last began a frame of its own
 
 uint64_t now_ms() {
@@ -275,6 +279,8 @@ int page = kMain, row = 0, main_row = 0;
 int done = -1; // the row of an action just carried out
 bool stale = true;
 int held_frames = 0;
+constexpr float kPitch = 12, kTextRight = 188; // a letter, and where the last one ends, from the screen's middle
+std::array<float, kMostRows> value_left{};
 
 // The game's font: two bytes a character, one for a space.
 int glyph(char c) {
@@ -317,10 +323,17 @@ void put_page(ps2::CpuContext& ctx) {
     put_row(ctx, 0, std::string((kColumns - std::string_view(p.title).size()) / 2, ' ') + p.title, "");
     for (int i = 0; i < int(p.rows.size()); i++) {
         const Row& r = p.rows[size_t(i)];
-        put_row(ctx, i + 1, std::string(" ") + r.label, r.value ? r.value(0) : i == done ? "Done" : "");
+        const std::string value = r.value ? r.value(0) : i == done ? "Done" : "";
+        put_row(ctx, i + 1, std::string(" ") + r.label, value);
+        value_left[size_t(i)] = kTextRight - kPitch * float(value.size());
     }
     call_guest(ctx, 0x29A790, {box, box + kBoxSize, 0, uint32_t(p.rows.size()) + 1}); // left column, right, rows
     call_guest(ctx, 0x29A980, {box});                                                 // centre
+    std::vector<std::array<float, 3>> arrows;
+    for (size_t i = 0; i < p.rows.size(); i++) {
+        if (p.rows[i].value) arrows.push_back({value_left[i] - 10, kTextRight + 8, 24 * (float(i) + 1 - float(p.rows.size()) / 2)});
+    }
+    touch_arrows(std::move(arrows));
 }
 
 void open_page(int id) {
@@ -400,6 +413,14 @@ void run(ps2::CpuContext& ctx) {
     if (held_frames >= 10 && held_frames % 3 == 1) pressed = way;
 
     const Page& p = kPages[page];
+    if (tapped.exchange(false)) {
+        const int under = box_row_at(ctx, box, tap_x, tap_y) - 1; // after the title
+        if (under >= 0) {
+            row = under;
+            const float x = tap_x, left = value_left[size_t(row)];
+            pressed = !p.rows[size_t(row)].value ? ds2::kCross : x > left - 24 && x < (left + kTextRight) / 2 ? ds2::kLeft : ds2::kRight;
+        }
+    }
     const Row& r = p.rows[size_t(row)];
     if (back.exchange(false) || (pressed & (ds2::kCircle | ds2::kTriangle))) {
         sound(ctx, kSoundBack);
@@ -450,9 +471,10 @@ EE_FUNC(sub_00184320) { // skip this frame?()
     if (ctx.gpr[2].u32[0]) return;
     frame_ms = now_ms();
     apply_cheats(ctx);
+    touch_frame(ctx);
     if (state == State::Closed) {
         if (toggle.exchange(false)) {
-            back = false;
+            back = tapped = false;
             shown = true;
             presses = 0;
             state = State::Listing;
@@ -477,8 +499,28 @@ EE_FUNC(sub_003E0410) { // empty a 2D list(list)
     if (state != State::Listing || ctx.gpr[31].u32[0] != 0x1848F4) __imp__sub_003E0410(ctx);
 }
 
+bool settings_shown() { return shown; }
+
+bool settings_toggle() {
+    if (!shown && !can_show()) return false;
+    toggle = true;
+    return true;
+}
+
+void settings_back() { back = true; }
+
+void settings_tap(float x, float y) {
+    tap_x = x;
+    tap_y = y;
+    tapped = true;
+}
+
 #ifdef _WIN32
 bool settings_message(void* hwnd, uint32_t msg, uintptr_t wp, intptr_t lp, intptr_t* result) {
+    if (touch_message(hwnd, msg, lp)) {
+        *result = 0;
+        return true;
+    }
     const bool pressed = (msg == WM_KEYDOWN || msg == WM_SYSKEYDOWN) && !(lp & (1 << 30));
     if (pressed && !app::menu::Open() && (shown || can_show()) && (wp == VK_F10 || (wp == VK_ESCAPE && shown))) {
         (wp == VK_F10 ? toggle : back) = true;
@@ -491,6 +533,7 @@ bool settings_message(void* hwnd, uint32_t msg, uintptr_t wp, intptr_t lp, intpt
 
 void settings_pad(int port, input::Pad& pad) {
     using namespace input;
+    if (port == 0) touch_pad(pad);
     app::menu::ApplyPad(port, pad);
     static std::atomic<bool> release = false; // after the menu: not before every button is up
     if (port == 0) {
