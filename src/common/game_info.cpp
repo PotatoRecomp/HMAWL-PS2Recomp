@@ -2,10 +2,21 @@
 #include "app/keys.h"
 #include "app/menu.h"
 #include "cheats.h"
+#include "kernel/kernel.h"
 #include "settings_menu.h"
 
 void install_modsd_sound();
 bool picture_4_3();
+
+// The game waits for the next vblank in a loop, where it may have been given a function to run meanwhile (0x5C8A90).
+static bool waits_for_vblank(ps2::CpuContext& c, uint32_t pc) {
+    return pc == 0x107C40 && ps2::mem::read32(c, 0x5C8A90) == 0;
+}
+
+static void init() {
+    install_modsd_sound();
+    ps2::kernel::idle_loop = waits_for_vblank;
+}
 
 const app::GameInfo app::kGame = {
     .title = L"Harvest Moon: A Wonderful Life",
@@ -18,7 +29,7 @@ const app::GameInfo app::kGame = {
     .images = {{"SLUS_211.71", "HMAWL"}},
     .load = app::keys::Load,
     .save = app::keys::Save,
-    .init = install_modsd_sound,
+    .init = init,
     .loaded = nullptr,
     .window = nullptr,
 #ifdef _WIN32

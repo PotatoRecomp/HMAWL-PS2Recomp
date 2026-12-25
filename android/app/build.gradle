@@ -36,6 +36,12 @@ tasks.register("fetchSDL") {
 }
 preBuild.dependsOn "fetchSDL"
 
+// Built with a profile of the game being played, when there is one. It stays out of git, like generated/.
+// To record a new one: build with ORG_GRADLE_PROJECT_pgoMode=GENERATE set, play, pull pgo/ from the game's
+// folder on the phone, llvm-profdata merge.
+def pgoProfile = new File(gameRoot, "out/pgo/${gameInfoField("log")}.profdata")
+def pgoMode = (project.findProperty("pgoMode") ?: (pgoProfile.exists() ? "USE" : "OFF")).toString()
+
 android {
     namespace "com.ps2recomp.android"
     compileSdkVersion "android-36.1"
@@ -54,7 +60,7 @@ android {
         resValue "string", "report_url", ""
         resValue "string", "report_key", ""
         resValue "string", "build_rev", buildRev
-        resValue "string", "pgo_mode", "OFF"
+        resValue "string", "pgo_mode", pgoMode
 
         ndk {
             abiFilters "arm64-v8a"
@@ -71,6 +77,8 @@ android {
                         cmakeArgs.add("-DFETCHCONTENT_SOURCE_DIR_${name}=${dir.path.replace('\\', '/')}")
                     }
                 }
+                if (pgoMode != "OFF") cmakeArgs.add("-DPS2_PGO_MODE=${pgoMode}")
+                if (pgoMode == "USE") cmakeArgs.add("-DPS2_PGO_PROFILE=${pgoProfile.path.replace('\\', '/')}")
                 arguments(*cmakeArgs)
             }
         }
