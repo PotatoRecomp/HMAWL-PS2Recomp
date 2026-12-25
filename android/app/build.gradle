@@ -1,0 +1,111 @@
+plugins {
+    id "com.android.application"
+}
+
+def gameRoot = file("../..").canonicalFile
+def sdkDir = new File(gameRoot, "sdk")
+if (!new File(sdkDir, "cmake/Ps2Recomp.cmake").exists()) {
+    throw new GradleException("PS2-ELFRecomp SDK not found in sdk/")
+}
+
+// The names in src/common/game_info.cpp are the names here too.
+def gameInfo = new File(gameRoot, "src/common/game_info.cpp").getText("UTF-8")
+def gameInfoField = { String field ->
+    def m = (gameInfo =~ /\.\Q${field}\E\s*=\s*L?"([^"]+)"/)
+    if (!m.find()) throw new GradleException("No .${field} in game_info.cpp")
+    return m.group(1)
+}
+
+def buildRev = "unknown"
+try {
+    buildRev = ["git", "-C", gameRoot.path, "describe", "--always", "--dirty"].execute().text.trim() ?: "unknown"
+} catch (Exception ignored) {}
+
+// Copies of the SDK's dependencies in out/deps are used instead of cloning them.
+def localDeps = new File(gameRoot, "out/deps")
+def cachedSdl = new File(localDeps, "sdl3-src")
+def sdlDir = cachedSdl.exists() ? cachedSdl : file("../third_party/SDL") // its Java half is compiled here
+tasks.register("fetchSDL") {
+    onlyIf { !new File(sdlDir, "CMakeLists.txt").exists() }
+    doLast {
+        exec {
+            commandLine "git", "clone", "--depth", "1", "--branch", "release-3.4.16",
+                    "https://github.com/libsdl-org/SDL.git", sdlDir.absolutePath
+        }
+    }
+}
+preBuild.dependsOn "fetchSDL"
+
+android {
+    namespace "com.ps2recomp.android"
+    compileSdkVersion "android-36.1"
+    ndkVersion "30.0.16138531"
+    buildToolsVersion "37.0.0"
+
+    defaultConfig {
+        applicationId "com.ps2recomp.${gameInfoField("log")}"
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName "0.1.0"
+        resValue "string", "app_name", gameInfoField("short_title")
+        resValue "string", "storage_folder", gameInfoField("storage_folder")
+        // for the SDK's bug report: with no server, the zip only stays on the phone
+        resValue "string", "report_url", ""
+        resValue "string", "report_key", ""
+        resValue "string", "build_rev", buildRev
+        resValue "string", "pgo_mode", "OFF"
+
+        ndk {
+            abiFilters "arm64-v8a"
+        }
+        externalNativeBuild {
+            cmake {
+                targets "main", "hook_impl", "main_hook"
+                def cmakeArgs = ["-DCMAKE_BUILD_TYPE=Release", "-DANDROID_STL=c++_shared",
+                                 "-DFETCHCONTENT_SOURCE_DIR_SDL3=${sdlDir.path.replace('\\', '/')}"]
+                ["TOMLPLUSPLUS": "tomlplusplus", "VULKAN_HEADERS": "vulkan_headers", "ADRENOTOOLS": "libadrenotools",
+                 "IMGUI": "imgui", "LIBCHDR": "libchdr", "STB": "stb", "LIBMPEG2": "libmpeg2"].each { name, folder ->
+                    def dir = new File(localDeps, "${folder}-src")
+                    if (dir.exists()) {
+                        cmakeArgs.add("-DFETCHCONTENT_SOURCE_DIR_${name}=${dir.path.replace('\\', '/')}")
+                    }
+                }
+                arguments(*cmakeArgs)
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path "../../CMakeLists.txt"
+            version "4.1.2"
+        }
+    }
+
+    sourceSets {
+        main {
+            java.srcDirs += [new File(sdkDir, "android/java"), new File(sdlDir, "android-project/app/src/main/java")]
+            assets.srcDirs += [new File(sdkDir, "android/assets")]
+            res.srcDirs += [new File(sdkDir, "android/res")]
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true // libadrenotools loads its hooks from files
+        }
+    }
+}

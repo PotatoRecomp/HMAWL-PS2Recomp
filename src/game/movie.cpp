@@ -1,16 +1,20 @@
 // CRI Sofdec movies: the dreams, the title demo and the staff roll (DATA0002.AFS).
 // The game's mwPly library decodes on the IPU, which the SDK does not emulate, and would wait for it forever.
-// FFmpeg decodes here instead, behind the same mwPly calls. The game still uploads and draws each picture
+// FFmpeg (libmpeg2 on Android) decodes here instead, behind the same mwPly calls. The game still uploads and draws each picture
 // itself, so its fades, its picture position and its skip button are the original code.
 #include "cpu/ee_abi.h"
 #include "core/log.h"
 #include "kernel/runtime.h"
 #include "audio/audio.h"
 #include "elf/iso9660.h"
+#ifndef PS2RECOMP_NO_FFMPEG
 #include "video/libav.h"
 extern "C" {
 #include <libavformat/avformat.h>
 }
+#else
+#include "video/mpeg_decoder.h"
+#endif
 
 #include <algorithm>
 #include <atomic>
@@ -29,23 +33,32 @@ struct Sofdec {
     uint32_t handle, picture, picture_end; // guest addresses, inside the work area the game allocated
     ps2::host::IsoFileEntry archive;
     uint32_t offset = 0, remaining = 0;
+#ifndef PS2RECOMP_NO_FFMPEG
     AVIOContext* io = nullptr;
     AVFormatContext* demux = nullptr;
     AVCodecContext* decoder = nullptr;
     AVPacket* packet = av_packet_alloc();
     AVFrame* frame = av_frame_alloc();
     SwsContext* scaler = nullptr;
+#else
+    video::EsDecoder decoder;
+    std::vector<uint8_t> buffer; // the program stream, read this far
+    size_t at = 0;
+#endif
     Audio::AdxStreamState adx;
     std::vector<int16_t> pcm;
     std::vector<uint32_t> pixels;
     Clock::time_point previous;
     double elapsed = 0;
     uint32_t pictures = 0;
+    int width = 0, height = 0;
+    bool opened = false;
     bool draining = false;
     bool finished = false;
 
     ~Sofdec() {
         if (rt.audio) rt.audio->stop_voice(kVoice);
+#ifndef PS2RECOMP_NO_FFMPEG
         sws_freeContext(scaler);
         av_frame_free(&frame);
         av_packet_free(&packet);
@@ -53,8 +66,10 @@ struct Sofdec {
         avformat_close_input(&demux);
         if (io) av_freep(&io->buffer);
         avio_context_free(&io);
+#endif
     }
 
+#ifndef PS2RECOMP_NO_FFMPEG
     static int read(void* opaque, uint8_t* dst, int size) {
         auto& s = *static_cast<Sofdec*>(opaque);
         if (!s.remaining) return AVERROR_EOF;
@@ -64,10 +79,11 @@ struct Sofdec {
         s.remaining -= static_cast<uint32_t>(n);
         return static_cast<int>(n);
     }
+#endif
 
     bool open(uint32_t file) {
         const auto afs = rt.iso ? rt.iso->find_file("DATA0002.AFS") : std::nullopt;
-        if (!afs || !packet || !frame) return false;
+        if (!afs) return false;
         archive = *afs;
         uint32_t count = 0, entry[2]{};
         if (rt.iso->read_file_bytes(archive, 4, reinterpret_cast<uint8_t*>(&count), 4) != 4 || file >= count ||
@@ -76,6 +92,8 @@ struct Sofdec {
         remaining = entry[1];
         if (!remaining || offset > archive.size || remaining > archive.size - offset) return false;
 
+#ifndef PS2RECOMP_NO_FFMPEG
+        if (!packet || !frame) return false;
         constexpr int block = 65536;
         auto* buffer = static_cast<uint8_t*>(av_malloc(block));
         if (!buffer) return false;
@@ -89,11 +107,15 @@ struct Sofdec {
         const AVCodec* codec = avcodec_find_decoder(AV_CODEC_ID_MPEG2VIDEO); // reads MPEG-1 too
         decoder = avcodec_alloc_context3(codec);
         if (!codec || !decoder || avcodec_open2(decoder, codec, nullptr) < 0) return false;
+#else
+        if (!decoder.ok()) return false;
+#endif
         previous = Clock::now();
-        return true;
+        return opened = true;
     }
 
-    bool decode() {
+#ifndef PS2RECOMP_NO_FFMPEG
+    bool decode() { // the next picture: see convert()
         while (true) {
             const int rc = avcodec_receive_frame(decoder, frame);
             if (!rc) return true;
@@ -110,6 +132,78 @@ struct Sofdec {
         }
     }
 
+    bool convert() { // that picture to `pixels`
+        width = frame->width;
+        height = frame->height;
+        scaler = sws_getCachedContext(scaler, width, height, static_cast<AVPixelFormat>(frame->format), width, height,
+                                      AV_PIX_FMT_RGBA, SWS_BILINEAR, nullptr, nullptr, nullptr);
+        if (!scaler) return false;
+        pixels.resize(static_cast<size_t>(width) * height);
+        uint8_t* dst[4] = {reinterpret_cast<uint8_t*>(pixels.data())};
+        const int stride[4] = {width * 4};
+        sws_scale(scaler, frame->data, frame->linesize, 0, height, dst, stride);
+        return true;
+    }
+#else
+    bool fill(size_t n) { // are there n bytes from `at`? Reads on when not
+        while (buffer.size() - at < n && remaining) {
+            buffer.erase(buffer.begin(), buffer.begin() + static_cast<ptrdiff_t>(at));
+            at = 0;
+            const size_t old = buffer.size(), want = std::min<uint32_t>(65536, remaining);
+            buffer.resize(old + want);
+            const size_t got = rt.iso->read_file_bytes(archive, offset, buffer.data() + old, want);
+            buffer.resize(old + got);
+            offset += static_cast<uint32_t>(got);
+            remaining = got ? remaining - static_cast<uint32_t>(got) : 0;
+        }
+        return buffer.size() - at >= n;
+    }
+
+    bool demux() { // the next packet, to the decoder or ADX. False at the end
+        while (fill(4)) {
+            const uint8_t* p = buffer.data() + at;
+            const uint8_t code = p[3];
+            if (p[0] || p[1] || p[2] != 1 || code < 0xBA) { ++at; continue; }
+            if (code == 0xBA) { // pack header, MPEG-2's or MPEG-1's
+                if (!fill(14)) return false;
+                at += (buffer[at + 4] & 0xC0) == 0x40 ? 14 + (buffer[at + 13] & 7) : 12;
+                continue;
+            }
+            if (!fill(6)) return false;
+            const size_t size = size_t{buffer[at + 4]} << 8 | buffer[at + 5];
+            if (!fill(6 + size)) return false;
+            const uint8_t* d = buffer.data() + at + 6;
+            at += 6 + size;
+            if (code != 0xE0 && code != 0xC0) continue;
+            size_t head = 0; // MPEG-2's, or MPEG-1's: stuffing, buffer size, time stamps
+            if (size >= 3 && (d[0] & 0xC0) == 0x80) {
+                head = 3 + d[2];
+            } else {
+                while (head < size && d[head] == 0xFF) ++head;
+                if (head < size && (d[head] & 0xC0) == 0x40) head += 2;
+                if (head < size) head += (d[head] & 0xF0) == 0x20 ? 5 : (d[head] & 0xF0) == 0x30 ? 10 : 1;
+            }
+            if (head >= size) continue;
+            if (code == 0xE0) decoder.feed(d + head, size - head);
+            else audio(d + head, size - head);
+            return true;
+        }
+        return false;
+    }
+
+    bool decode() { // the next picture, into `pixels`
+        while (true) {
+            if (const int rc = decoder.next(pixels, width, height)) return rc > 0;
+            if (demux()) continue;
+            if (draining) return false;
+            decoder.finish();
+            draining = true;
+        }
+    }
+
+    bool convert() { return true; }
+#endif
+
     void audio(const uint8_t* data, size_t len) {
         if (!rt.audio || (adx.valid && adx.decoded_samples >= adx.total_samples)) return;
         if (!adx.valid && Audio::parse_adx_header(data, len, adx)) {
@@ -122,7 +216,7 @@ struct Sofdec {
 
     // Is a new picture due? Then it is in guest memory at `picture`.
     bool advance(ps2::CpuContext& ctx) {
-        if (finished || !decoder) return false;
+        if (finished || !opened) return false;
         const auto now = Clock::now();
         elapsed += std::min(0.25, std::chrono::duration<double>(now - previous).count()); // no jump after a pause
         previous = now;
@@ -140,18 +234,13 @@ struct Sofdec {
             LOGI("Sofdec: end, %u pictures, %u ADX samples", pictures, adx.decoded_samples);
             return false;
         }
-        const int w = frame->width, h = frame->height;
-        scaler = sws_getCachedContext(scaler, w, h, static_cast<AVPixelFormat>(frame->format), w, h, AV_PIX_FMT_RGBA,
-                                      SWS_BILINEAR, nullptr, nullptr, nullptr);
-        if (!scaler || w % 16 || picture + uint64_t{4} * w * h > picture_end) {
+        const bool converted = convert();
+        const int w = width, h = height;
+        if (!converted || w % 16 || picture + uint64_t{4} * w * h > picture_end) {
             LOGW("Sofdec: cannot show a %dx%d picture", w, h);
             finished = true;
             return false;
         }
-        pixels.resize(static_cast<size_t>(w) * h);
-        uint8_t* dst[4] = {reinterpret_cast<uint8_t*>(pixels.data())};
-        const int stride[4] = {w * 4};
-        sws_scale(scaler, frame->data, frame->linesize, 0, h, dst, stride);
         // the IPU's layout: columns 16 pixels wide, alpha 0x80 = opaque
         uint32_t out = picture;
         for (int column = 0; column < w; column += 16)
@@ -199,8 +288,8 @@ EE_FUNC(sub_00146D58) { // mwPlyGetCurFrm(handle, frame)
     const bool fresh = m && m->advance(ctx);
     ps2::mem::write32(ctx, out, fresh ? m->picture : 0);
     if (!fresh) return; // the game shows the last one again
-    ps2::mem::write32(ctx, out + 8, m->frame->width);
-    ps2::mem::write32(ctx, out + 12, m->frame->height);
+    ps2::mem::write32(ctx, out + 8, m->width);
+    ps2::mem::write32(ctx, out + 12, m->height);
 }
 
 EE_FUNC(sub_00147828) {} // mwPlyRelCurFrm(handle)

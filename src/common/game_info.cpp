@@ -21,7 +21,11 @@ const app::GameInfo app::kGame = {
     .init = install_modsd_sound,
     .loaded = nullptr,
     .window = nullptr,
+#ifdef _WIN32
     .message = settings_message,
+#else
+    .message = nullptr,
+#endif
     .ui = app::menu::Draw,
     .pad = settings_pad,
     .rumble = nullptr,

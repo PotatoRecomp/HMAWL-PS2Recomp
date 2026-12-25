@@ -111,3 +111,181 @@ ADXT_StartMemIdx = 0x00122d90
 [[switch]]
 address = 0x002c0e04
 table = 0x00544e00
+
+# VU1 programs to compile ahead of time, most run first (PS2_VU1_DUMP=1: the prologue, the farm, the village, rooms).
+# With vif_mpg the program is over the 0x800 bytes one MPG holds.
+
+[[vu1_program]]
+hash = "0x542639bec61f0026"
+entry = 0x2BC0
+elf = 0x00464690
+base = 0x2BC0
+size = 0x0F88
+vif_mpg = true
+
+[[vu1_program]]
+hash = "0x9f5df691839148b1"
+entry = 0x2D88
+elf = 0x00464858
+base = 0x2D88
+size = 0x0010
+
+[[vu1_program]]
+hash = "0xa934e498d78d75b5"
+entry = 0x0240
+elf = 0x00465E60
+base = 0x0240
+size = 0x0078
+
+[[vu1_program]]
+hash = "0xdebe3142ef5755e7"
+entry = 0x02B8
+elf = 0x004817F0
+base = 0x0000
+size = 0x0820
+vif_mpg = true
+
+[[vu1_program]]
+hash = "0xd14f9589f16a7a55"
+entry = 0x0000
+elf = 0x0047C080
+base = 0x0000
+size = 0x0240
+
+[[vu1_program]]
+hash = "0x109eea9ff9942c60"
+entry = 0x01E0
+elf = 0x00465810
+base = 0x01E0
+size = 0x0050
+
+[[vu1_program]]
+hash = "0x01bcab5487859d5c"
+entry = 0x0000
+elf = 0x0047BA70
+base = 0x0000
+size = 0x01E0
+
+[[vu1_program]]
+hash = "0x8544ffaf1b45e9e1"
+entry = 0x0230
+elf = 0x00481350
+base = 0x0230
+size = 0x0480
+
+[[vu1_program]]
+hash = "0xb215d329dcbda4f2"
+entry = 0x0000
+elf = 0x00465630
+base = 0x0000
+size = 0x01E0
+
+[[vu1_program]]
+hash = "0xe6535b5aa66a35dc"
+entry = 0x0230
+elf = 0x0046A7E0
+base = 0x0230
+size = 0x0430
+
+[[vu1_program]]
+hash = "0x653d73134e3beb37"
+entry = 0x02B8
+elf = 0x004843F0
+base = 0x0000
+size = 0x0920
+vif_mpg = true
+
+[[vu1_program]]
+hash = "0x76998c9543f46adf"
+entry = 0x02B8
+elf = 0x0046AC30
+base = 0x0000
+size = 0x0808
+vif_mpg = true
+
+[[vu1_program]]
+hash = "0x20e008907cec82c3"
+entry = 0x02B8
+elf = 0x0047C338
+base = 0x02B8
+size = 0x04E8
+
+[[vu1_program]]
+hash = "0x05602525160747ec"
+entry = 0x03B0
+elf = 0x00480750
+base = 0x0000
+size = 0x09A8
+vif_mpg = true
+
+[[vu1_program]]
+hash = "0xdd05dea4a9dee7d8"
+entry = 0x0318
+elf = 0x00467518
+base = 0x0318
+size = 0x0098
+
+[[vu1_program]]
+hash = "0x1fc0d9a3b3aa3cc1"
+entry = 0x0000
+elf = 0x00465C20
+base = 0x0000
+size = 0x0240
+
+[[vu1_program]]
+hash = "0x65e977ab2a5f0b15"
+entry = 0x0000
+elf = 0x0047DAA0
+base = 0x0000
+size = 0x0318
+
+[[vu1_program]]
+hash = "0xb03bb016a8b6a43f"
+entry = 0x0230
+elf = 0x00465860
+base = 0x0230
+size = 0x0398
+
+[[vu1_program]]
+hash = "0x049f3a0dffea25ea"
+entry = 0x03B0
+elf = 0x00467200
+base = 0x0000
+size = 0x0AE0
+vif_mpg = true
+
+[[vu1_program]]
+hash = "0x07ef5dd3507ba336"
+entry = 0x0230
+elf = 0x0047E820
+base = 0x0230
+size = 0x0540
+
+[[vu1_program]]
+hash = "0xd2319101c37a36fc"
+entry = 0x0230
+elf = 0x0047BCA0
+base = 0x0230
+size = 0x03B8
+
+[[vu1_program]]
+hash = "0xb791e49f60cce9b9"
+entry = 0x02B8
+elf = 0x00468360
+base = 0x0000
+size = 0x0860
+vif_mpg = true
+
+[[vu1_program]]
+hash = "0x6dacb462f1e63d0b"
+entry = 0x0000
+elf = 0x00467200
+base = 0x0000
+size = 0x0318
+
+[[vu1_program]]
+hash = "0xa6cd594664624702"
+entry = 0x02B8
+elf = 0x00465ED8
+base = 0x02B8
+size = 0x04C8

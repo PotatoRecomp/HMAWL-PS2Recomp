@@ -18,16 +18,22 @@ if(NOT GAME_PARTITIONS)
     set(GAME_PARTITIONS 64)
 endif()
 
-add_executable(disc_extract EXCLUDE_FROM_ALL tools/disc_extract.cpp sdk/runtime/elf/iso9660.cpp sdk/runtime/core/log.cpp)
-target_include_directories(disc_extract PRIVATE sdk/runtime)
-target_link_libraries(disc_extract PRIVATE chdr-static)
-if(NOT EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/assets/SLUS_211.71)
-    message(STATUS "No assets/SLUS_211.71 yet: only disc_extract can be built")
-    return() # build.bat takes the ELF out of the disc image, then configures again
+if(NOT ANDROID)
+    add_executable(disc_extract EXCLUDE_FROM_ALL tools/disc_extract.cpp sdk/runtime/elf/iso9660.cpp sdk/runtime/core/log.cpp)
+    target_include_directories(disc_extract PRIVATE sdk/runtime)
+    target_link_libraries(disc_extract PRIVATE chdr-static)
+    if(NOT EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/assets/SLUS_211.71)
+        message(STATUS "No assets/SLUS_211.71 yet: only disc_extract can be built")
+        return() # build.bat takes the ELF out of the disc image, then configures again
+    endif()
 endif()
 
 # target = GAME_EXE in build.bat, elf = GAME_ELF in assets/
 add_elf_image(HMAWL SLUS_211.71 game.toml ${GAME_PARTITIONS} game)
+
+if(ANDROID)
+    return() # that was all of libmain.so; its movies are decoded by libmpeg2
+endif()
 
 # src/game/movie.cpp plays the Sofdec movies with FFmpeg
 set_source_files_properties(src/game/movie.cpp PROPERTIES INCLUDE_DIRECTORIES "${ffmpeg_SOURCE_DIR}/include")

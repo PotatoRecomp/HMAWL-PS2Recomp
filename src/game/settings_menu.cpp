@@ -10,13 +10,19 @@
 #include "cpu/ee_abi.h"
 #include "cpu/ee_ops.h"
 
+#ifdef PS2RECOMP_ANDROID
+#include "android/android_host.h"
+#endif
+#ifdef _WIN32
 #define NOMINMAX
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
+#endif
 
 #include <algorithm>
 #include <atomic>
 #include <bit>
+#include <chrono>
 #include <cmath>
 #include <iterator>
 #include <mutex>
@@ -33,6 +39,11 @@ std::atomic<bool> shown = false;
 std::atomic<uint16_t> held = 0;     // buttons, and the left stick as the D-pad
 std::atomic<uint16_t> presses = 0;  // since the menu last looked: a quick tap can be over within a frame of the game's
 std::atomic<uint64_t> frame_ms = 0; // when the game last began a frame of its own
+
+uint64_t now_ms() {
+    using namespace std::chrono;
+    return uint64_t(duration_cast<milliseconds>(steady_clock::now().time_since_epoch()).count());
+}
 
 // ---- What the rows do ----
 
@@ -88,7 +99,7 @@ void read_display() {
 void display_changed(int step) {
     if (!step) return;
     display.pending = true;
-    display.changed_ms = GetTickCount64();
+    display.changed_ms = now_ms();
 }
 
 void apply_display() {
@@ -106,6 +117,7 @@ void apply_display() {
     if (s.renderer != display.renderer) app::RequestRendererSwitch(display.renderer);
 }
 
+#ifndef PS2RECOMP_ANDROID // a phone has one screen, one window and one renderer
 std::string display_mode(int step) {
     read_display();
     constexpr Named<app::DisplayMode> kModes[] = {{app::DisplayMode::Fullscreen, "Fullscreen"},
@@ -140,6 +152,7 @@ std::string renderer(int step) {
     display_changed(step);
     return pick(display.renderer, kRenderers, step);
 }
+#endif
 
 std::string aspect_ratio(int step) {
     constexpr Named<uint32_t> kRatios[] = {{0, "4:3"}, {3, "16:10"}, {1, "16:9"}, {4, "21:9"}, {5, "32:9"}, {2, "Window"}};
@@ -156,6 +169,11 @@ std::string max_frame_rate(int step) {
     constexpr Named<uint32_t> kCaps[] = {{60, "60"}, {75, "75"}, {90, "90"}, {120, "120"}, {144, "144"}, {165, "165"},
                                          {240, "240"}, {app::kFpsCapRefresh, "Display"}, {0, "No Limit"}};
     return pick(app::Get().fps_cap, kCaps, step);
+}
+
+std::string fps_overlay(int step) {
+    constexpr Named<uint32_t> kKinds[] = {{0, "Off"}, {1, "Minimum"}, {2, "Full"}};
+    return pick(app::Get().debug_overlay, kKinds, step);
 }
 
 std::string scaling_filter(int step) {
@@ -197,15 +215,20 @@ constexpr Row kMainRows[] = {
     {"Back to the Game", nullptr, [](auto&) { toggle = true; }},
 };
 constexpr Row kDisplayRows[] = {
+#ifndef PS2RECOMP_ANDROID
     {"Display Mode", display_mode},
     {"Resolution", resolution},
+#endif
     {"Aspect Ratio", aspect_ratio},
     {"Render Scale", render_scale},
     {"Vertical Sync", [](int step) { return on_off(app::Get().vsync, step); }},
     {"Max Frame Rate", max_frame_rate},
+    {"FPS Overlay", fps_overlay},
 };
 constexpr Row kGraphicsRows[] = {
+#ifndef PS2RECOMP_ANDROID
     {"Renderer", renderer},
+#endif
     {"Scaling Filter", scaling_filter},
     {"Anti-Aliasing", anti_aliasing},
 };
@@ -213,7 +236,9 @@ constexpr Row kSoundRows[] = {
     {"Volume", volume},
     {"Mute", [](int step) { return on_off(app::Get().audio_muted, step); }},
     {"Vibration", [](int step) { return on_off(app::Get().rumble, step); }},
+#ifndef PS2RECOMP_ANDROID // a phone always does
     {"Pause in Background", [](int step) { return on_off(app::Get().pause_on_focus_loss, step); }},
+#endif
 };
 constexpr Row kCheatRows[] = {
     {"Infinite Gold", [](int step) { return on_off(cheats.infinite_gold, step); }},
@@ -348,8 +373,12 @@ void close(ps2::CpuContext& ctx) {
 
 void sdk_menu(ps2::CpuContext&) {
     toggle = true;
+#ifdef PS2RECOMP_ANDROID
+    ps2::android_host::OpenSettingsMenuUi();
+#else
     std::lock_guard lock(app::UiLock());
     app::menu::SetOpen(true);
+#endif
 }
 
 void change(ps2::CpuContext& ctx, int step) {
@@ -387,7 +416,7 @@ void run(ps2::CpuContext& ctx) {
         sound(ctx, kSoundOk);
         r.press(ctx);
     }
-    if (display.pending && GetTickCount64() - display.changed_ms > 800) apply_display();
+    if (display.pending && now_ms() - display.changed_ms > 800) apply_display();
 }
 
 void draw(ps2::CpuContext& ctx) {
@@ -410,7 +439,7 @@ void draw(ps2::CpuContext& ctx) {
     call_guest(ctx, 0x3DD030, {screen});
 }
 
-bool can_show() { return !movie_showing() && GetTickCount64() - frame_ms < 1000; }
+bool can_show() { return !movie_showing() && now_ms() - frame_ms < 1000; }
 } // namespace
 
 // The main loop asks this once a frame, and does nothing else that frame if so. While the menu is open it is always so,
@@ -419,7 +448,7 @@ bool can_show() { return !movie_showing() && GetTickCount64() - frame_ms < 1000;
 EE_FUNC(sub_00184320) { // skip this frame?()
     __imp__sub_00184320(ctx);
     if (ctx.gpr[2].u32[0]) return;
-    frame_ms = GetTickCount64();
+    frame_ms = now_ms();
     apply_cheats(ctx);
     if (state == State::Closed) {
         if (toggle.exchange(false)) {
@@ -448,6 +477,7 @@ EE_FUNC(sub_003E0410) { // empty a 2D list(list)
     if (state != State::Listing || ctx.gpr[31].u32[0] != 0x1848F4) __imp__sub_003E0410(ctx);
 }
 
+#ifdef _WIN32
 bool settings_message(void* hwnd, uint32_t msg, uintptr_t wp, intptr_t lp, intptr_t* result) {
     const bool pressed = (msg == WM_KEYDOWN || msg == WM_SYSKEYDOWN) && !(lp & (1 << 30));
     if (pressed && !app::menu::Open() && (shown || can_show()) && (wp == VK_F10 || (wp == VK_ESCAPE && shown))) {
@@ -457,6 +487,7 @@ bool settings_message(void* hwnd, uint32_t msg, uintptr_t wp, intptr_t lp, intpt
     }
     return app::menu::HandleMessage(hwnd, msg, wp, lp, result);
 }
+#endif
 
 void settings_pad(int port, input::Pad& pad) {
     using namespace input;

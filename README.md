@@ -1,6 +1,6 @@
 # Harvest Moon: A Wonderful Life - PS2 Recomp
 
-An unofficial native PC (Windows x64) port of the PlayStation 2 version of **Harvest Moon: A Wonderful Life - Special Edition**, with higher internal resolution scaling, anti-aliasing, three graphics backends, rebindable keyboard controls, and other enhancements.
+An unofficial native PC (Windows x64) and Android (ARM64) port of the PlayStation 2 version of **Harvest Moon: A Wonderful Life - Special Edition**, with higher internal resolution scaling, anti-aliasing, three graphics backends, on-screen touch controls, rebindable keyboard controls, and other enhancements.
 
 This port was created using the [PS2 ELF Recomp](https://github.com/PotatoRecomp/PS2-ELFRecomp) SDK.
 
@@ -19,10 +19,23 @@ There are no prebuilt releases yet. See [Building](#building).
 - Run `HMAWL.exe`.
 - Settings can be adjusted at any time in the in-game menu, opened with <kbd>F10</kbd> or L3 + R3, or in `settings.toml` beside the exe.
 
+### Android
+- Install the APK you built, and put your NTSC-U game `.iso` or `.chd` in the `HMAWL` folder of the phone's shared storage.
+- Start the game and allow it to use that folder.
+- Settings can be adjusted at any time with the settings button at the top of the screen or the phone's Back button.
+
 ## Features
+
+### Touch controls (Android)
+The SDK's on-screen PlayStation 2 pad: both sticks, the D-pad and every button. It goes away while a gamepad is used.
+- **Layout editor** - Move, resize, and hide each button. `L3` and `R3` are hidden at first; show them to open the in-game settings menu with both.
+- **Opacity, floating stick, vibration** - In the settings.
+
+Touch controls made for this game, with buttons that say what they do and menus that are tapped, are on the [`android-touch-ui`](https://github.com/PotatoRecomp/HMAWL-PS2Recomp/tree/android-touch-ui) branch.
 
 ### Settings menu
 - **In the game's own look** - Drawn by the game itself, with its window, cursor, font, and sounds, while the world stands still. Display, graphics, sound, and cheats.
+- **FPS Overlay** - `Off`, `Minimum` (frame rate and speed), or `Full`, on the Display page.
 - **More Settings** - Opens the SDK's overlay for the rest: keyboard setup, patches, textures, memory card import and export, and the debug overlay. The same overlay opens during movies.
 
 ### Cheats
@@ -46,7 +59,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 - **Debug Overlay** - FPS and speed, or a full view with frametime graph, VRAM, and GS/VU load.
 
 ### Graphics
-- **Multiple Backends** - Native Vulkan, Direct3D 12, and Direct3D 11 hardware GS renderers, with distance fog on all three.
+- **Multiple Backends** - Native Vulkan, Direct3D 12, and Direct3D 11 hardware GS renderers on Windows, and Vulkan on Android, with distance fog on all of them.
 - **Anti-Aliasing** - `Off`, `FXAA`, `SMAA`, `MSAA 2x`, `MSAA 4x`, `MSAA 2x + FXAA`, and `MSAA 4x + SMAA`.
 - **Scaling Filter (AMD FidelityFX)** - `Nearest`, `Bilinear`, `CAS` (Contrast Adaptive Sharpening), and `FSR 1` (EASU + RCAS).
 
@@ -60,6 +73,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 - **Custom User Patches (`.pnach`)** - Import and toggle `patch=1,EE,...` patches from More Settings.
 
 ### Input
+- **Touch** - On Android, see [above](#touch-controls-android).
 - **Keyboard** - Rebindable in More Settings.
 - **Controller** - SDL3 support for Xbox, PlayStation, and Switch controllers. Not tested with this game yet.
 
@@ -89,16 +103,26 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 - **Memory**: 4 GB RAM
 - **Storage**: 5 GB for the game disc image, compiled code, and saves
 
+### Android (Minimum)
+- **OS**: Android 10 (ARM64 `arm64-v8a`)
+- **GPU**: Vulkan 1.1
+- **Storage**: 2 GB for the game disc image and saves
+
 ## Building
 
 > [!WARNING]
-> This port needs SDK changes that are not part of the SDK repository yet (sound driver support, fog, and texture fixes). Until they are, the code in this repository does not build with an unmodified SDK.
+> This port needs SDK changes that are not part of the SDK repository yet (sound driver support, fog, and fixes for textures and Vulkan fullscreen). Until they are, the code in this repository does not build with an unmodified SDK.
 
 ### Windows
 1. Place the `PS2-ELFRecomp` SDK inside this repository as `sdk/`.
 2. Put your NTSC-U game `.iso` or `.chd` in the `assets/` folder.
 3. Install Visual Studio 2022+ with **Desktop development with C++**, **C++ Clang tools for Windows** (or LLVM for Windows), and **C++ CMake tools for Windows** (plus Ninja).
 4. Run `build.bat` (or `build.bat debug` for a debug build). It takes `SLUS_211.71` out of the disc image, checks its hash, recompiles it, and builds `out/build/release/HMAWL.exe`. After that, `build_pc.bat` is enough for later builds.
+
+### Android
+1. Do the Windows steps first: the Android build uses the game code they recompile into `generated/`.
+2. Install JDK 17 or 21, Gradle, and the Android SDK with build tools 37.0.0, platform 36.1 and NDK 30.0.16138531.
+3. Run `build_android.bat`. The APK is `android/app/build/outputs/apk/release/app-release.apk`.
 
 ### Layout
 
@@ -107,10 +131,11 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 | `config/game.toml` | Recompiler input: symbols, extra functions, jump table hints |
 | `src/common/game_info.cpp` | Title, disc check, and hooks into the SDK app |
 | `src/common/modsd_sound.cpp` | The game's sound driver on top of the SDK synthesizer |
-| `src/game/movie.cpp` | Sofdec movies: FFmpeg behind the game's own movie library calls |
+| `src/game/movie.cpp` | Sofdec movies: FFmpeg, or libmpeg2 on Android, behind the game's own movie library calls |
 | `src/game/widescreen.cpp` | Widescreen: the camera, what it culls, and the 2D sky effects |
 | `src/game/settings_menu.cpp` | The in-game settings menu |
 | `src/game/cheats.cpp` | The cheats |
+| `android/` | The Android app around the SDK's |
 | `tools/` | Disc extractor, symbol finder, and smoke test |
 
 ## Community & Support
@@ -124,6 +149,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 
 - [PS2 ELF Recomp](https://github.com/PotatoRecomp/PS2-ELFRecomp): the recompiler and runtime this port is built on.
 - [FFmpeg](https://ffmpeg.org/) (LGPL): Sofdec movie decoding.
+- libmpeg2 (GPL): Sofdec movie decoding on Android.
 
 ## License
 
