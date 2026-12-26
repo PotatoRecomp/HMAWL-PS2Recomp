@@ -44,6 +44,7 @@ All off by default, on the Cheats page of the menu.
 - **Infinite Gold** - Nothing you pay for takes gold. You still need enough to buy it.
 - **Never Tired / Never Hungry** - Stamina and fullness stay full.
 - **Happy Animals** - Affection, condition, and health of all your animals stay full.
+- **Run Speed** - `Normal`, `2x`, or `3x` on foot, indoors and outdoors. Riding is not faster.
 - **Time** - `Normal`, `Half` speed, or `Stopped`. A stopped day lasts until you go to bed.
 - **Get Max Gold, Get All Tools, Master All Tools, Befriend Everyone** - Done once, each time you choose them.
 
@@ -143,6 +144,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 | `src/game/settings_menu.cpp` | The in-game settings menu |
 | `src/game/smooth.cpp` | 60 FPS |
 | `src/game/cheats.cpp` | The cheats |
+| `src/game/walking.cpp` | Running in every direction with a round stick, and the run speed cheat |
 | `android/` | The Android app around the SDK's |
 | `tools/` | Disc extractor, symbol finder, and smoke test |
 

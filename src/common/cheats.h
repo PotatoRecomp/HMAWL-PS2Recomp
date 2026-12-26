@@ -9,7 +9,8 @@ struct CpuContext;
 // What the cheats page of the settings menu turns on. Kept in settings.toml.
 struct Cheats {
     bool infinite_gold = false, never_tired = false, never_hungry = false, happy_animals = false;
-    uint32_t time = 0; // the clock: 0 normal, 1 half speed, 2 stopped
+    uint32_t time = 0;      // the clock: 0 normal, 1 half speed, 2 stopped
+    uint32_t run_speed = 0; // 0 normal, 1 twice, 2 three times
 };
 extern Cheats cheats;
 

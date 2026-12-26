@@ -203,6 +203,11 @@ std::string clock_speed(int step) {
     return pick(cheats.time, kSpeeds, step);
 }
 
+std::string run_speed(int step) {
+    constexpr Named<uint32_t> kSpeeds[] = {{0, "Normal"}, {1, "2x"}, {2, "3x"}};
+    return pick(cheats.run_speed, kSpeeds, step);
+}
+
 enum PageId { kMain, kDisplay, kGraphics, kSound, kCheats };
 void open_page(int id);
 void sdk_menu(ps2::CpuContext& ctx);
@@ -247,6 +252,7 @@ constexpr Row kCheatRows[] = {
     {"Never Tired", [](int step) { return on_off(cheats.never_tired, step); }},
     {"Never Hungry", [](int step) { return on_off(cheats.never_hungry, step); }},
     {"Happy Animals", [](int step) { return on_off(cheats.happy_animals, step); }},
+    {"Run Speed", run_speed},
     {"Time", clock_speed},
     {"Get Max Gold", nullptr, max_gold},
     {"Get All Tools", nullptr, all_tools},
