@@ -1,6 +1,7 @@
 #include "app/app.h"
 #include "app/keys.h"
 #include "app/menu.h"
+#include "camera.h"
 #include "cheats.h"
 #include "kernel/kernel.h"
 #include "settings_menu.h"
@@ -44,7 +45,13 @@ const app::GameInfo app::kGame = {
     .widescreen_2d = true,
     .picture_4_3 = picture_4_3,
     .storage_folder = "HMAWL",
+#ifdef PS2RECOMP_ANDROID
+    .sliders = {{"swipe_speed", "SWIPE SPEED", "CONTROLS", &swipe_speed, 1.0f, 0.25f, 3.0f, 0.05f, true}},
+#endif
     .toggles = {{"fps60", "60 FPS", "PICTURE", &sixty_fps, false},
+#ifdef PS2RECOMP_ANDROID
+                {"swipe_camera", "SWIPE FOR CAMERA", "CONTROLS", &swipe_camera, true},
+#endif
                 {"infinite_gold", "INFINITE GOLD", "CHEATS", &cheats.infinite_gold, false},
                 {"never_tired", "NEVER TIRED", "CHEATS", &cheats.never_tired, false},
                 {"never_hungry", "NEVER HUNGRY", "CHEATS", &cheats.never_hungry, false},
@@ -53,4 +60,5 @@ const app::GameInfo app::kGame = {
                 {"run_speed", "RUN SPEED", "CHEATS", &cheats.run_speed, 0, {"NORMAL", "2X", "3X"}},
                 {"aspect_mode", "ASPECT RATIO", "PICTURE", &app::Get().aspect_mode, 2,
                  {"4:3", "16:9", "WINDOW", "16:10", "21:9", "32:9"}}}, // in the SDK's order
+    .look = camera_swipe,
 };

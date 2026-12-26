@@ -28,7 +28,8 @@ There is no public release yet. Testers get a zip for Windows and an APK; to mak
 ## Features
 
 ### Touch controls (Android)
-The SDK's on-screen PlayStation 2 pad: both sticks, the D-pad and every button. It goes away while a gamepad is used.
+The SDK's on-screen PlayStation 2 pad: the left stick, the D-pad and every button. It goes away while a gamepad is used.
+- **Swipe for the camera** - Outdoors, draw a finger over the right half of the screen to look around, up and down too. Turn it off under `Settings > Controls` to have the right stick back, or change how fast it goes.
 - **Layout editor** - Move, resize, and hide each button. `L3` and `R3` are hidden at first; show them to open the in-game settings menu with both.
 - **Opacity, floating stick, vibration** - In the settings.
 
@@ -76,6 +77,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 - **Custom User Patches (`.pnach`)** - Import and toggle `patch=1,EE,...` patches from More Settings.
 
 ### Input
+- **Camera** - Outdoors the right stick also raises and lowers the camera, from nearly straight above to the ground. The original game only turns it. `L1` puts it back behind you. Rooms, the barns and other places with a view of their own keep it.
 - **Touch** - On Android, see [above](#touch-controls-android).
 - **Keyboard** - Rebindable in More Settings.
 - **Controller** - SDL3 support for Xbox, PlayStation, and Switch controllers. Not tested with this game yet.
@@ -83,6 +85,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 | PS2 | Default keys |
 |---|---|
 | D-Pad and Left Stick | <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or arrow keys |
+| Right Stick (camera) | <kbd>Left Shift</kbd> with the same keys |
 | Cross | <kbd>Z</kbd> or <kbd>Space</kbd> |
 | Circle | <kbd>X</kbd> or <kbd>Backspace</kbd> |
 | Square | <kbd>C</kbd> or <kbd>J</kbd> |
@@ -144,6 +147,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 | `src/game/settings_menu.cpp` | The in-game settings menu |
 | `src/game/smooth.cpp` | 60 FPS |
 | `src/game/cheats.cpp` | The cheats |
+| `src/game/camera.cpp` | The outdoor camera: up and down, and by a finger |
 | `src/game/walking.cpp` | Running in every direction with a round stick, and the run speed cheat |
 | `android/` | The Android app around the SDK's |
 | `tools/` | Disc extractor, symbol finder, and smoke test |
