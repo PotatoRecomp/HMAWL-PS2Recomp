@@ -4,6 +4,7 @@
 #include "cheats.h"
 #include "kernel/kernel.h"
 #include "settings_menu.h"
+#include "smooth.h"
 
 void install_modsd_sound();
 bool picture_4_3();
@@ -43,7 +44,8 @@ const app::GameInfo app::kGame = {
     .widescreen_2d = true,
     .picture_4_3 = picture_4_3,
     .storage_folder = "HMAWL",
-    .toggles = {{"infinite_gold", "INFINITE GOLD", "CHEATS", &cheats.infinite_gold, false},
+    .toggles = {{"fps60", "60 FPS", "PICTURE", &sixty_fps, false},
+                {"infinite_gold", "INFINITE GOLD", "CHEATS", &cheats.infinite_gold, false},
                 {"never_tired", "NEVER TIRED", "CHEATS", &cheats.never_tired, false},
                 {"never_hungry", "NEVER HUNGRY", "CHEATS", &cheats.never_hungry, false},
                 {"happy_animals", "HAPPY ANIMALS", "CHEATS", &cheats.happy_animals, false}},

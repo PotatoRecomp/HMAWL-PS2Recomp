@@ -4,6 +4,7 @@
 #include "../common/cheats.h"
 #include "../common/guest_call.h"
 #include "../common/settings_menu.h"
+#include "../common/smooth.h"
 #include "app/app.h"
 #include "app/menu.h"
 #include "core/input.h"
@@ -222,6 +223,7 @@ constexpr Row kDisplayRows[] = {
     {"Aspect Ratio", aspect_ratio},
     {"Render Scale", render_scale},
     {"Vertical Sync", [](int step) { return on_off(app::Get().vsync, step); }},
+    {"60 FPS", [](int step) { return on_off(sixty_fps, step); }},
     {"Max Frame Rate", max_frame_rate},
     {"FPS Overlay", fps_overlay},
 };
@@ -450,6 +452,7 @@ EE_FUNC(sub_00184320) { // skip this frame?()
     if (ctx.gpr[2].u32[0]) return;
     frame_ms = now_ms();
     apply_cheats(ctx);
+    smooth_step(ctx, state == State::Closed && !toggle);
     if (state == State::Closed) {
         if (toggle.exchange(false)) {
             back = false;

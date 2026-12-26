@@ -12,16 +12,17 @@ This port was created using the [PS2 ELF Recomp](https://github.com/PotatoRecomp
 
 ## Installation
 
-There are no prebuilt releases yet. See [Building](#building).
+There is no public release yet. Testers get a zip for Windows and an APK; to make them yourself, see [Building](#building).
 
 ### Windows
-- Put your NTSC-U game `.iso` or `.chd` in the `assets` folder.
-- Run `HMAWL.exe`.
+- Extract the whole zip to a folder you can write to, and put your NTSC-U game `.iso` or `.chd` in its `assets` folder.
+- Run `HMAWL.exe`. The first start compiles the game code from your disc image. That takes a few minutes and happens only once.
 - Settings can be adjusted at any time in the in-game menu, opened with <kbd>F10</kbd> or L3 + R3, or in `settings.toml` beside the exe.
 
 ### Android
-- Install the APK you built, and put your NTSC-U game `.iso` or `.chd` in the `HMAWL` folder of the phone's shared storage.
-- Start the game and allow it to use that folder.
+- Install the APK, start it, and allow it to use its folder.
+- Tap **Import** and pick your NTSC-U game `.iso` or `.chd`, or put it in the `HMAWL` folder of the phone's shared storage yourself.
+- If something goes wrong, send `Settings > System > Report a Bug` from the phone it happened on.
 - Settings can be adjusted at any time with the settings button at the top of the screen or the phone's Back button.
 
 ## Features
@@ -55,6 +56,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 - **Display Mode** - Switch between Fullscreen, Borderless, and Windowed.
 - **Widescreen** - The 3D camera shows more to the sides, up to 32:9, and the HUD keeps its shape. Follows the window by default, or pick `4:3`, `16:9`, `16:10`, `21:9`, or `32:9`. The bag, map, title, and other full-screen menus stay 4:3.
 - **Render Scale** - Internal PS2 resolution from 0.75x to 6x.
+- **60 FPS** - Shows 60 pictures a second instead of the game's 30, by making one halfway between every two, indoors and outdoors. The game's speed does not change. Off by default. Arms and legs still move at 30, and so do the HUD and other 2D parts. On a phone the switch is also under `Settings > Gameplay`. The picture comes one or two sixtieths of a second later, and the GPU has twice the work, so a phone gets warmer and its battery lasts less long.
 - **V-Sync, Frame Skip & Frame Rate Cap** - Toggle V-Sync and frame skip, and set an FPS cap.
 - **Debug Overlay** - FPS and speed, or a full view with frametime graph, VRAM, and GS/VU load.
 
@@ -112,7 +114,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 ## Building
 
 > [!WARNING]
-> This port needs SDK changes that are not part of the SDK repository yet (sound driver support, fog, and fixes for textures and Vulkan fullscreen). Until they are, the code in this repository does not build with an unmodified SDK.
+> This port needs SDK changes that are not part of the SDK repository yet (sound driver support, fog, the 60 FPS mode, and fixes for textures and Vulkan fullscreen). Until they are, the code in this repository does not build with an unmodified SDK.
 
 ### Windows
 1. Place the `PS2-ELFRecomp` SDK inside this repository as `sdk/`.
@@ -126,6 +128,9 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 3. Optional: for a report server, put `url=` and `key=` lines in `android/report-server.txt`. Without it, bug reports stay on the phone.
 4. Run `build_android.bat`. The APK is `android/app/build/outputs/apk/release/app-release.apk`.
 
+### Release
+`release.bat` builds both and packs them into `out/release/`. The zip for Windows holds no game code: it brings the compiler, and `HMAWL.exe` makes `HMAWL.dll` from the player's own disc image. The APK does hold the recompiled code.
+
 ### Layout
 
 | Path | Contents |
@@ -136,6 +141,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 | `src/game/movie.cpp` | Sofdec movies: FFmpeg, or libmpeg2 on Android, behind the game's own movie library calls |
 | `src/game/widescreen.cpp` | Widescreen: the camera, what it culls, and the 2D sky effects |
 | `src/game/settings_menu.cpp` | The in-game settings menu |
+| `src/game/smooth.cpp` | 60 FPS |
 | `src/game/cheats.cpp` | The cheats |
 | `android/` | The Android app around the SDK's |
 | `tools/` | Disc extractor, symbol finder, and smoke test |

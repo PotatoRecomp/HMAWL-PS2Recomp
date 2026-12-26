@@ -1,0 +1,158 @@
+// Sixty pictures a second of a game that moves on thirty times. The clock, the walking and everything else go by the
+// frame, so it still does that, and draws once. The SDK shows what it drew twice: first halfway from the step before, then
+// as it is (ps2::hw::GsMotion). For that each thing drawn gets a number here, and the matrix that takes it back half a
+// step in the picture. VU1 works no harder, and what it is sent is the same but for the numbers.
+// What the game bends itself (skin) or places on the picture (2D) stays at thirty.
+#include "../common/smooth.h"
+#include "cpu/ee_abi.h"
+#include "cpu/ee_ops.h"
+#include "hw/gs_hw_stream.h"
+
+#include <algorithm>
+#include <array>
+#include <bit>
+#include <cmath>
+#include <utility>
+#include <vector>
+
+bool movie_showing();
+bool picture_4_3();
+bool sixty_fps = false;
+
+namespace {
+using ps2::mem::read32;
+using ps2::mem::write32;
+
+constexpr uint32_t kShared = 0x5C8AE8; // the packet with the camera, for all that is drawn until something in it changes
+constexpr uint32_t kVifMark = 0x07000000;
+
+using Matrix = std::array<double, 16>; // in rows, the last one the place; a point is a row, times it
+struct Drawn {
+    uint32_t what;     // mesh, or who draws; 0 the camera
+    uint32_t next = 0; // of the first with this what: how far behind it to look first
+    Matrix at;
+};
+std::vector<Drawn> last, now; // last is sorted by what, and else as drawn
+bool halfway = false; // the step being drawn is to be shown twice
+uint32_t mesh = 0;    // being drawn
+uint32_t marks = 0;   // given out so far
+
+struct Camera {
+    Matrix from_picture; // to the world
+    Matrix to_picture;   // from the world, half a step before
+    uint32_t mark;       // for what is where it was
+} camera;
+
+Matrix operator*(const Matrix& a, const Matrix& b) {
+    Matrix m;
+    for (size_t r = 0; r < 16; r += 4)
+        for (size_t c = 0; c < 4; ++c) m[r + c] = a[r] * b[c] + a[r + 1] * b[4 + c] + a[r + 2] * b[8 + c] + a[r + 3] * b[12 + c];
+    return m;
+}
+
+// False if there is none: a thing pressed flat, as shadows are.
+bool invert(Matrix a, Matrix& out) {
+    out = {1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1};
+    for (size_t c = 0; c < 4; ++c) {
+        size_t p = c;
+        double row = 0; // of the ones left, how large the largest is
+        for (size_t r = c; r < 4; ++r) {
+            if (std::fabs(a[4 * r + c]) > std::fabs(a[4 * p + c])) p = r;
+            for (size_t k = c; k < 4; ++k) row = std::fmax(row, std::fabs(a[4 * r + k]));
+        }
+        if (!(std::fabs(a[4 * p + c]) > row * 1e-9)) return false;
+        const double by = 1 / a[4 * p + c];
+        for (size_t k = 0; k < 4; ++k) {
+            std::swap(a[4 * p + k], a[4 * c + k]), std::swap(out[4 * p + k], out[4 * c + k]);
+            a[4 * c + k] *= by, out[4 * c + k] *= by;
+        }
+        for (size_t r = 0; r < 4; ++r) {
+            const double f = a[4 * r + c];
+            if (r == c || f == 0) continue;
+            for (size_t k = 0; k < 4; ++k) a[4 * r + k] -= f * a[4 * c + k], out[4 * r + k] -= f * out[4 * c + k];
+        }
+    }
+    return true;
+}
+
+Matrix load(ps2::CpuContext& ctx, uint32_t address) {
+    Matrix m;
+    for (uint32_t i = 0; i < 16; ++i) m[i] = std::bit_cast<float>(read32(ctx, address + 4 * i));
+    return m;
+}
+
+double square(double x) { return x * x; }
+
+// How far apart, too far for one step: a cut, or another thing of the same shape.
+double apart(uint32_t what, const Matrix& a, const Matrix& b) {
+    // the camera's place is not in its matrix, only where the world's origin is from there
+    const auto place = [&](const Matrix& m, size_t i) {
+        return what ? m[12 + i] : m[4 * i] * m[12] + m[4 * i + 1] * m[13] + m[4 * i + 2] * m[14];
+    };
+    double turned = 0, moved = 0;
+    for (size_t i = 0; i < 3; ++i) moved += square(place(a, i) - place(b, i));
+    if (moved > square(4)) return INFINITY; // most of a field
+    for (size_t i = 0; i < 12; ++i) turned += square(a[i] - b[i]);
+    return turned > 1 ? INFINITY : turned + moved;
+}
+
+// Where it was half a step before, or false if it has not moved.
+bool before(uint32_t what, const Matrix& at, Matrix& half) {
+    now.push_back({what, 0, at});
+    // A field has thousands of things, many of one mesh. Most stand still and are drawn in the order they were.
+    const auto same = std::ranges::equal_range(last, what, {}, &Drawn::what);
+    const uint32_t count = uint32_t(same.size());
+    const Matrix* was = nullptr;
+    double nearest = INFINITY;
+    for (uint32_t i = 0, k = count ? same[0].next : 0; i < count && nearest > 0; ++i, ++k) {
+        if (k >= count) k = 0;
+        if (const double a = apart(what, at, same[k].at); a < nearest) nearest = a, was = &same[k].at, same[0].next = k + 1;
+    }
+    half = at;
+    if (!was || nearest == 0) return false;
+    for (size_t i = 0; i < 16; ++i) half[i] = (at[i] + (*was)[i]) / 2;
+    return true;
+}
+
+uint32_t give_mark(const Matrix& m) {
+    if (++marks > 0xFFFF) marks = 1;
+    auto& to = ps2::hw::g_motion.at(marks);
+    for (size_t i = 0; i < 16; ++i) to[i] = float(m[i]);
+    return marks;
+}
+} // namespace
+
+void smooth_step(ps2::CpuContext&, bool on) {
+    halfway = on && sixty_fps && !picture_4_3() && !movie_showing();
+    ps2::hw::g_motion.on = halfway;
+    last.swap(now);
+    now.clear();
+    std::ranges::stable_sort(last, {}, &Drawn::what);
+}
+
+EE_FUNC(sub_0010A540) { // draw a mesh(mesh)
+    mesh = ctx.gpr[4].u32[0];
+    __imp__sub_0010A540(ctx);
+    mesh = 0;
+}
+
+EE_FUNC(sub_0010D600) { // packet: where it is drawn from (shared) and where it is
+    const uint32_t what = mesh ? mesh : ctx.gpr[31].u32[0];
+    const bool new_camera = read32(ctx, kShared) == 0;
+    __imp__sub_0010D600(ctx);
+    if (!halfway) return;
+    Matrix half, back;
+    if (new_camera) {
+        const uint32_t packet = read32(ctx, kShared);
+        const Matrix at = load(ctx, packet + 16), to_picture = load(ctx, packet + 80);
+        const bool moved = before(0, at, half);
+        invert(at * to_picture, camera.from_picture);
+        camera.to_picture = half * to_picture;
+        camera.mark = moved ? give_mark(camera.from_picture * camera.to_picture) : 0;
+    }
+    const uint32_t packet = ctx.gpr[2].u32[0];
+    const Matrix at = load(ctx, packet + 32);
+    uint32_t mark = camera.mark;
+    if (before(what, at, half) && invert(at, back)) mark = give_mark(camera.from_picture * back * half * camera.to_picture);
+    write32(ctx, packet + 8, kVifMark | mark);
+}
