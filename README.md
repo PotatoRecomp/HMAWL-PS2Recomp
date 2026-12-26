@@ -92,6 +92,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 ### General
 - **Persistent Saves** - Memory card saves in `memcards/mc0/`, with memory card import and export.
 - **Diagnostic Report** - <kbd>F9</kbd> saves logs, settings, and a screenshot to `reports/`. Nothing is uploaded.
+- **Bug Reporter (Android)** - `Settings > System > Report a Bug` packs your note, the logs, the settings, a screenshot, and the phone's details into `reports/`. It is sent to the developers only if the APK was built with a report server. No saves or game files.
 - **Pause On Focus Loss** - Pauses the game and audio when the window loses focus.
 
 ## System Requirements
@@ -122,7 +123,8 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 ### Android
 1. Do the Windows steps first: the Android build uses the game code they recompile into `generated/`.
 2. Install JDK 17 or 21, Gradle, and the Android SDK with build tools 37.0.0, platform 36.1 and NDK 30.0.16138531.
-3. Run `build_android.bat`. The APK is `android/app/build/outputs/apk/release/app-release.apk`.
+3. Optional: for a report server, put `url=` and `key=` lines in `android/report-server.txt`. Without it, bug reports stay on the phone.
+4. Run `build_android.bat`. The APK is `android/app/build/outputs/apk/release/app-release.apk`.
 
 ### Layout
 

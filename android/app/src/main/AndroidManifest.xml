@@ -6,6 +6,8 @@
     <uses-feature android:name="android.hardware.gamepad" android:required="false" />
 
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- only for sending a bug report the player makes -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <!-- the disc image, the saves and the settings are in the HMAWL folder of the shared storage -->
     <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />
