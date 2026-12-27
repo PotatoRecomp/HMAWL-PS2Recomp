@@ -2,6 +2,7 @@
 // 18 degrees always. Here the stick's other axis raises and lowers it too, and so does a finger on a phone. Places with a
 // view of their own, like the houses, keep it.
 #include "../common/camera.h"
+#include "../common/guest_call.h"
 #include "cpu/ee_abi.h"
 #include "cpu/ee_ops.h"
 
@@ -26,12 +27,15 @@ constexpr uint32_t kPitch = 24, kYaw = 28, kSlope = 140, kFree = 152; // in the 
 constexpr float kOwnView = -0.5f;                 // the pitch of places with their own view is below this
 constexpr float kLowest = -1.22f, kHighest = 0.14f; // from 70 degrees down to 8 up, where the camera is on the ground
 constexpr float kStraightDown = -1.48f;           // any further and the picture turns over
+constexpr float kOffGround = 0.5f;                // lower than this, the bottom of the picture looks under the ground
 constexpr float kStickPart = 0.25f;               // of the speed the stick turns at: there is less way to go
 constexpr float kSwipe = 2.2f;                    // radians for a finger's way as long as the screen is high
 constexpr float kUnits = 65536.0f;
 
 float tilt = 0.0f; // on top of the game's pitch
 uint32_t moved = 0; // the vblank the camera last could move
+uint32_t followed = 0; // and last followed the player
+bool following = false; // it is doing so now
 std::atomic<int32_t> swiped_x = 0, swiped_y = 0; // since then, in 1/kUnits
 
 float get(ps2::CpuContext& ctx, uint32_t address) { return std::bit_cast<float>(read32(ctx, address)); }
@@ -75,4 +79,32 @@ EE_FUNC(sub_001BF900) { // lean with the slope(camera, angles)
     __imp__sub_001BF900(ctx);
     const float most = kStraightDown - get(ctx, camera + kPitch);
     if (get(ctx, camera + kSlope) < most) put(ctx, camera + kSlope, most);
+}
+
+EE_FUNC(sub_001BAEF0) { // follow the player(kind, position), at every step
+    following = true;
+    __imp__sub_001BAEF0(ctx);
+    following = false;
+    followed = read32(ctx, kVblanks);
+}
+
+// The game keeps the eye out of the ground too, but only after it has made the matrix to draw with. At its own angle the
+// eye never gets that low.
+EE_FUNC(sub_003DE9A0) { // keep the eye where the place allows(camera, eye)
+    const uint32_t camera = ctx.gpr[4].u32[0], eye = ctx.gpr[5].u32[0];
+    __imp__sub_003DE9A0(ctx);
+    if (!following || get(ctx, camera + kPitch) <= kOwnView) return;
+    float ground = 0.0f;
+    call_guest(ctx, 0x19F5B0, {0, eye}, &ground); // height of the ground(, position)
+    put(ctx, eye + 4, std::max(get(ctx, eye + 4), ground + kOffGround));
+}
+
+// The nearer the sun is to the middle of the picture, the whiter all of it gets, up to half. That is for the game's own
+// angle, from which the sun is at the top edge at most, so it is worked out for that.
+EE_FUNC(sub_002DC930) { // how near is the sun to the middle?(, position, position seen from the camera)
+    const uint32_t seen = ctx.gpr[6].u32[0], y = read32(ctx, seen + 4);
+    const float middle = 224.0f, turn = read32(ctx, kVblanks) - followed < 30 ? tilt : 0.0f;
+    put(ctx, seen + 4, middle + (get(ctx, seen + 4) - middle) * std::cos(turn) - get(ctx, seen + 8) * std::sin(turn));
+    __imp__sub_002DC930(ctx);
+    ps2::mem::write32(ctx, seen + 4, y);
 }

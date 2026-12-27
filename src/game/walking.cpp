@@ -20,7 +20,7 @@ constexpr uint32_t kStick = 0x76F528;           // what the game made of them, t
 // The slowest walk indoors and outdoors, of which a run is three times, and how fast the player gets there and stops again.
 constexpr uint32_t kPace[] = {0x4D01F0, 0x4D0200, 0x5C32D0};
 constexpr float kFull = 127.0f, kFarOut = 115.0f;
-constexpr float kRunSpeeds[] = {1.0f, 2.0f, 3.0f};
+constexpr float kRunSpeeds[] = {1.0f, 1.5f, 2.0f, 3.0f};
 } // namespace
 
 EE_FUNC(sub_001BA0B0) { // walk as the stick says(player, ...)

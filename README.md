@@ -45,8 +45,9 @@ All off by default, on the Cheats page of the menu. On a phone, those that stay 
 - **Infinite Gold** - Nothing you pay for takes gold. You still need enough to buy it.
 - **Never Tired / Never Hungry** - Stamina and fullness stay full.
 - **Happy Animals** - Affection, condition, and health of all your animals stay full.
-- **Run Speed** - `Normal`, `2x`, or `3x` on foot, indoors and outdoors. Riding is not faster.
+- **Run Speed** - `Normal`, `1.5x`, `2x`, or `3x` on foot, indoors and outdoors. Riding is not faster.
 - **Time** - `Normal`, `Half` speed, or `Stopped`. A stopped day lasts until you go to bed.
+- **R3 Stops Time, L3 Starts** - Changes `Time` without opening the menu, on letting go of the button. On a phone the two buttons appear while this is on. On PC it needs a gamepad: the keyboard has no `L3` or `R3`.
 - **Get Max Gold, Get All Tools, Master All Tools, Befriend Everyone** - Done once, each time you choose them.
 
 > [!WARNING]
@@ -56,7 +57,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 
 ### Display
 - **Display Mode** - Switch between Fullscreen, Borderless, and Windowed.
-- **Widescreen** - The 3D camera shows more to the sides, up to 32:9, and the HUD keeps its shape. Follows the window by default, or pick `4:3`, `16:9`, `16:10`, `21:9`, or `32:9`. The bag, map, title, and other full-screen menus stay 4:3.
+- **Widescreen** - The 3D camera shows more to the sides, up to 32:9, and the HUD keeps its shape. Follows the window by default, or pick `4:3`, `16:9`, `16:10`, `21:9`, or `32:9`. The bag, map, title, and other full-screen menus stay 4:3, except the one for typing a name, which is stretched to 16:9.
 - **Render Scale** - Internal PS2 resolution from 0.75x to 6x.
 - **60 FPS** - Shows 60 pictures a second instead of the game's 30, by making one halfway between every two, indoors and outdoors. The game's speed does not change. Off by default. Arms and legs still move at 30, and so do the HUD and other 2D parts. On a phone the switch is also under `Settings > Gameplay`. The picture comes one or two sixtieths of a second later, and the GPU has twice the work, so a phone gets warmer and its battery lasts less long.
 - **V-Sync & Frame Skip** - Toggle V-Sync and frame skip. There is no higher frame rate limit to choose: the game counts its time in frames, so it would only run faster.

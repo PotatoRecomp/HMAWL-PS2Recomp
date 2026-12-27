@@ -22,6 +22,8 @@ struct {
     uint32_t hd, spu_base, sq;
 } bank;
 uint32_t volumes[kPorts];  // 0x100 is 0 dB
+uint32_t blocks[kPorts];   // what each port played last
+bool full = false;         // all ports are playing: the game drops new effects until one ends
 
 int32_t kit(CpuContext& c, std::initializer_list<uint32_t> args, const uint8_t* ram = nullptr, size_t size = 0) {
     uint32_t pkt[16]{};
@@ -63,6 +65,7 @@ void play(CpuContext& c, uint32_t port, uint32_t block) {
     kit(c, {kSynth, kBind, 5, port, port});
     kit(c, {kMidi, kBind, 5, port, port});
     set_volume(c, port);
+    blocks[port] = block;
     kit(c, {kMidi, kControl, port, 0});
     LOGD("[MODSD] port %u plays block %u, volume %u", port, block, volumes[port]);
 }
@@ -81,14 +84,22 @@ void modsd_rpc(CpuContext& c, const hle::RpcCall& call) {
     }
     if (call.fno == 0x2C0) {  // every frame: volumes in, "sequence is playing" out
         if (call.send_size < kPorts * 2 || call.recv_size < kPorts * 2) return;
+        uint32_t playing = 0;
         for (uint32_t i = 0; i < kPorts; ++i) {
             const uint32_t volume = mem::read16(c, call.send + i * 2);
             if (volume != volumes[i]) {
                 volumes[i] = volume;
                 set_volume(c, i);
             }
-            mem::write16(c, call.recv + i * 2, kit(c, {kMidi, kStatus, i, 0}) ? 2 : 0);
+            const bool on = kit(c, {kMidi, kStatus, i, 0}) != 0;
+            playing += on;
+            mem::write16(c, call.recv + i * 2, on ? 2 : 0);
         }
+        if (!full && playing == kPorts) {
+            const auto& b = blocks;
+            LOGW("[MODSD] all ports taken by blocks %u %u %u %u %u %u %u %u: new effects are lost", b[0], b[1], b[2], b[3], b[4], b[5], b[6], b[7]);
+        }
+        full = playing == kPorts;
         return;
     }
     if (port >= kPorts) return;

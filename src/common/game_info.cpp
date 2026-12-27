@@ -9,6 +9,7 @@
 
 void install_modsd_sound();
 bool picture_4_3();
+bool picture_stretched();
 
 // The game waits for the next vblank in a loop, where it may have been given a function to run meanwhile (0x5C8A90).
 static bool waits_for_vblank(ps2::CpuContext& c, uint32_t pc) {
@@ -45,6 +46,7 @@ const app::GameInfo app::kGame = {
     .widescreen_2d = true,
     .fixed_rate = true,
     .picture_4_3 = picture_4_3,
+    .picture_stretched = picture_stretched,
     .storage_folder = "HMAWL",
 #ifdef PS2RECOMP_ANDROID
     .sliders = {{"swipe_speed", "SWIPE SPEED", "CONTROLS", &swipe_speed, 1.0f, 0.25f, 3.0f, 0.05f, true}},
@@ -56,10 +58,12 @@ const app::GameInfo app::kGame = {
                 {"infinite_gold", "INFINITE GOLD", "CHEATS", &cheats.infinite_gold, false},
                 {"never_tired", "NEVER TIRED", "CHEATS", &cheats.never_tired, false},
                 {"never_hungry", "NEVER HUNGRY", "CHEATS", &cheats.never_hungry, false},
-                {"happy_animals", "HAPPY ANIMALS", "CHEATS", &cheats.happy_animals, false}},
+                {"happy_animals", "HAPPY ANIMALS", "CHEATS", &cheats.happy_animals, false},
+                {"time_buttons", "R3 STOPS TIME, L3 STARTS IT", "CHEATS", &cheats.time_buttons, false}},
     .choices = {{"clock", "STOP OR SLOW TIME", "CHEATS", &cheats.time, 0, {"NORMAL", "HALF", "STOPPED"}},
-                {"run_speed", "RUN SPEED", "CHEATS", &cheats.run_speed, 0, {"NORMAL", "2X", "3X"}},
+                {"run_speed", "RUN SPEED", "CHEATS", &cheats.run_speed, 0, {"NORMAL", "1.5X", "2X", "3X"}},
                 {"aspect_mode", "ASPECT RATIO", "PICTURE", &app::Get().aspect_mode, 2,
                  {"4:3", "16:9", "WINDOW", "16:10", "21:9", "32:9"}}}, // in the SDK's order
     .look = camera_swipe,
+    .touch_buttons = settings_touch_buttons,
 };

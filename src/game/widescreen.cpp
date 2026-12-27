@@ -16,6 +16,7 @@ constexpr uint32_t kClipWidth = 0x5C8EF8; // width of the volume VU1 clips trian
 constexpr uint32_t kDistance = 0x5C8F30;  // to the projection plane; setting the same value again does nothing
 
 std::atomic<bool> world = false; // walking around, not in a menu; read by the SDK's window thread
+std::atomic<bool> naming = false; // giving someone a name, the same
 float wide = 1.0f;               // picture width / the PS2's
 
 // Multiplies a float of the game's while one of its functions reads it.
@@ -121,7 +122,9 @@ EE_FUNC(sub_003DD1A0) { // set the background(screen, r, g, b, a)
 EE_FUNC(sub_003DA330) { // make a scene(manager, number), on entering and on coming back
     const uint32_t scene = ctx.gpr[5].u32[0];
     world = scene == 2 || scene == 4 || (scene >= 6 && scene <= 9); // outdoors, rooms, the grave, the board, the bar
+    naming = scene == 39;
     __imp__sub_003DA330(ctx);
 }
 
 bool picture_4_3() { return !world; }
+bool picture_stretched() { return naming; } // testers want it larger, and wider letters are still easy to read

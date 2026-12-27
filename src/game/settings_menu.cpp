@@ -37,6 +37,7 @@ namespace {
 // Between the game's thread, the window's and whoever reads the pads.
 std::atomic<bool> toggle = false, back = false; // asked for with a key or the sticks
 std::atomic<bool> shown = false;
+std::atomic<int> time_asked = -1;   // with R3 or L3: what cheats.time is to be
 std::atomic<uint16_t> held = 0;     // buttons, and the left stick as the D-pad
 std::atomic<uint16_t> presses = 0;  // since the menu last looked: a quick tap can be over within a frame of the game's
 std::atomic<uint64_t> frame_ms = 0; // when the game last began a frame of its own
@@ -198,7 +199,7 @@ std::string clock_speed(int step) {
 }
 
 std::string run_speed(int step) {
-    constexpr Named<uint32_t> kSpeeds[] = {{0, "Normal"}, {1, "2x"}, {2, "3x"}};
+    constexpr Named<uint32_t> kSpeeds[] = {{0, "Normal"}, {1, "1.5x"}, {2, "2x"}, {3, "3x"}};
     return pick(cheats.run_speed, kSpeeds, step);
 }
 
@@ -247,6 +248,7 @@ constexpr Row kCheatRows[] = {
     {"Happy Animals", [](int step) { return on_off(cheats.happy_animals, step); }},
     {"Run Speed", run_speed},
     {"Time", clock_speed},
+    {"R3 Stops Time, L3 Starts", [](int step) { return on_off(cheats.time_buttons, step); }},
     {"Get Max Gold", nullptr, max_gold},
     {"Get All Tools", nullptr, all_tools},
     {"Master All Tools", nullptr, master_tools},
@@ -441,6 +443,16 @@ void draw(ps2::CpuContext& ctx) {
 }
 
 bool can_show() { return !movie_showing() && now_ms() - frame_ms < 1000; }
+
+void set_time(ps2::CpuContext& ctx, int time) {
+    if (time < 0 || cheats.time == uint32_t(time)) return;
+    {
+        std::lock_guard lock(app::UiLock());
+        cheats.time = uint32_t(time);
+        app::Save();
+    }
+    sound(ctx, time ? kSoundBack : kSoundOk); // nothing else says so away from the clock
+}
 } // namespace
 
 // The main loop asks this once a frame, and does nothing else that frame if so. While the menu is open it is always so,
@@ -451,6 +463,7 @@ EE_FUNC(sub_00184320) { // skip this frame?()
     if (ctx.gpr[2].u32[0]) return;
     frame_ms = now_ms();
     apply_cheats(ctx);
+    set_time(ctx, time_asked.exchange(-1));
     smooth_step(ctx, state == State::Closed && !toggle);
     if (state == State::Closed) {
         if (toggle.exchange(false)) {
@@ -503,13 +516,21 @@ void settings_pad(int port, input::Pad& pad) {
         if (pad.lx > 0xC0) now |= ds2::kRight;
         if (pad.ly < 0x40) now |= ds2::kUp;
         if (pad.ly > 0xC0) now |= ds2::kDown;
-        const uint16_t down = now & ~held.exchange(now);
+        const uint16_t before = held.exchange(now), down = now & ~before;
         presses |= down;
         constexpr uint16_t kOpen = ds2::kL3 | ds2::kR3; // the game has no use for these
         if ((down & kOpen) && (now & kOpen) == kOpen && (shown || can_show())) toggle = true;
+        // One of the two alone, on letting go: until then it may still become both, for the menu.
+        static std::atomic<bool> both = false;
+        const uint16_t up = before & ~now & kOpen;
+        if ((now & kOpen) == kOpen || shown) both = true;
+        if (cheats.time_buttons && up && !both && can_show()) time_asked = up & ds2::kR3 ? 2 : 0;
+        if (!(now & kOpen)) both = false;
     }
     if (shown || release) {
         pad.buttons = 0xFFFF;
         pad.lx = pad.ly = pad.rx = pad.ry = 0x80;
     }
 }
+
+uint16_t settings_touch_buttons() { return cheats.time_buttons ? input::ds2::kL3 | input::ds2::kR3 : 0; }
