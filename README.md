@@ -41,7 +41,7 @@ Touch controls made for this game, with buttons that say what they do and menus 
 - **More Settings** - Opens the SDK's overlay for the rest: keyboard setup, patches, textures, memory card import and export, and the debug overlay. The same overlay opens during movies.
 
 ### Cheats
-All off by default, on the Cheats page of the menu. On a phone, those that stay on are also under `Settings > Gameplay`; `Time` is called `Stop or slow time` there.
+All off by default, on the Cheats page of the menu. They are also under `Settings > Gameplay` on a phone and under `More Settings` on PC; `Time` is called `Stop or slow time` there.
 - **Infinite Gold** - Nothing you pay for takes gold. You still need enough to buy it.
 - **Never Tired / Never Hungry** - Stamina and fullness stay full.
 - **Happy Animals** - Affection, condition, and health of all your animals stay full.

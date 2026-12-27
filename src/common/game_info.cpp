@@ -64,6 +64,10 @@ const app::GameInfo app::kGame = {
                 {"run_speed", "RUN SPEED", "CHEATS", &cheats.run_speed, 0, {"NORMAL", "1.5X", "2X", "3X"}},
                 {"aspect_mode", "ASPECT RATIO", "PICTURE", &app::Get().aspect_mode, 2,
                  {"4:3", "16:9", "WINDOW", "16:10", "21:9", "32:9"}}}, // in the SDK's order
+    .actions = {{"GET MAX GOLD", "CHEATS", [] { ask_game(max_gold); }},
+                {"GET ALL TOOLS", "CHEATS", [] { ask_game(all_tools); }},
+                {"MASTER ALL TOOLS", "CHEATS", [] { ask_game(master_tools); }},
+                {"BEFRIEND EVERYONE", "CHEATS", [] { ask_game(max_friendship); }}},
     .look = camera_swipe,
     .touch_buttons = settings_touch_buttons,
 };

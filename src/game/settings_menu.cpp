@@ -30,14 +30,18 @@
 #include <span>
 #include <string>
 #include <string_view>
+#include <vector>
 
 bool movie_showing();
+bool picture_4_3();
 
 namespace {
 // Between the game's thread, the window's and whoever reads the pads.
 std::atomic<bool> toggle = false, back = false; // asked for with a key or the sticks
 std::atomic<bool> shown = false;
 std::atomic<int> time_asked = -1;   // with R3 or L3: what cheats.time is to be
+std::mutex asked_lock;
+std::vector<void (*)(ps2::CpuContext&)> asked; // in the SDK's menu, not done yet
 std::atomic<uint16_t> held = 0;     // buttons, and the left stick as the D-pad
 std::atomic<uint16_t> presses = 0;  // since the menu last looked: a quick tap can be over within a frame of the game's
 std::atomic<uint64_t> frame_ms = 0; // when the game last began a frame of its own
@@ -453,6 +457,18 @@ void set_time(ps2::CpuContext& ctx, int time) {
     }
     sound(ctx, time ? kSoundBack : kSoundOk); // nothing else says so away from the clock
 }
+
+void do_asked(ps2::CpuContext& ctx) {
+    if (picture_4_3()) return; // at the title there is no save yet to change
+    std::vector<void (*)(ps2::CpuContext&)> now;
+    {
+        std::lock_guard lock(asked_lock);
+        now.swap(asked);
+    }
+    if (now.empty()) return;
+    for (const auto cheat : now) cheat(ctx);
+    sound(ctx, kSoundOk);
+}
 } // namespace
 
 // The main loop asks this once a frame, and does nothing else that frame if so. While the menu is open it is always so,
@@ -464,6 +480,7 @@ EE_FUNC(sub_00184320) { // skip this frame?()
     frame_ms = now_ms();
     apply_cheats(ctx);
     set_time(ctx, time_asked.exchange(-1));
+    do_asked(ctx);
     smooth_step(ctx, state == State::Closed && !toggle);
     if (state == State::Closed) {
         if (toggle.exchange(false)) {
@@ -531,6 +548,11 @@ void settings_pad(int port, input::Pad& pad) {
         pad.buttons = 0xFFFF;
         pad.lx = pad.ly = pad.rx = pad.ry = 0x80;
     }
+}
+
+void ask_game(void (*cheat)(ps2::CpuContext& ctx)) {
+    std::lock_guard lock(asked_lock);
+    asked.push_back(cheat);
 }
 
 uint16_t settings_touch_buttons() { return cheats.time_buttons ? input::ds2::kL3 | input::ds2::kR3 : 0; }
