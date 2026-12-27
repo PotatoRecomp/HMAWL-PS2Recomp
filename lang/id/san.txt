@@ -1,0 +1,221 @@
+0 $1, kamarmu sudah dibereskan?
+1 $1! Wortelmu harus dimakan!
+2 Tak ada alasan. Makan sayurmu.
+3 Aduh, anak ini.
+4 Halo. Hari ini cuacanya bagus sekali, ya?
+5 Ya, benar. Putriku masih tomboi sekali. Cucian bajunya banyak sekali tiap hari.|Omong-omong, kudengar Kate akrab dengan Hugh. Bagus, ya?
+6 Sepertinya soal itu aku tak perlu khawatir.|Asalkan anak-anak senang bermain bersama, itu yang penting, kan?
+7 Dan daerah ini alamnya indah sekali, lingkungan yang sempurna untuk membesarkan anak.
+9 Ya, benar kan?|Belum lama ini kami tinggal di kota, dan aku selalu khawatir putriku kecelakaan.|Tapi di sini tak perlu khawatir soal kecelakaan lalu lintas.|Tentu saja suamiku jadi agak repot pergi ke kantor, tapi...
+10 Omong-omong, suamimu sepertinya main segala macam olahraga dengan putramu. Pasti melelahkan.
+12 Enaknya. Suamiku cuma pegawai kantoran.|Tiap hari cuma ke kantor lalu pulang dan minum-minum.|Andai dia sedikit lebih berusaha naik jabatan.
+13 Tidak, belum.
+15 Tadinya aku mau belanja bahan makanan, tapi mungkin kupakai saja yang ada di rumah.
+16 Silakan saja. Kalau perlu, kamu selalu bisa meminjam sesuatu dari kami.
+17 Aduh, harusnya kamu tak kutahan selama ini. Kalau begitu, sampai nanti.
+18 Ya, benar. Putriku masih tomboi sekali. Bajunya kotor sekali.
+19 Tapi belakangan ini Hugh kelihatan lebih dewasa. Sudah mulai seperti pemuda.
+20 Oh, tidak benar. Dia memang banyak bicara, tapi cuma itu.
+21 Omong-omong, kudengar Hugh lolos ke seleksi maraton wilayah.
+23 Selamat. Lolos ke seleksi wilayah itu tidak mudah.
+24 Bukannya impian suamimu Hugh menang maraton suatu hari nanti?|Dia pasti senang sekali.
+25 Wah, suamimu menarik, ya? Hi, hi, hi.
+26 Tapi enak sekali kamu.|Putriku sepertinya belum tertarik pada apa pun. Sama sekali tak punya cita-cita.
+27 Aku berpikir mau menyuruhnya ikut les atau apa.
+28 Kamu baik sudah bilang begitu. Hi, hi, hi.
+30 Yakin? Wah, bagus sekali.
+31 Kami pasti suka sekali. Kata semua orang kamu jago masak.|Dan suamiku sama sekali tidak pilih-pilih makanan.
+32 Maaf sudah menahanmu mengobrol lama. Aku harus pergi. Sampai jumpa.
+33 Wah $1... Selamat malam.
+34 Maaf, $1. Malu sekali. Maaf kamu harus melihat itu.
+35 Jangan terlalu lembek pada anak, tapi juga jangan terlalu keras.|Tapi karena orang tua sayang anaknya, yang mereka kira agak terlalu keras itu mungkin justru pas.|Setuju sekali./Mungkin kamu agak terlalu keras.
+36 Kamu paham, ya? Kamu pasti jadi orang tua yang baik. Aku selalu bilang--|Maaf. Aku berceramah lagi... Maafkan aku, $1.
+37 Aduh, menurutmu begitu? Mendengarmu bicara begitu aku jadi khawatir sekali.|Kate sedang di umur yang sulit, jadi aku harus memikirkan ini baik-baik.|Membesarkan anak memang sulit.|Aduh. Maaf kamu jadi ikut terlibat, $1.
+38 Aku harus membereskan sisa makan malam. Kalau ada perlu, tolong tunggu sebentar, ya.
+39 Hi, hi, hi.
+40 Memang benar. Putriku masih tomboi sekali. Bajunya kotor sekali...|Tapi belakangan ini Hugh kelihatan jauh lebih dewasa. Sepertinya dia sudah jadi pemuda yang baik.
+41 Wah... Suamimu menarik sekali. Hi, hi, hi.|=|Putriku sepertinya masih belum tertarik pada apa pun.|Sepertinya dia tak punya cita-cita untuk masa depan.
+42 Um, permisi.
+44 Jangan buka toko kalau tak ada yang dijual.
+45 Yah, kalau tak ada yang dijual, sepertinya aku pergi saja.
+47 =|Untuk kamu, $2G./Harganya $3G./Ini tidak dijual.
+48 =|Wah, murah sekali!
+50 Harganya agak mahal. Tapi oke.
+52 Aku mau $1 ini, tapi harganya berapa?|=
+55 Hari ini aku kurang enak badan.
+56 Hari ini aku agak sakit.
+57 Tolong tinggalkan aku sendiri.
+62 Apa kabar?
+63 Wah, hari ini kamu keluar larut sekali.
+66 Kelihatannya enak. Boleh aku minta sedikit?
+71 Bagus sekali.
+73 Bukannya sudah kubilang aku tidak suka itu?!
+74 Aku tak perlu itu, terima kasih.
+75 Apa yang kamu bawa itu?
+76 Lucunya. Itu anakmu? Kelihatan mirip dengan istrimu...
+78 Lucunya. Itu anakmu? Kelihatan mirip dengan Muffy...
+79 Lucunya. Itu anakmu? Kelihatan mirip dengan Nami...
+81 Turunkan saja anjing malang itu, ya?
+83 Turunkan saja kucing malang itu, ya?
+84 Aku kurang suka ayam.
+85 Anak ayam yang lucu. Waktu kecil aku pernah memelihara anak ayam.
+87 Sudah kubilang aku tidak suka ayam!
+88 Paruh bebek itu menarik, ya? Seperti sedang tersenyum.
+90 Bebek itu cukup lucu kalau diperhatikan sebentar.
+92 Kami tak punya kebun, jadi tak perlu benih.
+94 Buah dan sayur segar memang yang terbaik.
+95 Susu itu dari pertanianmu? Boleh aku minta sedikit?
+96 Susu segar memang enak.
+97 Keju itu untukku?
+98 Kate suka keju.
+99 Keju itu banyak jenisnya, ya?
+100 Mentega itu untukku?
+101 Kata suamiku dia suka mentega kambing.
+102 Telur itu untukku?
+103 Aku tidak suka ayam, tapi telur itu enak.
+104 Ikan itu sepertinya enak dibuat sashimi.
+105 Ikan itu untukku?
+106 Dulu suamiku sering menangkap ikan dan membawanya pulang.
+107 Itu tanaman liar dari sekitar sini? Boleh untukku?
+108 Itu enak untuk masakan.
+109 Itu masakanmu? Boleh untukku?
+110 Terima kasih. Aku tak sabar mencobanya.
+112 Cangkul yang kelihatan aneh.
+113 Cangkul yang tidak biasa.
+114 Cangkul itu kelihatannya tua sekali.
+115 Tanah di cangkul itu harus dicuci.
+116 Apa ada yang istimewa dari cangkul itu?
+118 Sabit yang tidak biasa.
+119 Sabit yang kelihatan aneh.
+120 Kelihatannya tajam sekali. Itu untuk memotong rumput?
+123 Tidak sopan mengayun-ayunkan sabit begitu.
+124 Itu penyiram, kan? Bentuknya aneh.
+126 Bagaimana, lancar menyiramnya?
+127 Jangan diayun-ayunkan begitu. Nanti semuanya basah kuyup!
+129 Barang-barangmu aneh juga, ya?
+130 Aku sendiri tidak memakai alat cukur.
+131 Pakai saja untuk rambut anakmu?
+132 Alat cukur itu besar juga.
+133 Kalau itu dipakai memotong rambutmu, nanti darahnya ke mana-mana.
+138 Apa yang kamu bawa itu? Ketemu di mana?
+139 Benda yang aneh.
+140 Kudengar tanaman liar di sekitar sini punya khasiat aneh.
+141 Kamu menemukannya di sekitar sini, kan?
+142 Oh, rekaman. Suamiku suka mendengarkan itu.
+143 Suamiku pasti tertarik pada itu.
+144 Kelihatannya itu semacam bumbu.
+146 Bunyinya aneh.
+147 Berisik. Bisa mengganggu.
+148 Medali emas?
+149 Pasti itu ada harganya.
+150 Kalung yang aneh.
+153 Aku tak tahu apa-apa soal itu.
+154 Itu petasan?
+155 Besar juga, ya?
+156 Suamiku orang yang sangat rajin bekerja. Tapi putriku agak liar.
+157 Orang tuaku selalu keras padaku, jadi mau tak mau aku juga keras pada Kate.
+158 Di sekitar sini ada beberapa orang aneh. Kuusahakan tidak sering ke sini.
+159 Kamu kenal Joanna? Dia belum juga kembali ke Mineral Town.
+160 Kudengar petani dari Mineral Town agak serakah.
+161 Kudengar petani dari Mineral Town orang yang baik sekali.
+162 Kudengar $1 dari Mineral Town sudah mengirim semua jenis hasil panen.
+163 Kudengar petani dari Mineral Town sayang sekali pada hewannya.
+164 Kudengar petani dari Mineral Town menggali lubang di gunung seharian.
+165 Kudengar $1 dari Mineral Town sudah menangkap segala jenis ikan, tapi pasti belum menangkap jenis yang ada di sini.
+166 Kudengar $1 dari Mineral Town banyak sekali berjalan kaki.
+167 Kudengar Pertanian $1 di Mineral Town sudah berjalan 50 tahun. Semoga kamu juga bertahan selama itu.
+168 Kudengar petani dari Mineral Town mengabaikan pertaniannya dan memancing seharian. Apa itu benar?
+169 Kudengar petani dari Mineral Town suka sekali emas.
+170 Kudengar petani dari Mineral Town punya tiga pondok. Enak, ya?
+171 Kudengar Pertanian $1 di Mineral Town punya alat-alat luar biasa... Kamu tahu itu?
+172 Pemberianmu itu enak luar biasa. Kamu tahu itu salah satu kesukaanku?
+173 Pemberianmu itu kurang enak.|Tolong jangan beri aku itu lagi.
+174 $1 darimu itu lumayan enak.
+175 $1 darimu itu enak sekali. Dengan senang hati kuterima lagi.
+176 $1 darimu itu bukan main enaknya!|Maaf, mungkin aku terlalu bersemangat...
+177 $1 darimu itu rasanya pas sekali dengan seleraku.
+178 Susu darimu itu enak.
+179 Susu darimu itu nikmat sekali!
+180 Susu darimu itu cukup enak.
+181 Susu darimu itu rasanya luar biasa.
+182 Susu darimu itu rasanya agak aneh.
+183 Susu darimu itu enak, tapi rasanya memang agak khas.
+184 Keju darimu itu kental dan enak.|Dengan senang hati kuterima lagi.
+186 Keju darimu itu rasanya enak.
+187 Mentega darimu itu kental dan enak.|=
+189 Mentega darimu itu rasanya enak.
+190 $1 darimu itu disukai seluruh keluargaku.
+192 Ikan tangkapanmu waktu itu disukai seluruh keluargaku.
+193 Ikan darimu itu rasanya enak.
+194 Tanaman liar darimu waktu itu disukai seluruh keluargaku.
+195 Tanaman liar darimu waktu itu enak.
+196 Belakangan ini kamu kelihatan beda, lebih dewasa atau bagaimana.
+197 Belakangan ini kamu kelihatan bekerja keras sekali.
+198 Belakangan ini kelihatannya kamu sudah terbiasa dengan pekerjaan pertanian.
+199 Putriku merepotkan sekali. Aku berusaha keras padanya, tapi... Bagaimana keluargamu?
+200 Akhirnya Kate mulai agak seperti gadis dewasa.
+201 Suamiku rajin bekerja, tapi dia terlalu lembek pada putri kami.
+202 Bagaimana menurutmu ruangan ini?|Ruangan yang bagus./Menarik sekali./Sepertinya perlu dirombak.
+203 Iya, kan? Aku sendiri yang menghiasnya, lho.
+204 Kupikir juga begitu.|Soalnya, menata ruangan itu semacam hobiku.|Tapi suamiku sepertinya kurang memahaminya.
+205 Menurutmu begitu? Suamiku juga bilang begitu. Mungkin memang begitu ya laki-laki. 
+206 Anak-anak sepertinya tak pernah tumbuh sesuai keinginan orang tuanya.
+207 Maaf, tak ada yang bisa kusuguhkan.
+208 Maaf rumah kami kecil, tapi anggap saja rumah sendiri.
+209 Wah, waktu cepat sekali berlalu kalau ada tamu.
+210 Mau secangkir teh?|Dari tadi kutunggu tawaranmu./Tidak usah repot-repot.
+211 Tidak sopan! Maksudku, tentu saja...
+212 Begitu. Maaf, tak ada yang bisa kusuguhkan.
+213 Yakin tidak mau teh? Oh, benar juga... Maaf.
+214 Aku suka sekali musim ini...
+215 Lalala... bunga musim semi....♪ Musim yang indah sekali...♪|Hi, hi, hi...
+216 Di hari seperti ini aku suka membawa teh|dan bersantai di suatu tempat.
+217 Di luar enak sekali hari ini, ya?
+218 Panas sekali.
+219 Kudengar di kota ada alat yang bisa membuat ruangan sejuk. Tapi itu pasti kurang baik untuk badan, kan?
+220 Panas. Tapi kalau terus kubicarakan, rasanya makin panas, jadi aku diam saja. |Tapi tetap kupikirkan, sih.
+221 Matahari begini kurang baik untuk kulitku.
+222 Sepertinya aku tak tahan kalau begini terus...|Fiuh... |Panas sekali.|Oh, aku membicarakannya lagi.|=
+223 Di musim ini banyak makanan enak.|Andai putriku tidak pilih-pilih makanan.
+224 Apa? Tak usah menatap wajah orang seperti itu!|=|Tunggu...|Apa ada sesuatu di wajahku!
+225 Makanan musim gugur enak sekali.
+226 Aku suka sekali waktu daun-daun mulai berubah warna.
+227 Kalau putriku Kate pergi, lama sekali pulangnya. Suamiku juga sama, sebenarnya.
+228 Dingin sekali.|Di musim ini, bangun dari tempat tidur saja susah. Aku lebih suka tetap di dalam selimut.
+229 Suamiku agak berisik kalau minum...
+230 Wanita suka mengobrol di sekitar sumur.
+231 Sebenarnya tak ada dari kami yang memakai sumurnya, tapi tetap saja kami berkumpul di sini.
+232 Aku suka obrolan yang menyenangkan.
+233 Lumina pandai sekali main piano.
+234 Dia pasti berlatih tiap hari sampai sebagus itu.
+235 Dr. Hardy tinggal sendirian. Jadi kadang aku membawakannya makanan.
+236 Enak rasanya ada dokter seperti dr. Hardy tinggal di sebelah rumah.
+237 Kamu ke sini membawakannya sesuatu juga? Atau sedang sakit?
+238 Sayuran di sini enak.
+239 Sayuran ini cuma dijual di kota, jadi kadang suamiku membelikannya waktu pulang.
+240 Vesta pandai sekali menanam. Orang kota pun tahu sayurannya.
+241 Sekarang Galen sendirian, jadi kadang aku membawakannya sedikit makanan.
+242 Istri Galen. Namanya Nina, kalau tidak salah... Dia meninggal sebelum kami pindah ke sini.
+243 Sekali-sekali bawakan Galen sesuatu, ya?
+244 Tak banyak apa-apa di sini, ya?
+245 Kamu ke sini belanja juga?
+246 Terima kasih. Tapi sebaiknya tidak.
+247 Hujannya deras sekali.
+248 Pasti susah bekerja di hari seperti ini.
+249 Katanya orang baik pergi lebih dulu, dan sepertinya itu benar.
+250 $1, bisa nyanyikan satu lagu untuk mendiang yang kita sayangi?
+251 Sebentar lagi aku mau tidur.
+252 Sudah waktunya aku tidur, jadi bisa kembali besok saja?
+254 Sebentar lagi aku harus pergi.
+256 Nah, sampai nanti.
+257 Oh, omong-omong, ada kejadian waktu itu.
+258 Aku sedang belanja waktu kebetulan menoleh ke rumah Cody.
+259 Dan wajah Cody tersenyum lembut sekali.|Harusnya aku tidak membicarakan orang lain, ya.
+260 Tapi beda sekali dengan bayanganku tentang dia.
+261 Sepertinya aku| benar-benar salah menilainya.
+262 Jangan bilang apa-apa ke Cody soal ini, ya.|=
+263 Wah, baik sekali kamu mau mampir.
+264 Omong-omong, kamu tahu cara membuat [Tart Persik]?|Ya, tahu./Tidak tahu.
+265 Oh, sungguh? Kalau begitu, tidak apa-apa.
+266 Kalau begitu, dengan senang hati kuajari.|Cukup ambil [Persik], Mentega, dan Telur, jadilah [Tart Persik]. Tapi kamu harus punya oven.|Enak sekali. Kamu harus mencobanya.
+267 Kate suka sekali [Tart Persik], jadi aku sering membuatnya.

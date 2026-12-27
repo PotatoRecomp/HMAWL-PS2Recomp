@@ -1,0 +1,76 @@
+0 Dewi Panen tinggal di tempat seperti <$1], tapi di <$1] ini belum ada.
+1 Satu lagi, hewan yang tinggal di dekat <$1] harus bahagia.♪
+2 Senangnya punya banyak "kebaikan"!♪
+3 Ayo, ayo!♥
+5 Kamu tahu di mana ada?
+7 Ayo kita cari!♪
+9 Pasti.
+18 Nyanyiannya bagus sekali!♪
+19 Bagus, bagus!♪
+21 Belum.
+22 Kalau usaha kita sudah cukup, Dewi Panen pasti datang. Berdoalah.♥
+23 Ternyata tidak.
+24 Iya. Ayo kumpulkan lebih banyak, banyak, banyak lagi!♥
+25 Ayo!♪
+26 Siapa itu? Siapa itu?
+27 Sepertinya kamu benar.|Jadi siapa itu?
+28 Oh begitu! Kurcaci Panen bernama "$1"! Nama yang bagus.
+29 Namaku Nik. Salam kenal!♪
+30 Iya, tendanya kami simpan, ya!♥
+31 Rumahnya!♥
+32 Pagar isolasi di <$1].♥
+33 Iya, aku tak sabar!♥
+34 Cepat datang!
+35 Rawat mereka dengan lebih teliti...
+36 Cepat datang!♥
+37 Pikirkan namanya!♥|Dia jantan, jadi yang gagah, ya!♥
+38 Salam kenal!♥
+39 Tenda anak sapi!♥
+40 =|Dia betina, jadi yang manis, ya!♥
+41 Hei! Lihat ini, $1!
+42 Lihat! Biru, sama seperti aku!
+43 Biar saja! Katanya kamu tidak mau!
+44 Katamu tidak mau, jadi kuambil!
+45 Kamu jahat!
+46 Aku juga mau memberikannya!
+47 Tidak, aku yang memberikannya!
+48 Baiklah, ayo siapkan data untuk disambungkan. Kalau tidak mau, tekan saja tombol B.
+49 Menunggu jawaban dari Game Boy Advance. Kalau mau menghentikannya, tekan tombol B.
+50 Menyambung... .......................
+51 Data yang pernah disambungkan tidak bisa disambungkan lagi. Oke?
+52 Gagal menyambung. Mau coba lagi?
+53 Sambungan diputus.
+54 Apa ini? Sepertinya data yang kamu pilih tidak bisa disambungkan.
+55 Baiklah, sambungan dibatalkan.
+56 Sambungan diputus dari sisi lain.
+57 Takakura meninggalkan pesan untukmu di <$1]!♥
+62 Ajak bicara Nak juga!
+65 Kami sudah ada di sini sejak sebelum ada orang tinggal di sini.
+85 Itu ada gunanya??
+86 Kalau usaha kita sudah cukup, dia pasti datang.♥
+87 Ya.♪
+89 Lebih keras!
+90 Tidak apa-apa! Kami bantu!
+91 Kalau terus mengintip guci begitu, nanti kamu jatuh ke dalam. Hati-hati.
+92 Aku sendiri pernah jatuh ke dalam guci.
+93 Pak Guci keluar, tidak?
+94 Pak Guci bisa menakutkan kalau marah, tapi padaku dia selalu baik.
+95 Jangan terlalu banyak membicarakan Pak Guci.
+96 Nak sering sekali dimarahi Pak Guci. Tapi aku tidak!♪
+97 Kamu membuat Pak Guci marah, $1! Persis seperti Nak!
+98 Aku terlalu imut untuk dimarahi!
+99 Kamu merencanakan sesuatu, $1?
+100 Pak Guci bilang kamu jangan kembali lagi.
+101 Kamu bakal dimarahi, $1...
+102 Flak pun bilang begitu? Kamu pasti bakal dimarahi Pak Guci...
+103 Kamu licik, $1...
+104 Aku juga mau permintaanku didengar Pak Guci!
+105 Semoga permintaanmu terkabul.
+106 Hei, Pak Guci bertanya apa permintaanmu, $1.|=|=
+107 $1 mau anak perempuan! Kalau permintaanku?
+108 $1 mau anak laki-laki! Kalau permintaanku?
+109 Kamu mau berhenti?|=
+110 Sungguh? Kamu berhenti?
+111 Ya sudah, apa boleh buat.
+112 Iya! Semoga berhasil!
+113 Bikin kaget saja! Semoga sukses di pertanian!

@@ -1,0 +1,193 @@
+0 $1 tak mungkin meninggal... Dia jauh lebih muda dariku...
+1 $1, bisa nyanyikan satu lagu untuk $2?
+2 Um... Permisi.
+3 ............ Permisi.
+4 $1, ada waktu sebentar?
+5 .........Ada waktu sebentar?
+6 Sayang sekali. Sudah habis terjual, ya.
+7 ........ Sudah habis terjual, ya.
+8 Ya sudah, nanti aku kembali lagi...
+9 Kalau tak ada barangnya, tak bisa beli...
+10 Abaikan saja aku. Aku cuma lihat-lihat sebentar.
+11 .......Fiuh.
+12 =|Hmmmm.
+14 Aku kepincut dengan $1 itu, tapi harganya berapa?|Potongan lansia: $2G./Harganya $3G./Ini tidak dijual.
+15 Lumayan terjangkau, Nak. Kubeli.
+16 Oh ya... Baiklah, kubeli.
+17 Oh, kalau begitu maaf, ya.
+18 Aku ingin sekali $1 itu, tapi harganya berapa?|=
+19 Maaf, sepertinya aku berubah pikiran.
+20 S-siapa itu? ...Oh, $1 yang tadi datang memberi salam.|Dulu kami tinggal di kota, tapi aku ke sini untuk menikmati masa pensiun bersama istriku, Nina.
+21 S-siapa itu? Oh, kamu yang waktu itu datang menemui kami... Maaf, bisa tinggalkan aku sendiri?
+24 Bisa tinggalkan aku sendiri dulu?
+25 ................ Tolong tinggalkan aku sendiri dulu...
+26 Mau apa kamu?!
+28 Awas kalau tidak penting!
+29 Pergi sana!
+31 ................ Oh, kamu.
+32 Selamat siang.
+34 Selamat malam. Sedang apa malam-malam begini di luar?
+35 Oh, $1... Ada apa malam-malam begini keluar?
+36 Halo, $1. Senang bertemu kamu.
+37 Ada urusan jam segini? Aku sendiri juga begitu sih...
+38 Halo, $1. Kebetulan sekali bertemu kamu di sini.
+39 Oh! Itu untukku? Itu salah satu kesukaanku, lho.
+40 Oh! Terima kasih! Terima kasih! Bagaimana rasanya, ya? Aku sampai gemetar saking senangnya.
+41 Oh, begitu. Sayang sekali. Seharusnya aku tak berharap dulu.
+42 Itu untukku? Kamu baik sekali, tapi sekarang aku tidak perlu.
+43 Dulu waktu muda, aku dan istriku sering sekali makan ini...
+44 Oho! Barangmu bagus juga. Aku iri padamu.
+45 Kelihatannya bagus. Tapi tak ada hubungannya denganku sekarang...
+46 Jujur saja, itu salah satu kelemahanku. Sungguh.
+47 Sekarang aku tidak tertarik pada apa pun. Bisa tinggalkan aku sendiri?
+48 Hmm... Kalau sudah seumurku, yang seperti itu tak bisa dimakan lagi...
+49 Aku tak akan berubah pikiran. Uhuk. Uhuk.
+50 Apa itu? Maaf, aku tidak tertarik.
+51 Mau kamu tunjukkan berapa kali pun, aku tetap tidak suka.
+52 Aww, anak yang lucu.
+53 Bayi memang lucu. Aku sendiri punya cucu... Tentu saja, sekarang sudah besar semua.
+54 Wah, wah. Anjingnya lucu. Melihatnya saja aku jadi senang.
+55 Mungkin aku sebaiknya memelihara hewan juga. .................
+56 Semacam benih?
+57 Teruslah rajin dan tanam banyak yang bagus-bagus.
+58 Ooh. Itu dari pertanianmu? Kelihatannya segar.
+59 Pasti baik untuk kesehatan.
+60 Wah, wah, kelihatannya lezat...|Untukku?
+61 Ya, kelihatannya enak sekali. Aku suka yang seperti itu.
+62 Cangkulnya kelihatan bagus. Yah... Jujur saja, aku tak tahu apa-apa soal alat.
+63 Mau bekerja di ladang? Baguslah.
+64 Makin sering dipakai pasti makin mudah, kan?
+65 Sabitnya kelihatan bagus. Yah... Jujur saja, aku tak tahu apa-apa soal alat.
+66 Mungkin tak perlu kuberi tahu, tapi mengayun-ayunkan itu berbahaya.
+67 Penyiramnya kelihatan bagus. Aku juga pakai untuk bonsaiku. Kalau penyiramnya bagus, pohonnya tahu, lho.
+68 Bentuknya benar-benar langka, ya? Itu jenis penyiram yang tak biasa?
+69 Oh, itu penyiram baru. Kamu mau mulai menanam bonsai sendiri?
+70 Dunia bonsai itu rumit, tapi jangan khawatir. Akan kuajarkan semua yang perlu kamu tahu.|Bukan untuk bonsai, katamu? Penyiram sebagus itu, sekalian saja mulai menanam bonsai.
+71 Penyiram itu sudah sering dipakai. Tapi penyiram yang kupakai untuk bonsaiku lebih tua lagi.
+72 Bagaimana? Tak mau mulai menanam bonsai? Atau sudah mulai?
+73 Itu benar-benar sudah sering dipakai. Bisa menyaingi penyiram yang kupakai untuk bonsaiku.
+74 Memang sudah tua. Tapi pasti mudah dipakai, ya?
+75 Benda apa pula itu?
+76 Apa? Untuk memerah sapi? Di zamanku juga ada yang begitu. Namanya "tangan."
+77 Itu alat cukur? Hati-hati mengarahkannya.
+78 Tidak berbahaya? Yah, kalau begitu tak apa... Tapi tetap hati-hati, ya...
+79 Alat baru memang susah dipakai sebelum terbiasa, ya? Yah, sebentar lagi juga enak dipakai.
+80 Kalau sudah setua aku, pasti jauh lebih mudah dipakai.
+81 Sepertinya sudah agak sering dipakai. Sudah lebih mudah dibanding waktu baru?
+82 Kalau alatnya dipakai dengan baik, pekerjaanmu pasti lebih lancar.
+83 Wah, wah, itu sudah sering sekali dipakai. Sudah tua juga. Mengingatkanku pada hidupku.
+84 Karena sudah lama dipakai, pasti kalian seperti teman lama. Pasti mudah sekali dipakai, ya?
+85 Aku kurang tertarik pada batu. Tak tahu apa-apa soal itu.
+86 Maaf. Aku tak tahu apa-apa soal batu. Apa itu berharga?
+87 Ooh. Mengesankan juga.
+88 Di mana kamu menemukan yang seperti itu? Bentuknya memang aneh sekali.
+89 Oh, tanaman liar dari sekitar sini. Kudengar punya khasiat misterius, lho.
+90 Tapi aku belum pernah makan tanaman liar, jadi kurang tahu.
+91 Apa itu? Piring hitam? Tapi ada lubangnya!
+92 Aku tak perlu piring, terima kasih.|Mungkin sebaiknya kamu bawa pulang.
+93 Apa itu? semacam bumbu?
+94 Kamu mau memasak yang lezat untukku pakai itu?
+95 Wah, bunyinya unik.
+96 Nadanya lembut sekali. Dapat dari mana?
+97 Itu...semacam medali? Rasanya aku pernah melihatnya...
+98 Aku tidak tertarik pada medali, Nak.
+99 Kalung, ya? Kurang cocok untukku, bukan? 
+100 Tapi mungkin cocok untuk Nina.
+101 Aku yakin... pasti cantik sekali dipakai Nina.
+102 Itu semacam buku? Mataku sudah payah. Sama sekali tak terbaca.
+103 Oh, itu not musik? Aku pernah dengar.
+104 M-m-mau apa kamu dengan bom itu?! Kamu gila?
+105 Oh, kembang api, ya? Jangan begitu. Kukira jantung tuaku mau berhenti.
+106 Untukku? Tidak, tidak. Tak usah. Tapi terima kasih sudah mengingatku.
+107 Hmm? Itu hadiah untuk seseorang?
+108 Dulu kami tinggal di kota, tapi aku ke sini untuk menikmati masa pensiun bersama istriku, Nina.
+109 Kenapa dia harus pergi lebih dulu dariku?
+110 Aku ke sini untuk hidup bersama istriku, Nina, tapi... Sekarang aku tinggal sendiri di samping makamnya.
+111 Hidup bersamanya seperti mimpi. Setelah kembali berdua saja, kami senang sekali.|Sekarang aku cuma menunggu bertemu lagi dengannya. Berapa lama lagi, ya?
+112 Pemberianmu itu enak sekali. Terima kasih, terima kasih.
+113 .........Pemberianmu itu.... .........Cukup enak. .........Terima kasih..........
+114 Soal pemberianmu itu... Jujur saja, aku benar-benar tak tahan dengan yang seperti itu.
+115 .......Soal pemberianmu itu... .......Maaf, tapi kurang enak. ........Tapi tetap terima kasih.
+116 $1 darimu tidak seenak yang kuharapkan. Yah, tak pantas aku mengeluh.
+117 $1 darimu cukup enak. Aku mau lagi kalau ada.
+118 $1 darimu yang paling enak seumur hidupku. Dan umurku sudah panjang.
+119 $1 darimu salah satu kesukaanku. Terima kasih banyak.
+120 Aku tak paham soal susu, tapi sayangnya yang darimu kurang cocok denganku.
+121 Aku tak paham soal susu, tapi susu darimu biasa saja.
+122 Aku tak paham soal susu, tapi susu darimu cukup enak.
+123 Susu darimu luar biasa enak. Terima kasih banyak!
+124 Aku tak paham soal susu, tapi sayangnya yang darimu baunya agak aneh.
+125 Aku tak paham soal susu, tapi susu darimu cukup enak. Yah, mungkin sedikit bau.
+126 Aku tak paham soal keju, tapi keju darimu enak. Terima kasih.
+127 Keju darimu itu buatanmu sendiri, kan?
+128 Aku tak paham soal mentega, tapi mentega darimu cukup enak.
+129 Mentega darimu itu buatanmu sendiri, kan?
+130 $1 darimu benar-benar lezat. Terima kasih.
+131 Masakan darimu cukup enak. Terima kasih.
+132 Tiap hari kamu rajin sekali. Bagus. Sekarang kamu petani sejati.
+133 ................ Kamu bekerja dengan baik...... Bagus........
+134 Kata orang kamu pandai bertanam. Bagus sekali. Teruslah rajin.
+135 Kudengar kamu jago masak. Bagus sekali. Hidup ini tidak cuma soal bertani.
+136 Kamu bekerja keras. Entah kenapa kamu tampak lebih dewasa dari dulu. Kamu tampak damai.
+137 .............. Kamu rajin sekali... Bagus.
+138 Kamu rajin bertanam. Kelihatan dari tanganmu. Bertani itu pekerjaan mulia.
+139 Kudengar kamu sering masak di rumah. Semua orang bilang masakanmu enak. Senang mendengarnya.
+140 Sepertinya kamu sudah betah di pertanian, tapi jalanmu masih panjang. Kamu masih muda. Pasti bisa.
+141 Hidupmu masih panjang. Kamu masih muda. Pasti baik-baik saja.
+142 Sepertinya kamu sudah terbiasa bertanam. Kamu masih muda, jadi lakukan yang menurutmu kamu kuasai.
+143 Sepertinya kamu sudah terbiasa memasak. Kamu masih muda, jadi lakukan yang menurutmu kamu kuasai.
+144 Soal bonsaiku... Nah, kamu tertarik?|Tentu saja./Sama sekali tidak.
+145 Sudah kuduga! Bagus. Ya, bagus sekali.|Merawat bonsai mirip sekali dengan bertani, jadi kamu pasti pandai.
+146 Begitu... Sayang sekali. Tapi aku yakin cepat atau lambat kamu akan tertarik.
+147 Bonsai itu luar biasa. Bisa dinikmati sepanjang tahun. Bersama mereka aku sampai lupa waktu.
+148 Ya, bonsai memang luar biasa. Memancing juga asyik, tapi tak ada tandingannya dengan bonsai.
+149 Kalau suasana hatiku buruk, biasanya karena bonsaiku kurang sehat.
+150 Aku habis minum. Bagi orang tua sepertiku, ini hampir seperti obat.
+151 Kesukaanku [Cherry Pink]. Tapi lebih nikmat lagi kalau Muffy yang meraciknya untukku.
+152 Nah, selamat minum. Griffin pasti senang. Dan aku suka orang yang kuat minum.
+153 Nah, selamat bersenang-senang. Tapi di sini tak banyak apa-apa, ya?
+154 Kamu tidak bosan di tempat seperti ini?
+155 Aku juga kadang keluar rumah, lho. Tapi jarang sekali...
+156 Aku juga suka di sini. Cuma istirahat sebentar.
+157 Di musim ini aku selalu teringat waktu Nina dan aku pertama kali datang ke Lembah Forget-Me-Not.|Waktu itu bunga-bunga juga bermekaran cantik...
+158 Di musim ini rasanya enak sekali. Semuanya segar dan baru.
+159 Kamu suka memancing? Bisa sepanjang tahun, lho. Asyik sekali. Yah, tidak seasyik bonsai sih...
+160 Sudah cukup lama aku di sini, tapi aku tetap suka. Coba pergi memancing. Bersenang-senanglah.
+161 Wah, panasnya. Tapi masih jauh lebih enak daripada di kota...
+162 Silakan mampir melihat bonsaiku kapan saja.
+163 Di musim ini banyak sekali makanan enak. Masakan tanaman liar, sashimi -- semuanya lezat.
+164 Musim ini pemandangannya indah dan sejuk sekali. Bonsaiku pun tampak lebih sehat.
+165 Agak dingin. Jaga diri, ya.
+166 Mampirlah ke rumahku kapan saja kalau mau melihat bonsaiku.
+167 Kamu tahu, istriku Nina, dia... Lama sekali aku bersamanya, tapi dia tetap perempuan terbaik yang pernah kutemui.
+168 Nina selalu hangat dan baik hati. Dia selalu merawatku. Perempuan yang hebat, sungguh.
+169 Kamu tahu, istriku Nina, dia... Yah, waktu muda dia begitu|cantik sampai kukira dia bidadari dari surga waktu pertama kali melihatnya...
+170 Aku berusaha mati-matian merebut hatinya dulu... Sampai beberapa kali berkelahi dengan sainganku.|Jujur saja, aku kalah. Tapi entah kenapa, Nina memilihku.
+171 Rasanya sudah lama sekali... Banyak yang terjadi setelah aku menikah dengan Nina.|Aku tak selalu mudah diajak hidup bersama, tapi Nina selalu mendampingiku.|Tak pernah kusangka kami akan terpisah seperti ini.
+172 Semuanya sudah lama sekali, tapi... waktu aku memutuskan datang ke sini,|Nina bilang "Ke mana pun kamu pergi, aku ikut."
+173 Aku harus mengabari anak dan cucuku di kota soal Nina... Mereka pasti sedih sekali.
+174 Sampai saat terakhir, Nina mengkhawatirkanku. "Kamu akan baik-baik saja sendirian?" tanyanya.
+175 Minum? Begitu. Aku minum hanya untuk kesehatan. Ya...
+176 ............... Kurasa aku tak sanggup bertahan tanpa minum... Hik....
+177 Halo. Dr. Hardy dan aku sedang asyik mengobrol soal bonsai.
+178 Bagaimana menurutmu? Bonsai itu luar biasa. Mungil dan begitu rumit...
+179 Oh, kamu datang mengunjungi makam Nina? Mau membersihkan batu nisannya?|Tentu./Tidak, terima kasih.
+180 Baiklah. Silakan.
+181 Begitu. Kembalilah kalau berubah pikiran.
+182 Nina pasti senang kalau kamu ikut membersihkan makamnya.
+183 Kamu suka memancing?
+184 Kalau begitu, ini untukmu. Joran kesayanganku. Aku terlalu sibuk dengan bonsai sampai tak sempat memancing.
+185 Sungguh? Yah, tidak masalah. Tetap kuberikan padamu. Joran kesayanganku. Aku terlalu sibuk dengan bonsai sampai tak sempat memancing.
+186 Oh, begitu? Maaf, mungkin lain kali. Aku sedang agak sibuk.
+187 Mau ke mana di cuaca seperti ini?
+188 Pasti berat bekerja di pertanian dalam cuaca seperti ini.
+189 Hampir waktunya aku tidur...
+190 Aku mau tidur sekarang. Bisa tolong pulang?
+191 Nah, aku tidur dulu...
+193 Aku mau keluar sekarang...
+194 Nah, sampai jumpa...
+195 Laut tak pernah berubah... Ya kan, Nina?
+196 Kamu ingat? Kira-kira di musim inilah aku melamarmu...
+197 Aku begitu gugup sampai tak bisa bicara, jadi kamu menggenggam tanganku dengan lembut...
+198 Sejak saat itu, tanganmu|selalu... selalu menopangku, ya?
+199 Nina... Maaf aku tak bisa berbuat apa-apa untuk menolongmu...

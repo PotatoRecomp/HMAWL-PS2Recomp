@@ -1,0 +1,268 @@
+0 Aku sama sekali tidak suka Kate!!
+1 Kubilang tidak!
+2 Aku tidak tahan rambutku dipotong Ayah! $1 selalu mengejekku|dan memanggilku "kepala bawang"!
+3 Biar saja! Kubilang aku tidak suka!
+4 Ayah tua payah!
+5 W-wah! Bikin kaget saja!|Sudah berapa lama di situ?|Aku baru datang./Sudah agak lama.
+6 Oh, syukurlah. Kalau begitu tidak masalah...|Oh, lupakan saja. Cuma urusan pribadi...
+7 A-apa? S-s-sungguh?|Om tidak dengar aku bicara sendiri tadi, kan?|Tidak, kok.../T-t-tidak, kok...
+8 Mencurigakan juga... Benar tidak dengar apa-apa?|Benar.../B-b-benar...
+9 Sudah kuduga ada yang aneh... Benar-benar yakin?|Benar-benar yakin./Oh, kudengar soal $1....
+10 Astaga! Malunya!|Aku t-tidak suka $1 atau apa...|Oh, begitu.../Masa?
+11 Benar! Tentu saja benar!
+12 Sekarang dia cuma bisa menggangguku, tapi suatu hari akan kutunjukkan padanya!|=
+13 Jangan bilang apa-apa ke $1 soal ini.
+14 Ya, sungguh. Tapi bohong juga sih kalau kubilang aku sama sekali tidak peduli padanya...
+15 T-t-tuh kan, aku jadi kelepasan bicara!|Aku sama sekali tidak suka $1, oke?!
+16 Fiuh... Tadi itu hampir saja.|Hah, hah... $1... cepat... juga... hah, hah....
+17 Sebentar, harus ada yang memberi aba-aba...
+18 Ayah yang sudah tua jangan memaksakan diri. Kan sudah lansia...|Ha, ha, ha...
+20 Hei, Om...
+21 Di sini.
+22 Di sini, Om.
+23 Om sedang apa di sini? Ini kan tempatnya Van...
+24 Tak ada yang kusuka...
+25 Aku cuma lihat-lihat.
+26 Barangnya sedikit, ya?
+27 Kubilang aku cuma lihat-lihat!
+29 S-sungguh? Tapi aku tak punya uang, jadi tidak dulu.
+30 S-sungguh? Mungkin kubeli pakai uang jajanku...
+31 Sepertinya segitu aku sanggup. Makasih.
+32 ....Tapi aku tak punya uang, jadi tak bisa beli...
+33 Hmm... Sekarang aku tak punya uang, jadi tidak dulu.
+35 Apa?! Semahal itu?! Kubilang Ayah, ya!
+36 Kalau begitu tidak dulu.
+37 Kalau begitu tidak jadi.
+39 Aku tak punya uang, jadi tak bisa beli apa-apa.
+40 Hari ini cukup segitu.
+41 Oh, Om yang dari pertanian itu!
+43 Haaah......
+46 Hei, selamat pagi.
+48 Hai.
+49 Sedang apa malam-malam begini, Om?
+50 Sudah larut untuk orang tua seperti Om...
+51 Sedang apa di luar jam segini?
+52 Sudah larut, lho.
+53 Hei Om, datang menemuiku?
+55 Halo. Om juga suka di sini?
+56 Hei! Itu salah satu kesukaanku! Boleh untukku?|Oh, tentu./Tidak.
+57 Asyik! Makasih!
+58 Heh heh. Makasih.
+61 Hei, itu untukku?|=
+62 Kelihatannya enak.
+63 Ooh, kelihatannya enak! Boleh untukku? Hah, boleh?|=
+64 Kelihatannya lumayan enak...
+65 Ih! Apa ITU? Jijik!
+66 Jauhkan benda itu dari mukaku!
+67 Kelihatannya tidak enak...
+68 Ugh... Sepertinya aku mau muntah!
+69 Kelihatannya kurang enak...
+70 Dari mana Om dapat yang seperti itu?!
+71 Kalau anak Om sudah besar, kami bisa lari bersama...
+72 Di sini anak-anaknya sedikit, jadi sebaiknya kami berteman.
+73 Kate sebelah rumah itu suka mengganggu, jadi hati-hati. Tapi jangan bilang dia aku bicara begitu...
+74 Cepat besar, ya, biar kita bisa main bersama!
+75 Keren! Anjing! Andai kami juga punya...
+76 Anjing itu tidak pernah tambah besar, ya?
+77 Oh, kucing... Aku ingin menggendongnya...
+78 Enak ya jadi kucing... Yah, pasti mereka juga punya masalah sendiri, tapi...
+79 Om sedang apa dengan ayam itu?
+80 Aku agak takut ayam...
+81 Bebek, ya? Lebih lucu daripada ayam...
+83 Itu benih?
+84 Itu hasil panen Om? Bisa dimakan, kan?
+85 Kata Ayah sayuran segar itu bagus untuk badan.
+86 Sebenarnya, aku tidak suka.
+87 Susu bagus untuk badan.
+88 Dulu aku sama sekali tidak suka keju, tapi belakangan ini sudah bisa makan.
+89 Keju bagus untuk badan.
+90 Mentega itu buatan Om?
+91 Mentega itu buatan pertanian Om?
+92 Memangnya mentega itu enak?
+93 Telur itu bisa menetas tidak ya, kalau dihangatkan...
+94 Aku suka telur mata sapi.
+95 Telur dadar juga lumayan enak...
+96 Kalau jalan-jalan bawa telur begitu, nanti pecah.
+97 Itu bisa dimakan?
+98 Aku kadang lihat itu waktu lari.
+99 Apa itu? Semacam sekop?
+100 Aku pernah lihat Om memakainya di ladang.
+102 Kotor sekali.
+103 Bersih juga.
+104 Ada yang istimewa dari itu?
+105 Mau ke mana bawa itu?
+106 Apa itu? Kelihatannya agak seram...
+107 Jangan terlalu diayun-ayunkan.
+108 Kelihatannya susah dipakai...
+109 Itu sudah sering Om pakai, ya.
+110 Aku disiram juga tidak bakal tumbuh...
+111 Menyiram tanaman?
+113 Bentuknya aneh...
+114 Dulu Ayah selalu memotong rambutku pakai itu...
+115 Sakit!
+116 Wah! Kalau rambutku dipotong pakai itu, bisa-bisa kepalaku ikut putus!
+118 Mau memotong rambutku?|Kelihatannya sakit...
+119 Aku tidak tahu apa-apa soal alat.
+121 Batu itu kurang cantik.
+122 Batu itu warnanya macam-macam, ya?
+123 Itu digali dari dekat air terjun, ya?
+124 Aku agak tertarik pada koin kuno sih...
+125 Bunganya cantik.
+126 Aku ingin melemparnya, sejauh apa ya terbangnya...
+127 Itu medali lama Ayah, kan? Kenapa ada pada Om?
+128 Ayah selalu bangga sekali pada medali itu...
+129 Itu medali lama Ayah, kan? Kenapa ada pada Om...?
+130 Padahal itu salah satu kenangan Ayah...
+131 Medalinya cantik, kan?
+132 Kenapa ya Ayah melepasnya?
+133 Apa itu? Dipakai di leher?
+134 Cantik.
+135 Aku latihan tiap hari dengan Ayah.
+136 Lama-lama bosan juga lari tiap hari.
+137 Yang penting dalam latihan itu dilakukan tiap hari.
+138 Aku tak punya teman di sini.
+139 Aku tidak suka Kate sebelah rumah... Tapi aku bukannya diganggu, ya.
+140 Dulu Kate selalu menggangguku. Tapi sekarang... kami cukup akur...
+141 Aku latihan tiap hari supaya suatu hari bisa mengalahkan Ayah.
+142 Sebentar lagi aku pasti mengalahkan Ayah.
+143 Dulu waktu lari aku selalu melihat punggung Ayah, tapi hari ini tak ada siapa-siapa di depan... Agak sepi...
+144 Kudengar petani di Mineral Town kaya sekali. Om kaya tidak?
+145 Kudengar petani di Mineral Town orangnya baik sekali.
+146 Kudengar orang bernama $1 menanam banyak sayuran.
+147 Kudengar petani di Mineral Town merawat hewannya dengan baik.
+148 Kudengar petani di Mineral Town terus menggali di gunung.
+149 Kudengar $1 di Mineral Town sudah menangkap segala jenis ikan, tapi pasti belum pernah menangkap ikan yang ada di sini.
+150 Kudengar $1 di Mineral Town sudah berjalan jauh sekali.
+151 Kudengar petani di Mineral Town jago memancing.
+152 Kudengar selera $1 di Mineral Town jelek sekali.
+153 Kudengar ada orang di Mineral Town yang punya tiga pondok.
+154 Pernah dengar soal Alat Mitos? Kudengar ada di Mineral Town.
+155 Pemberian Om itu benar-benar, uh, "parah", um, tahu kan? Pokoknya aku tidak mau lagi.
+156 $1 dari Om lumayan enak.
+157 $1 dari Om enak sekali!
+159 Susu dari Om kelihatannya bagus sekali untuk badanku.
+160 Susu dari Om istimewa!
+161 Susu dari Om luar biasa!
+162 Susu dari Om rasanya agak aneh.
+163 Aku kurang suka keju, tapi keju dari Om enak.
+164 Keju dari Om rasanya agak terlalu tajam buatku.
+165 Aku kurang suka keju dari Om.
+166 Mentega itu enak sekali.
+167 Mentega itu baunya aneh.
+168 Mentega itu enak.
+169 Makanan dari Om lumayan enak.
+170 Ikan tangkapan Om enak sekali!
+172 Tanaman liar dari Om enak sekali.
+173 Tanaman liar dari Om lumayan enak.
+174 Pemberian Om itu... lumayan.
+175 Kata Ayah, belakangan ini Om sudah kelihatan seperti petani sungguhan.
+177 Kata Ayah Om pandai bertanam.
+179 Kudengar Om jago masak.
+180 Om bekerja keras di pertanian, ya?
+181 Bekerja keras di ladang, ya?
+182 Kudengar Om sering masak di rumah.
+183 Sepertinya Om sudah terbiasa dengan pekerjaan pertanian, ya?
+184 Sepertinya Om sudah terbiasa bertanam, ya?
+185 Sepertinya Om sudah terbiasa memasak, ya?
+186 Aku mau latihan keras dan jadi bintang atletik.
+187 Kadang aku bosan lari tiap hari.
+188 Belakangan ini aku mulai mengerti Ayah. Aku lari bersamanya.
+189 Mungkin Ayah sudah mulai tua. Belakangan ini lari hariannya sering bolong. Mungkin sudah saatnya pensiun...
+190 Ayah latihan tiap hari pakai alat olahraganya. Aku masih terlalu kecil.|Kadang Ibu juga memakainya, tapi bukan latihan. Dia diet.
+191 Ayah ingin aku jadi bintang atletik, tapi banyak hal lain yang ingin kulakukan.
+192 Kata Ibu, dulu Ayah keren sekali waktu lari maraton.|Ibuku wartawan yang meliput maraton itu, lalu jatuh cinta padanya... Tapi jangan bilang siapa-siapa.
+193 Ibu masih jadi pembaca berita, tapi untuk orang TV suaranya lumayan mengganggu...
+194 Kate selalu bilang aku cengeng, padahal sama sekali tidak.|Aku main dengannya cuma karena dia kelihatan kesepian. Sungguh...
+195 Hei, menurut Om anak harus menuruti orang tuanya?|Tentu saja./Tidak selalu.
+196 Om dan Ayah sama saja. Kasihan anak Om.
+197 Menurut Om begitu? Om benar-benar mengerti aku, ya?
+198 Ayah waktu muda memang hebat. Catatan waktunya cepat sekali. Masih lama sampai aku bisa mengalahkannya...
+199 Sepertinya Ayah dan Ibu masih mau bekerja lama.
+200 Ayo lari bersamaku.
+201 Orang dewasa itu egois...
+202 Apa wartawan perempuan gampang jatuh hati pada atlet?
+203 Semoga orang tuaku tetap sehat sampai aku dewasa dan menikah.
+204 Datang lagi, ya?
+206 Mungkin aku juga cari wartawan manis di kota, ah...
+207 Andai ada yang mengenalkanku pada calon istri yang baik...
+208 Aku bukan anak cengeng, tahu.
+209 Ayah tidak minum, tapi aku suka sekali-sekali ke sini.
+210 Hidup ini bukan cuma lari. Aku harus lebih menikmatinya...
+211 Rasanya segar.
+212 Hei, mau main tebak-tebakan? Aku memikirkan angka dari 1 sampai 10.|Dan bukan 7, ya!|Aduh! Kenapa selalu begini, sih?
+213 =|Kali ini aku tidak bakal bilang kalau jawabannya 3!|Aduh! Kenapa selalu begini, sih?
+214 Mau coba angkat barbel?|Ha, ha, ha, bercanda. Terlalu berat buat Om.
+215 Hei, mau main tebak-tebakan? Aku memikirkan seekor hewan.|Om pasti tidak tahu kalau itu s-- ups! Hampir kubilang sapi!|Aduh! Kelepasan lagi!
+216 Hei, mau main tebak-tebakan? Aku memikirkan makanan.|Dan aku tidak bakal bilang itu tomat!|Aduh! Kenapa selalu begini, sih!
+217 Hobi Ayah itu berolahraga.
+218 Hei, mau main tebak-tebakan? Aku memikirkan seseorang.|=|Apa, Om kira aku bakal bilang itu Muffy?|Aduh!
+219 Hei, mau main tebak-tebakan? Aku memikirkan monster putih berbulu lebat.|=|Aha, tidak bakal bisa ditebak! Akhirnya berhasil!
+220 Sepertinya aku memang kurang jago main tebak-tebakan...
+221 Anggap saja rumah sendiri.
+222 Katanya ada Kurcaci Panen tinggal di hutan, tapi tak ada yang pernah melihatnya.
+223 Aku suka lari, tapi bersantai juga suka.
+224 Di sekitar air terjun sejuk dan enak.
+225 Di sekitar air terjun nyaman sekali.
+226 Malam hari ada bintang-bintang cantik di atas laut.
+227 Kadang ada kura-kura raksasa muncul di rawa. Di waktu lain dia ke mana, ya...?|Mungkin berenang di dasar rawa.
+228 Musim ini enak untuk lari.
+229 Aku melihat sesuatu yang aneh di hutan utara. Putih dan berbulu...
+230 Kadang aku melihat hal-hal aneh di sekitar sini.
+231 Tolong jangan ajak aku bicara waktu lari.
+232 Ayah mungkin suka lari, tapi aku kadang bosan juga.
+233 Ada perlu apa?
+234 Aku sedang olahraga nih. Pergi sana.
+235 Ayahku selalu marah kalau latihannya diganggu.
+236 Jangan ajak aku bicara waktu latihan.
+237 Kadang Nina memasak untukku. Dia jago masak sekali.
+238 Mata Dr Hardy keren sekali, ya?
+239 Sekali-sekali aku diperiksa Dr. Hardy. Tak ada ruginya.
+240 Om juga datang makan masakan Nina?
+241 Dr Hardy mungkin kelihatan seram, tapi sebenarnya baik.... Sepertinya sih...
+242 Menjaga kesehatan itu penting sekali untuk olahragawan. Untung Dr Hardy dekat dari sini.
+243 Maaf, aku sedang sibuk.|Aku tak bakal jadi lelaki sejati kalau terus disuruh-suruh Kate.|Jadi aku harus lebih kuat! Biar tidak diganggu lagi.
+244 Aku harus latihan! Harus lebih kuat!
+246 Hei, mau main? Kita lomba minum susu di dapur.|Tentu./Tidak dulu.
+247 Rock dan Grant juga suka lomba minum susu. Tapi aku yang paling cepat!
+248 Oke, ayo di dapur.
+249 Yaaah... Mungkin lain kali.
+250 Makanan di sini paling enak.
+251 Huwaaa! Huwaaa!
+252 Aku tidak menangis, kok...
+253 Makasih. Tapi sekarang tidak.
+254 Di hari seperti ini pun aku tetap latihan.
+255 Aku benci lari kalau hujan...
+256 Waktu itu aku coba makan jamur di dekat pohon. Kepalaku pusing, dan tahu-tahu aku bangun di tanah.|Apa yang terjadi, ya?
+257 Dadah, Om...........|Terima kasih untuk semuanya.
+258 $1, tahu lagu yang cocok untuk saat seperti ini?
+259 Sebentar lagi aku harus tidur...
+260 Sudah waktunya aku tidur. Bisa tolong pulang?
+262 Sebentar lagi aku harus pergi...
+263 Aku pergi sekarang. Sampai nanti, ya...
+265 Masa aku kalah...|Aku mau latihan supaya lain kali tidak kalah!
+266 Seru sekali.|Kali ini aku menang, tapi kapan-kapan aku mau main lagi.
+267 Lomba lari?|Ayo!|Aku lumayan jago lari. Ayah melatihku dengan baik!
+268 Aku tidak bakal kalah! Oke, ayo!
+269 Siap.... Sedia....|Mulai!
+270 Hah, hah...|Hah...
+271 Aku menang! Asyik!
+273 Hei, kok bisa?!
+274 Kalau sempat, mau lomba minum susu denganku?|=
+275 Asyik! Ayo ke dapur!
+276 Begitu. Kukira bakal seru, tapi... Lain kali saja, ya?
+277 Oh iya.|Dari dulu aku mau memberi ini. Kalau didengarkan setelah latihan, bikin santai.
+278 Hei, kuberi sesuatu yang bagus.|Aku selalu mendengarkan rekaman ini setelah olahraga. Bikin santai. Percaya deh.
+279 Ibu suka musik, tapi Ayah sepertinya kurang suka. Padahal seru sekali...
+280 Aku suka sekali mendengarkan musik!
+281 Ibuku suka musik, tapi ayahku sepertinya kurang tertarik.
+282 Aku suka mendengarkan musik waktu pendinginan setelah olahraga. Bikin santai.
+283 Kate itu masih kecil sudah suka memaksa.
+284 Hei, Om di pihak Kate atau aku?|Kate./Kamu./Dua-duanya.
+285 Sungguh? Orang dewasa selalu memihak anak perempuan.
+286 Sudah kuduga! Kita sesama lelaki harus kompak!
+287 Hei! Mau enaknya saja! Licik juga ya!
+288 Aku tidak bakal kalah dari Kate soal tebak-tebakan!|=|Aduh, aku benar-benar harus berlatih.
+289 Aku tidak bakal kalah lomba lari dari Kate!|Tapi kata Kate itu tidak adil...
+290 =|=|Tuh, aku tidak menyebut jawabannya!
+291 Umur berapa pun aku, Kate tetap saja menggangguku...
+292 Kate itu memang suka memaksa...

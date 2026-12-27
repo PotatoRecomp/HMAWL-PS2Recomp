@@ -4,6 +4,7 @@
 #include "camera.h"
 #include "cheats.h"
 #include "kernel/kernel.h"
+#include "language.h"
 #include "settings_menu.h"
 #include "smooth.h"
 
@@ -60,7 +61,8 @@ const app::GameInfo app::kGame = {
                 {"never_hungry", "NEVER HUNGRY", "CHEATS", &cheats.never_hungry, false},
                 {"happy_animals", "HAPPY ANIMALS", "CHEATS", &cheats.happy_animals, false},
                 {"time_buttons", "R3 STOPS TIME, L3 STARTS IT", "CHEATS", &cheats.time_buttons, false}},
-    .choices = {{"clock", "STOP OR SLOW TIME", "CHEATS", &cheats.time, 0, {"NORMAL", "HALF", "STOPPED"}},
+    .choices = {{"game_language", "GAME LANGUAGE", "LANGUAGE", &game_language, 0, {"ENGLISH", "INDONESIA"}},
+                {"clock", "STOP OR SLOW TIME", "CHEATS", &cheats.time, 0, {"NORMAL", "HALF", "STOPPED"}},
                 {"run_speed", "RUN SPEED", "CHEATS", &cheats.run_speed, 0, {"NORMAL", "1.5X", "2X", "3X"}},
                 {"aspect_mode", "ASPECT RATIO", "PICTURE", &app::Get().aspect_mode, 2,
                  {"4:3", "16:9", "WINDOW", "16:10", "21:9", "32:9"}}}, // in the SDK's order

@@ -1,0 +1,252 @@
+0 Hari ini kamu lihat $1?|Lihat./Tidak lihat.
+1 D-d-d-di mana kamu lihat dia?!
+3 Kami juga ingin dia tinggal jauh lebih lama.
+4 Kami kira $1 sudah pergi dari <$2] untuk selamanya.
+5 Aduh, benar juga. Aku tak bisa diam saja di sini!
+6 Dengan senang hati kapan saja kumasakkan. Syukurlah. Sekarang kamu bisa tinggal di <$1].
+8 Tolong jaga $1 baik-baik. Aku cukup kaget waktu pertama dengar. Jangan gegabah, ya.
+10 $1... Tolong, ya.
+11 Oh, $1, apa kabar, sayang?|Kamu lapar?
+12 Omong-omong, kudengar kamu memasak di rumah. Benar?
+13 Kalau begitu, ada sesuatu untukmu. Tunggu sebentar.
+14 =|Nah, berikan ini ke istrimu, ya? Tunggu sebentar.
+15 Ini bumbu yang sangat langka. Kudapat waktu aku dan suamiku bepergian di laut selatan.|Agak kuat, tapi dengan ini kamu bisa membuat masakan hebat.|Coba pakai, ya?
+16 Oh, $1. Kamu lapar, kan? Nah,| pulang dan makanlah. |Oke?
+17 Kamu terlalu terburu-buru, $1... Tak bisakah kamu tinggal sedikit lebih lama?
+18 $1, bisa nyanyikan sesuatu untuk sahabat kita $2?
+20 Hari ini tak ada yang dijual?
+21 Yah, kalau tak ada yang dijual, sepertinya lebih baik aku pergi.
+22 Aku cuma lihat-lihat.
+23 Tak banyak yang menarik untukku di sini.
+24 Tidak, aku cuma lihat-lihat saja.
+26 Sungguh? Murah sekali! Makasih.
+27 Kubeli. Terima kasih.
+28 Agak mahal. Tapi ya sudah, kubeli.
+29 Kalau begitu, tidak jadi.
+30 Aku mau juga $1 itu...|=
+32 Rajin bekerja? Atau rajin bermalas-malasan? Haha.
+33 Hari ini aku kurang enak badan.
+34 Maaf. Bisa tinggalkan aku sendiri?
+35 Hari ini aku sedang kesal.
+36 Pagi. Apa kabar?
+37 Halo. Semoga kamu sehat.
+38 Sedang apa di luar jam segini?
+41 Halo. Bagaimana kabarnya?
+43 Yakin boleh?|Wah, terima kasih banyak!
+44 Maaf.|Sepertinya tadi aku agak terlalu memaksa.
+47 Eh, barangmu bagus juga.
+49 Tidak, sayangnya aku tidak suka itu.
+50 Aku suka sekali memasak, tapi jujur saja, aku tak tahan itu.
+51 Maaf, yang itu tidak dulu.
+52 Apa yang kamu bawa itu?
+53 Aku jelas tidak mau itu.
+54 Anak yang lucu. Mirip sekali dengan Celia...
+55 $1, umurmu berapa?|Umurmu berapa?|Jarang bicara, ya.
+56 Anak yang lucu.
+57 Kalau sudah besar nanti kamu mau meneruskan pertaniannya?
+58 Anak yang lucu. Mirip sekali dengan Muffy.
+59 Anak yang lucu. Mirip sekali dengan Nami.
+61 .Salaman!|Ayo, salaman!|Mungkin dia tidak suka padaku...
+63 Oh, kucing. Lucunya...
+64 Ayam itu kelihatannya bagus. Pasti telurnya bagus.
+66 Katanya kalau ayam dirawat baik-baik, mereka bertelur emas. Kamu percaya?
+67 Kamu tahu bebek tak bisa mengerami telurnya sendiri?
+69 Kalau diperhatikan baik-baik, bebek itu lumayan lucu, ya?
+71 Kalau perlu benih, kamu bisa beli di pertanian Vesta.
+72 Pasti itu tumbuh kalau ditanam saja di suatu tempat.
+73 Itu hasil tanam di pertanianmu? Sekali-sekali bagi kami, ya?
+74 Hasil panen itu banyak jenisnya, ya.
+75 Keju itu buatan pertanianmu? Pasti enak untuk memasak.
+76 Rasa keju berubah tergantung susu yang dipakai. Kamu tahu itu?
+77 Mutu telur tergantung cara merawat ayamnya.
+78 Telur bisa dipakai di segala macam masakan. Berguna sekali.
+79 Telur bebek dan telur ayam sulit dibedakan, ya?
+80 Ikan itu tangkapanmu? Kamu pasti pandai memancing.
+81 Masakan ikan banyak macamnya, tapi menurutku semur ikan yang terbaik.
+82 Ikan itu kelihatannya segar.
+83 Kamu menemukannya di sekitar sini? Itu lumayan enak untuk masakan.
+84 Coba lihat... Yang seperti itu pasti enak dibuat tempura.
+85 Di Lembah Forget-Me-Not banyak tanaman yang tidak biasa. Itu salah satunya.
+86 Itu masakanmu? Kelihatannya enak.
+87 Masakan itu kelihatannya lezat.
+88 Bukannya itu cangkul yang dulu milik suamiku? Kami simpan karena tidak biasa, tapi tak pernah kami pakai.
+89 Cangkul itu pasti senang kamu pakai.
+90 Cangkul yang cukup aneh, ya?
+91 Bukannya aku pernah lihat cangkul itu di pertanian Vesta?
+92 Cangkul itu kelihatannya sudah enak dan mudah dipakai.
+93 Cangkulmu bagus juga.
+94 Kalau punya alat baru, kamu harus membiasakannya dulu.
+95 Itu harus lebih sering kamu pakai.
+96 Itu cangkulmu? Kelihatannya sering kamu pakai.
+97 Kelihatannya mudah sekali dipakai.
+98 Nah, itu sabit yang tidak biasa. Tapi kelihatannya agak susah dipakai...
+100 Kelihatannya tajam sekali. Jangan diayun-ayunkan di sini.
+101 Benda seperti itu bisa melukai orang.
+102 Itu sabitmu? Kelihatannya sering kamu pakai.
+103 Itu penyiram? Bentuknya tidak biasa.
+104 Penyiram yang bentuknya aneh.
+105 Alat yang aneh.
+106 Itu untuk apa, ya?
+107 Oh, alat cukur.
+108 Mungkin kamu bisa merapikan rambut suamiku?
+109 Aku sendiri tak perlu potong rambut.
+110 Sepertinya sakit kalau itu dipakai memotong rambut orang.
+111 Kurasa itu kurang cocok untuk memotong rambut anakmu.
+112 Nah, itu baru alat yang bagus.
+113 Batu yang tidak biasa. Mungkin ada harganya.
+116 Oh, rekaman. Sekarang sudah jarang ada.
+117 Itu tak boleh dilempar, lho.
+118 Jadi? Kamu suka?|Enak sekali./Kurang enak./Cara pakainya bagaimana?
+119 Baguslah. Kamu pasti suka makanan pedas, ya?
+120 Oh, begitu... Kamu tidak suka?
+121 Kalau kamu merebus sayuran dengan bumbu itu, jadilah kari yang lezat. Kari tak bisa dibuat tanpa itu.
+122 Itu bumbu yang cukup langka.
+123 Kami punya banyak barang aneh, tapi aku belum pernah lihat yang seperti itu.
+124 Bukannya itu medali yang dulu milik Wally?
+125 Kenapa Wally melepaskan itu, ya?
+126 Kalung yang tidak biasa.
+127 Tapi bukan seleraku...
+128 Itu apa, sih?
+130 Nah, itu baru petasan hebat.
+131 Mau kamu nyalakan?
+133 Aku tak perlu itu.
+134 Aku sedang berpikir mau pergi ke Mineral Town. Mungkin ada resep baru di sana...
+135 Belakangan ini kamu memasak? Kuberi tahu sesuatu yang menarik. Resep baru.|Ambil [Kentang], tanaman liar, dan jamur, jadilah [Sup Kentang]. Tanaman liar dan jamur tumbuh di mana-mana.|[Mugwort], [Pakis Raja], [Pakis], dan [Sorrel] itu tanaman liar, sedangkan [Hackberry], [Matsutake], dan [Jamur Beracun] itu jamur.|Paham?
+136 Nah, kalau aku menemukan resep baru, pasti kuberi tahu.
+137 Tadi tidak menyimak, ya? Kuulangi sekali lagi, jadi dengarkan baik-baik.|=|=
+138 =|Kalau punya oven, kamu bisa membuat [Ubi Manis] dari [Ubi], Mentega, dan Telur. Paham?
+139 =|Kalau punya oven, kamu bisa membuat [Ubi Manis] dari [Ubi], Mentega, dan Telur.
+140 =|Kalau punya oven, campur [Stroberi], Susu, dan Telur untuk membuat [Shortcake]. Paham?
+141 =|Campur [Stroberi], Susu, dan Telur untuk membuat [Shortcake]. Tapi kamu harus punya oven, ya.
+142 =|Kalau punya oven, kamu bisa membuat [Tart Persik] dari [Persik], Mentega, dan Telur. Paham?
+143 =|Kamu bisa membuat [Tart Persik] dari [Persik], Mentega, dan Telur. Tapi kamu harus punya oven, ya.
+144 =|Ambil dua dari ini: [Stroberi], [Persik], atau [Pisang], lalu campur dengan [Susu Star] untuk membuat [Jus Kental.].|[Susu Star] itu dari Sapi Star, ya. Sudah paham semua?
+145 =|=|[Susu Star] itu dari Sapi Star, ya.
+146 =|=|[Susu Star] itu dari Sapi Star, dan [Susu Brown] dari Sapi Brown. Paham?
+147 =|=|[Susu Star] itu dari Sapi Star, dan [Susu Brown] dari Sapi Brown.
+148 =|Campur [Kentang], [Wortel], dan [Susu] untuk membuat [Semur]. Mengerti?
+149 =|Campur [Kentang], [Wortel], dan [Susu] untuk membuat [Semur].
+150 Belakangan ini kamu memasak? Kuberi tahu sesuatu yang menarik. Resep baru. Kamu perlu oven.|Pakai dua dari ini: Keju, Susu, atau Mentega, ditambah jamur, untuk membuat [Gratin Jamur]. Jamur ada di mana-mana.|[Hackberry], [Matsutake], dan [Jamur Beracun] itu jamur. Paham?
+151 Tadi tidak menyimak, ya? Kuulangi sekali lagi, jadi dengarkan baik-baik. Untuk ini kamu perlu oven.|=|[Hackberry], [Matsutake], dan [Jamur Beracun] itu jamur.
+152 =|Kamu bisa membuat [Sayur Lembut] dari [Kentang], [Wortel], dan [Lobak]. Paham?
+153 =|Kamu bisa membuat [Sayur Lembut] dari [Kentang], [Wortel], dan [Lobak].
+154 =|Kalau punya Ikan, [Tomat], dan [Mugwort], kamu bisa membuat [Marinasi]. Paham?
+155 =|Kalau punya Ikan, [Tomat], dan [Mugwort], kamu bisa membuat [Marinasi].
+156 Sebelum ke sini, aku dan suamiku berkeliling dunia.
+157 Aku suka sekali memasak, jadi kami ke mana-mana mencoba segala macam makanan.
+158 Aku dan suamiku bertemu waktu bepergian, tapi kami tak pernah mengadakan pesta pernikahan yang layak.
+159 Petani dari Mineral Town itu serakah sekali. Tapi jangan disebarkan, ya.
+160 Kudengar petani dari Mineral Town populer sekali di kotanya. Menurutmu benar tidak?
+161 Menanam semua jenis tanaman... Wow! Oh, aku cuma bicara soal Mineral Town.
+162 Petani dari Mineral Town baik sekali pada hewannya, begitu yang kudengar.
+163 Petani dari Mineral Town katanya seharian menggali gunung.
+164 Kudengar petani dari Mineral Town itu jago memancing.
+165 Kudengar petani dari Mineral Town banyak berjalan kaki.
+166 Pertanian $1 di Mineral Town sudah berjalan 50 tahun. Kamu sanggup selama itu?
+167 Petani dari Mineral Town mengabaikan pertaniannya dan memancing seharian. Paling tidak begitu kabarnya.
+168 Kudengar petani dari Mineral Town seleranya jelek sekali.
+169 Petani dari Mineral Town punya tiga pondok.
+170 Kudengar Pertanian $1 di Mineral Town punya alat-alat luar biasa.
+171 Pemberianmu itu luar biasa. Kamu tahu itu salah satu kesukaanku?
+172 Pemberianmu itu kurang enak. Lain kali yang lebih bagus, ya?
+173 Keju darimu itu kental dan enak sekali.|Aku mau lagi.
+174 Keju itu agak bau. Tapi kentalnya enak. Lama-lama mungkin aku suka.
+175 Keju darimu itu sulit didapat, kan? Benar-benar istimewa.
+176 Keju darimu itu buatanmu sendiri, kan? Enak.
+177 $1 darimu itu rasanya luar biasa. Itu buatanmu sendiri?
+178 Masakan darimu itu tidak buruk. Mungkin cuma bukan seleraku.
+179 Ikan tangkapanmu untukku itu pas sekali untuk Paket Meuniere.
+180 Ikan darimu itu cukup lezat.
+181 Tanaman liar darimu itu enak sekali. Kubuat jadi Tempura.
+183 Pemberianmu itu rasanya... yah, lumayan, sepertinya.
+184 Belakangan ini sepertinya kerjamu makin bagus.|=
+185 Kamu pandai sekali menanam, ya? Menurutku kamu berbakat.
+186 Kamu pandai sekali memasak, ya? Menurutku kamu berbakat.
+187 Kamu bekerja keras di pertanianmu. Kelihatan dari penampilanmu.
+188 Menanam itu sulit, ya? Tapi kamu bekerja keras. Cukup lihat tanganmu, aku langsung tahu.
+189 Kamu sering memasak di rumah? Kudengar kamu cukup pandai.
+190 Kelihatannya kamu sudah terbiasa bekerja di pertanian.
+191 Kelihatannya kamu sudah terbiasa bekerja di ladang.
+192 Kelihatannya kamu sudah terbiasa memasak.
+193 Aku suka sekali memasak, jadi hobiku pergi ke berbagai tempat mengumpulkan resep.|Jadi kalau sedang ingin, mungkin kapan-kapan kuberi tahu resep yang menarik.
+194 Aku dan suamiku sudah bepergian ke mana-mana, jadi aku sudah makan segala macam makanan enak.|Mungkin itu yang membuatku ingin memasak sendiri. Sungguh.
+195 Kalau kamu membuat masakan enak, bawa ke sini, ya. Biar kulihat.
+196 Nah, anggap saja rumah sendiri. Maaf, tak ada makanan atau minuman yang bisa kusuguhkan.
+198 Kamu di sini juga? Kapan-kapan mampir ke penginapan kami, ya.
+199 Aku tak bisa lama-lama di sini. Aku harus pulang dan menyiapkan makan malam...
+200 Di kebanyakan tempat, musim semi itu saatnya penginapan ramai, tapi di sini tak pernah ada yang berubah.
+201 Nah, santai saja...
+202 Panas sekali. Aku memang selalu gerah, jadi aku tak tahan musim ini.
+203 Panas sekali...
+204 Sekarang sudah lebih sejuk, ya? Di musim gugur banyak makanan enak.
+205 Tanaman liar dan jamur sedang enak sekarang.
+206 Dingin sekali. Aku memang selalu kedinginan, jadi aku tak tahan musim ini.
+207 Brrrrr.
+208 Aku baru saja bilang kalau sayuran Vesta itu enak semua.
+209 Aku dan Vesta sedang membicarakan membuat menu diet dari sayurannya.
+210 Hari ini masak apa, ya? Aku tahu banyak sekali resep, jadi susah memilihnya.
+211 Mungkin kamu sudah lihat, kadang Van datang ke sini. Tiap kali dia masuk, rasanya rumah ini mau roboh.
+212 Semua hiasan di penginapan kami langka dan mahal, jadi hati-hati jangan sampai pecah.
+213 Kamu egois sekali. Kamu cuma mempermainkan Nami yang malang? Pikirkan perasaannya.
+214 Sepertinya kamu cukup suka pada Nami, tapi terus terang aku agak khawatir...|Kamu benar-benar bisa diandalkan?
+215 Terima kasih. Tapi sekarang tidak dulu.
+216 Aku tak tahan cuaca begini. Semoga hujannya cepat berhenti.
+217 Kamu mau pergi ke mana?
+218 Kudengar $1 dari Mineral Town punya anjing yang jago sekali menangkap cakram.
+219 Kudengar $1 dari Mineral Town sudah sepuluh kali menang pacuan kuda.
+220 Festival ayam itu apa, sih? Oh, aku cuma dengar petani dari Mineral Town sudah sepuluh kali memenangkannya.
+221 Kudengar $1 dari Mineral Town sudah sepuluh kali menang festival sapi.
+222 Festival domba itu apa, sih? Oh, aku cuma dengar $1 dari Mineral Town sudah sepuluh kali memenangkannya.
+226 Sebentar lagi aku harus keluar.
+228 Sampai nanti!
+229 Sudah, sudah, $1. Jangan marah begitu.
+230 =|Yah, mungkin bisa kamu simpan untuk calon istrimu... Tunggu sebentar....
+232 Um... Ada yang mau kubicarakan denganmu.
+233 Boleh?|Ada apa?/Sekarang aku agak sibuk...
+234 Kamu akrab dengan Rock, ya.|Aku cuma penasaran apa yang kamu suka darinya.|Soalnya, kebanyakan orang tak suka menghabiskan waktu dengannya, karena sifatnya begitu, jadi aku penasaran orang aneh macam apa...
+235 Err. Kamu pasti orang yang penuh pengertian...
+236 Kamu pasti bingung aku tiba-tiba datang begini.|Tapi kalau kamu suka padanya biarpun sedikit, maukah kamu bersamanya?|Aku khawatir kami takkan pernah menemukan orang lain yang tahan dengannya...
+237 Tentu saja aku tidak memaksamu. Aku cuma berpikir mungkin masih ada harapan...
+238 Tak perlu kita bicarakan. Tolong tetap bersamanya saja.|Baiklah kalau begitu.../Tidak dulu.
+239 Oh, begitu. Sepertinya aku salah paham. Kukira kamu dan Rock...
+240 Begitu. Maaf. Harusnya aku tak menyinggung soal itu.
+241 Begitu. Kalau begitu lupakan saja. Maaf sudah mengganggumu.
+244 Tim...|Aku sama sekali tidak menyesal.
+245 Aku suka sekali di sini.
+246 Kamu juga merasa begitu, kan?|Jadi tak ada masalah.
+247 Kamu yakin puas denganku?|Aku ini...
+248 Nah, sepertinya aku harus menyiapkan makan malam untuk Nami...
+249 Kamu yang merencanakan semua ini, Nami?|Terima kasih banyak!
+250 $1, sudah pandai berjalan?|Aduh, rasanya aku jadi seperti nenek.
+251 $1, ini kakakmu, Ruby!♪|Aku sedang berusaha supaya $1 memanggilku "kakak."|Cuma bercanda! Jangan melihatku begitu...
+252 $1 anak yang tenang dan penurut, ya. Tapi anak-anak harusnya sedikit lebih aktif.
+253 $1, senyum dong! Lucunya!♪
+254 Wajahnya bagus. Nanti pasti banyak yang patah hati gara-gara anak ini.
+255 Oh, halo. Selamat datang.
+256 Oh, hampir lupa. Mau kuajari resep yang enak? Atau sudah pernah kuajarkan?|Sudah./Belum.
+257 =|Belakangan ini aku jadi pelupa sekali.
+258 Oh, baiklah. Kumulai, ya.|=|[Mugwort], [Pakis Raja], [Pakis], dan [Sorrel] itu tanaman liar, sedangkan [Hackberry], [Matsutake], dan [Jamur Beracun] itu jamur.|Cobalah. Enak sekali.
+259 [Sup Kentang] cepat dibuat, jadi cocok sekali kalau sedang terburu-buru.
+260 Oh, benar juga. Kamu tahu cara membuat [Semur]?|Tahu./Tidak tahu.
+261 Begitu. Benar, kamu kan suka memasak, ya?| Bagus.
+262 Baiklah. Kumulai, ya. Dengarkan baik-baik.|=|Mudah dibuat, kok. Cobalah.
+263 Kalau kamu membuat yang enak, bawa ke sini, ya. Biar kucicipi.
+264 Oh, halo. Selamat datang.
+265 Istrimu di sini sedang belajar memasak. Bagus, kan?
+266 Dia bekerja keras.
+267 Membayangkan perasaan orang yang makan bisa membuat masakan jadi lebih enak.
+268 Enak ya punya istri yang sangat mencintaimu?|Oh, aku dan suamiku memang biasanya akur, tapi tetap agak iri melihat orang lain mesra.♪
+269 Oh, kamu mau menginap di sini?|Ya, biarkan aku menginap./Tidak.
+270 Ha, ha, ha. Pasti bercanda. Nami kan sudah menginap di sini. Kamu tahu itu.|Tunggu, kamu mau apa... Kamu tidak punya niat buruk, kan?|Keterlaluan. Anak muda zaman sekarang...
+271 Ya tentu saja. Nami kan menginap di sini.
+272 Enak sekali ya, kalau tempat tidur baru dirapikan dan bantalnya empuk?
+273 Kamar kami tidak banyak, tapi membersihkannya tetap repot!
+274 ==
+275 Bicara apa kamu? Kamu kan punya istri dan anak?|Kamu harus pulang ke mereka!|Ada masalah di rumah, ya?
+276 Tentu saja. Ada istri dan anak yang menunggumu di rumah.
+277 Nami membuat tempat ini jauh lebih ceria.
+278 Dia suka barang-barang aneh, jadi mungkin itu sebabnya dia suka kamar ini.
+279 Dari dulu aku ingin punya anak seperti Nami. Aku...| Andai dia bisa tinggal di sini selamanya...
+280 Wanita itu suka belanja, lho.
+281 Kalau kamu punya mentega atau susu yang bagus, tolong bagi aku, ya.
+282 Hari ini kami libur.♪ Tapi anggap saja rumah sendiri.

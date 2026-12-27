@@ -1,0 +1,135 @@
+0 Oh, dengarkan aku sebentar.
+1 Hari ini ada kabar hebat! Bosku memanggilku ke ruangannya.|Katanya, "Kamu selalu bekerja keras, Grant. Aku punya kabar baik untukmu.|Kamu terpilih jadi kepala kantor cabang baru kita. Selamat."|Heh heh heh.|Akhirnya. Akhirnya! Giliranku tiba.|Lama sekali menunggunya. Lama sekali.|Akhirnya aku jadi orang penting di dunia bisnis!
+2 Ha ha, ha!|Malam ini aku mau minum-minum!
+3 Halo. Anggap saja rumah sendiri...
+4 Oh, iya!
+5 Aku punya hadiah kecil untukmu. Yah, dulunya punyaku sih...|Sudah bertahun-tahun aku jadi orang kantoran. Harus bangun pagi, jadi aku selalu tidur dengan jam beker.|Tapi belakangan ini aku sudah bangun sebelum bekernya berbunyi. Mungkin sudah kebiasaan.
+6 Pokoknya aku tak perlu jam beker ini lagi, jadi kupikir mau kuberikan padamu...|Mungkin kuantar sekarang, kalau tidak merepotkan.|Tentu./Tidak.
+7 Baguslah. Nah, ayo.
+8 =|Begitu... Yah, setelah kutaruh aku langsung pergi, jadi ayo saja.
+9 Kutaruh di sini, ya. Memakainya mudah sekali... Kalian petani pasti harus bangun pagi.
+10 Nah, sampai nanti, ya.
+11 Jam ini selalu tepat waktu, jadi rawat baik-baik.
+12 ...Permisi...
+13 Sudah habis terjual hari ini...? Yah, sudahlah.
+14 Sepertinya tak ada barangnya, jadi lain hari saja aku kembali.
+15 Oh, $1. Bagaimana pertaniannya?
+16 Oh! Itu salah satu kesukaanku. Boleh untukku?
+18 Ah. Sudah kuduga...
+20 Ooh, barangmu bagus juga. Aku suka yang seperti itu. Tak boleh untukku, ya?
+21 Sungguh?! Terima kasih banyak!
+22 Bagus.
+23 Aku kurang suka yang seperti itu.
+24 Tidak usah.
+26 Apa itu...?
+27 Anak yang lucu. Pasti cocok berteman dengan Kate-ku.
+29 Anjing itu bisa apa? Bicara, menyanyi, mengurus pajakmu, begitu...|Cuma bercanda.
+30 Kucing itu hidup semaunya sendiri, ya?
+31 Oh, itu ayam yang berkokok tiap pagi...?
+32 Di pertanianmu ada angsa juga? Mau membuat foie gras, ya?
+33 Itu susu dari pertanianmu? Boleh untukku, tidak?
+34 Susu itu pasti lebih enak daripada yang di kota.
+35 Keju itu buatan pertanianmu? Boleh untukku, tidak...?
+36 Keju itu kelihatannya enak.
+37 Mentega itu buatan pertanianmu? Boleh untukku, tidak...?
+38 Mentega itu kelihatannya enak.
+40 Rasa telur berubah tergantung cara ayamnya dipelihara, lho.
+41 Dulu aku sering sekali memancing.
+42 Itu cukup sering kulihat di sekitar sini. Sepertinya bisa dimakan...
+43 Tapi mungkin tak bisa dimakan mentah.
+44 Itu cangkul baru, ya?
+45 Ada apa dengan cangkul itu...?
+46 Itu cangkul biasa.
+47 Itu sabit baru, ya?
+48 Ada apa dengan sabit itu..?
+49 Itu sabit biasa.
+50 Jangan jalan-jalan sambil bawa sabit...
+51 Sabit itu sudah cukup sering kamu pakai.
+52 Aku kurang tahu kamu berharap aku bilang apa kalau ditunjukkan itu...
+53 Ada apa dengan penyiram itu...?
+54 Kamu memotong rambutmu pakai itu?
+55 Alat cukurnya besar sekali.|Kalau dipakai di kepala orang, pasti berdarah-darah...
+57 Itu alat cukur?|Sebenarnya aku sudah punya langganan tukang cukur...
+58 Bunganya cantik. Untuk menghias kamarmu?
+59 Bunganya cantik.
+60 Gendang yang eksotis.
+62 Medali itu punya arti khusus?
+63 Itu oleh-oleh atau semacamnya?
+64 Itu not musik, ya?
+65 Ah!! Bom!|Oh, kembang api... Bikin kaget saja.
+66 Petasannya besar sekali.
+68 Aku bekerja sebagai akuntan di kota, tapi ingin tinggal di tempat yang tenang, jadi aku ke sini.
+69 Kalau lelah sepulang kerja aku selalu ingin minum, jadi aku mampir ke <$1] di seberang.
+70 Belakangan ini aku lelah. Lelah dengan segalanya.
+72 Waktu aku masih suka memancing, aku pernah bertemu orang yang dijuluki ahli memancing.|Katanya dia sudah menangkap semua ikan di dunia. Namanya kalau tak salah...Greg.
+73 Kudengar petani di Mineral Town itu orang yang sangat baik. ...Pasti dia jadi wali kota berikutnya.
+74 Hewan-hewan di Pertanian $1 pasti bahagia sekali. Mereka kan dirawat dengan baik.
+76 Petani di Mineral Town itu panjang umur, ya. Sudah bertani lebih dari 50 tahun.
+77 Kudengar petani di Mineral Town mengabaikan ladangnya dan memancing seharian. Sebenarnya enak juga, ya.
+78 Kudengar petani di Mineral Town punya tiga pondok. Andai aku mampu punya tiga pondok.
+79 Pemberianmu waktu itu luar biasa enak. Aku mau lagi.
+80 Pemberianmu itu benar-benar... um... tidak enak. (Maaf!)
+81 $1 darimu enak.
+82 $1 darimu cukup enak. Aku mau lagi.
+83 $1 darimu paling enak! Enak sekali.
+85 Susu darimu luar biasa enak.
+86 Keju itu agak bau, tapi lama-lama mungkin aku suka.
+87 Keju darimu enak.
+88 $1 darimu bumbunya pas sekali. Buatanmu sendiri, kan?
+89 Masakan darimu enak.
+90 Istriku memasak ikan tangkapanmu. Lezat sekali.
+91 Istriku memasak tanaman liar darimu. Lezat sekali.
+92 Pemberianmu itu enak. Terima kasih.
+93 Kudengar kamu jago masak. Pasti berbakat.|Aku iri.
+94 Bekerja di ladang pasti berat. Tapi kamu berhasil.
+95 Sepertinya kamu sudah terbiasa dengan pekerjaan pertanian.
+96 Istriku Samantha yang menghias ruangan ini. Lumayan, kan? Aku juga suka. Ya...
+97 Rumah kayu memang enak. Hangat sekali...
+98 Aku senang kami pindah ke sini.
+99 Aku suka mendengarkan musik. Dulu aku punya stereo bagus, tapi kata istriku terlalu berisik, jadi dibuangnya.
+100 Kamu punya stereo, kan? Aku sering mendengar musik dari pertanianmu. Asyik, ya.
+101 Kalau dapat rekaman bagus, tunjukkan padaku, ya.
+102 Kate mulai masuk umur itu... Sebentar lagi pasti dia mau punya pacar...
+103 Samantha sepertinya tidak begitu mengkhawatirkan Kate, tapi seorang ayah pasti khawatir soal putrinya...
+104 Kalau Kate punya pacar, beri tahu aku, ya.
+105 ...Aku tak takut pada bosku itu! Yah, tidak terlalu...
+106 ...Maaf... Shepertinya aku agak mabhuk... Aku baik-baik shaja... Tidak mabhuk kok....
+107 ....Hik! .........Fiuh.
+108 Belakangan ini putriku sepertinya menghindariku...|Kesepian sekali...
+109 Samantha dan Kate tak begitu suka padaku. Menurutmu begitu, kan?|Tidak benar!/Benar./Mana kutahu.
+110 Sungguh? Terima kasih. Cuma kamu yang cukup peduli untuk bilang begitu.
+111 Menurutmu juga begitu? Tidak masalah... Aku cuma... Haaah...
+112 ...Tentu saja tidak. Tak ada yang mengerti aku...
+113 Kamu tahu, kadang aku berpikir... Mungkin hidup ini seharusnya lebih dari ini... Tahu kan?
+114 Kadang aku suka mampir ke tempat seperti ini.
+115 Abaikan saja aku. Silakan lanjutkan urusanmu...
+116 Aku benci pergi ke kantor di cuaca seperti ini.
+117 Di kantor ada AC, tapi saking kuatnya sampai membeku. Pasti tidak baik untuk tubuh.
+118 Kalau melihat pemandangan seperti ini, aku merasa keputusan pindah ke sini memang tepat.
+119 Aku tak tahan dingin, jadi sekarang aku kurang suka keluar... Tapi mau bagaimana lagi.
+120 Di sini saljunya tidak menumpuk, jadi enak untuk berjalan.
+121 Hari yang berat lagi...
+122 Kalau sempat merenung begini, aku jadi memikirkan hidupku... Bisakah kujadikan lebih dari ini?
+123 Aku pasti bahagia. Aku kan tinggal di sini bersama Samantha dan Kate...
+124 Bisa tinggalkan aku sendiri sebentar?
+125 Ugh... Aku kurang enak badan. Cuma kebanyakhan minum shedikit... Jadi.... Ugh....
+126 Ugh.......
+127 Aku.... baik-baik saja....
+128 Kamu kira aku minum karena takut istri! Aku kepala keluarganya!|Ugh... Maaf... Jangan bilang dia aku bicara begitu...
+129 Aku tak takut pada Samantha... Sama sekali tidak...
+130 Maaf. Aku agak mabuk...
+131 Hari ini aku segar sekali. Mau main sebentar? Lomba minum susu. Heh heh.|Jadi... mau coba?|Tentu./Tidak, terima kasih.
+132 Nah, ayo kita lakukan di dapur.
+133 Begitu... Yah, mungkin lain kali.
+134 Mungkin tak kelihatan, tapi aku cepat sekali minum susu.
+135 Mau ikut lomba minum susu?|=
+136 Terima kasih... Tapi sepertinya hari ini tidak dulu.
+137 Di hari seperti ini lebih enak di rumah mendengarkan musik...
+138 Kamu rajin sekali...
+139 $1 itu teman yang baik sekali...
+140 $1, mau menyanyikan satu lagu untuk $2?
+142 Aku mau tidur sekarang. Bisa tolong pulang?
+145 Aku harus pergi sekarang... Sampai nanti.
+146 Sampai nanti.
+147 Aduh, aku kalah.|Tapi lain kali kamu tak akan semudah itu mengalahkanku. Fiuh...
+148 Ha, ha! Aku pun bisa menang juga.|Lain kali aku juga akan berusaha keras.

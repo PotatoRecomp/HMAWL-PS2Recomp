@@ -1,0 +1,197 @@
+0 =|Dia itu... istimewa...
+1 Di mana kamu melihatnya?
+4 Aku kurang suka bentuknya... Jadi harus... kuperbaiki, begini...
+5 Nah, bentuknya lumayan....
+6 Nah, ayahmu sudah datang. Sudah waktunya pulang.
+7 Putramu punya rasa seni. Tak semua orang sepeka itu pada bentuk...|Bakat seperti itu harus dipupuk.
+8 Putrimu punya rasa seni. Tak semua orang sepeka itu pada bentuk...|=
+9 Kematian itu bagian dari hidup...|Tapi bagi kita yang masih hidup,|kehilangan orang tercinta memang berat.
+10 $1, mau menyanyikan sesuatu untuk teman kita....?
+12 Pas sekali kamu datang. Aku membuat sesuatu untuk kamarmu.|Kamarmu cukup besar?
+13 Kalau begitu mestinya muat.
+14 Sudah kuduga, jadi kubuat kecil.
+15 Kupikir mau kuantar sekarang...|Oke kalau begitu./Bisa tunggu sebentar?
+16 Nah, ayo...
+17 Tak sabar.|Ayo...
+18 Mau ditaruh di kamar mana?|=
+19 Baiklah kalau begitu.
+21 Pas sekali di sini.
+22 Lumayan, kan?
+23 Nah, aku pulang dulu.
+25 Waktunya aku tidur. Bisa tolong pulang?
+26 Nah, sampai nanti. Selamat tidur.
+27 Sebentar lagi aku mau keluar...
+28 Aku mau pergi sekarang. Bisa tolong keluar?
+31 Eh, permisi...
+32 Tak ada yang dijual, ya.
+33 Kalau begitu percuma belanja.
+35 Aku cuma lihat-lihat.
+36 Barangmu sepertinya tidak banyak.
+38 Baiklah kalau begitu, kubeli.
+39 Yah, baiklah. Kubeli.
+40 Oh. Oke kalau begitu...
+43 Aku seniman. Aku membuat patung besi. Salam kenal.
+44 Oh, kamu yang mengelola pertanian itu, ya? $1, kan? Salam kenal.
+48 Oh, itu untukku?
+49 Arigato.
+52 Kelihatannya enak.
+53 Aku tak suka yang seperti itu.
+54 Tidak perlu.
+55 Apa itu??
+56 Anak yang lucu...
+57 Wajahnya lucu.
+58 Kelihatannya agak liar.
+59 Anak yang lucu... Kelihatannya berbakat.
+60 Aku tahu anak ini punya kemampuan tanpa batas. Jangan disia-siakan.
+61 Hei, anjing manis. Apa kabar?
+62 Rawat dia baik-baik.
+63 Kucing yang lucu...
+64 Sepertinya dia tak suka digendong.
+65 Aku tak suka ayam.
+66 Anak ayam yang lucu.
+67 Lucu, tapi... Bukan untukku...
+69 Wajahnya menarik.
+70 ...Dia sedang memikirkan apa, ya...?
+71 Benih apa itu, ya?
+72 Menanam benih itu kan pekerjaanmu?
+73 Itu hasil tanammu? Ibu Bumi memberkatimu...
+74 Boleh untukku?
+77 Menumbuhkan makhluk hidup itu baik...
+78 Susu segar memang mantap.
+79 Susu segar rasanya enak sekali.
+80 Keju itu buatan pertanianmu? Kelihatannya enak.
+81 Keju yang bagus itu gurih dan lezat.
+82 Mentega itu buatan pertanianmu? Kelihatannya enak.
+83 Mentega yang bagus punya bau khas.
+84 Jangan sampai jatuh...
+85 Ikan itu tangkapanmu sendiri? ...Lumayan, kawan.
+86 Ikannya bagus.
+87 Tanaman liar di sini enak.
+88 Kenapa tidak kamu makan sendiri?
+89 Itu masakanmu? Kelihatannya enak.
+91 Masakan itu kelihatannya enak.
+92 Cangkulnya aneh. Kelihatannya cukup berat.
+93 Aku belum pernah lihat cangkul seperti itu.
+94 Cangkul itu sudah tua sekali, ya? Bisa kamu pakai dengan benar?
+95 Cangkul itu penuh goresan.
+96 Cangkul itu kelihatannya masih baru. Harus sering dipakai dulu...
+98 Makin sering dipakai, cangkul makin bagus.
+99 Mau ke mana bawa cangkul?
+100 Itu cangkulmu? Sepertinya sudah sering dipakai.
+101 Cangkul itu kelihatannya mudah dipakai.
+102 Sabitnya unik. Kelihatannya agak susah dipakai...
+103 Sabit yang bentuknya aneh...
+104 Sabit itu kelihatannya tajam sekali. Jangan diayun-ayunkan di sini.
+105 Sabit yang ganjil.
+106 Itu sabitmu? Harus lebih sering dipakai.
+107 Sabitnya masih cukup baru.
+108 Makin sering dipakai, sabit makin bagus.
+109 Jangan jalan-jalan sambil bawa itu.
+110 Itu sabitmu? Sudah tua, ya?
+111 Sabit itu sudah sering sekali dipakai.
+112 Apa itu? Karya seni buatanmu?
+113 Bentuknya bagus.
+114 Aku tak perlu penyiram. Memangnya aku kelihatan seperti tukang kebun?
+115 Kamu mau menyiramku?
+116 Alat yang aneh.
+117 Aku sama sekali tak suka bentuknya...
+118 Dulu ibuku suka memakai itu padaku...
+119 Jauhkan itu dari kepalaku!
+120 Alat cukurmu besar sekali.
+121 ...Apa itu sebenarnya?
+122 Aku berusaha tak memakai terlalu banyak alat waktu berkarya...
+124 Batu yang cantik.
+125 Bentuknya cukup aneh...
+126 Mau kamu apakan itu?
+127 Kudengar tanaman liar di sini punya khasiat aneh.
+128 Itu kamu petik di sekitar sini, kan?
+129 Oh, itu piringan hitam? Kamu mengoleksinya?
+130 Aku suka musik.
+131 Baunya kuat.
+132 Gendang yang aneh bentuknya.
+133 Tapi bunyinya lumayan.
+134 Kalung yang unik.
+136 Itu buatan kakek-kakek di sebelah sana, kan?
+137 Yang seperti itu dinyalakannya di mana?
+138 Jangan sampai jatuh.
+139 Aku sudah ke banyak tempat, tapi di sinilah aku paling nyaman.
+140 Aku tak banyak bicara, tapi jangan dipikirkan. Aku memang kurang pandai mengobrol.
+141 Aku suka kalau karyaku menyatu sempurna dengan alam sekitarnya...
+143 Kudengar petani di Mineral Town kaya sekali... ...Bukan urusanku, sih.
+144 Kudengar petani di Mineral Town sangat disukai, tapi mungkin dia cuma banyak bicara.
+145 Beternak sekaligus menanam semua itu.... Oh, maksudku petani di Mineral Town.
+146 Petani di Mineral Town itu orang baik. Kudengar dia merawat hewannya dengan sangat baik.
+147 Kudengar petani di Mineral Town menggali banyak lubang di gunung.
+148 Kudengar petani di Mineral Town jago memancing...
+149 Kudengar petani di Mineral Town banyak berjalan.
+150 Petani di Mineral Town itu memang sudah tua. Sudah bertani lebih dari 50 tahun.
+151 Kudengar petani di Mineral Town mengabaikan ladangnya dan memancing terus.
+153 Apa untungnya petani di Mineral Town membangun rumah sebanyak itu, ya?
+154 Sepertinya di Mineral Town ada pandai besi yang bisa membuat alat luar biasa.
+155 Pemberianmu waktu itu enak sekali.
+156 Maaf bicara begini padahal kamu sudah berbaik hati, tapi pemberianmu itu kurang enak...
+157 $1 darimu lezat.
+158 $1 darimu lezat sekali.
+159 $1 darimu paling enak!
+161 Keju darimu enak sekali. Gurih sekali...
+162 Keju itu asam dan bau. Tapi aku suka yang seperti itu.
+163 Keju darimu cukup enak.
+164 Mentega darimu enak sekali. Gurih sekali...
+165 Mentega itu agak bau. Tapi aku suka yang seperti itu.
+166 Mentega darimu cukup enak.
+167 $1 darimu luar biasa enak.
+169 Ikan tangkapanmu lezat.
+170 Tanaman liar yang kamu petikkan enak.
+171 Tanaman liar yang kamu petikkan lezat.
+172 Pemberianmu itu enak. Kurasa.
+173 Belakangan ini kamu rajin sekali. Kelihatan dari wajahmu.
+174 Belakangan ini kamu rajin sekali. Kamu tampak berwibawa.
+175 Sepertinya kamu sudah terbiasa dengan pekerjaanmu, malah lebih santai sekarang.
+176 Bagaimana menurutmu karyaku?|Cantik./Sepertinya aku suka./Kurang tahu.
+177 Sungguh? Kukira cuma aku yang menganggap yang seperti ini cantik.
+178 Yah... Terima kasih sudah bilang begitu.
+179 Sudah kuduga. Mungkin selera kita berbeda, kamu dan aku.
+180 Aku kurang pandai bergaul, tapi jangan khawatir. Memang begitulah aku.
+181 Alam di sini cocok dengan karyaku. Atau sebaliknya, ya?
+182 Hari ini aku merasa enak.
+183 Apa kabar? Hmm?
+184 Ada apa?
+185 Perlu sesuatu?
+186 Di sini aku merasa santai.
+187 Rasanya enak.
+188 Aku sedang sibuk memikirkan karyaku.
+189 Tidak, aku tak suka. Ada yang kurang pas. Tapi aku tak tahu apa...
+190 Hidup itu harus merasakan.
+191 Tinggal di sini memberiku begitu banyak gambaran dan perasaan, tapi aku masih belum bisa mengungkapkannya.
+192 Rasanya ada hal penting yang terlewat olehku...
+193 Bagaimana perasaanmu?
+194 Kamu harus merasakan sesuatu dari yang kamu lihat dan dengar... Kamu mengerti maksudku?
+195 Alam berubah mengikuti musim, tapi karyaku tak pernah berubah. Tidak bisa begitu.
+196 Mungkin cuma perlu waktu lebih lama. Ya.
+197 Oh, selamat datang. Anggap saja rumah sendiri.
+198 Waktu berkarya, aku berusaha menuangkan perasaanku ke bahan yang kukerjakan.
+199 Aku masih belum merasakan "alam" dari karya ini. Masih harus dikerjakan.
+200 Laut menyelimuti segalanya. Perasaan manusia pun diserap oleh laut...
+201 Laut yang tenang itu indah, tapi yang bergelora lebih indah lagi.
+202 Aliran sungai tak pernah berhenti. Memandang sungai bisa membuatmu lupa waktu, tapi waktu pun tak pernah berhenti.
+203 Kalau terus menatap sungai, matamu akan melihat segalanya mengalir.
+204 Padahal rumahku sekecil ini, tapi mereka sering sekali datang.
+205 Jangan sentuh pelat besi itu...
+206 Hari ini di sini ramai...
+207 Air terjun ini memberiku tenaga. Aku bisa merasakan dahsyatnya kekuatan air.
+208 Aku tak pernah bosan dengan tempat ini, berapa kali pun datang.
+209 Begitu... Tapi sepertinya sekarang tidak dulu. Mungkin lain kali.
+210 Aku menemukan sesuatu yang aneh di pantai...
+211 Mau coba pakai?
+212 Oke, ini dia...
+213 Semoga berguna untukmu...
+215 .................Nami........
+216 Aku...|tak pernah...|bohong...
+218 Nami... Kamu mau bicara denganku?
+219 Oh... Kukira di sini ada toko...
+220 Aku mau beli apa, ya? Hmm... Yah, mainan atau mungkin barang dari situs galian...
+221 Kalau hujan, karyaku berkarat. Itu juga bagian dari seniku...
+222 Itu bagian dari perjalanan karyaku...
+223 Itulah yang menarik dari besi.
+225 Aku tak percaya pada karya yang banyak jumlahnya.
+226 Aku harus menyempurnakan yang sedang kukerjakan dulu...

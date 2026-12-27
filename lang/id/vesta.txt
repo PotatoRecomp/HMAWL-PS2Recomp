@@ -1,0 +1,331 @@
+0 Ada apa ribut-ribut ini?|Lho, $1. Kenapa kamu masih di sini?
+1 $1, pergilah belanja.|Dan kamu... Tak kusangka lelaki dewasa sepertimu bertingkah begini.|Pergilah, $1. Biar dia kuurus.
+2 Baiklah! Sepertinya ada yang harus kita bicarakan, ya?!
+3 Ini tak ada hubungannya denganmu, $1.
+4 Kalau kamu bakal senang, mungkin sudah kuberi tahu.
+5 Cukup, $1. Memangnya $2 mau berkata jujur kalau kamu bertingkah begini?
+6 Oh, kamu, $1.|Ke sini.|Uh, aku tidak dengar apa-apa./Tidak, aku harus pergi.
+7 Tidak apa-apa, $1. Kami punya kabar baik. $2 akan dijodohkan.
+8 $1 agak kesal soal itu. Malu-maluin saja. Padahal belum ada apa-apa.
+9 $1, bagaimana menurutmu? Soal... dia.
+11 Tapi bukannya kamu ke sini ada perlu?
+12 Astaga! Gawat sekali!
+13 =|Susah mengatakannya. $2 menghilang.|Apa yang dipikirkan gadis itu...?
+14 =|$2 menghilang. Dia bilang sesuatu padamu?
+15 Haaah... Apa yang dipikirkan gadis itu?
+16 Aku mau mencarinya. Kamu tunggu di rumah, $1.
+17 Kok kenapa? $1 mungkin saja pulang, kan?
+18 Tolong cari $1! Dia sudah seperti putriku sendiri!
+19 Karena itulah $1 kesal.|Aku tahu ini agak tidak adil bagimu, $2, tapi...
+20 Jaga $1 baik-baik. Dia seperti putriku sendiri.
+21 Semua orang di <$1] menunggu kalian berdua.|Sekarang pergilah dan beri tahu mereka kalian sudah menikah.
+22 Jangan konyol. Kita ini sudah seperti keluarga.|Dan rumah kita dekat sekali. Tak ada yang berubah. Sudah, sana.
+23 Jangan bicara begitu.
+25 Kalau terjadi apa-apa padanya, kamu takkan kumaafkan.
+27 Ke sini, $1. Bagaimanapun ini menyangkut kamu juga.
+28 Kamu benar-benar mengejutkanku. Gara-gara kamu tak sadar perasaan Celia, kami jadi repot sekali.
+29 Dia menolak perjodohannya! Padahal menurutku mereka juga cocok!
+30 Kamu ikut terlibat, lho.|Kamu tahu kenapa Celia menolak perjodohan itu? Karena kamu, $1.
+31 Kok bisa kamu tak sadar perasaannya?! Selama ini dia ada tepat di depan matamu!
+32 Aku cuma ingin kamu bahagia, $1. Itu saja.
+33 Bagus sekali, ya, $1?
+34 Aku ikut senang. Bulunya cantik sekali.|Ya, dari dulu impianmu memang mendapat itu, kan?
+35 Kami pulang dulu, tapi pasti Celia tak sabar menunggu pernikahan kalian.
+36 Dia menolak perjodohannya! Padahal menurutku mereka juga cocok!|Kamu tahu kenapa dia menolaknya?|Karena kamu. Kamu kan pernah melamarnya?
+38 Kenapa kamu menolak $1 setelah dia membuka hatinya padamu?|Gadis sebaik Celia tidak ditemukan tiap hari! Kamu sungguh tak mau menikah dengannya?|Atau kamu menolaknya karena alasan lain?|Melamar Celia./Melajang selamanya.
+39 Terima saja. Aku tahu kalian memang saling sayang.
+40 ........... Maksudmu kamu tak akan pernah menikah? ...........
+41 =|Kamu tahu kenapa dia menolaknya? Karena kamu.|$1 tak bisa lupa bahwa dia pernah menolak lamaranmu.
+42 Ya, persis seperti katamu, Celia.|Aku paham kenapa kamu kaget sekali waktu $1 pertama melamar.
+44 $1, kamu suka $2, kan? Aku tahu kamu pernah melamarnya.
+45 =|$2 pilihan yang bagus. Dia baik dan rajin.
+46 =|$2 pilihan yang bagus. Dia baik dan rajin. Iya kan, $1?
+47 Aku tahu kamu suka $1, $2.|Kamu juga makin tua. Tidak terpikir untuk menikah?|Sedang kupikirkan./Aku mau melajang selamanya.
+48 Nah, kalau begitu!|Bagaimana menurutmu $1?|Aku lebih suka dia menikah dengan orang sini daripada orang kota. Jadi aku bisa bertemu dengannya tiap hari.|Tentu saja! Kenapa tidak terpikir dari dulu?
+49 $1 juga suka padamu.
+50 Oh, sayang sekali. Padahal enak kalau kamu jadi semacam menantuku.
+51 Bicara apa kamu? Itu wajar saja.
+52 Bicara apa kamu?
+54 Hari ini Festival Panen tahunan kami.|Kami baru mau mulai menyiapkannya. Ikut bantu juga, ya?
+55 Baiklah. Ini kubuat dari sayuran pertanian kami. Makan yang banyak!
+56 Jangan bicara begitu! Kalau bicaramu begitu, besok tak ada makan malam!
+57 =|Nah, ayo semua makan!
+58 Semua senang? Tahun depan kita adakan lagi.|Harus datang, ya.
+59 Oh, kamu. Bagaimana pertanianmu?
+60 Oh, sungguh? Bagus. Ha, ha, ha.
+61 Oh, omong-omong, waktu bersih-bersih kemarin aku menemukan sesuatu yang mungkin menarik untukmu.
+62 Kalau tidak salah dulu dipakai kakekku.|Aku tak tahu cara memakai cangkul aneh begini, jadi kalau mau, ambil saja.
+63 Disimpan pun tak akan kami pakai, jadi tak usah berterima kasih.|Ha, ha, ha.
+64 Nah, ada pekerjaan yang harus kuselesaikan, jadi sampai lain waktu.
+65 Jadi, menanam sayuran itu harus sepenuh hati, paham? Dan--
+66 Oh, pas sekali kamu datang. Aku baru saja menjelaskan soal menanam ke anakmu.
+67 Benar.
+68 Kalau tidak keberatan, masih ada yang mau kusampaikan ke anakmu.|Silakan./Tidak, sudah cukup. Maaf.
+69 Baiklah, ayo lanjut mengobrol sambil jalan-jalan di ladang...
+70 Anakmu sepertinya suka menanam.
+71 Begitu... Mungkin lain kali saja.
+72 Sepertinya ayahmu sedang perlu kamu, jadi nanti kita lanjutkan.
+73 $1 sepertinya suka menanam. Anak yang hebat.
+74 Kenapa bisa begini? Harusnya dia tidak pergi mendahuluiku.|Umurnya masih panjang.|Ini terlalu cepat.
+75 Nyanyikan sesuatu, $1. Nyanyikan lagu untuk mengantar $2 ke alam sana.
+76 Hari ini mau beli sesuatu?
+77 Tidak jadi? Oke. Datang lagi kapan saja.
+78 Oke, bilang saja mau apa.
+79 [$1]? Oke, sekarang kamu punya $2. Mau berapa?
+80 Yah. Ranselmu terlalu penuh untuk [$1]. Kosongkan dulu, baru kembali.
+81 Yah. Uangmu tidak cukup. Kembalilah kalau sudah cukup.
+82 Jadi $1 buah... Semuanya $2G. Oke?
+83 Makasih. Datang lagi kapan saja.
+84 Tidak jadi? Ya sudah, datang lagi kapan saja.
+85 Mau beli yang lain?
+86 Permisi, ya.
+88 Hei, tak ada yang kamu jual, ya?
+89 Kenapa buka toko kalau tak ada barangnya?
+90 ==
+93 Cuma lihat-lihat. Lihat-lihat saja...
+95 Sungguh? Murah sekali. Kubeli.
+96 Hmm... Ya sudah, oke. Kubeli.
+97 Oh, begitu. Kalau begitu tidak jadi.
+98 Aku mau $1 ini, tapi kamu jual berapa?|=
+99 Sepertinya aku lihat-lihat dulu sebentar lagi. Boleh, kan?
+100 Bagaimana pertanianmu? Kalau perlu benih, bilang saja. Dengan senang hati kujual sebagian punya kami.|Kalau tanamanmu sudah siap, kirimlah. Asal jangan ambil pelangganku.|=
+101 Sekarang aku kurang enak badan.
+102 Tahu tidak, melihat wajahmu aku jadi agak enakan.
+103 Oh, ini memang bukan hariku.
+108 Bekerja sampai malam, ya?
+109 Kenapa belum tidur selarut ini?
+112 Wah, itu salah satu kesukaanku. Boleh untukku?
+113 Kamu sungguh memberikannya padaku? Makasih!
+114 Oh, oke.
+115 Kelihatannya lezat.
+116 Wah, barangmu bagus juga. Untukku?
+118 Maaf. Apa saja asal jangan itu.
+119 Aku tak tahan yang seperti itu.
+121 Aku tidak tertarik pada itu.
+122 Sudah kuduga anak Celia pasti lucu! Tentu saja ada miripnya denganmu juga.
+123 Aww. Anak baik. Ya, kamu!
+124 Anak yang lucu. Mirip sekali dengan Muffy. Dan denganmu juga, tentu saja.
+125 Anak itu kelihatannya agak liar.
+126 Anak yang lucu. Mirip sekali denganmu.|Atau mungkin lebih mirip istrimu.
+127 =|Tapi aku agak takut anjing.
+128 Dia tidak menggigit, kan?
+129 Anjing baik. Jangan menggigit, ya.
+130 Kucingnya bagus. Kelihatannya cerdas sekali.
+131 Menurutmu dia suka padaku? Dia mendengkur.
+133 Sebaiknya ayammu sesering mungkin di luar. Dengan begitu telurnya lebih bagus.
+136 Kalau sudah mulai bertelur, bagi aku, ya. Jadi aku tak perlu beli di kota.
+137 Bebek itu mau kamu apakan, sih?
+139 Wajah bebek itu lucu, ya?
+140 Telur bebek itu enak tidak?
+141 Benih harus ditanam di musim yang tepat.
+142 Ada tanaman yang cuma tumbuh di tanah subur, jadi perhatikan tanahnya waktu menanam benih.
+143 Nanti tunjukkan padaku hasil panennya.
+144 Kalau mau benih lain, bilang saja. Dengan senang hati kujual benih apa pun yang ada di sini.
+145 Itu hasil tanammu? Rasanya seperti apa, ya.
+147 Wah, makasih banyak. Nanti kumakan.
+148 Begitu. Menanamnya pasti repot sekali. Kembalilah kalau berubah pikiran.
+149 Kalau hasil panenmu sampai lebih enak dari punya kami, kamu takkan kuberi benih lagi!|=| Cuma bercanda. Semoga tanamanmu bagus.
+150 Kalau tanamannya diberi cukup pupuk, hasilnya lebih bagus.
+151 Hasilnya bagus.
+152 Itu susu dari pertanianmu? Kelihatannya enak.
+153 Pasti susu itu kamu kirim ke kota, ya?
+156 Keju itu banyak jenisnya, lho.
+157 Keju yang bagus kelihatan dari warnanya.
+158 Mentega itu buatan pertanianmu? Baunya enak.
+159 Mentega itu banyak macamnya.
+160 Mentega yang bagus ketahuan dari baunya.
+161 Telur itu dari ayam di pertanianmu? Pasti segar.
+163 Kudengar ada ayam yang bertelur emas. Apa itu benar?
+164 Ayam di pertanianmu bertelur emas?
+166 Ikan itu bisa lezat atau hambar, tergantung jenisnya.
+167 Seingatku ikan itu makanan kesukaan Tim.
+168 Kamu memetiknya di sekitar sini? Itu enak untuk sup atau tempura.
+169 Di sini tumbuh beberapa tanaman aneh. Coba saja cari-cari.
+170 Kudengar beberapa jamur di hutan agak aneh.
+171 Itu buatanmu? Kelihatannya enak.
+173 Aku suka lelaki yang bisa memasak.
+174 Cangkul yang aneh. Ketemu di mana?
+175 Cangkul yang tidak biasa. Kamu bisa memakainya dengan benar?
+176 Kalau sudah terbiasa, pasti cangkul itu cukup bagus.
+177 Bukannya itu cangkul dariku?
+178 Jadi bagaimana? Kamu suka cangkul itu?
+180 Padahal cangkulnya bagus. Sayang kamu tidak suka.
+181 Cangkul itu sudah usang, tapi pasti mudah dipakai.
+182 Setelah kulihat baik-baik... Cangkul itu kotor sekali, ya?
+183 Cangkul itu masih baru. Kamu harus membiasakannya dulu...
+184 Kalau dapat cangkul baru, kamu harus membiasakannya dulu.
+185 Semangat memakai cangkulnya.
+186 Itu cangkul yang kamu pakai sekarang? Kelihatannya biasa saja.
+187 Kalau dipakai sedikit lagi, pasti jadi jauh lebih mudah digunakan.
+188 Ya, itu cukup sering kamu pakai.
+189 Itu cangkulmu? Sudah sering kamu pakai, ya.
+190 Kelihatannya mudah dipakai.
+191 Perlu kerja keras memakai cangkul sampai sebanyak itu.
+192 Wah, sabit yang tidak biasa. Tapi kelihatannya agak susah dipakai.
+194 Jangan mengayun-ayunkan sabit di sini.
+195 Sabit itu kelihatannya cukup bagus. Mungkin agak aneh sedikit.
+196 Sabit yang aneh. Tapi kelihatannya tajam sekali.
+197 Sabit itu masih baru. Kamu harus membiasakannya dulu.
+198 Sabit itu masih baru, ya?
+199 Itu sabitmu? Kalau sudah terbiasa pasti lebih mudah dipakai.
+200 Jangan ke mana-mana dengan sabit terbuka begitu... Simpan.
+201 Itu sabitmu? Sudah sering kamu pakai, ya.
+202 Sabit itu kelihatannya mudah dipakai.
+203 Itu penyirammu? Bentuknya aneh.
+204 Penyiram yang aneh.
+205 Kelihatannya agak susah dipakai...
+206 Itu penyiram baru, ya? Jangan lupa menyiram tiap hari.
+207 Makin sering dipakai, penyiram makin mudah digunakan.
+208 Percuma menyiram di sekitar sini.
+209 Kalau penyiram itu dipakai sedikit lagi, pasti sudah enak dipakai.
+210 Kamu mau menyiram di sini? Wah, bersemangat sekali.
+211 Mumpung kamu bawa penyiram, silakan siram ladangku juga.|=| Cuma bercanda.
+212 Penyiram itu sudah sering kamu pakai. Pasti mudah digunakan.
+213 Penyirammu bagus.
+214 Bukannya itu mesin untuk memerah sapi? Aku pernah lihat dijual di kota.
+215 Benda itu mau kamu apakan?
+216 Kamu mau memerahku?|=| Coba saja kalau berani!
+217 Jadi sapi bisa diperah pakai mesin. Besok-besok ada apa lagi, ya?
+218 Itu kamu pakai untuk memerah tiap hari?
+219 Alat cukur itu mengingatkanku pada masa kecil.
+220 Kamu masih memakai itu untuk memotong rambut?
+221 Kalau begitu, mungkin kamu bisa merapikan rambut Marlin...|=
+223 Pasti mencukur domba jadi mudah.
+225 Batu yang cantik. Itu hadiah untuk seseorang?
+227 Batu yang tidak biasa.
+228 Apa itu? Aneh sekali.
+230 Bukannya itu rekaman? Tak banyak yang punya.
+231 Dulu aku sendiri juga suka mendengarkan rekaman.
+232 $1 memberimu itu? Bisa untuk membuat masakan enak.
+233 Bumbu itu cukup kuat, ya?
+235 Kamu barusan memukul gendang itu?
+236 Itu medali yang dulu milik Wally?
+237 Aku tak tahu Wally memenangkannya untuk apa, tapi sepertinya dia bangga.
+238 Tak banyak gunanya kamu yang punya, kan?
+239 Tapi karena sekarang sudah jadi milikmu, jaga baik-baik.
+240 Oh, kalung? Desainnya tidak biasa.
+242 Aku mau juga, tapi sepertinya tidak muat untukku.
+245 Itu petasan? Buatan salah satu kakek itu, ya?
+246 Besar sekali.
+247 Yang seperti itu dinyalakan di mana?
+248 Itu mau kamu apakan?
+250 Kebanyakan hasil panen dari sini kami kirim ke kota.
+251 Dulu pertanian kami lebih dekat ke kota, tapi terlalu sempit, jadi kami pindah ke sini.
+252 Adikku Marlin kadang menyusahkan, tapi dia lumayan membantu pekerjaan pertanian.
+254 Tahu tidak, kudengar kabar petani dari Mineral Town kaya luar biasa.
+255 Kudengar petani dari Mineral Town populer sekali di kalangan warga kotanya.
+256 Kudengar $1 dari Mineral Town sudah mengirim semua hasil panen yang bisa ditanam. Hebat.
+257 Hewan di Pertanian $1 pasti bahagia. Mereka dirawat dengan baik.
+258 Kudengar petani di Mineral Town menggali lubang seharian. Harus berapa lubang ya sampai dia puas?
+259 Petani di Mineral Town itu jago memancing. Paling tidak, begitu yang kudengar.
+260 Petani di Mineral Town banyak sekali berjalan. Pasti dia suka melihat penghitung langkahnya.
+261 Pertanian $1 di Mineral Town sudah berjalan 50 tahun. Kita juga harus kerja keras.
+262 Petani di Mineral Town itu tua sekali. Dia sudah bertani lebih dari 50 tahun. Mungkin terus sampai umur 100.
+263 Kudengar petani di Mineral Town cuma memancing seharian dan mengabaikan pertaniannya.
+264 Kudengar petani dari Mineral Town seleranya jelek sekali.
+265 Kudengar petani dari Mineral Town punya tiga pondok. Apa dia mau membeli seluruh kota?
+266 Kudengar di Mineral Town ada pandai besi yang membuat alat luar biasa. Andai dia mau membuatkanku juga.
+267 Pemberianmu itu enak sekali. Itu salah satu kesukaanku, lho.
+268 Pemberianmu itu kurang enak. Lain kali beri aku yang lebih bagus, ya.
+269 $1 darimu itu kurang bagus. Mungkin pupuknya harus lebih banyak.
+270 $1 darimu itu lumayan enak. Tapi pasti lebih enak kalau pupuknya ditambah.
+271 $1 darimu itu yang terbaik! Dan aku tahu betul soal ini!
+272 $1 darimu itu masih bisa lebih bagus, tapi itu salah satu kesukaanku.
+274 Keju darimu itu keju kambing, kan? Agak asam.
+277 Mentega darimu itu mentega kambing, kan? Agak bau.
+278 Mentega darimu itu lumayan enak.
+279 $1 darimu itu bumbunya pas sekali dengan seleraku. Benar-benar enak!
+281 Ikan tangkapanmu untukku itu persis jenis yang kusuka.
+282 Ikan darimu itu rasanya lumayan enak.
+283 Tanaman liar darimu itu enak sekali. Aku mau lagi.
+284 Tanaman liar darimu itu lezat.
+285 Pemberianmu itu tidak buruk.
+286 Kelihatannya kamu tahu banyak soal bertani.|Ya, sekarang kamu petani sejati.
+287 Kamu cukup pandai menanam, ya? Pasti ada yang bisa kamu ajarkan padaku.
+288 Kamu cukup pandai memasak, ya? Kata semua orang begitu. Katanya kamu seperti koki sungguhan.
+289 Belakangan ini kamu kelihatan lebih dewasa. Kelihatan kalau kamu bekerja keras.
+290 Menanam itu bisa sulit, tapi kamu berusaha keras. Kelihatan dari tanganmu.
+291 Sepertinya kamu sudah terbiasa dengan pekerjaan pertanian, ya?
+292 Sekarang sudah terbiasa bekerja di ladang?
+293 Bagaimana masakanmu? Sudah pandai sekarang? Kapan-kapan masakkan aku sesuatu.
+294 Hasil panenku populer di kota. Jadi benih yang kujual pasti tumbuh jadi hasil panen yang enak juga.
+295 Kalau menanam benih, pastikan musimnya tepat. Mau tahu lebih banyak?
+296 Oke, kujelaskan semuanya. Dengarkan.|[Tomat] tumbuh dari semi sampai gugur. [Semangka] tumbuh dari semi sampai panas. [Melon] tumbuh dari panas sampai gugur.|[Stroberi] tumbuh dari gugur sampai semi. [Lobak] tumbuh dari panas sampai dingin. [Kentang] tumbuh dari dingin sampai semi.|[Wortel] tumbuh dari gugur sampai dingin. [Ubi] cuma tumbuh di musim gugur. Pohon bisa ditanam di musim apa saja.
+297 Oh, ya sudah kalau kamu sudah tahu.
+298 Rahasia menanam yang enak itu memakai cukup pupuk dan meluangkan banyak waktu merawatnya.
+299 Tanaman akan layu kalau kurang disiram, ditanam di musim yang salah, atau ada pohon di sebelahnya.|Selain itu, ada tanaman yang memang layu setelah dipanen.
+300 Memperbaiki tanaman bisa perlu beberapa keturunan.|Benih dari hasil panen yang bagus menghasilkan panen bagus, dan kalau dipupuk jadi makin bagus.|Kalau kamu terus memperbaikinya beberapa keturunan, hasilnya luar biasa.
+301 Waktu menanam pohon, pastikan tak ada tanaman di sekitarnya. Kalau ada, tanamannya layu.
+302 Siram tanaman waktu tanahnya berubah warna. Biasanya sekali atau dua kali sehari.
+303 Kalau mau tahu lebih banyak soal tanaman, tontonlah TV pagi dan siang di tanggal genap.|Banyak informasi bagus di sana. Omong-omong, di tanggal ganjil kamu bisa belajar soal peternakan.
+304 Sekali-sekali enak juga datang ke tempat seperti ini.
+305 Kamu juga sering ke sini? Enak kalau sedang perlu istirahat.
+306 Kamu kebetulan sedang mencari Celia?
+307 Sejak kami pindah ke sini, Celia kelihatannya lebih senang.
+308 Kamu ke sini untuk memulai peternakan, kan? Tapi menanam juga enak, lho.
+309 Daerah ini bagus. Tanahnya sempurna untuk bertani.
+310 Kalau dua tanaman digabung, kamu bisa membuat tanaman silang baru. Sudah tahu?|Misalnya, tomat dengan kentang, atau semangka dengan wortel. Pohon juga bisa digabung.|Lalu kalau jenis-jenis baru itu digabung lagi, jadilah tanaman yang lebih aneh lagi.
+311 Marlin mungkin tak cocok jadi petani, tapi dia cukup banyak meneliti tanaman.|Sepertinya dia tahu banyak soal kawin silang.
+312 Sekali-sekali aku suka ke sini untuk bersantai.
+313 Kamu juga istirahat di sini?
+314 Musim ini paling bagus tomat dan semangka. Stroberi dan kentang masih bisa, tapi pas-pasan.
+315 Kalau $1 dan $2 digabung, mungkin jadinya menarik.
+316 Ini masa paling sibuk bagi kami.
+317 Sekarang paling bagus menanam tomat, melon, dan lobak. Semangka masih bisa, tapi pas-pasan.
+319 Musim ini panas, jadi tanamanmu tumbuh baik kalau cukup disiram.
+320 Sekarang paling bagus menanam lobak, stroberi, wortel, dan ubi. Tomat dan melon masih bisa, tapi pas-pasan.
+322 Musim ini kami cukup sibuk, karena sedang panen.
+323 Sekarang paling bagus menanam kentang dan stroberi. Lobak dan wortel masih bisa, tapi pas-pasan.
+325 Di sini saljunya tidak menumpuk, jadi enak untuk menanam di musim dingin.
+326 Sayuran kami semuanya organik, jadi baik untuk badan.
+327 Sayuran yang ditanam secara alami itu bergizi dan juga enak sekali, lho!
+328 Siram tanaman waktu tanah di sekitarnya mulai berubah warna. Biasanya sekali atau dua kali sehari.
+329 Kadang aku membawa sedikit sayuran ke sini.
+330 Sayuran kami menyehatkan sekali, jadi aku ingin Nina dan Galen memakannya.
+331 Sayuran kami menyehatkan sekali, jadi aku ingin dr. Hardy memakannya.
+332 Ruby jago masak sekali. Kami sedang memikirkan masakan sehat istimewa dari sayuran kami.
+333 Kalau menu dietnya sudah jadi, akan kami suruh Van memakannya. Tapi sepertinya percuma saja.
+334 Waktu sedang ke makam, aku melihat sesuatu bersinar di kegelapan.
+335 Dan yang bersinar di kegelapan itu... mata dr. Hardy.
+336 Cahaya merah melayang-layang di sini tengah malam. Seram, ya?
+337 Ternyata dr. Hardy berziarah ke makam tengah malam.
+338 Aku marah sekali sampai tak bisa bicara! Kamu! Berani sekali kamu bicara padaku!
+339 Aku tak mau dengar alasanmu!
+340 Karena kamu menikah dengan Celia, aku bisa mampir menemuinya kapan saja.
+341 Belakangan ini $1 senang sekali.
+342 $1! Kudengar kamu memberi $2 [Bulu Biru]!|Aku iri sekali. Dilamar lelaki baik sepertimu...
+343 Jaga $1 baik-baik, ya. Aku ingin melihatnya berumah tangga.
+344 Oh, begitu. Maaf, tapi sekarang tidak dulu.
+345 Tanah di daerah ini cepat menyerap air, jadi tak perlu khawatir biarpun hujan beberapa hari berturut-turut.
+346 Enak, ya? Hari begini tak perlu menyiram.|Sayangnya masih banyak pekerjaan lain.
+347 Sebentar lagi aku mau tidur.
+348 Sudah waktunya aku tidur. Kamu harus pulang sekarang.
+351 Sekarang aku harus keluar. Dah.
+352 Sana pulang! Sampai nanti.
+353 Celia!
+354 Marlin! Jangan panik dulu.|Belum tentu terjadi apa-apa padanya.
+355 Oh! Marlin! Tunggu!
+356 Marlin selalu begini kalau soal Celia.|Tapi ke mana ya gadis itu?
+357 Jangan konyol! Kalau bicaramu begitu pada orang sebaik ini, pergi saja!
+358 Maaf, aku masuk begitu saja.
+359 Festival Panen sebentar lagi dimulai. Kami merayakan panen bagus tahun ini. Mau ikut?|Tentu, aku ikut./Tidak dulu.
+360 Bagus, bagus. Jadi, kita ke bar sekarang?
+361 Hm? Apa tadi?|A-aku ikut, tentu saja./Aku tidak ikut.
+362 Kalau begitu aku pergi, ya.
+363 Omong-omong, kamu tahu cara membuat masakan bernama [Sayur Lembut]?|=
+364 =|[Sayur Lembut] banyak sayurannya, jadi sehat sekali.
+365 Kalau begitu biar kuajari.|=|Cukup campur [Kentang], [Wortel], dan [Lobak], jadilah [Sayur Lembut].|Banyak sayuran dalam satu masakan, jadi sehat sekali. Cobalah.
+366 Karena kami petani, menu kami kebanyakan masakan sayur.|Tapi aku tak keberatan ada sedikit daging juga.
+367 Oh, kamu. Kamu juga khawatir soal Galen?|Tentu saja!/Um... Yah...
+368 Begitu. Nina pasti senang.
+369 Apa? Bicaramu kurang jelas.
+370 Semoga Galen cepat membaik.
+371 Kehilangan orang yang dicintai itu berat sekali.
+372 Aku khawatir soal Galen.
+373 Syukurlah Galen sekarang sudah membaik.
+374 Biarpun waktu berlalu, hal yang kita khawatirkan tidak hilang, ya?
+375 Pasti Nina juga mengkhawatirkannya.
+376 Kadang aku ke sini membantu merawat kebunnya.
+377 Kebun harus dirawat dengan benar.
+378 Kebanyakan Ruby dan Tim yang mengerjakan, tapi kadang perlu tangan ahli. Jadi kupikir kubantu mereka, tahu kan?
+379 Tanaman itu seperti anak bagiku. Biarpun milik orang lain.

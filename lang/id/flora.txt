@@ -1,0 +1,192 @@
+0 Sama-sama. Aku tak tahu kamu tertarik pada arkeologi.
+1 ...Ceritaku?
+2 Kalau dipikir-pikir, waktu berlalu cepat sekali...|Kalau diingat, aku kira-kira seumurmu waktu pertama kali ke sini...|Berdandan dan jatuh cinta kan bisa di mana saja, di sini juga.
+3 Tidak sama sekali.|....Kadang aku ingin kembali ke <$1]. Sudah lama aku berpikir begitu.
+4 Tapi sepertinya aku sudah benar-benar menyukai pekerjaanku di sini.
+5 Sudah cukup?
+6 Tidak masalah. Sampai nanti.
+7 Oh, Profesor. Kerja bagus hari ini.
+8 Tentu saja.|=|Apa itu-?
+9 Siapa yang tahu?
+10 Kasihan $1...|Mendadak sekali. Aku kaget sekali.
+11 $1, bagaimana kalau satu lagu untuk $2? Boleh, kan?
+13 Sudah waktunya aku tidur. Bisa tolong pulang?
+14 Selamat tidur, ya.
+15 Sebentar lagi aku mau keluar...
+16 Aku harus keluar sekarang. Sampai jumpa lain kali.
+18 Halo.
+19 Permisi, tokonya buka?
+20 ...Barangmu tidak ada sama sekali. Maaf, aku tak bermaksud apa-apa.
+21 Kalau tidak ada barangnya, apa boleh buat. Nanti aku kembali lagi.
+22 Hmmm.... Oh, abaikan saja aku...
+23 Ada yang lain?
+24 Aku suka $1 ini. Harganya berapa?|=
+25 S-sungguh?! Murah juga...
+26 Aku beli, ya.
+27 Yah, tidak jadi, deh.
+28 Aku mau $1 ini. Harganya berapa?|=
+29 Hmm, sudah kuduga. Kalau begitu tidak jadi.
+30 Halo, kamu $1, kan? Namaku Flora.|Aku meneliti arkeologi. Aku membantu Profesor menggali di dekat air terjun.
+31 ........Haaah.....
+32 ............Haaah.... Tidak apa-apa. Biarkan aku sendiri.
+33 Mau apa?!
+34 Jadi kamu mau apa?!
+35 Um, selamat pagi. Hari ini cocok untuk menggali.
+36 Um, selamat siang. Kalau sedang menggali, rasanya sih selalu malam.
+37 Um, selamat malam. Kalau sedang menggali, waktu cepat berlalu. Tahu-tahu sudah malam.
+38 Oh, halo. Sedang apa malam-malam begini?
+39 Oh, halo. Sudah agak malam, tapi silakan.
+40 Selamat datang. Terima kasih sudah jauh-jauh ke sini.
+41 Hmm? Sedang apa malam-malam begini di sini? Jangan-jangan... Ah, tidak mungkin.
+42 Hmm? Ada apa ke sini?
+43 Apa?! Itu untukku?
+44 Wah! Terima kasih banyak! Aku senang sekali!
+45 Oh... Begitu... Sayang... sekali.
+46 Kelihatannya enak sekali.
+47 Ooo! Barangmu bagus juga.|Apa? Untukku?
+48 Bagus. Sungguh...
+49 Ughhh! Aku tak tahan dengan itu!
+50 Sudah... kubilang... aku tak tahan dengan itu!! Jangan tunjukkan lagi!
+51 Hmm. Aku tidak tertarik pada itu. Atau lebih tepatnya... aku tidak suka...
+52 Tidak, aku tidak suka. Memangnya ada yang suka yang seperti itu?
+53 Awwww! Lucuuuuuu sekali! Anak-anak itu menyenangkan, ya?
+54 Anak-anak memang lucu, ya? Suatu hari nanti aku juga mau punya.
+55 Hewan memang lucu, ya? Suatu hari nanti aku juga mau punya peliharaan.
+56 Hewan hidup memang lucu, tapi... Kurasa aku lebih tertarik pada fosil langka hewan yang sudah punah.
+57 Hmm? Apa itu sebenarnya?
+58 Umm... Itu bukan hasil galian dari situs, kan?
+59 Itu telur dari pertanianmu? Kelihatannya segar dan enak.
+60 Telurnya kelihatan bagus sekali. Pasti dari ayam yang baik,
+61 Itu dari sekitar sini? Maaf, rumput agak di luar keahlianku...
+62 Hmmm... Kalau itu fosil bunga atau rumput, mungkin aku tertarik.
+63 Makanannya kelihatan lezat sekali! Aku iri...|Apa? Untukku?
+64 Kelihatannya enaaaaak sekali. Aku sampai ngiler sedikit.
+65 Cangkulnya agak aneh. Kelihatannya cukup berat...
+66 Kukira cangkul bisa dipakai menggali di situs, ternyata tidak. Temuan kami mudah rusak.
+67 Wah, cangkulnya unik. Apa itu sebenarnya?
+68 Ha ha! Cangkul itu pasti sudah sering sekali dipakai!
+69 Hebat kamu bisa memakainya sesering itu. Kamu benar-benar harus membantu kami menggali.
+70 Oh, itu cangkul baru, ya?
+71 Cangkul itu masih bisa dipakai lama.
+72 Wah, cangkul itu sudah cukup sering dipakai, ya?
+73 Makin sering dipakai, cangkul makin pas di tangan.
+75 Kamu pasti banyak menggali sampai cangkulnya seaus itu. Kamu benar-benar harus membantu kami menggali.
+76 Wah, cangkulnya agak unik. Tidak susah dipakainya?
+77 Sayangnya, kurasa sabit tak bisa dipakai dalam penggalian kami.
+78 Sabitnya unik. Dapat dari mana?
+79 Iiih! Sabit itu kelihatannya tajam sekali!
+80 Sabit itu kelihatan agak aneh... Tapi kalau bisa dipakai, itu yang penting.
+81 Wah, itu sabit baru, ya?
+82 Sepertinya sabit itu masih bisa dipakai lama.
+83 Coba lihat... Sabit itu sudah cukup sering dipakai, ya?
+84 Sabit, atau hampir semua hal, makin sering dipakai makin mudah.
+85 Ha ha! Sabit itu benar-benar sudah sering dipakai.
+86 Kamu pasti rajin sekali bertani. Setidaknya kelihatan dari sabit itu...
+87 Penyiramnya aneh... Bentuknya itu, lho...
+88 Itu barang langka? Iya, tidak?
+89 Yang jelas, penyiram tak banyak gunanya di penggalian.
+90 Wah, itu penyiram baru, ya?
+91 Sepertinya penyiram itu masih bisa dipakai lama.
+92 Wah, penyiram itu sudah cukup sering dipakai, ya?
+93 Penyiram itu sudah sering dipakai. Istirahatlah dari bertani dan bantu kami menggali.
+94 Wah! Penyiram itu sudah tua sekali!
+95 Kamu pasti rajin bertani. Setidaknya kelihatan dari penyiram itu... Istirahatlah dan bantu kami.
+96 Um... Itu alat cukur, ya?
+97 ...Andai ada yang menciptakan alat supaya menggali jadi lebih mudah.
+98 Ah, sepotong bijih. Memang bisa cantik, tapi... aku tidak tertarik.
+99 Buatku, lempeng batu dan fosil lebih menarik daripada berlian atau rubi. Aku tidak tertarik pada bijih.
+100 Kami sering sekali menemukan bijih seperti itu. Kami bukan ahli geologi, jadi tak ada gunanya untuk kami.
+101 Oh, itu yang kamu gali waktu itu, kan? Aku tidak begitu perlu, tapi... Kamu suka?
+102 Hmm... Andai kami bisa menemukan fosil atau lempeng yang mengejutkan...
+103 Kalau menggali, kami menemukan banyak yang seperti itu.|Dari situ kami bisa belajar tentang hewan atau budaya kuno. Menarik, kan?
+104 Itu piringan hitam, kan? Jarang ada di sini.
+105 Piringan hitam apa itu? Aku ingin mendengarnya.
+106 ...Bunyinya aneh.
+107 ...Gendang yang aneh.
+108 Bagaimana kalungnya? Kamu suka?
+109 Kalau memakai kalung itu, tidakkah kamu merasakan kekuatan misterius budaya kuno di seluruh tubuhmu?
+110 Kalau kamu memperlakukan kalung itu sembarangan, pasti akan terjadi hal buruk. Jadi hati-hati.
+111 Aku asisten Profesor Carter dan juga tinggal bersamanya di tenda. Kedengarannya aneh, ya?
+112 Aku membantu Profesor Carter menggali dan juga memasak untuk kami berdua.
+113 Profesor banyak membantuku waktu kuliah. Jujur saja, aku tidak begitu tertarik pada penelitian.|Tapi aku tak mau bekerja kantoran, jadi akhirnya malah begini.
+114 Soal makanan darimu... Benar-benar luar biasa! Terima kasih.
+115 Soal makanan darimu... Sebenarnya aku benci yang seperti itu. Maaf, ya.
+116 $1 darimu waktu itu... Maaf, tapi kurang enak. Aku memang tak boleh pilih-pilih.
+117 $1 darimu waktu itu? Cukup enak. Terima kasih.
+118 Soal $1 darimu... Mengagumkan! Kamu hebat, ya, $2?
+119 $1 darimu waktu itu? Itu sebenarnya salah satu makanan kesukaanku. Lezat sekali.
+120 Soal masakanmu... Cukup enak. Kamu jago masak!
+121 Soal ikan darimu... Cukup enak. Kamu juga jago memancing!
+122 Soal tanaman liar darimu... Cukup enak. Terima kasih.
+123 Tiap hari kamu rajin sekali. Kamu petani sejati. Senang ya bisa menekuni sesuatu.
+124 Sepertinya kamu suka bertani. Kamu benar-benaaar rajin. Senang ya bisa menekuni sesuatu.
+125 Kamu pandai sekali memasak. Kenapa tidak buka restoran? Senang ya bisa menekuni sesuatu.
+126 Kamu rajin bekerja di pertanian? Terus semangat! Tapi sekali-sekali bantu kami juga.
+127 Kamu rajin merawat tanamanmu? Terus semangat! Tapi sekali-sekali bantu kami juga.
+128 Kamu rajin memasak? Terus semangat! Tapi sekali-sekali bantu kami juga.
+129 Sudah terbiasa bekerja di pertanian? Pasti masih banyak yang harus dikerjakan.
+130 Sudah terbiasa bertanam? Pasti masih banyak yang harus dikerjakan.
+131 Sudah terbiasa memasak? Pasti masih banyak yang harus dikerjakan.
+132 Tinggal di tenda sekecil ini cukup repot.|Tapi aku sudah terbiasa.
+133 Aku suka arkeologi, tapi kadang aku tak mengerti apa yang dibicarakan Profesor.
+134 Aku bertanya karena kita sedang di sini, tapi... Sebenarnya apa pendapatmu soal arkeologi?|Menurutku cukup menarik./Cuma mengumpulkan rongsokan.
+135 Sungguh? Syukurlah! Jujur saja, kadang aku ragu apa yang kulakukan ini berguna.
+136 ...Sudah kuduga kamu bilang begitu. Awalnya aku juga tidak tertarik. Tahu-tahu aku sudah terlibat jauh.|Mungkin agak terlambat, tapi mungkin aku harus memikirkan pekerjaan lain...
+137 Arkeologi sudah jadi bagian penting hidupku. Sekarang sudah menyatu denganku.
+138 Sudah lama aku tinggal setenda dengannya, tapi kadang aku tetap tak mengerti Profesor.
+139 Kadang aku ingin melupakan penggalian dan pergi belanja sepuasnya di kota, tahu?
+140 Oh, kamu datang untuk membantu kami menggali?
+141 Apa? Kamu bukan datang untuk membantu menggali? Oh, kalau begitu... Anggap saja rumah sendiri...
+142 Menggali itu cukup melelahkan.
+143 Istirahat sebentar tidak apa-apa, kan?
+144 Bunga-bunga bermekaran... Musim ini selalu membuatku senang.
+145 Ah! Aku suka musim ini. Rasanya ingin memulai sesuatu yang baru.
+146 Karena sepanjang tahun aku di lubang bawah tanah, cuaca tak begitu berpengaruh, tapi panas dan dingin tetap terasa.
+147 Yang paling memuaskan dari menggali adalah menemukan sesuatu yang layak diteliti. Jadi silakan bantu kami menggali.
+148 Agak panas, ya? Di dalam lubang sih lumayan, tapi tendanya lembap sekali!
+149 Panas sekali, ya? Bekerja sepanas ini rasanya aku mau meleleh.
+150 Tidak terlalu panas, tidak terlalu dingin. Musim yang nyaman.
+151 Cuaca seperti ini membuat pekerjaan kami cepat maju.
+152 Mulai agak dingin, ya? Tenda dan situs galian sama sekali tidak hangat.
+153 Kalau sedingin ini, tangan jadi mati rasa dan galiannya tidak maju-maju.
+154 Menggali, menggali, menggali tiap hari. Mungkin kelihatannya membosankan dan berat, tapi aku cukup menikmatinya.
+155 Menggali mungkin tampak membosankan, tapi kalau sudah asyik, seru sekali. Banyak temuan aneh juga.
+156 Kata Profesor ada pria aneh yang berkeliaran di sekitar sini. Kamu tahu sesuatu?
+157 Kamu melihat pria aneh di sekitar sini?! Kalau dia berani macam-macam denganku... Akan kuberi pelajaran...
+158 Dengar... Profesor makan masakanku tiap hari. Selalu dihabiskan, dan selalu dia bilang enak.
+159 Profesor selalu bilang masakanku enak, tapi sebenarnya aku tidak begitu pandai memasak.
+160 Kamu datang! Aku punya hadiah kecil untukmu.|Kenapa?... Oh, jangan dipikirkan. Ambil saja!
+161 Bagaimana menurutmu kalungnya? Itu kalung yang sangat misterius dan sudah lama kusayangi.
+162 Eh... Aku... Sepertinya kali ini tidak dulu.
+163 Kadang kalau hujan, air merembes ke situs galian. Jadinya becek dan penuh lumpur.
+164 Profesor sepertinya tidak senang kalau tidak ada matahari.
+165 Ya?
+167 Boleh?
+168 Aku datang...
+169 Profesor...
+170 Ah!|=|=|=|Cuacanya bagus sekali.
+171 Rasanya hangat dan nyaman...
+172 Di hari seperti ini|paling enak bermalas-malasan...♪
+173 =|Tapi tidak bisa begitu, ya...|Aku harus segera kembali...
+174 Haaah... Malam ini masak apa, ya...?|Profesor tidak punya selera khusus, jadi susah memilihnya...
+175 Mungkin ikan...? Oh, entahlah...
+176 Iya.|Hangat dan nyaman...
+177 Oh, tokomu tidak buka?
+178 Kalau ada yang empuk, aku mau.
+179 Oh, halo. Sedang apa di sini?
+180 Di hari libur aku suka ke sini, kencan dengan teman rakunku.|Hmm.../Sepertinya dia tidak datang.
+181 Aduh. Kamu pasti menganggapku aneh.|Yah, tidak apa-apa, sih.
+182 Rakun itu gampang berubah hati, tahu. Tapi tak apa. Ini cuma cinta sepihak dariku.
+183 Rakun suka menggali lubang, kan? Nah, aku juga!|Kami mirip sekali.♪
+184 Profesor juga menggali lubang, tapi dia dan rakun itu beda. Aku tahu saja...
+185 Mulai besok aku mau rajin!|Yah, begitulah seharusnya kukatakan.♪
+186 Ada sehelai daun di tanah.
+187 Aku pernah menemukan fosil daun. Tapi bukan di sini. Di tempat lain.
+188 Menangkap daun yang jatuh di udara itu susah sekali. Aku bahkan belum pernah berhasil.
+189 Saking asyiknya, aku sampai lupa waktu.
+190 Omong-omong, sedang apa kamu malam-malam begini?|Cuma jalan-jalan./Rahasia.
+191 Hihi. Jalan-jalan malam memang asyik...♪ Aku tahu...♪
+192 Oh, kamu habis berbuat nakal? Jangan khawatir, aku tak akan bilang.|...Tapi aku tak pernah menyangka kamu orang yang seperti itu...
+193 ...Aku lelah sekali...
+194 ...Hoaaaaam.........
+195 Profesor pasti sudah tidur.

@@ -1,0 +1,409 @@
+1 Hai. Jalan-jalan lagi seperti biasa, ya.
+2 Kapan-kapan kita harus minum. Bagaimana kalau minum bersama Takakura di rumahnya?
+3 Oh, aku lupa...
+4 Hari ini mungkin aku tak bisa minum. Menurutmu belakangan ini $1 makin mirip $2, tidak?
+5 Nah, sampai nanti. Sekitar jam 9 aku ada di rumah Takakura. Datanglah.
+6 Nah, semua sudah di sini. Pekerjaanmu sudah selesai?|Sudah./Belum.
+7 Baiklah kalau begitu. Ayo minum!
+8 Wanita itu memang berubah, ya? Dulu Celia tak pernah menyuruh-nyuruh laki-laki...|Kamu bagaimana, $1? Istrimu memperlakukanmu dengan baik?|Hebat seperti biasa./Dia banyak berubah.
+9 Oh. Mesra sekali!
+11 Enak juga sekali-sekali minum dengan sesama lelaki. Nah, dah.
+12 Sudah kuduga. Waktu mengubah wanita.
+13 Nah, aku harus pergi.
+15 Oke, kami mulai duluan. Datang saja kalau pekerjaanmu sudah selesai.
+16 Sudah selesai? Ayo minum!
+17 Kapan-kapan aku mampir kalau kamu senggang. Kita minum bersama Pak Tua Takakura.|Mungkin aku baru bisa datang sekitar... Sebentar... Sekitar jam 9. Pokoknya nanti kita pasti bertemu.|=
+18 Tadi kita...
+19 Uh... Tadi kita bicara soal apa, ya?
+20 =|Kalau mau makan ya harus bayar.
+21 Hmph... Kenapa orang ini?
+22 Kami tak perlu pendatang sepertimu di sini, bung.
+23 Mungkin sebaiknya kamu kabur saja, pecundang.
+24 $1, bukannya kamu harus belanja?
+25 Hmph...
+26 Jadi begitu, ya? Kamu ke sini mencari wanita?
+27 Orang itu melarangnya pergi.
+28 Jadi memang bukan urusanku, ya? Tak kusangka kalian tidak memberitahuku soal perjodohan $1!
+29 Bagaimana menurutmu, $1? Kamu mau berkencan dengan orang itu?
+30 Kalau begitu pergi sana!
+31 Di sana juga dia tidak ada...
+34 $1, kembali!
+35 Tunggu dulu, kamu!!
+36 Kudengar kamu melamar gadis lain padahal berpacaran dengan $1!
+37 Apa yang kamu pikirkan? Takkan kubiarkan!!
+38 Oh, terserah kamu saja...
+39 Baiklah...
+40 Celia! Bukannya kamu harus belanja?!
+41 Hei!! Buka! Buka pintunya, $1!!
+42 Aduh!!|Kamu ini apa-apaan? Ayo!
+43 Hei, $1.|Kami selesai bekerja lebih awal, jadi mau pergi minum. Mau ikut?|Dengan senang hati./Pekerjaanku belum selesai.
+45 Selamat jalan... Ternyata kamu orang yang lumayan juga... Beristirahatlah dengan tenang.
+46 Nyanyikan sesuatu, $1. Untuk... dia.
+47 Jadi hari ini mau beli sesuatu?
+48 Tak perlu apa-apa? Ya sudah, datang lagi kapan saja.
+49 Oke. Mau apa?
+50 [$1]? Sekarang kamu punya $2. Mau berapa?
+51 Uh-oh. Ranselmu terlalu penuh untuk [$1]. Kosongkan dulu, baru kembali.
+52 Hei, uangmu tidak cukup. Kembalilah kalau sudah cukup.
+53 Jadi $1 [$2]... Semuanya $3G. Oke?
+54 ...Makasih. Datang lagi kapan saja.
+55 Berubah pikiran? Oke.
+56 Perlu yang lain?
+57 Hei, kawan.
+58 Hei. Ada waktu?
+59 Hmph... Tak ada apa-apa.
+60 Ya sudah. Nanti aku kembali.
+61 Jangan hiraukan aku. Cuma lihat-lihat.
+62 Cuma ini barangnya?
+64 Serius? Murah juga... Oke, kuambil. Makasih.
+65 Oke, kuambil. Makasih...
+66 Hmph. Ya sudah, tidak jadi...
+67 Begini. Tidak jadi. Maaf.
+68 Siapa kamu? Oh, yang datang ke sini waktu itu, ya. Aku di sini membantu pertanian Vesta.|Dulu aku bekerja di perusahaan di kota, tapi kesehatanku terganggu, jadi... Kuputuskan pindah ke tempat yang udaranya bersih.
+70 ................ Tinggalkan aku sendiri.
+72 Kamu ada perlu denganku?!
+74 Hai. Sudah larut, ya?
+75 Hai. Sedang apa jam segini?
+76 Halo. Senang bertemu kamu.
+77 Hai. Sedang apa jam segini? Yah, aku juga sama saja sih...
+78 Itu untukku?
+79 Keren. Sungguh. Makasih, bung.
+82 Barangmu bagus. Untukku?
+84 Barangmu bagus juga.
+85 Itu apa, sih? Aku tak perlu yang begitu...
+86 Aku tidak mau itu. Makasih tawarannya, tapi...
+87 .................................. Jadi itu... anak... Celia...
+88 .................................. Maaf, aku kurang pandai menghadapi anak-anak...
+89 ......................Wah, lihat itu. Ternyata anak-anak bisa lumayan... .............lucu.....................
+90 Anak yang lucu, tapi... Aku kurang pandai menghadapi anak-anak...
+91 Hewan, ya? Aku kurang pandai mengurus hewan. Sepertinya tanaman lebih cocok untukku.
+92 Menurutku lucu sih, tapi... Aku kurang pandai mengurus hewan.
+93 Hei, benihnya bagus! Iya, kan?
+94 Semoga tanamanmu tumbuh baik.
+95 ...Itu hasil tanammu? Kelihatannya lumayan enak.|Mau kucicipi untukmu?
+96 Kelihatannya lumayan enak.
+97 Warnanya bagus, kilapnya bagus. Ya, itu memang bagus.
+98 Itu dari pertanianmu? Mau dibagi denganku?
+99 Hmm. Kelihatannya segar. Pasti enak.
+100 Itu kamu tangkap di sekitar sini?
+101 Itu yang namanya "karunia alam".
+102 Kenapa tidak dipakai untuk memasak?
+103 Itu buatanmu? Untukku?
+104 Menurutku kelihatannya lumayan enak.
+106 Aku suka makanan pedas.
+107 Kelihatannya berat... Cangkul yang aneh.
+108 Cangkul yang tidak biasa. Dapat dari mana?
+109 Cangkul itu sudah sering dipakai.|Hei, itu bukannya dulu ada di rumah kami?
+110 Setahuku Vesta suka sekali cangkul itu...
+111 Cangkul itu masih baru, ya. Harus dibiasakan dulu...
+112 Kelihatannya umur cangkul itu masih panjang, kalau kamu paham maksudku.
+113 Sepertinya cangkul itu sudah cukup sering kamu pakai.
+114 Makin sering dipakai, alat makin mudah digunakan.
+115 Cangkul itu sudah sering sekali dipakai!
+116 Sekarang sudah enak dipakai, pasti jadi mudah digunakan, ya?
+117 Kelihatannya susah dipakai. Sabit yang aneh.
+118 Sabit yang tidak biasa. Dapat dari mana?
+119 Wah, sabit itu kelihatannya bisa mencukur nyamuk. Tajam!
+120 Sabit yang aneh, tapi kelihatannya tajam.
+121 Sabit itu masih baru, ya. Harus dibiasakan dulu.
+122 Kelihatannya umur sabit itu masih panjang, kalau kamu paham maksudku.
+123 Sabit itu cukup sering kamu pakai, ya.
+124 Makin sering dipakai, sabit makin mudah digunakan.
+125 Sabit itu sudah sering sekali kamu pakai!
+126 Pasti enak bekerja pakai itu, ya?
+127 Bentuk penyiram itu agak... aneh, ya?
+128 Ya, memang penyiram yang aneh. Aneh.
+129 Penyiram itu jarang kamu pakai, ya?
+130 Itu masih baru sekali. Kenapa, tidak suka bertani?
+131 Sepertinya itu cukup sering kamu pakai.
+132 Mumpung bawa itu, bisa sekalian siram ladang kami?
+133 Nah, itu penyiram tua. Pasti mudah sekali dipakai.
+134 Penyiram itu sering kamu pakai, kelihatan.
+136 Oh, mesin untuk memerah sapi, ya?
+137 Alat cukur, ya? Untuk mencukur domba?
+138 Tapi tak bisa dipakai di ladang, kan?
+139 Memakai alat dengan baik supaya pekerjaan lebih ringan itu hal pertama yang harus diketahui petani.
+140 Itu batu langka atau apa? Mungkin bisa dijual?
+142 Benda apa itu? Kamu mengumpulkan yang begitu?
+143 Aku tidak tertarik pada itu.
+144 Tanaman liar... Ya...
+145 Tanaman yang tumbuh liar dan yang lama kita rawat itu beda sekali.
+146 Aku suka musik. Yah, tergantung lagunya juga tentu saja.
+147 Kalau sedang murung, aku suka mendengarkan musik.
+148 Apa itu? Hmm. Baunya enak.
+149 Itu semacam bumbu? Pasti enak untuk masakan.
+150 Hei, kamu dengar sesuatu?
+151 Tadi itu suara gendang? Lumayan bunyinya.
+152 Bunyinya keren.
+155 Oh, kalung? Aneh juga.
+156 Nah, itu petasan besar.
+157 Itu mau dipakai untuk apa, sih?
+158 Itu mau kamu apakan?
+159 Itu hadiah untuk seseorang?
+160 Hei, aku adiknya Vesta. Aku membantu pekerjaan pertanian. Sudah pernah kubilang?
+161 Aku membantu pekerjaan pertanian, tapi dulu aku bekerja di perusahaan di kota.|Sekarang percuma dipikirkan, tapi kalau tidak jatuh sakit, mungkin aku sudah naik jabatan.
+162 Aku kurang bisa akrab dengan orang. Yah, kalau Celia aku suka. Dia seperti adikku.
+163 Kudengar petani di Mineral Town kaya sekali. Tapi tak ada hubungannya denganku.
+164 Kudengar petani di Mineral Town terkenal sekali. Beda denganku, ya?
+165 Kudengar $1 dari Mineral Town sudah mengirim semua jenis hasil panen. Hebat juga.
+166 Petani di Mineral Town itu sayang hewan. Beda denganku, ya?
+167 Memangnya menggali lubang bisa menghasilkan uang? Oh, maksudku petani dari Mineral Town.
+168 Kudengar petani di Mineral Town jago memancing. Sudah tahu?
+169 Kudengar petani di Mineral Town suka sekali berjalan. Pasti dia punya penghitung langkah...
+170 Pertanian $1 di Mineral Town sudah berjalan 50 tahun. Menurutmu kamu sanggup selama itu?
+171 Kudengar petani di Mineral Town pemancing yang luar biasa.
+172 Kudengar petani di Mineral Town suka semuanya dari emas. Terlalu mencolok buat seleraku.
+173 Kudengar petani di Mineral Town punya tiga pondok. Aku agak iri.
+174 Kudengar di Mineral Town ada pandai besi yang membuat alat luar biasa. Memangnya alat seperti apa, sih?
+175 Pemberianmu itu enak sekali. Bagus, bung.
+176 Pemberianmu itu bukan seleraku.
+177 $1 darimu kurang enak. Kamu harus lebih berusaha.
+178 $1 darimu lumayan enak. Kamu lumayan juga..
+179 $1 darimu benar-benar luar biasa, bung. Kamu lebih hebat dari dugaanku.
+180 $1 darimu itu salah satu kesukaanku. Enak. Ya.
+181 Entah susu jenis apa yang kamu beri, tapi kurang enak. Kamu harus lebih berusaha, bung.
+182 Entah susu jenis apa yang kamu beri, tapi lumayan. Kamu cukup berhasil.
+183 Entah susu jenis apa yang kamu beri, tapi cukup enak. Kamu makin pandai.
+184 Entah susu jenis apa yang kamu beri, tapi hebat sekali! Makasih.
+185 ...Entah susu jenis apa yang kamu beri, tapi agak bau.
+186 Entah susu jenis apa yang kamu beri, tapi cukup enak. Cuma agak bau sedikit.
+187 Entah keju jenis apa yang kamu beri, tapi cukup enak.
+188 Keju darimu itu buatanmu sendiri, kan?
+189 Entah mentega jenis apa yang kamu beri, tapi cukup enak.
+190 Mentega darimu itu buatanmu sendiri, kan?
+191 Soal masakan darimu itu...|...Cukup enak.
+192 Soal ikan darimu itu...|...Aku tak bisa berkata-kata.
+193 Soal tanaman liar darimu itu...|=
+194 Soal makanan darimu itu...|...Lumayan.
+195 Kamu bekerja keras tiap hari, ya. Sekarang kamu petani sejati.
+196 Kamu rajin sekali mengurus tanaman. Bagus, bung. Aku kalah.
+197 Kudengar kamu jago masak. Mau jadi koki sungguhan?
+198 Kamu kelihatannya bekerja keras. Pertanianmu jadi makin baik.
+199 Rajin mengurus tanamanmu? Tidak mudah, ya?
+200 Rajin memasak? Lebih suka itu daripada bertani?
+201 Sudah terbiasa bertani?|Tapi jalanmu masih panjang, lho.
+202 Sudah terbiasa bekerja di ladang?|=
+203 Sudah terbiasa memasak?|=
+204 Sepertinya aku tak cocok bekerja di pertanian, tapi entah pekerjaan apa yang cocok untukku.|Pokoknya, Vesta pasti kerepotan tanpa aku. Jadi untuk sementara aku terjebak di pekerjaan ini.
+205 Sepertinya aku tak cocok bekerja di pertanian, tapi aku tertarik pada tanaman. Aku meneliti kawin silang.
+206 Kawin silang itu mengambil sifat dua tanaman lalu membuat tanaman ketiga yang baru. Lumayan menarik.|Misalnya, kalau Tomat dan Semangka digabung, jadilah $1 yang punya sifat keduanya.|Atau kalau Melon dan Stroberi digabung, jadilah $2 yang punya sifat keduanya.|Dan kalau $1 dan $2 digabung, jadilah sesuatu yang punya sifat dari semua tanaman itu.
+207 Kalau dipikir-pikir hidup seperti ini tidak buruk, tapi agak membosankan. Kadang aku ragu hidup ini cocok untukku.
+208 Daryl mungkin juga meneliti kawin silang, tapi dia orangnya aneh, entah apa yang dia kerjakan.
+209 Aku ingin membantu Vesta dengan bertanam memakai caraku sendiri.
+210 Di seluruh Lembah Forget-Me-Not, tempat inilah yang paling cocok untukku.
+211 Aku merasa santai kalau ke sini.
+212 Aku bisa di sini selama yang kumau, jadi aku suka.
+213 Bekerja di ladang itu berat.
+214 Bagaimana pertanianmu? Kalau ada pertanyaan, tanya saja Vesta.
+215 Di sini nyaman, jadi aku suka.
+216 Kamu sering ke sini?
+217 Musim ini enak, ya? Sudah mulai hangat...
+218 Ya, ini musim yang enak. Apalagi untukku yang kurang sehat.
+219 Cuaca panas atau dingin kurang baik untukku.|Untungnya di sini cukup sejuk sepanjang tahun.
+220 Sebelum ke sini aku sibuk sekali...|Aku suka di sini. Hidupku sekarang jauh lebih santai.
+221 Agak lembap, ya...
+222 Kamu sehat sekali, ya? Aku iri.
+223 Tidak terlalu panas, tidak terlalu dingin...|Ini musim yang enak. Apalagi untukku.
+224 Ini masa paling sibuk untukku, ada panen dan macam-macam.
+225 Agak dingin, ya?
+226 Dingin begini benar-benar kurang baik untukku.
+227 Bagaimana menurutmu ladang kami? Aku cuma ingin tahu seperti apa di matamu...
+228 Kamu mungkin di sini karena suka bertani, tapi aku tak pernah menyangka bakal jadi pekerja pertanian.
+229 Kalau membuat hasil silang, biasanya warna dan bentuknya mirip tanaman yang dipakai. Tapi tidak selalu.
+230 Sepertinya belakangan ini kesehatanku agak membaik.
+231 Belakangan ini aku... Maksudku... Belakangan ini kamu sering senang tidak? Mungkin cuma aku saja.
+232 Sekarang tidak dulu.
+233 Jalan-jalan di hari seperti ini mungkin kurang baik untuk kesehatanku.
+234 Tapi cuaca seperti ini bagus untuk tanaman kami.
+235 Syukurlah $1 akhirnya sadar betapa brengseknya kamu.
+236 Jangan pernah dekati $1 lagi.
+237 Ternyata aku salah menilaimu. Selamat. Semoga kalian bahagia.
+238 Kamu tak tahu apa-apa tentang dia!
+239 Jauhi $1, oke? Dia gadis baik-baik.
+240 Sekarang aku harus bagaimana?|Oh, cuma bicara sendiri.
+241 Kamu kelihatan senang sekali. Tapi $1 pasti berubah pikiran sebelum pernikahan. Lihat saja.
+242 Jaga $1 baik-baik.
+243 Enak juga sekali-sekali mengobrol sesama lelaki, soalnya di rumah isinya wanita semua.
+244 Tinggal bersama wanita itu bisa rumit.
+245 Hei, sebentar lagi aku harus tidur.
+246 Aku mau tidur sekarang. Bisa pergi dulu?
+248 Sebentar lagi aku harus pergi.
+249 Aku harus pergi sekarang.
+250 Dah. Yang peka dikit, ya?
+251 A-apa? Aku tidak memperhatikan Celia atau apa!|Jangan diam saja, bilang sesuatu!
+252 Celia, dia...|Rasanya belakangan ini Celia agak berubah.
+253 Dia makin besar, makin dewasa... Kelihatan lebih feminin... err, maksudku...
+254 Apa dia punya pacar, ya...
+255 Kalau orangnya tak beres, akan kuhajar sampai sadar!
+256 Akulah yang menentukan siapa yang cocok untuk Celia!
+257 Tidak, itu tidak benar, Celia...|Celia... Menghindarimu? Mana mungkin aku...
+258 Aku... aku tak akan pernah berbuat begitu, kan?
+259 Sungguh.
+260 Kamu dan aku sudah dua tahun bekerja bersama di pertanian ini|Aku sudah menganggapmu hampir seperti keluarga sendiri.
+261 Justru itu yang kukhawatirkan.
+262 Aku berusaha memahami apa hubungan kita lebih seperti kakak adik, atau pria dan wanita...
+263 Aku cuma tidak yakin.
+264 Celia...
+265 Kamu lihat Celia? Dia pergi dan belum kembali.
+266 Benar juga... Tapi kalau sampai terjadi apa-apa padanya, aku...
+267 Aku mau mencarinya.
+268 Celia!
+269 Celia. Celia...
+270 Celia, kamu tidak apa-apa?
+271 Celia... Dari tadi aku mencarimu.
+272 Kamu benar-benar membuatku khawatir!
+273 Tolong...
+274 Jangan menghilang seperti itu lagi.
+275 Ada bebek di kolam.
+276 Datang dari mana, ya...
+277 Mungkin kita pelihara saja.|=
+278 Bagus. Kalau begitu harus diberi nama, kan? Yang jantan kita namai apa?
+279 Sayang sekali. Kalau begitu kita lepas saja di suatu tempat.
+280 $1, ya?|=
+281 $1? Baiklah.|...Ayo kita tunjukkan <$2] pada mereka.
+282 Hei $1. Kenapa di rumah masakannya tidak seenak ini?
+283 Ayo pulang.
+285 .......? Tidak ada?|Mungkin kucari saja.
+286 Sudah malam sekali. $1 belum pulang juga...|...Aku mau cari sebentar.
+287 Sudah malam sekali. $1 belum pulang juga...
+288 $1, aku mau cari sebentar. Sudah gelap. Kamu tunggu di sini, $1.|Hmm...?|Ya, kita berdua sama-sama khawatir...
+289 $1, kami mengkhawatirkanmu. Mulai sekarang pulanglah lebih awal.|Oke...?
+290 Sepertinya kutidurkan $1 saja.
+291 Wah, sudah malam. Selamat tidur, $1...
+292 Selamat tidur, $1...
+293 Sudah jam segini? $1 sudah tidur?
+296 Pagi! Kamu bangun pagi sekali, $1.
+297 $1, sudah pagi! Ayo cepat bangun.
+298 $1, besok aku harus bangun pagi, jadi aku tidur dulu.|=
+299 Sudah waktunya tidur, $1. Ayo, naik ke tempat tidur.
+300 Begitu... Sudah pernah kuceritakan soal monster yang memakan anak yang begadang?
+301 Nah, begitu. Mimpi yang indah.|=
+302 $1, menurutmu bagaimana?
+303 Antara pria dan wanita, yang jatuh cinta itulah yang kalah. Kamu harus menyerang. $1,|kamu cinta dia?
+304 Kalau begitu, kejarlah dia.|Cuma itu yang perlu kamu tahu.
+306 Kok ribut sekali?
+307 Selamat datang, $1.
+308 Bicara apa kamu?|Mamamu juga kaget.|Aku cuma memikirkan yang terbaik untuk...
+309 =|Aku tak pernah menginginkan hal seperti itu untukmu. Tak pernah.
+311 J-jadi, sudah terbiasa dengan pertaniannya?
+312 Um...........
+313 Maksudku.... Ah.....
+314 Ya.
+315 Ada perlu denganku?|Apa hobimu?/Aku sibuk. Harus pergi.
+316 =|Hobi....|Aku tak punya hobi...
+317 Mungkin minum?
+318 Omong-omong, kamu suka sayuran?|=
+320 Kalau begitu makanlah yang banyak.|Sekarang banyak orang yang kurang makan sayur.
+321 Terutama yang tinggal sendirian. Hati-hati.
+322 Kalau ada yang bisa kubantu soal sayuran, bilang saja.|Kamu baik sekali./Tidak, makasih.
+323 B-begitu...
+324 Jangan bilang begitu. Aku jadi malu...
+325 Tapi aku tidak marah kok.
+326 Aku tak tahu harus bilang apa, tapi...
+327 Datanglah kapan saja.
+329 Maaf. Sepertinya aku terlalu memaksa.
+330 Oh. Kamu tidak suka?
+333 Kamu pasti sibuk di pertanian.
+334 Nah, dah.
+335 Oh, kamu...
+336 Maaf. Aku cuma sedang berpikir.
+337 Soal apa?
+338 Tak bisa kuceritakan.|Aku mau dengar./Kalau begitu aku pulang.
+340 Nanti kamu malah mengejekku.|Tidak akan./Cepat katakan saja.
+341 Oke... Tapi jangan bilang siapa-siapa.
+342 Kemarin...
+343 Celia.
+344 Aku bermimpi tentang Celia.
+346 Konyol ya, memikirkan mimpi?|Tidak juga./Ha ha ha!
+348 Rasanya sekarang aku agak lega. Tak kusangka kamu bilang begitu.
+349 Kamu wanita yang baik, ya?
+350 Ini untukmu kalau mau.
+352 Lebih konyol lagi aku yang menceritakannya padamu.
+353 Hei! Apa maksudmu?
+354 Tak ada yang mau kukatakan padamu!
+355 Begitu lebih baik.
+356 Lagi pula tak ada gunanya kamu mendengarnya.
+357 Ahh!!
+359 Oh...kamu.
+360 =|Kamu tidak apa-apa?
+361 Mau mengobrol?|=
+362 Asal tahu saja, aku tidak begini dengan sembarang orang.
+363 Tapi karena ini kamu, kupikir enak kalau mengobrol...
+364 O-Oh, oke...
+365 Jadi bagaimana rasanya tinggal di sini?
+366 Semuanya lancar?|Tentu./Tidak juga.
+367 Begitu. Syukurlah.
+368 Aku?|Oh, begitu-begitu saja.
+369 Tapi waktu pertama kali datang, aku seperti ikan yang keluar dari air.
+370 Ikan?
+371 Kamu memancing...?
+372 A-aku...mau pulang.
+373 Begitu. Yah, berusahalah.
+374 Daripada mengobrol denganku, mungkin sebaiknya kamu mengurus pertanianmu.
+375 Aku mau menemui Celia.
+376 Begitu. Oke.
+377 Hei. Kamu.
+378 Maaf. Sekarang aku sedang malas bicara.
+379 Bisa tinggalkan aku sendiri?|Ada apa?/Ayo jalan-jalan.
+380 Lima tahun lalu aku jatuh sakit dan terpaksa berhenti bekerja di kota, jadi aku ke sini.
+381 Tapi setelah lima tahun pun, sakitku belum juga sembuh.
+382 Kata dokter, kalau semangatku bagus mungkin bisa sembuh, tapi...
+383 Pasti aku begini selamanya.|Itu tidak benar./Mungkin juga.
+384 Tahu apa kamu soal itu?
+385 Kamu tak tahu perasaanku.
+386 Tinggalkan saja aku!|(Menggelengkan kepala.)/Begitu. Dah.
+387 Aku pulang.
+388 Makasih...
+389 Aku sedang memikirkan masa lalu.
+390 Tinggalkan saja aku.
+391 Bulu biru...
+392 Kamu yakin?
+393 Aku mau meneruskan pertanianmu, oke?
+394 Menurutku kamu hebat bisa mengurusnya sendirian.
+395 Sekarang kita kerjakan bersama!
+396 Bukannya itu sudah pernah kamu tunjukkan...?
+397 Tidak, lupakan saja yang itu...
+398 Pagi... Um... Ini aku, $1.
+399 Maaf datang mendadak. Hari ini ada yang mau kubicarakan denganmu...
+400 Tepat setahun sejak kamu pertama kali datang ke sini.
+401 Dan uh... Sepertinya berada di dekat hewan baik untuk sakitku...
+402 Jadi, uh.... Aku tahu kamu punya anjing... dan beberapa hewan... Jadi...|Boleh tidak kalau aku tinggal di sini?|Ya. Ayo bertani bersama./...Maaf.
+403 M-Makasih.
+404 Sepertinya ini akan sangat membantuku...
+406 ...Aku mengerti. Semoga hidupmu bahagia...
+407 Maaf datang mendadak. Tapi ada yang mau kukatakan padamu.
+410 Setahun ini banyak yang terjadi... Dan...
+411 Dan tahu-tahu saja... Aku...uh... Bahkan lebih dari Celia... Jadi... Maukah kamu menikah denganku?|=
+412 M-Makasih!
+413 Baiklah. Aku harus memberi tahu $1 dan yang lain.|=
+415 =|Dah...
+417 $1, senang ya bersama Mama?
+418 Sudah bersih? Pipimu jadi merah merona.
+419 $1, jangan menangis.
+420 Apa ini...?
+421 Tunggu sebentar.
+424 ...Makasih untuk semuanya. Menyenangkan.
+425 $1, makasih juga. Jangan berpacaran dengan orang brengsek.
+426 Nah... $1, $2... Selamat tinggal.
+427 Hei bung, ada sesuatu yang mau kuberikan...|...Mungkin menurutmu ini bukan gayaku, tapi aku lumayan suka lagu ini. Nih...
+428 Dari dulu kukira wanita suka pria kuat yang pendiam...|Tapi kata mantan pacarku aku membosankan. Karena jarang bicara, tahu kan?|Tapi mau bagaimana lagi, aku memang tidak pandai bicara...
+429 ...Memangnya aku semembosankan itu...?
+430 Menurutmu penting tidak punya teman yang bisa diajak bicara apa saja?|...Dulu kupikir teman itu tidak penting. ...Sampai aku datang ke sini.|Tapi kalau bicara denganmu, rasanya apa saja bisa kuceritakan. Mungkin kamulah teman sejatiku yang pertama.
+431 Enak ya, kamu punya anak. Belakangan ini kadang aku kesepian. Mungkin karena makin tua...
+432 Sepertinya aku kurang pandai bergaul. Menurutmu aku bagaimana?|Aku suka kamu./Kamu agak penyendiri./...Terserah.
+433 ...Sungguh? Ternyata kamu memang mengerti aku.
+434 ...Heh heh. Enak juga ada yang bilang terus terang begitu.
+435 ...Begitu. Tidak tertarik padaku, ya?
+436 Halo. Kamu juga sedang istirahat?
+437 Kalau bangun pagi sudah hujan, rasanya malas bekerja. Aku cuma bersantai di sini.
+438 Tapi sekarang setelah kamu datang, suasananya jadi lebih baik.
+439 Aku suka di sini...
+440 Fiuh...... Sendawa....!
+441 Anginnya kencang.
+442 Rakun yang kadang muncul di sini sepertinya tidak suka padaku.
+443 ...Hai. Kamu juga berziarah?
+444 ...Cuma kamu yang bisa kuceritakan ini. Waktu kecil, aku dekat sekali dengan nenekku...|Tiap kali melihat Nina, aku selalu teringat nenekku...
+445 Ada yang bilang, kalau terlalu dekat dengan nenek, orang tak akan jadi apa-apa.|Mungkin dalam kasusku itu benar. ...Orang lain entah ya.
+447 ...Di sini rasanya enak.
+448 Badan dan pikiranku jadi santai...
+449 ...Ooh, dingin...|Aku kena cipratan air...

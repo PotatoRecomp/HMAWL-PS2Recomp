@@ -1,0 +1,209 @@
+0 Baik, sekarang beri dia nama.|Sekalian tentukan juga di mana tempat pakannya ditaruh.
+1 $1... Nama yang tidak biasa. Pokoknya, rawat dia baik-baik, ya.
+2 Sepertinya dia menyukai Anda.
+3 Saya taruh [$1] gratis di <$2], ya.|Nah, sampai jumpa lagi.
+4 Ah. Banyak barang yang kelihatan mahal di sini, ya?
+5 Melihat-lihat saja juga menyenangkan, tapi banyak yang ingin saya miliki.
+6 Apa! Tidak mungkin! Mustahil!
+7 Saya belum pernah melihat lukisan seperti itu.
+8 Apa?! L-luar biasa!!|Jadi artinya... Anda membelinya langsung dari pelukisnya?
+9 Apa! Jangan-jangan ini Ronet, salah satu pelukis terkemuka aliran surealis? Pelukis perempuan pula, itu langka.|Sebentar, kalau tidak salah murid pertamanya, Romani, laki-laki. Oh iya, saya harus melihat tanda tangannya.
+10 Oh, ayolah... Tolong... Saya ingin melihatnya lebih dekat.
+11 Tega sekali. Baiklah, lain kali saya datang membawa uang banyak!|Rawat baik-baik sampai saat itu.
+12 Saya taruh di sini saja, ya.
+13 Anak Anda pasti senang sekali. Barang seperti itu di kota pun tidak ada, jadi rawat baik-baik.
+15 Saya harus kembali berjualan, jadi permisi dulu.
+16 Anda mau menjual itu?
+17 Itu tidak bisa saya beli.
+18 Baik, bagaimana kalau $1G?
+19 Sayang sekali.
+21 Selamat datang. Ada yang bisa saya bantu?|Jual./Beli./Tidak jadi.
+22 Mau menjual apa hari ini?
+23 Perlu apa hari ini?
+24 Sayangnya uang Anda tidak cukup. Harus bekerja lebih keras.
+25 Sayangnya barang bawaan Anda terlalu banyak. Kali ini terpaksa batal.
+26 Terima kasih atas pembeliannya.
+28 Pilihan yang bagus.|Kambing ini juga bisa diperah. Pemerahnya saya sertakan, jadi bagaimana kalau $1G?|Beli./Tidak jadi./Bisa kurang?
+29 =|Katanya raut wajah boneka ini berubah seiring waktu.|Kalau beli sekarang, cuma $1G. Bagaimana?|=
+30 Pilihan yang bagus. Ini vas bunga berharga buatan negeri yang jauh.|Khusus kali ini, saya lepas hanya $1G.|=
+31 Oh, hampir lupa. Kalau suasana hati saya sedang baik, mungkin harganya bisa ditawar.
+32 Omong-omong, Anda tahu Mineral Town? Suatu hari saya ingin ke sana.
+33 Begitu... Nah, bagaimana kalau $1G?|Kubeli./Tidak jadi.
+34 Hmm... Begitu. Nah, bagaimana kalau $1G? Lebih baik?|Kubeli./Tidak jadi.
+35 Hmm... Susah juga. Nah, bagaimana kalau $1G?|Sepakat./Tidak dulu deh.
+36 Hmm... Anda pintar menawar. Baiklah. $1G. Bagaimana?|Oke./Tetap tidak dulu.
+37 Anda ini keras kepala juga, ya. Ini tawaran terakhir saya: $1G. Bagaimana?|Kubeli./Aku menyerah.
+38 Baik, silakan serahkan.
+39 Kita lupakan saja semua ini, ya?
+40 Begitu... Nah, bagaimana kalau $1G?|Beli./Tidak jadi./Tak bisa kurang lagi?
+41 Hmm... Begitu. Nah, kalau $1G? Lebih baik?|=
+42 Hmm... Aduh, aduh. Nah, bagaimana kalau $1G?|=
+43 Hmm... Anda pintar menawar. Baiklah. $1G. Bagaimana?|=
+44 Anda ini keras kepala juga, ya. Ini tawaran terakhir saya. $1G. Jadi?|=
+45 Baik. Akan saya antar ke tempat Anda.
+46 Baiklah... Kita lupakan saja semua ini.
+47 Kalau begitu, saya bayar $1G per buah.|Sepertinya Anda punya $2 buah. Mau dijual berapa?
+48 Ada lagi yang bisa saya bantu?|=
+49 Terima kasih banyak. Saya tukar dulu, ya.
+50 Terima kasih banyak. Saya taruh di peti Anda, ya.
+51 Nah.|Waktunya membuka toko Van lagi.
+52 =|Ayo semuanya! Toko saya buka!
+53 =|Sudah waktunya tutup toko.
+54 Selesai juga hari ini.|Sepertinya saya pulang saja...
+55 Fiuh.|Bagaimana kalau di sini?|Pas sekali untuk kamar ini.|Fiuh...
+56 Ini barang yang cukup langka, jadi rawat baik-baik.
+57 Nah,|saya harus kembali.
+58 Terima kasih atas segalanya, $1. Belum apa-apa saya sudah kesepian.
+59 $1, tolong satu lagu untuk $2.
+61 Kalau mau menjual sesuatu, sebaiknya ada barang yang dijual.
+62 Saya sedang mencari sesuatu yang langka, tapi kalau tidak ada barangnya...
+63 Saya mencari barang langka.
+65 Saya suka $1 itu... Berapa harganya?|Khusus hari ini, $2G saja./Harganya $3G./Ini tidak dijual.
+66 Hmm... Masih agak mahal juga.|Ya sudah, saya ambil.
+67 Hmm. Tidak bisa lebih murah sedikit?
+68 Agak mahal, tapi... Oh, baiklah. Saya ambil. Tapi Anda juga harus beli sesuatu dari saya.
+69 Sepertinya kali ini tidak dulu.
+70 $1 itu berapa harganya?|=
+71 Sepertinya hari ini tidak jadi saja.
+72 Kapan-kapan mampirlah juga ke toko saya.
+73 Halo. Saya berkeliling dunia menjual banyak barang langka.|Toko saya buka tanggal 3 dan 8, kadang juga di hari lain. Silakan mampir.
+75 Hari ini saya lelah...
+79 Kenapa malam-malam begini masih di luar?
+80 Oh, itu salah satu makanan kesukaan saya. B-boleh untuk saya?
+81 Sungguh? Terima kasih.
+82 Oh, begitu...
+83 Barang Anda bagus juga.
+84 Diberikan gratis untuk saya?
+85 Kalau begitu, akan saya bayar mahal. Silakan bawa ke toko saya.
+86 Itu luar biasa.
+87 Sepertinya tidak dulu.
+89 Itu...kurang berharga. Kalau mau dijual, datanglah ke toko saya.
+90 Anak yang lucu. Saya juga menjual mainan, lho. Pasti ada yang bagus.
+91 Anak yang lucu.
+92 Saya sarankan mainan untuk anak Anda.
+93 Saya tidak berjualan anjing.
+94 Saya tidak berjualan kucing.
+96 Bebek tidak bisa mengerami telurnya sendiri.
+97 Saya tidak menjual yang seperti itu, tapi kalau Anda benar-benar mau menjualnya, bawa ke toko saya.
+98 Datang ke toko saya, nanti saya bayar.
+99 Kalau mau dijual, datanglah ke toko saya.
+100 Di toko saya makanannya tidak banyak, tapi...
+101 Itu diberikan gratis untuk saya?
+102 Wah, terima kasih banyak.
+103 Sudah saya duga. Pasti mau dijual, ya. Nah, nanti datanglah ke toko saya.
+104 Anda bertanam di pertanian Anda?
+105 Bagus sekali kalau itu susu rendah lemak.
+106 Bagus sekali kalau itu keju rendah kalori.
+107 Bagus sekali kalau itu mentega rendah lemak.
+108 Telur ada kolesterolnya, jadi saya berusaha menghindarinya.
+109 Menjual ikan hasil pancingan itu tanpa modal. Untung semua.|Heh heh heh.
+110 Masakan ini buatan Anda? Kelihatannya enak.
+111 Boleh... makanan itu untuk saya?|Tentu saja./Sebaiknya jangan dimakan.
+112 Anda baik sekali, tapi... Saya sedang diet. Terima kasih sudah memikirkan saya.
+113 Begitu. Tapi Anda benar. Saya memang tidak bisa dibilang langsing, ya?
+114 Makanan itu kelihatannya lezat.
+115 Terlalu menggoda. Tolong disimpan.
+116 Cangkul itu kelihatan masih baru.
+117 Itu cangkul biasa.
+118 Itu cangkul yang sudah aus.
+119 Sabit itu kelihatan tajam.
+120 Sabit itu kelihatan masih baru.
+121 Itu sabit biasa.
+122 Itu sabit kotor.
+123 Penyiram itu masih baru.
+124 Itu penyiram biasa.
+125 Itu penyiram tua.
+126 Pemerah itu kelihatan masih baru.
+127 Itu pemerah biasa.
+128 Itu pemerah tua yang kotor.
+129 Itu alat cukur tua.
+130 Alat cukur itu masih cukup baru.
+131 Itu alat cukur biasa.
+132 Batu yang cukup langka.
+133 Ada orang yang pasti senang melihat itu.
+134 Ada banyak jenis rekaman. Nanti saya bawa lagi yang lain, jadi sekali-sekali tengoklah lagi.
+135 Kalung yang tidak biasa. Apa ada kisah di baliknya, ya...
+136 Kembang api? Saya tidak menjual barang berbahaya seperti itu.
+137 Saya suka mencari barang langka, dan entah bagaimana akhirnya jadi pedagang keliling.
+138 Kalau menemukan barang langka, bawalah ke saya. Yang seperti itu saya bayar mahal.
+139 Kadang saya ke Mineral Town untuk berdagang dan sering bertemu Won si pedagang. Cara dagangnya licik.|Tapi jangan bilang dia saya yang bicara begitu.
+141 Kudengar pemilik pertanian di Mineral Town menabung banyak uang.
+142 Kudengar $1 di Mineral Town berjalan satu juta langkah. Apa sedang diet, ya.
+143 Selera pemilik pertanian di Mineral Town jelek sekali. Kudengar emasnya dipakai berlebihan.
+144 Pemilik pertanian di Mineral Town punya tiga pondok. Padahal keluarganya kecil.
+145 Makanan dari Anda waktu itu enak sekali. Diet saya jadi gagal. Ho, ho, ho.
+146 Makanan dari Anda waktu itu kurang enak. Tapi mungkin bagus untuk diet saya.
+147 $1 dari Anda beberapa waktu lalu... Rasanya agak aneh.
+148 $1 dari Anda waktu itu yang terbaik. Sungguh!
+149 Soal susu dari Anda waktu itu... Kurang laku.
+150 Soal susu dari Anda waktu itu... Kata orang lumayan.
+151 Soal susu dari Anda waktu itu... Kata orang cukup enak.
+152 Soal susu dari Anda waktu itu... Kata orang enak.
+153 Soal susu dari Anda waktu itu... Kata orang luar biasa. Mungkin susu terbaik di dunia!
+154 Soal susu dari Anda waktu itu... Kata orang rasanya agak asam.
+155 Kata orang keju dari Anda kental dan enak sekali.
+156 Soal keju dari Anda... Kata orang bau, tapi lama-lama mungkin suka.
+157 Kata orang keju Anda lumayan.
+158 Kata orang mentega Anda kental dan luar biasa enak.
+159 Kata orang mentega Anda agak bau, tapi lama-lama bisa suka.
+160 Mentega dari Anda bukan mentega biasa. Sungguh istimewa.
+161 Kata orang mentega Anda lumayan.
+162 Ikan tangkapan Anda luar biasa enak. Saya makan sendiri.
+163 Kata orang ikan tangkapan Anda lumayan.
+164 Belakangan ini Anda kelihatan lebih berwibawa. Sudah jadi petani yang sukses, ya.
+165 Kata orang Anda berbakat sekali bertanam.
+166 Anda bekerja keras di pertanian. Kelihatannya agak berubah...
+167 Kata orang hasil panen Anda enak.
+170 Tiap kali ke sini untuk berdagang, saya selalu ingin mampir ke kedai ini.
+171 Saya berusaha tidak terlalu banyak makan camilan.
+172 Tiap kali ke sini, saya selalu keterusan berlama-lama.
+173 Perjalanan ke Lembah Forget-Me-Not ini jauh juga, tapi namanya juga berdagang.
+174 Kalau cuaca makin panas, makin susah datang ke sini.
+175 Panas... Fiuh!
+176 Sudah berkeringat sebanyak ini, tetap saja tidak kurus!
+177 Setelah udara lebih sejuk, rasanya lebih nyaman.
+178 Udara di sini jauh lebih bersih daripada di kota. Saya suka sekali.
+179 Meski di luar dingin, perjalanan ke sini tetap membuat saya berkeringat. Fiuh!
+180 Di sini saljunya tidak menumpuk, ya?
+181 Kalau dingin, dagangan kurang laku.
+182 Banyak barang bagus di sini yang ingin saya beli, tapi tidak mau dijual.
+183 Romana sepertinya tak berniat menjual barang-barang di rumah ini. Tapi saya takkan menyerah.
+184 Saya tidak tahu Romana itu pintar berdagang atau memang pelit.
+186 Saya selalu mampir ke sini, siapa tahu Carter mau menjual temuan langkanya.
+187 Kadang barang yang sangat langka muncul dari galian di sini.
+188 Anda juga menggali? Kalau menemukan barang langka, saya beli.
+189 Hari ini dagangan kurang laku. Saya mau pulang.
+190 Semoga dagangan Anda laris.
+191 Saya berpikir mau ke Mineral Town. Di sana ada barang-barang menarik, lho.
+192 Cuaca begini kurang bagus untuk berdagang.
+193 Tadi pagi waktu berangkat tidak hujan... Ya sudahlah!
+194 Astaga! Hebat sekali! Kerja keras memang ada hasilnya! Ha, ha, ha!
+195 Oh, $1! Anda datang di saat yang tepat!
+196 Saya baru saja bercerita pada Tim soal hasil diet yang diajarkan Romana bulan lalu.
+197 Awalnya saya agak ragu...|Soalnya, dua kali sehari mata harus ditutup lalu berjalan sambil mengepakkan tangan...|Tapi katanya ilmu modern sudah membuktikan diet inilah yang paling manjur.|Jadi saya lakukan selama 10 hari, lalu saya naik ke timbangan badan baru saya...
+198 Dan percaya atau tidak!|Angkanya 80 pon!|Kerja keras saya tidak sia-sia! Ha, ha, ha!|Jangan-jangan angkanya mulai lagi dari 0?/Selamat!!
+199 Terima kasih, terima kasih. Saya akan terus berdiet!
+200 Mungkin kamu juga harus coba, Tim.
+201 Saya bukti hidup kalau ini manjur! Ha, ha, ha!
+202 Nah, saya tidak bisa seharian di sini. Saya harus memberi tahu Romana...
+203 Sampai nanti.
+205 B-benar juga, ya. Saya kira kali ini diet saya berhasil...
+206 Ya sudahlah.
+208 Karena diet sebelumnya gagal, awalnya saya agak ragu.|Soalnya, dua kali sehari mata harus ditutup lalu berputar seperti gasing sambil merentangkan tangan.|=|Jadi saya lakukan selama 10 hari, lalu saya naik ke timbangan baru untuk hewan...
+209 Dan ternyata!|Berat saya turun jadi 199 pon!|Tak sia-sia saya berkali-kali jatuh! Ha, ha, ha!|Timbangan itu cuma sampai 199, kan?/Selamat!!
+210 Saya percaya pada diet ini! Benar-benar manjur! Ha, ha, ha!
+212 Saya akui, dua kegagalan sebelumnya membuat saya curiga pada diet.|Apalagi diet ini mengharuskan menabrakkan badan ke kayu tebal 15 kali, dua kali sehari.|=|Jadi saya lakukan selama 10 hari, lalu saya naik ke timbangan elektronik baru saya...
+213 =|Berat saya turun jadi 200 pon!|Rumah saya hampir hancur karena temboknya saya tabrak, tapi tidak sia-sia!|Timbangannya sudah diisi baterai?/Selamat!!
+214 Karena sudah sering gagal, saya ragu pada diet ini.|Soalnya, dua kali sehari harus naik ke atap rumah Daryl dan menyentuh benda yang memercik itu.|=|Jadi saya lakukan selama 10 hari, lalu saya naik ke timbangan impor baru saya.
+215 Dan ternyata!|Berat saya tinggal setengahnya!|Tak sia-sia saya berkali-kali jatuh dari atap! Ha, ha, ha!|Itu timbangannya pakai kilogram, ya?/Selamat!
+216 Dengan semua kegagalan yang lalu, tentu saja saya ragu.|Soalnya, dua kali sehari harus ke pantai dan berteriak pada matahari 21 kali sambil berguling di pasir...|=|Jadi saya lakukan selama 10 hari, lalu saya naik ke timbangan canggih baru saya. (Semua fitur kesehatan terbaru ada!)
+217 =|Berat saya turun jadi 76 pon!|Tak sia-sia saya berteriak-teriak berlumur pasir! Ha, ha, ha!|Um, itu kan pengukur lemak badan?/Selamat!
+218 Karena sudah sering sekali gagal, saya benar-benar ragu.|Soalnya, setiap hari harus adu tatap dengan Murrey...|=|Jadi saya lakukan selama 10 hari, lalu saya naik ke timbangan seluruh badan pemberian Romana.
+219 Dan mengejutkan sekali!|Berat saya turun jadi 60 inci!|Tak sia-sia saya ditertawakan Murrey! Ha, ha, ha!|Itu kan pengukur tinggi badan?/Selamat!!
+220 Saya gagal terus, jadi pasti Anda paham kenapa saya ragu.|Soalnya, setiap hari harus menjaga makan dan berolahraga...|=|Jadi saya lakukan selama 10 hari, lalu saya naik ke timbangan lama yang sudah saya punya dari dulu.
+221 =|Berat saya turun sedikit!|Tak sia-sia saya berhenti makan es krim! Ha, ha, ha!|Hari yang indah! Tim, bagaimana kalau es krim untuk merayakannya? Bawakan saya satu nampan penuh!|Nanti beratnya naik lagi, kan?/Selamat!
+222 Er... Itu... Maksudnya...
+223 Aaaaggghh!
+224 Fiuh... Fiuh...
+225 Oh, halo, $1.|Kata $2, kalau tiap hari saya lari dari <$3] ke <$4], berat saya turun. Jadi saya mulai lari.|Ternyata jauh lebih berat dari dugaan saya!|Saya coba lari dari <$5], tapi jatuh dan berguling sampai ke penginapan. Parah sekali. Fiuh!|Nah, saya lanjut ke <$4]! Sampai nanti, $1.
+226 S-saya t-tidak sanggup mendaki bukit ini!|=

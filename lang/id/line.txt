@@ -1,0 +1,51 @@
+0 Selamat pagi.
+1 "$1, Hari $2. $3 sakit, jadi tidak bisa dijual."
+2 "$1, Hari $2. Tingkah $3 agak aneh. Mungkinkah dia bunting?"
+3 "$1, Hari $2. $3 sakit. Hari ini tidak ada Ramuan Ajaib."
+4 "$1, Hari $2. Tingkah $3 agak aneh. Jangan-jangan sudah bunting?"
+5 "Saat ini kita punya banyak:/[$1 $2 $3."]
+6 "Aku tak bisa menjual [Wol] di kota."
+7 "Aku hanya bisa menjual [hasil panen] dan [benih] yang kamu beri nama sendiri."
+8 "Ini keuntunganmu."|Kamu mendapat total $1G.
+9 "Pesanan batal: kandangnya penuh."
+10 "Ini uangmu kukembalikan dulu."|Kamu menerima kembali $1G.
+12 "$1, Hari $2. Sudah ada sapi yang bunting, jadi pesanan Ramuan Ajaibmu kubatalkan."
+30 Tanah yang sudah diolah.
+31 Benih $1 ditanam di sini.
+32 $1 bertunas di sini.
+33 $1 tumbuh di sini.
+34 $1 akan segera berbunga di sini.
+35 Bunga $1 mekar di sini.
+36 $1 ini sudah matang.
+37 $1 ini akan segera layu.
+38 $1 ini sudah mati.
+39 Pohon $1 yang masih muda.
+40 Kalau dicangkul, kamu bisa menanam benih di sini.
+42 Pohon $1 yang sudah besar.
+43 Tanaman ini perlu disiram.
+44 Tanaman ini kurang subur di musim ini.
+45 Tanaman ini kurang subur di dekat pohon.
+46 Sepertinya ini bisa segera dipanen.
+47 Kalau disiram, benihnya akan bertunas.
+48 Tanah ini sangat tandus.
+49 Tanah ini lumayan subur.
+50 Tanah ini luar biasa subur.
+51 Pakai cangkul kalau tanaman ini tak diperlukan.
+53 Wah! Ini tanaman yang tidak biasa!
+54 Hmm... Ini di luar kebiasaan!
+55 Hmm... Hasilnya kurang bagus...
+56 Aku pernah lihat yang ini.
+57 Sama... tapi tidak persis sama.
+58 Aku belum pernah lihat yang seperti ini.
+59 Pasti ini salah satu $1.
+60 Ini pasti salah satu $1 itu.
+61 Itu salah satu $1.
+62 $1 yang aneh, ya?
+63 Kenapa tidak kamu beri nama, $1?
+64 $1 itu musim yang bagus|untuknya.
+65 Yah, kira-kira begitu.
+66 Ini $1.
+67 Rasanya...$1.
+68 Musim tanam:|=
+69 Ini kenapa?'
+71 Gimana kalau aku sakit perut?!

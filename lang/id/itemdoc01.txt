@@ -1,0 +1,40 @@
+0 [$1 A ]/Musim tanam: Panas - Dingin.|Tumbuh di tanah apa saja. Laju tumbuh: Cepat.
+2 [$1 A ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Cepat.
+4 [$1 S ]/Musim tanam: Panas - Dingin.|=
+6 [$1 S ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Cepat.
+8 [$1 B ]/Musim tanam: Dingin - Semi.|Tumbuh di tanah apa saja. Laju tumbuh: Agak cepat.
+10 [$1 B ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak cepat.
+12 [$1 A ]/Musim tanam: Dingin - Semi.|=
+14 [$1 A ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak cepat.
+16 [$1 S ]/Musim tanam: Dingin - Semi.|=
+18 [$1 S ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak cepat.
+20 [$1 B ]/Musim tanam: Gugur - Dingin.|Tumbuh di tanah apa saja. Laju tumbuh: Agak lambat.
+22 [$1 B ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak lambat.
+24 [$1 A ]/Musim tanam: Gugur - Dingin.|=
+27 [$1 A ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak lambat.
+28 [$1 S ]/Musim tanam: Gugur - Dingin.|=
+30 [$1 S ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak lambat.
+32 [$1 B ]/Musim tanam: Gugur saja.|=
+36 [$1 A ]/Musim tanam: Gugur saja.|=
+40 [$1 S ]/Musim tanam: Gugur saja.|=
+44 =|Tidak tumbuh di tanah tandus. Laju tumbuh: Agak lambat.
+46 [$1 B ]/Bisa ditanam di musim apa saja, tapi tidak tumbuh di tanah tandus.|Laju tumbuh: Agak lambat.
+50 [$1 A ]/Bisa ditanam di musim apa saja, tapi tidak tumbuh di tanah tandus.|=
+54 [$1 S ]/Bisa ditanam di musim apa saja, tapi tidak tumbuh di tanah tandus.|=
+56 =|Tidak tumbuh di tanah tandus. Laju tumbuh: Agak cepat.
+58 =|Laju tumbuh: Agak cepat.
+116 [$1 B ]/Musim tanam: Dingin - Panas.|=
+120 [$1 A ]/Musim tanam: Dingin - Panas.|=
+124 [$1 S ]/Musim tanam: Dingin - Panas.|=
+140 =|Tidak tumbuh di tanah tandus. Laju tumbuh: Cepat.
+142 =|Laju tumbuh: Cepat.
+143 [$1 B ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Cepat.
+228 [$1 A ]/Musim tanam: Semi - Gugur.|=
+232 [$1 S ]/Musim tanam: Semi - Gugur.|=
+296 =|Tidak tumbuh di tanah tandus. Laju tumbuh: Agak cepat.
+308 =|Tidak tumbuh di tanah tandus. Laju tumbuh: Lambat.
+309 =|Tumbuh di tanah apa saja. Laju tumbuh: Lambat.
+310 =|Laju tumbuh: Lambat.
+311 [$1 B ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Lambat.
+315 [$1 A ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Lambat.
+319 [$1 S ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Lambat.

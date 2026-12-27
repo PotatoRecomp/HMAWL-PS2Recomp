@@ -1,0 +1,42 @@
+0 Baiklah, kujelaskan caranya. Tekan tombol <×] untuk melakukannya, tapi jangan asal-asalan.|Kamu harus melakukannya dengan lembut dan sepenuh hati.|Tapi jangan terlalu lama juga. Usahakan selesai dibersihkan dalam 60 detik.|Baiklah, kita mulai.
+1 Bagus sekali!
+2 Sudah cukup!
+3 Hasilnya kurang bagus, tapi aku menghargai niatmu. Terima kasih.
+4 Hasilnya biasa saja, tapi aku yakin Nina tetap menghargainya. Terima kasih.
+5 Ya, hasilnya lumayan bagus. Aku yakin Nina senang sekali. Terima kasih.
+6 Oh! Kamu membuat Nina bahagia sekali! Aku juga!|Aku tak tahu harus bagaimana membalasnya, tapi terima kasih banyak.
+7 Halo. Terima kasih sudah menjaga makamku tetap bersih. Aku senang.
+8 Zaman sekarang jarang ada orang sepertimu. Lain kali berusahalah lebih keras.
+9 Zaman sekarang jarang ada orang sepertimu. Lain kali berusahalah sedikit lebih keras.
+10 Zaman sekarang jarang ada orang sepertimu. Aku puas sekali. Terima kasih.
+11 Kujelaskan cara mainnya. Tekan saja tombol <×].|Makin sering kamu menekan tombol <×], makin banyak susu yang kamu minum. Gampang, kan?
+12 Oke, kita mulai.
+13 Siap... Awas...
+14 Mulai!
+16 Coba lihat...
+17 Pemenangnya $1.
+18 Selamat! Permainanmu bagus!
+19 Hei, anak muda. Mau main denganku?
+20 Begitu ya. Sayang sekali.
+21 Sungguh? Bagus! Kamu membuat kakek tua ini senang!
+22 Perlu kujelaskan aturan mainnya?
+23 Baiklah, kita mulai. Aku duluan.
+24 Oke, begini aturannya.
+25 Oke, kujelaskan sekali lagi aturannya.
+26 Kita bergiliran menaruh garis di papan untuk merebut wilayah.
+27 Kursornya digerakkan dengan stik analog kiri atau tombol arah.|Kalau menekan tombol $1○] sambil menggerakkan kursor, geraknya lebih cepat. Tekan tombol <×]|untuk menaruh garis.
+28 Kalau kamu mengepung suatu daerah dengan garismu, daerah itu jadi wilayahmu.
+29 Oh, hampir lupa. Garis hanya bisa ditaruh di tempat yang belum ada garisnya.
+30 Wilayah terkecil adalah satu segitiga, tapi cobalah merebut banyak sekaligus.|Kalau ada garis lawan di dalam wilayahmu, warnanya berubah jadi warnamu.
+31 Tapi kalau lawan punya wilayah di dalam daerah yang kamu rebut, wilayah itu tetap miliknya.
+32 Kamu bisa menyambung garis di tepi wilayahmu untuk merebut tempat baru.
+33 Kalau tidak ada lagi tempat untuk menaruh garis, permainan selesai.|Yang punya segitiga paling banyak di wilayahnya jadi pemenang.
+34 Oh, lupa. Kedua pemain punya batas waktu, jadi jangan terlalu lama berpikir.|Tapi kamu selalu punya beberapa detik untuk melangkah.
+35 Itulah aturannya. Mau kujelaskan sekali lagi?
+36 Maaf, waktumu habis. Kali ini aku yang menang.|Berhati-hati itu bagus, tapi kalau terlalu lama jadinya begini. Lain kali perhatikan waktunya.
+37 Sayang sekali. Kali ini aku yang menang. Hmm. Apa aku terlalu serius?|Tidak, cuma bercanda. Semoga kamu mau main denganku lagi.
+38 Hmm. Tadi itu nyaris. Kali ini aku yang menang. Kutunggu pertandingan ulangnya.
+39 Ha ha ha!/Aku menang!/Ho ho ho!|Tapi usahamu bagus. Dengan senang hati aku main lagi denganmu, anak muda.
+40 Sial!/Aku kalah!/Kamu hebat juga, anak muda.|Tapi lain kali hasilnya akan berbeda. Aku minta pertandingan ulang, jadi main lagi denganku, ya.
+41 Ho ho ho. Kali ini seri.|Kamu hebat juga, anak muda. Kapan-kapan main lagi, ya.
+42 =|Kamu boleh duluan.

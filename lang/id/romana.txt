@@ -1,0 +1,279 @@
+0 =|Kami baru mau memulai perayaan Tahun Baru. Mau bergabung?
+1 Terima kasih semua sudah datang hari ini. Semoga kalian bersenang-senang.
+2 Terima kasih semua sudah datang hari ini. Selamat Tahun Baru untuk kalian semua.
+4 Permisi, $1...
+5 Kalau tak ada yang dijual, sebaiknya tokomu jangan dibuka.
+6 Yah, kalau tak ada yang kamu jual, percuma belanja di sini.
+7 Kalau kamu bawa sesuatu untuk dijual, dengan senang hati kubeli.
+8 Terima kasih, aku cuma lihat-lihat.
+9 Barangnya sedikit, ya.
+11 Aku cukup suka $1 ini, tapi harganya berapa?|=
+12 Astaga. Terima kasih.
+14 Aduh, sayang sekali.
+15 Halo $1. Biasanya aku tidak sibuk, jadi silakan mampir kapan saja.
+16 Hari ini aku agak kurang enak badan. Aku sedang malas bicara.
+17 Bisa tolong tinggalkan aku sendiri?
+18 Kamu mulai membuatku kesal...
+19 Hari ini aku kurang enak badan. Sekarang aku tak ingin bicara.
+21 Selamat siang. Kadang aku berusaha jalan-jalan.
+22 Selamat siang. Kadang aku jalan-jalan.
+23 Selamat malam. Aku harus pulang. Aku lapar.
+24 Oh, halo $1. Malam ini kamu keluar larut sekali.
+25 Selamat malam. Kamu tidak mengantuk begadang selarut ini?
+26 Oh, halo $1. Terima kasih sudah datang. Anggap saja rumah sendiri.
+27 Wah, sedang apa di luar selarut ini?
+28 Oh halo, $1. Apa kabar?
+29 Astaga, itu untukku?
+30 Hi hi hi... Wah, itu salah satu kesukaanku. Terima kasih.
+32 Hm? Apa yang kamu bawa itu? Kelihatannya menarik.
+33 Itu salah satu kelemahanku...
+34 Wah, kelihatannya kurang enak, ya?
+35 Ugh! Tolong singkirkan itu!
+36 Itu tidak usah, terima kasih.
+37 Kenapa kamu tega begini pada wanita tua?
+38 Hm? Apa itu? Kelihatannya kurang menarik.
+39 Tidak, aku tak perlu itu, terima kasih.
+40 Anak yang manis sekali. Mirip sekali dengan Celia.
+41 Bilang "Halo Bibi Romana." Ayo.... Kamu pasti bisa...|Jarang bicara, ya?
+42 Anakmu dengan Celia pasti pintar. Aku yakin.
+43 Anak yang kelihatan sehat. Mirip sekali dengan Muffy.
+44 Anakmu dengan Muffy pasti sehat dan kuat. Aku yakin.
+45 Anak yang sopan. Mirip sekali dengan Nami.
+46 Anakmu dengan Nami pasti baik. Aku yakin.
+47 Anjing memang lucu, tapi aku sendiri lebih suka kucing...
+48 Anjingmu bisa atraksi?
+49 Anjing yang baik.
+50 Kucing tak suka kalau terlalu sering diganggu. Tapi mereka sering mengikutimu juga, ya.
+51 Aku suka sekali kucing-kucing kecil.
+52 Kucing itu menyenangkan, ya? Santai sekali mereka.
+53 Apa cuma aku yang ingin mengejar bebek tiap kali melihatnya lewat?
+54 Wah, bebeknya gemuk.
+56 Nanti tunjukkan padaku kalau itu sudah tumbuh, ya.
+57 Bisa tumbuh di kebunku tidak, ya.
+58 Itu hasil tanammu? Kelihatannya segar dan enak sekali.
+60 Susu itu dari Pertanian $1? Pasti segar sekali.
+61 Susu itu kelihatan segar.
+62 Keju itu buatanmu? Keju asli Pertanian $1?
+63 Keju itu banyak jenisnya, ya. Aku tak tahu apa-apa soal itu.
+64 Keju itu kelihatannya enak.
+65 Sebastian tahu banyak sekali soal keju, lho. Dia jago masak.
+66 Mentega itu buatanmu sendiri? Namanya "Mentega $1"?
+67 Belakangan ini aku berusaha mengurangi makanan berlemak. Paling tidak begitu kata Sebastian.
+68 Masakan yang memakai mentega itu enak.
+69 Boleh mentega itu untukku? Baiklah, tolong berikan ke Sebastian.
+70 Telur itu dari ayammu? Kelihatannya segar sekali.
+71 Aku suka sekali masakan telur.
+72 Wah wah. Aku tak tahu di sekitar sini ada ikan seperti itu.
+73 Ikan itu bisa dimakan? Tapi mentah? Tidak, terima kasih.
+74 Singkirkan. Baunya amis.
+75 Wah, kamu menemukannya di sekitar sini? Bisa dimakan?
+76 Tanaman itu bisa saja beracun, lho.|=
+77 Tanaman yang aneh.
+78 Wah, itu buatanmu untukku?
+79 Wah, terima kasih banyak. Kalau begitu kuterima.
+80 Oh, begitu. Kalau begitu makan saja sendiri.
+81 Cangkul itu mau kamu apakan? Percuma menggemburkan tanah di sekitar sini.
+82 Mau bekerja di ladang?
+83 Tolong jangan mengayunkan benda itu di sini.
+84 Wah, sabit itu masih agak baru.
+85 Jangan berkeliaran membawa itu.
+86 Sabit itu sudah sering kamu pakai. Rawat baik-baik.
+87 Bagaimana menurutmu penyiram itu? Kamu suka?
+88 Baguslah. Aku tahu kamu pasti suka. Ya, tentu saja.
+89 Hmm. Bentuknya memang aneh, kuakui. Tapi kalau sering dipakai, kamu pasti jadi suka.
+90 Itu penyiram dariku. Bentuknya mungkin aneh, tapi menurutku mudah dipakai.
+91 Itu penyiram dariku.
+93 Oh, kamu dapat penyiram baru? Kelihatannya jarang dipakai. Jangan lupa menyiram tanamanmu.
+94 Kalau sudah lama dipakai, penyiram itu jadi seperti bagian dari dirimu.
+95 Mungkin tak kelihatan, tapi dulu orang menyebutku ahli menyiram.
+96 Percuma memakai itu di sini.
+97 Astaga, tua sekali penyiram itu. Tapi pasti mudah sekali dipakai.
+98 Penyiram itu sudah sering dipakai.
+99 Waktu kecil, aku harus memerah sapi dengan tangan. Sekarang memang jauh lebih praktis.
+100 Eh, di sekitar sini tak ada sapi.
+101 Itu untuk mencukur dombamu?
+102 Mungkin sebaiknya kamu pakai untuk memotong rambut Cody. |Heh, heh.
+103 Pasti jadi lebih mudah mencukur domba.
+104 Alat cukur itu sudah lama sekali kamu pakai. Pasti buatannya bagus.
+105 Tak ada yang lebih menarik untuk ditunjukkan padaku?
+106 Mau ke mana membawa itu?
+107 Wah, batu yang tidak biasa. Mungkin cukup berharga.
+108 Batu itu untukku?
+109 Terima kasih. Akan kusimpan baik-baik.
+110 Oh... Hmph...
+111 Agak berdebu untuk barang antik.
+112 Kamu menemukannya di sekitar sini? Sebastian sering jalan-jalan, jadi mungkin dia lebih tahu dariku.
+113 Bisa dimakan tidak, ya.
+114 Wah, bukannya itu rekaman? Jarang sekali.
+115 Itu rekaman apa?
+116 Dulu aku sering mendengarkan rekaman.
+117 Itu semacam bumbu? Wah, pasti bisa membuat masakan yang enak sekali.
+118 Rasanya seperti apa, ya.
+119 Hm? Bunyi apa tadi? Gendang itu?
+120 Gendang yang aneh.
+121 Sepertinya Wally memenangkannya di suatu lomba.
+122 Wally sudah tidak mau itu lagi?
+123 Kalung yang aneh. Pasti ada sejarah menarik di baliknya.
+124 Tapi itu bukan seleraku.
+125 Aku tak ingat siapa yang memberikannya padaku...
+128 Petasan itu pasti cantik kalau dinyalakan.
+129 Kapan-kapan kita harus menyalakannya.
+130 Itu hadiah untuk seseorang? Aku jelas tak perlu, tapi...
+131 Itu mau kamu berikan ke siapa?
+132 Percuma menunjukkan itu padaku.
+133 Aku datang ke sini untuk menikmati masa tua dengan damai dan tenang.
+134 Ini rahasia kita berdua: aku cukup suka jahil. Aku suka menjahili orang-orang di sini.|Kamu juga hati-hati, ya. Heh heh.
+135 Kamu mengingatkanku pada mendiang suamiku. Kejadiannya sudah lama, tapi...|Dulu aku pernah berlayar naik kapal pesiar besar. Tapi kapalnya tenggelam. Cuma aku yang selamat.
+136 Semua orang hidup dengan banyak kenangan masa lalu.
+137 Pemberianmu itu nikmat sekali. Itu salah satu kesukaanku!
+138 Mungkin agak terlambat bilang ini, tapi aku benar-benar tak tahan pemberianmu waktu itu.|Kamu tahu, tidak?
+139 $1 darimu lumayan enak. Kapan-kapan aku mau lagi.
+140 $1 darimu hebat! Itu $1 terenak yang pernah kucoba!
+141 $1 darimu itu salah satu makanan kesukaanku.
+142 Susu darimu itu rasanya memang bergizi. Mungkin bagus untuk bayi.
+143 Susu darimu itu luar biasa. Benar-benar enak.
+144 Susu darimu itu lumayan enak, tapi mungkin lebih enak lagi kalau dibuat keju.
+145 Susu darimu itu rasanya luar biasa. Kamu harus mencoba membuat keju dari itu.
+146 Susu darimu itu kental dan enak sekali.
+147 Susu darimu itu lumayan enak, tapi menurutku lebih enak lagi kalau dibuat mentega.
+148 Susu darimu itu rasanya nikmat sekali. Tapi mungkin agak terlalu kental untukku.
+149 Keju darimu itu kental dan enak sekali. Aku mau lagi...
+150 Keju darimu itu agak bau. Tapi mungkin lama-lama aku suka.
+151 Mentega darimu itu kental dan enak sekali. Aku mau lagi...
+152 Mentega darimu itu agak bau. Sedikit terlalu tajam untukku...
+153 $1 darimu itu salah satu makanan kesukaanku. Itu buatanmu, kan?
+154 Masakan darimu itu buatanmu sendiri? Kamu belum sejago Sebastian.
+155 Ikan tangkapanmu untukku itu rasanya nikmat sekali.
+156 Tanaman liar darimu itu salah satu kesukaanku. Boleh beri aku lagi, lho.
+157 Tanaman liar darimu itu lumayan enak setelah dimasak Sebastian.
+158 =|Kamu sudah jadi petani sungguhan.
+159 Kamu pandai sekali menanam, ya? Menurutku kamu punya bakat alami.
+160 Kudengar kamu pandai sekali memasak. Menurutku kamu punya bakat alami.
+161 Kamu rajin mengurus hewanmu. Ya, kamu kelihatan lebih dewasa...
+162 Menanam pasti sulit. Tapi kelihatan kamu berusaha keras. Cukup lihat tanganmu, aku langsung tahu.
+163 Kamu sering memasak di rumah? Kudengar kamu jago sekali memasak.
+164 Sepertinya kamu sudah terbiasa bekerja di pertanian? Kamu kelihatan lebih santai.
+165 Kamu sudah terbiasa menanam, ya?|=
+166 Kudengar kamu cukup jago memasak. Aku ingin mencicipi masakanmu.
+167 Daerah ini sudah banyak berubah. Waktu aku dan Sebastian datang, belum ada rumah lain sama sekali.|Tapi tak lama kemudian muncul pertanian di seberang sungai, lalu Wally dan keluarganya.|Lalu... orang-orang aneh itu. Itu lho -- Kassey, Patrick, dan Cody. Mereka datang kira-kira bersamaan.|Lalu penginapan dan bar dibangun. Sekarang di sini cukup ramai.
+168 Omong-omong, pertanianmu sebenarnya sudah ada di sini sejak lama.|Tapi pemiliknya pergi entah ke mana dan membiarkannya kosong lama sekali.
+169 Lumina masih kecil sekali waktu datang ke sini, tapi sekarang sudah besar. Sulit dipercaya.|Dia cucuku, tapi terjadi sesuatu dan aku harus merawatnya.
+170 Wah, rasanya aku bisa tertidur di sini.
+171 Tiba-tiba aku jadi agak mengantuk...
+173 Di sini aku santai sekali. Minuman enak dan musik bagus.
+174 Jangan bilang Sebastian kalau kamu melihatku di sini.
+175 Ah, hari ini rasanya enak.
+176 Kadang aku agak kesepian tinggal di rumah tua yang besar ini. Karena itu aku suka sekali ada tamu.
+177 Belakangan ini aku makin sulit bepergian, tapi kalau cuacanya bagus kuusahakan jalan-jalan.
+178 Kalau senggang, datanglah menemui kami. Tapi kamu pasti cukup sibuk.
+179 Kadang aku suka mengunjungi berbagai orang.
+180 Kamu juga datang bertamu?
+181 Di hari seperti ini kuusahakan jalan-jalan.
+182 Rasanya enak sekali-sekali keluar rumah.
+183 Belakangan ini panas sekali. Tapi pasti tak seberapa dibanding panasnya kota.
+184 Di musim ini, hutan adalah tempat paling nyaman.
+185 Berjalan kaki itu baik sekali untuk badan, asal tidak berlebihan.
+186 Kapan-kapan datanglah menemui kami di Vila.
+187 Di musim ini sendi-sendiku sakit. Menjadi tua itu tidak enak.
+188 Hari ini dingin sekali.
+189 Cuaca begini kurang baik untuk orang seumurku.
+190 Dia sering berlatih, jadi pasti makin pandai.
+191 Aku sendiri suka sekali piano. Waktu muda aku sering main.
+192 Melihat Lumina bermain piano, aku teringat masa kecilku.
+193 Ssst! Dia sedang main.
+194 Bagaimana menurutmu? Lumina sudah sedikit lebih bagus, kan?
+195 Lagunya bagus, ya? Aku suka sekali yang itu.
+196 Mungkin aku harus mulai menarik karcis masuk...|Heheheh...
+197 Aduh, masa aku harus berobat ke dokter gadungan ini. Menjadi tua itu tidak menyenangkan.
+198 Sudah terus kubilang aku tidak sakit apa-apa.
+199 Menjadi tua itu bukan untuk orang yang lemah hati.
+200 Dari dulu aku tidak suka dokter.
+201 Sudah pernah kuceritakan? Aku sedang bertanding dengan dokter gadungan itu.|Hm? Tanding apa? Jelas, kan? Kami melihat siapa yang duluan mati!
+202 Aku lupa bilang, tapi dalam pertandinganku dengan dokter gadungan itu, yang mati duluan yang kalah. Dan aku benci kalah.
+203 Aku tidak keberatan mati, tapi tak sudi aku dikalahkan dokter gadungan itu.
+204 Aku selalu bertanding untuk menang, lho.
+205 Ingat pertandingan yang kuceritakan? Aku pasti hidup lebih lama dari dr. Hardy. Dokter kan tak bisa mengoperasi dirinya sendiri.
+206 Sejak sebelum pindah ke sini aku sudah terjebak dengan dokter gadungan itu. Terus kubilang aku sehat, tapi dia memaksa memeriksaku.
+207 Dr. Hardy itu punya nyali, kuakui. Bayangkan, bertanding denganku. Aku tak pernah kalah, lho.
+208 Dr. Hardy lebih keras kepala dari dugaanku. Yah, aku juga bisa begitu...
+209 Kalau dipikir-pikir, kamu juga makin tua, ya?
+210 Aku sedang sibuk makan camilan. Tolong diam.
+211 Sudah kubilang jangan ajak aku bicara. Kalau Sebastian dengar, aku ketahuan makan camilan.
+212 Kubilang diam.
+213 Kate sedang mewawancaraiku. Katanya dia mau menulis buku tentangku.
+214 Bukunya seperti apa, ya. Menurutku aku cocok jadi tokoh utama yang tragis...
+215 Nanti kalau bukunya terbit, harus baca, ya.
+216 Aku tak sabar menunggunya.
+218 Sepertinya lama sekali. Pasti buku yang ditulisnya hebat.
+219 Semoga dia selesai selagi aku masih hidup.
+220 Oh, begitu. Tapi sekarang sebaiknya jangan.
+221 Cuaca begini kurang enak untuk jalan-jalan. Ini payung untuk panas, lho. Payung cantik.
+222 Di sekitar sini bisa licin. Hati-hati melangkah.
+223 .........Lumina.
+224 Bagus. Kamu bisa memainkan musiknya persis seperti di kertas. Tapi cobalah sedikit lebih kreatif juga.
+225 Pasti menurutmu percuma nenek tua sepertiku punya barang bagus, ya?
+226 Oh, aku cuma bercanda.|=|Silakan lihat.
+227 Tidak, itu tidak dijual.
+228 Tentu saja. Itu cuma ada satu di dunia.
+229 Bisa dibilang begitu. Dia sangat menyukai Ronet.
+230 Pokoknya itu tidak dijual. Silakan pergi saja?
+231 Percuma kalau tidak dijual.
+232 Aku tak pernah bilang dia murid Ronet. Aku cuma bilang dia suka Ronet. Benar, kan?
+233 Tenang saja, pasti. Tapi biarpun kamu kembali membawa banyak uang, jawabanku tetap sama.
+234 Oh, si Van itu ada-ada saja!
+235 =|Ada yang mau kukatakan padamu. Apa, ya?
+236 Ah! Oh, |benar juga. Ada sesuatu untukmu.
+237 Waktu membersihkan lemari, aku menemukan penyiram lamaku. Di pertanianmu ada ladang, kan?|Jadi kupikir mau kuberikan padamu. Tidak apa-apa. Masih bisa dipakai. Sebastian! Sebastian!
+238 Bisa kamu antar penyiram yang kita temukan di lemari ke pertanian $1?
+239 Dulu kupakai untuk menyiram bunga.|Bentuknya agak aneh, tapi mudah sekali dipakai. Kamu pasti suka.
+240 =|Bagus sekali.
+241 Itu cuma penyiram tua, tapi semoga ada gunanya untukmu.
+242 Maafkan aku datang berkunjung begini.
+243 Tapi tadi kucing ini muncul di depan pintuku.|Aku sudah punya dua kucing...|Tapi aku tak tega mengusirnya.|Jadi kupikir mungkin kamu mau memeliharanya. Bagaimana?|Pelihara./Tolak.
+244 Hi hi hi. |Aku tahu kamu pasti mau!|Baiklah. Rawat dia baik-baik. Oh, |benar juga. Kamu harus memikirkan namanya.
+245 Oh... |Padahal kucingnya lucu sekali... Begitu.| Kasihan. Yah.|Kalau begitu sepertinya kami harus pulang.
+246 $1? Nama yang bagus. Bukan seleraku, tapi...|Tidak, tidak. |$1 sudah bagus.
+248 Rawat dia baik-baik! Hi hi hi.
+249 Siapa sangka dia pergi mendahuluiku?|Mungkin harusnya $1 kutantang ikut pertandinganku. Mungkin dia jadi hidup lebih lama...
+250 $1, tolong nyanyikan sesuatu untuk mendiang sahabat kita.
+251 Sebentar lagi aku harus tidur.
+253 Selamat malam. Hus! Biarkan wanita ini istirahat!
+254 Sebentar lagi aku mau pergi.
+255 Sekarang aku harus keluar. Jadi permisi dulu.
+257 ..............Astaga. Hi hi hi!
+258 Tidak! Menurutku itu indah! Jadi kamu sudah seumur itu? Astaga!
+259 Soal itu, Lumina...
+260 Aduh! Aduh, aduh, aduh!!|Bayangkan saja!
+261 Memangnya kamu bisa tenang kalau jadi aku? Lumina kecilku yang manis akan diambil dariku!
+262 $1, kamu yakin bisa membahagiakan Lumina?|Serahkan padaku!/........................
+263 Wah! Berani sekali kamu bilang begitu!
+264 Cuma bercanda!♪ Kamu takut?
+265 Wah! Kamu melamar Lumina tapi tidak yakin bisa membahagiakannya?!
+266 =|..........Cuma bercanda!♪ Sedikit lelucon saja.|Kamu jujur sekali, $1!
+267 Hohohoho! Kamu tidak suka leluconku?|Maaf...♪
+268 Tapi itu bukan sepenuhnya lelucon.|Lumina sangat berarti bagiku.
+269 Lumina.
+270 Jadi orang yang kamu cintai itu $1, ya?|Aku tahu dia pria yang baik dan jujur, tak diragukan lagi. Yah, sejauh ini.
+271 Ya, tentu saja. Pergilah bersama $1.|Bisa menghabiskan hidup bersama orang yang kamu cintai.
+272 itu hal yang paling baik, paling indah... dan paling sulit di dunia.
+274 Tolong bahagiakan Lumina.
+275 Ehem! Akan tetapi!
+276 Kalian belum boleh menikah sekarang.|Lumina harus belajar banyak hal dulu sebelum menikah.|Dan tentu saja, akulah gurunya.
+277 Oh, dan Lumina...
+278 Tadi kamu sempat memanggilku "nenek", kan?
+279 Nanti kamu akan kumarahi habis-habisan. Bersiaplah.
+280 Anak itu harus kudidik dengan keras. Hi hi hi...
+281 Oh, $1! Ini Bibi Romana! Apa kabar, manis?
+282 Ya, anak baik.♪ Senang ya main bersama Ayah!♪
+283 Lumina sudah cukup tegas sebagai ibu?
+284 Aduh. Aku baru sadar. Anak ini... "cicitku"...|Andai tadi tidak terpikir.
+285 Tumbuhlah besar dan kuat!
+286 Jaga baik-baik anak ini dan Lumina.
+287 Aku menemukan sesuatu yang aneh di lemari lantai dua.|Itu pemberian orang waktu aku muda. Siapa yang memberikannya, ya?|Pokoknya, kupikir mungkin kamu suka barang tua seperti ini. Ambil saja, ya?
+288 Hari ini tokonya tidak buka?
+289 Aku tak sabar menunggu tokonya buka.
+290 Rasanya enak sekali-sekali belanja sepuasnya.
+291 Kalau ada barang langka, biar kuambil...|...Asal jangan bilang Sebastian.|Hi hi hi!
+292 $1, aku tahu kamu sudah menunggu. Tolong jaga Lumina baik-baik.|Tapi... Sayangnya dia masih berlatih jadi pengantin. Aku cuma mau memberimu kabar perkembangannya.
+293 Lumina... Masih banyak sekali yang harus kuajarkan padamu.
+294 Sebastian. Dia sudah banyak belajar, tapi kita tetap harus menjaganya.

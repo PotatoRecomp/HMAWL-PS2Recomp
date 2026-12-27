@@ -1,0 +1,52 @@
+0 Mesin Benih
+1 Freezer
+2 Kulkas
+3 Rak
+4 Peti Hasil Panen
+5 Peti Hasil Ternak
+6 Buku Kas
+8 Kotak Barang
+9 Mesin Pakan
+10 Mesin Mentega
+11 Mesin Keju
+12 Mesin Pupuk
+13 Kolam
+14 Ruang Olahan
+15 Ruang Perah
+16 Ruang Tamu
+17 Dapur
+18 Kamar Tidur
+19 Kamar Anak
+20 Kandang Ternak
+21 Kandang Ayam
+22 Bengkel
+23 Gudang Alat
+24 Gudang Makanan
+25 Inkubator
+26 Hutan
+27 Laut
+28 Sungai
+29 Kota Sebelah
+30 ==
+31 Kota
+32 Kebun Vesta
+33 ==
+34 Vila
+35 ==
+36 Bukit Makam
+37 Pantai
+38 Mata Air
+39 Rawa Kura-kura
+40 Air Terjun
+41 Situs Galian
+42 Jembatan
+43 Sumur
+44 Ladang Tandus
+45 Ladang Bagus
+46 Ladang Subur
+47 Padang Rumput
+48 Rak Alat
+49 Halaman Ayam
+50 Rumahmu
+51 Rumah Anjing
+7 Sampah

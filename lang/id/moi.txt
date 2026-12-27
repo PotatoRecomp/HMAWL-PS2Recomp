@@ -1,0 +1,134 @@
+1 Banyak makanan di sini, Moi.
+2 Kamu ambil juga, Moi!|Er, tolong kembalikan./Teruskan.
+4 Kubawa pulang ah, Moi.|Er, tolong kembalikan./Semoga suka.
+5 Ini tempat pakanmu? Maaf, Moi.
+6 Nih, Moi.
+7 Maaf, Moi.
+8 Nanti aku kembali, Moi.
+9 Aku mengumpulkan banyak makanan, Moi.
+10 Ini untukmu, Moi.
+11 Hari ini makanannya lebih banyak, Moi! Nanti aku kembali, Moi.
+12 Di sana banyak telur, Moi. Nih, ambil satu, Moi!
+13 Banyak makanan di sini, Moi!|Nanti aku kembali, Moi!
+14 Lihat apa yang kutemukan di hutan, Moi! Nih, ambil satu, Moi!
+15 Enak juga, Moi! Nanti aku ke sini lagi, Moi!
+16 Nanti aku ke sini lagi, Moi!
+17 Uangku sudah terkumpul, Moi. Aku mau pulang ke keluargaku, Moi.
+18 Makasih atas semua bantuanmu, Moi!|Nih, ini untukmu, Moi!
+20 Selamat tinggal, Moi...
+21 ! Minum dulu ah sebelum pergi, Moi...
+22 Uangku habis semua di bar, Moi.|Aku perlu bantuanmu lagi, Moi!
+23 Aku mau pulang ke keluargaku, Moi! Tapi tak punya uang, Moi!|Bantu aku, Moi!|Nih 1G./Nih 50G./Nih 100G./Maaf...
+26 Fiuh, makasih, Moi... Datang lagi, Moi!
+27 Wah, makasih banyak, Moi!
+28 Kamu baik sekali, Moi!|Selangkah lebih dekat ke rumah, Moi!|Makasih banyak, Moi!
+29 Datang lagi, Moi!
+30 Tapi aku tak bisa pulang ke keluargaku, Moi... Lain kali bantu ya, Moi...
+31 Uangmu tidak sebanyak itu, Moi.|Sedikit pun tak apa, Moi!|=
+32 Makasih atas semua bantuanmu, Moi... Selamat tinggal, Moi...
+33 Griffin, nyanyikan sesuatu untuk $1, Moi!
+34 ==
+35 ==
+36 ==
+37 Hmm, tak ada apa-apa, Moi.
+38 Nanti kubawakan sesuatu, Moi.
+39 Tak ada yang bagus, Moi.
+40 Nanti kubawakan yang lebih bagus, Moi.
+41 Aku mau $1 itu, Moi. Gimana?|Kukurangi jadi $2G./Harganya $3G.../Ini tidak gratis, tahu!
+42 Harus bayar? Tidak jadi, Moi.
+43 Aku tidak beli apa-apa, Moi.
+44 Hei, apa itu? Bagi dong, Moi.
+46 Aku kurang enak badan, Moi.
+47 Capek, Moi.
+48 Itu tidak lucu, Moi.
+49 ==
+50 Hai. Moi.
+51 Itu mau dikasih ke aku?
+52 Moooi Moi, asyik♪
+53 Tidak, makasih, Moi.
+54 Kelihatannya enak, Moi.
+55 Hei, kelihatannya enak, Moi... Kasih ke aku, ya?
+56 Kalau begitu kulihat saja, Moi.
+58 Itu tak ada gunanya buatku, Moi.
+59 Lebih baik makanan, Moi.
+60 Lucu juga, Moi.
+61 Aku jadi ingat anak-anakku, Moi.
+62 Aku takut anjing, Moi...
+63 Aku suka hewan, Moi.
+64 Kucing itu lembut sekali--dan kelihatannya enak, Moi.
+65 Mmm, kucing yang kelihatannya enak...Moi.
+66 Aku mau telurnya, Moi.
+67 Cepat besar dan bertelur, Moi!
+68 Cepat besar dan kuat, Moi.
+70 Kalau sudah tumbuh nanti kuambil, Moi.
+71 Aku tidak perlu benih, Moi.
+72 Moi. Apa itu?
+73 Aku tidak perlu itu, Moi.
+74 Batunya bagus, Moi. Tapi tak bisa dimakan, Moi...
+75 Bunganya cantik, Moi. Tapi tak bisa dimakan, Moi...
+76 Aku tak suka baunya... Moi.
+77 ==
+78 Gendangnya bagus, Moi.
+79 Itu emas, Moi?
+80 Cantik, Moi.
+81 Itu bisa dimakan, Moi?
+82 Terus kenapa? Moi...
+83 Kamu tahu Lembah Po-Po?
+84 Sungguh?! Aku dari sana, Moi.
+85 Memang tak ada yang tahu, Moi.
+86 Aku tersesat dan tak bisa pulang ke Lembah Po-Po, Moi.
+87 Aku mau menabung lalu pulang ke keluargaku, Moi.
+88 Kudengar di luar sana ada yang uangnya banyak, Moi.
+89 Kudengar di luar sana ada|yang baik sekali, Moi. Aku ingin bertemu, Moi.
+90 Kudengar di luar sana ada yang membuat banyak sekali makanan, Moi. Bagi aku dong, Moi.
+91 Kudengar di luar sana ada yang sayang sekali pada hewan, Moi. Pasti baik sekali, Moi.
+92 Kudengar di luar sana ada yang menggali banyak batu cantik, Moi.
+93 Kudengar di luar sana ada yang jago memancing, Moi. Aku lapar ingin ikan, Moi.
+94 Kudengar ada yang banyak berjalan, Moi. Aku tak mau kalah, Moi! Aku mau jalan ke Lembah Po-Po, Moi.
+95 Kudengar di luar sana ada yang hidupnya panjang sekali, Moi.|Aku tak mau kalah, Moi! Aku mau hidup sampai mati, Moi.
+96 Kudengar di luar sana ada yang suka sekali memancing, Moi.|Andai ikannya diberikan padaku...
+97 Kudengar di luar sana ada yang seleranya jelek sekali, Moi.
+98 Kudengar di luar sana ada yang punya banyak rumah besar, Moi. Aku cuma perlu tempat tidur, Moi.
+99 Kudengar di luar sana ada yang hasil kerjanya bagus sekali, Moi.
+100 Makanan darimu enak sekali, Moi. Kapan-kapan bagi lagi.
+101 Tak sabar aku ingin pulang, Moi.
+103 Kadang di sini ada makanan, Moi.
+104 Kadang di sini ada minuman juga.
+105 Aku suka tempat ini, Moi.
+106 Sudah hangat dan enak, Moi.
+107 Brad dan Janet baik-baik saja, Moi. Kamu tahu Brad dan Janet?|Mereka selalu di sini, terbang mengelilingiku... Kami selalu bersama, Moi.
+108 Aku lapar, Moi.
+109 Aku mau pulang, Moi.
+110 Panas, Moi.
+111 Di Lembah Po-Po lebih sejuk, Moi.
+112 Tempat ini mirip Lembah Po-Po, Moi. Tapi aku tetap mau pulang, Moi.
+113 Kadang aku teringat keluargaku, Moi. Aku harus pulang, Moi.
+114 Dingin, Moi.
+115 Brad dan Janet kurang sehat, Moi.
+116 Bagi sesuatu dong, Moi.
+117 Andai aku punya ikan, Moi.
+118 Di tempatmu banyak makanan, Moi.
+119 Di tempatmu ada orang bermata sipit yang suka memelototiku, Moi...|Aku tak bisa ke tempatmu lagi, Moi...
+120 Aku takut orang bermata sipit itu, Moi...
+121 Banyak makanan di sini, Moi.
+122 Banyak ikan di sungai, Moi! Mau kutangkap, Moi Moi!
+123 Ikan itu enak sekali, Moi!
+124 Di Lembah Po-Po juga banyak ikan, Moi.|Memancing itu keahlianku, Moi Moi.
+125 Nanti aku kembali, Moi.
+127 Kalau ketemu lagi, kubawakan untukmu.
+129 Moi Moi... Moooi, sekarang tak bisa kubawa, Moi.
+130 Hei, kamu punya teman, Moi?|Punya./Kamu temanku... Moi...?
+131 Oh ya? Aku juga punya, Moi. Mereka di Lembah Po-Po, Moi. Tapi kamu temanku juga...Moi.
+132 Sungguh, Moi?! Senangnya, Moi! Kamu orang baik.
+133 Kamu temanku, Moi. Tapi aku tetap rindu Lembah Po-Po, Moi...
+134 Besar sekali, Moi.
+135 Dari sinilah aku datang, Moi.
+136 Sungainya besar sekali, Moi... Sungai di Lembah Po-Po tidak sebesar ini, Moi.
+137 Di sini juga ada ikan, Moi.
+138 Ini lebih besar dari sungai, Moi...
+139 Tak bisa menangkap ikan, Moi...
+140 Matahari sudah terbenam, Moi. Sebaiknya cepat tidur...Moi.
+141 Halo...Moi. Santai dulu di sini, Moi.
+142 Kamu temanku, Moi. Santai dulu di sini, Moi.|Ini rumahmu?/Makasih, oke.
+143 Rumahku yang sebenarnya di Lembah Po-Po, Moi. Ini rumahku di sini, Moi.
+144 Anggap saja rumah sendiri, Moi.

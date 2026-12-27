@@ -1,0 +1,203 @@
+0 Musim Semi
+1 Musim Panas
+2 Musim Gugur
+3 Musim Dingin
+4 Awal Mula
+5 Kelahiran
+6 Masa Panen
+7 Hidup Bertani
+8 Perjalanan
+9 Senja
+10 Surga
+11 Semua
+12 Makanan
+13 Benih
+14 Panen
+15 Ternak
+16 Alat
+17 Lainnya
+18 Mulai Baru
+19 Lanjutkan
+20-23 ==
+24 Sapi
+25 Domba
+26 Kambing
+27 Ayam
+28 Anak Ayam
+29 Bebek
+30 Anak Bebek
+31 Ya/Tidak
+32 Ya     Tidak
+47 Tahun $1 $2
+50 Hari
+51-52 ==
+69 Ramuan Ajaib
+72 Banteng Sendiri
+73 Banteng Luar
+74 ==
+75 Pembuka
+76 Menu Utama
+77 Sup
+78 Penutup
+79 Parah
+80 Jelek
+81 Biasa
+82 Bagus
+83 Hebat
+84 [Musim Semi]
+85 [Musim Panas]
+86 [Musim Gugur]
+87 [Musim Dingin]
+125-139 ==
+144-145 ==
+146 Nyala
+147 Mati
+148 Suara
+149 Panduan Tombol
+150 Getaran
+181-182 ==
+201 "Aku Cinta Hewan"
+202 "Kambing Sahabat Kita"
+203 "Membuat Susu Lezat"
+204 "Tanaman Tepi Pantai"
+205 "Tanaman Liar yang Lezat"
+206 "Merawat Tanahmu"
+207 "Olahraga Dunia"
+208 "Lari\Lompat\Lempar"
+209 "Pengantar Olahraga"
+210 "Alat Musik"
+211 "Kisah Hidup G. McCoy, Komponis Ternama"
+212 "Ensiklopedia Lagu Anak"
+213 "Semua Tentang Warna"
+214 "Melukis untuk Anak"
+215 "Memakai Warna dengan Tepat"
+216 "Misteri Matematika"
+217 "Semua Tentang Bintang"
+218 "Kamus Anak"
+219 "Komik Whizbang"
+220 "Tujuh Keajaiban Dunia"
+221 "Baju Baru Sang Raja"
+222 "Hewan-Hewan Laut"
+223 "Hewan Langka"
+224 "Ensiklopedia Susu"
+225 "Tanaman Berbahaya, Bagian 1"
+226 "Tanaman Berbahaya, Bagian 2"
+227 "Menyiram dengan Benar"
+228 "Olahraga Bulanan, Vol 1"
+229 "Olahraga Bulanan, Vol 5"
+230 "Pengantar Angkat Beban"
+231 "Bermain Seruling Rumput"
+232 "Sang Pemain Band"
+233 "Kamus Musik"
+234 "Menata Interior"
+235 "Mode Bulanan, Vol 5"
+236 "Pengantar Desain"
+237 "Teori Kinetik"
+238 "Tubuh Manusia"
+239 "Ilmu Bumi"
+240 "Anatomi Bergambar"
+241 "Gairah Malam"
+242 "Tren Terbaru"
+243 "Majalah Anjing, Edisi Gugur"
+244 "Kuda Bergambar"
+245 "Penyakit Hewan"
+246 "Katalog Alat Pertanian"
+247 "Bioteknologi"
+248 "Pertanian Modern, Vol 3"
+249 "Olahraga Bulanan, Vol 27"
+250 "Bintang Olahraga Ternama"
+251 "Kedokteran Olahraga"
+252 "Pertama Kali di Panggung"
+253 "10 Lagu Teratas"
+254 "C Kres Minor"
+255 "Asyiknya Memahat"
+256 "Majalah Seni, Vol 7"
+257 "Pengaruh Warna"
+258 "Teori Kekacauan"
+259 "Semua Tentang Entropi"
+260 "Robotika dan Kecerdasan Buatan"
+261 "Acara Istimewa"
+262 "Jalan-Jalan"
+263 "Meracik Minuman: Asyik dan Untung"
+265 Sakit
+266 Bunting
+267 Dijual
+268 Sudah Dibuahi
+269 Diisolasi
+270 Dijadwalkan Ramuan Ajaib
+271 Ulang Tahun $1♥
+275 Toko $1 buka♥
+276 Festival Tahun Baru/★10AM sampai 9PM di Vila★
+277 Festival Musim Panas/★10AM sampai 5PM - Batal kalau hujan. ★
+278 Festival Panen/★Siang sampai jam 5★
+279 Hari Blue Bar
+280 Festival Malam Bintang/★7PM sampai 11PM - Batal kalau salju★
+281 Pertanian $1
+282 Rumah
+287 Pembuat Kembang Api
+288 Rumah Seniman
+289 Rumah Ilmuwan
+293 Tenda Gustafa
+296 Pilih Memory Card
+297 Pilih Buku Harian untuk disimpan
+298 Pilih Buku Harian untuk dibuka
+299-300 ==
+304 Hasil Panen
+307 Aset
+309 Barang
+310 Temuan
+311 Ikan
+312 Rekaman
+313 Hasil $1
+314 Rebut Wilayah
+315 Bersih Makam
+316 Minum Susu
+317 $1$2  $3 menang $4 kalah
+318 Berapa kali membersihkan makam $1
+319 Waktu Terbaik  $1 detik
+323-330 ==
+331 Kondisi $1
+333 Keahlian
+334 Kesukaan
+335 Perasaan $1
+336 Hasil Latihan
+337 Botol susu       $1
+338 Mutu susu        $1
+345 Cukur wol  $1
+346 Oke
+347 Belum
+348 Mutu Wol      $1
+349 Emas
+355 Pendatang Baru
+358 Makanan
+364 Peta Kota
+365 Keterangan Barang
+366 Pesan Hewan atau Ramuan Ajaib
+367 Pesan Barang
+370 Pesan Bangunan
+371 Jual Hewan
+372 Buku Kas
+373 Barang Pesanan
+374 Formulir Pesanan
+375 Peti Hasil Panen
+377 Peti Hasil Ternak
+382 Keluarga dan Piaraan
+383 Bangunan
+384 Ternak
+385 Unggas
+386 Hasil Ternak
+387 Hasil Panen
+390 Mini-game
+391 Bisa dipasang
+392 Uang $1 G
+393 Memuat...
+394 Banteng Normal
+395 Sapi Normal
+396 Banteng Star
+397 Sapi Star
+398 Banteng Brown
+399 Sapi Brown
+400 Banteng Marble
+401 Sapi Marble
+402 Ayam Jantan
+403 Ayam Betina

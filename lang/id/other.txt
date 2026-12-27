@@ -1,0 +1,434 @@
+1 Tak ada gunanya menambah pupuk lagi!
+2 Takakura meninggalkan pesan ini:|"Kubawakan hewan barumu, tapi kamu sedang tidur, jadi kutaruh di <$1]. Beri dia nama."
+3 Takakura meninggalkan pesan ini: "Ramuan Ajaib sudah diberikan sesuai permintaan. Beberapa hari lagi dia mestinya bunting."
+4 Kamu bisa memelihara bebek di sini bersama ayam.
+6 ...Beberapa tahun kemudian...
+7 Apa kabar, kawan lama?
+8 ...Yah, di tempatmu sana kamu tak perlu memikirkan hal seperti itu, ya.
+9 Waktu $1 menikah dengan putramu,|keadaan pertaniannya, yah, bisa dibilang jauh dari bagus...
+10 Tapi $1 dan yang lain membantu membangun dapur yang bagus.|Cuma sepertinya mereka tak sempat memikirkan hiasannya.
+11 Ayah $1 membantu membangun dapur yang bagus untuk putrinya.|Cuma sepertinya dia tak sempat memikirkan hiasannya.
+13 Putramu bekerja keras. Pertaniannya baik-baik saja.
+14 $1 tampak senang sekali dengan dapur barunya.
+15 Dulu $1 tak begitu pandai memasak, tapi berkat dapur barunya, makin hari makin pandai.
+16 $1 senang sekali dengan dapur barunya.
+17 Cucumu sudah mulai bicara. Umur segini lucu sekali. Siapa ya nama yang mereka pilih?
+18 =|Oh iya, namanya $1.|Mirip sekali dengan $2.
+19 Semua orang tua punya harapan untuk anaknya. Kira-kira apa harapan mereka, ya?
+20 Kabur./Tetap di sini.
+21 Kabur.
+22 Versi Baru/Versi Yoshioka
+23 Hei, ke sini sebentar.
+24 Permisi...
+25 Maaf, permisi...
+26 Permisiii...
+27 Hmm, sebaiknya jangan buka toko kalau tak punya barang untuk dijual.
+28 Hari ini sudah habis terjual? Kalau begitu tutup saja tokonya.
+29 Kalau tak ada barangnya, tak ada gunanya buka toko...
+30 Tak ada yang bisa dijual?
+31 Aku cuma lihat-lihat, terima kasih.
+32 Barangnya tidak banyak, ya?
+33 Sudah kubilang, cuma lihat-lihat.
+34 Aku suka $1 ini, tapi harganya berapa?|Untuk kamu, $2G./Harganya $3G./Ini tidak dijual.
+35 Sungguh? Murah sekali.
+36 Oke, terima kasih.
+37 Agak mahal, tapi... Oke.
+38 Sepertinya tidak jadi.
+39 Aku mau $1 ini, tapi harganya berapa?|=
+40 Tidak, cuma lihat-lihat.
+41 Apa kabar?
+42 Halo, $1.
+43 Aku sedang kurang enak badan. Aku tak mau bicara.
+44 Hari ini aku kurang enak badan.
+45 Sudah kubilang aku tak mau bicara.
+46 Jangan ganggu aku.
+47 Hari ini aku lelah.
+48 Ada perlu apa...?
+49 Ini konyol. Benar-benar konyol.
+50 Sudah kubilang, hari ini aku lelah!
+52 Halo, apa kabar?
+53 Halo.
+54 Selamat malam.
+56 Malam-malam begini sedang apa?
+57 Selamat datang...
+59 Kamu juga ada urusan di sini?
+60 Oh, itu salah satu kesukaanku. Boleh untukku?
+61 Sungguh? Terima kasih.
+63 Kelihatannya lezat.
+64 Barangmu bagus juga. Boleh untukku?
+65 Aku suka sekali yang seperti itu.
+66 Kamu menyuruhku memakan itu? Kamu mau membuatku kesal, ya?
+67 Ih. Singkirkan itu.
+68 Apa itu?? Kenapa tidak dibuang saja?
+69 Dapat dari mana benda seperti itu?
+70 Lucunya. Mirip Celia.
+71 Anakmu dan Celia pasti pintar.
+72 Lucunya. Mirip Muffy.
+73 Anakmu dan Muffy pasti lucu dan pintar.
+74 Lucunya. Mirip Nami.
+75 Anakmu dan Nami pasti cerdas.
+76 Kalau dilatih, anjing bisa belajar banyak trik.
+77 Anjingnya lucu.
+78 Kucing itu agak pendendam. Kalau terlalu sering diganggu, dia tak akan suka kamu.
+79 Kucingnya lucu.
+80 Itu ayam dari pertanianmu?
+81 Anak ayamnya lucu sekali.
+82 Lucunya.
+85 Bebeknya lucu.
+86 Kalau diperhatikan baik-baik, bebek itu lucu juga.
+87 Kalau benih itu ditanam, jadi tanaman apa, ya?
+88 Itu semacam benih?
+89 Itu hasil pertanianmu? Sekali-sekali beri aku juga, ya.
+90 Jenis tanaman itu banyak sekali, ya.
+91 Itu susu dari pertanianmu? Pasti segar.
+92 Rasa susu berubah tergantung jenis sapi dan cara merawatnya.
+93 Keju itu buatan pertanianmu? Keju asli Pertanian $1. Benar, kan?
+94 Rasa keju berbeda-beda tergantung susu yang dipakai.
+95 Mentega itu buatan pertanianmu, kan? Mentega asli Pertanian $1. Benar?
+96 Rasa mentega berbeda-beda tergantung susu yang dipakai.
+97 Mutu telurnya tergantung cara ayamnya dipelihara.
+98 Telur ayam dan telur bebek kelihatan sama, ya?
+99 Ikan itu tangkapanmu sendiri? Hebat!
+100 Ikannya bagus.
+101 Itu tanaman liar dari sekitar sini? Rasanya bisa lezat sekali kalau dimasak.
+102 Di sekitar sini ada beberapa tanaman liar yang langka. Itu salah satunya.
+103 Itu masakanmu? Kelihatannya lezat.
+104 Kamu bisa masak?
+105 Masakannya kelihatan enak.
+106 Cangkulnya unik. Kelihatannya berat sekali.
+107 Cangkul seperti itu jarang kelihatan.
+108 Cangkul itu sudah sering dipakai. Tapi kamu tahu cara memakainya dengan benar?
+109 Cangkul itu benar-benar sudah makan asam garam.
+110 Cangkul itu kelihatannya masih baru. Kamu harus lebih sering memakainya.
+111 Kamu belum sering memakai cangkul itu, ya?
+112 Sebentar lagi cangkulmu akan enak dipakai.
+113 Mau ke mana bawa cangkul?
+114 Itu cangkulmu? Kelihatannya sudah sering dipakai.
+115 Kelihatannya mudah dipakai.
+116 Sabitnya benar-benar unik. Tapi kelihatannya susah dipakai.
+117 Sabit yang ganjil.
+118 Sabit itu kelihatannya tajam. Jangan diayun-ayunkan begitu.
+119 Sabit yang aneh.
+120 Itu sabitmu? Kamu harus lebih sering memakainya.
+121 Sabit itu masih cukup baru.
+122 Sebentar lagi sabitmu akan enak dipakai.
+123 Jangan jalan-jalan sambil bawa sabit.
+124 Itu sabitmu? Kelihatannya bagus.
+125 Sabit itu kelihatannya tajam sekali.
+126 Itu penyiram? Bentuknya aneh.
+127 Penyiram yang aneh.
+128 Kamu belum sering memakai penyiram itu, ya? Tanamanmu harus disiram tiap hari.
+129 Penyiram itu masih baru, ya?
+130 Penyiram juga makin sering dipakai makin mudah digunakan.
+131 Mau menyiram tanaman?
+132 Penyiram itu sudah tua, ya? Tapi kelihatannya mudah sekali dipakai.
+133 Penyiram itu sudah cukup sering kamu pakai.
+134 Mesinnya aneh. Oh, pemerah susu. Begitu ya.
+135 Pemerah itu masih baru, ya?
+136 Itu yang kamu pakai memerah sapimu tiap hari?
+137 Mau ke mana bawa pemerah itu?
+138 Pemerah itu sudah usang. Tapi sapi mungkin suka barang yang sudah mereka kenal.
+139 Pemerah itu sudah sering sekali dipakai.
+140 Dulu rambutku dipotong pakai alat cukur.
+141 Itu alat cukur manual?
+142 Alat cukur itu masih cukup baru. Hadiah untuk dombamu, mungkin?
+143 Kamu belum sering memakai alat cukur itu.
+144 Dengan itu mencukur domba pasti mudah.
+145 Kamu mau memotong rambutku?
+146 Alat cukur itu sudah sering dipakai. Kelihatannya juga mudah sekali digunakan.
+147 Alat cukurmu sudah tua, ya.
+148 Alat baru memang susah dipakai, tapi lama-lama jadi mudah.
+149 Kalau dapat alat baru, rasanya jadi semangat, kan?
+150 Itu harus kamu manfaatkan baik-baik.
+151 Alat yang bagus membuat pekerjaanmu jauh lebih mudah.
+152 Kita bisa tahu banyak soal seseorang dari alatnya. Menurutmu begitu juga, kan?
+153 Alatnya sudah agak tua.
+154 Batumu unik juga. Mungkin bisa dijual.
+155 Batunya cantik.
+156 Benda apa itu? Kamu temukan di mana?
+157 Kelihatannya agak seram.
+158 Kudengar beberapa tanaman liar di sekitar sini punya khasiat misterius.
+159 Kamu temukan di sekitar sini?
+160 Itu piringan hitam, ya? Jarang ada di sini.
+161 Itu bukan untuk dilempar, lho.
+162 Itu semacam bumbu? Pasti dari $1, kan?
+163 Pasti enak untuk banyak masakan.
+164 Bunyinya lucu.
+165 Gendangnya aneh, ya?
+166 Bukankah itu medali yang dulu dimenangkan Wally?
+167 Medalinya cantik.
+168 Kalungnya kelihatan aneh. Pasti ada cerita di baliknya.
+169 Kalungnya cantik.
+170 Itu... Kelihatannya seperti not musik.
+171 Kenapa kamu tunjukkan itu padaku?
+172 Kembang api? Pasti buatan Kassey, kan? Atau Patrick?
+173 Kembang apinya besar sekali.
+174 Itu hadiah untuk seseorang? Hmm...
+175 Tak ada gunanya menunjukkan itu padaku.
+181 Kamu tahu, kudengar pemilik pertanian di Mineral Town kaya sekali.
+182 Kudengar pemilik pertanian di Mineral Town terlalu serakah.
+183 Katanya petani di Mineral Town disukai sekali oleh warganya. Benarkah itu?
+184 Kudengar petani di Mineral Town baik sekali orangnya. Mungkin dia akan mencalonkan diri jadi wali kota.
+185 Menanam sebanyak itu tapi masih sempat merawat hewan. Oh, maksudku petani di Mineral Town.
+186 Kudengar kabar $1 sudah mengirim semua jenis hasil panen.
+187 Sepertinya petani di Mineral Town baik sekali pada hewannya.
+188 Hewan di pertanian $1 pasti bahagia. Mereka dirawat dengan baik...
+189 Kudengar petani di Mineral Town seharian menggali lubang di gunung.
+190 Kalau seharian menggali bijih, apa masih bisa disebut petani? Oh, maksudku petani di Mineral Town.
+191 Sepertinya $1 dari Mineral Town sudah menangkap semua jenis ikan. Tapi ikan di sini pasti belum pernah.
+192 Kudengar petani di Mineral Town pemancing ulung.
+193 Kudengar $1 dari Mineral Town sudah berjalan satu juta langkah. Terus kenapa?
+194 Petani dari Mineral Town itu sering sekali jalan-jalan.
+195 $1 di Mineral Town sudah bertani selama 50 tahun. Kamu juga harus rajin.
+196 Petani dari Mineral Town itu panjang umur, ya. Sudah bertani lebih dari 50 tahun.
+197 Kudengar petani di Mineral Town jago memancing.
+198 Kudengar petani di Mineral Town seharian memancing dan mengabaikan ladangnya. Benarkah itu?
+199 Kudengar selera petani di Mineral Town jelek sekali.
+200 Tidak semuanya harus dibuat dari emas, kan... Oh, maksudku Pertanian $1.
+201 Kudengar kabar petani di Mineral Town punya tiga pondok.
+202 Katanya petani di Mineral Town suka membangun pondok tambahan. Padahal keluarganya kecil.
+203 Sepertinya di Pertanian $1 ada alat-alat yang luar biasa.
+204 Kudengar di Mineral Town ada pandai besi yang membuat alat-alat hebat.
+205 Pemberianmu waktu itu enak sekali. Kamu tahu itu salah satu kesukaanku?
+206 Pemberianmu waktu itu tidak enak sekali. Kamu punya dendam padaku, ya?
+207 Soal $1 darimu waktu itu... rasanya agak aneh.
+208 Soal $1 darimu waktu itu... cukup enak. Kapan-kapan aku mau lagi.
+209 Soal $1 darimu waktu itu... enak. Sungguh.
+210 Soal $1 darimu waktu itu... rasanya pas dengan seleraku.
+211 Soal susu darimu waktu itu... Rasanya sangat bergizi.
+212 Soal susu darimu waktu itu... Rasanya sedikit aneh.
+213 Soal susu darimu waktu itu... Lumayan.
+214 Soal susu darimu waktu itu... Cukup enak, tapi itu cuma susu sapi biasa, kan?
+215 Soal susu darimu waktu itu... Paling enak!
+216 Soal susu darimu waktu itu... Rasanya sedikit aneh. Tapi mungkin cocok untuk keju...
+217 Soal susu darimu waktu itu... Lumayan, tapi mungkin lebih enak kalau diolah jadi sesuatu.
+218 Susu darimu waktu itu enak, tapi kurasa lebih enak lagi kalau dijadikan keju.
+219 Susu darimu waktu itu luar biasa enak. Kamu harus menjadikannya keju.
+220 Susu darimu waktu itu rasanya mahal sekali, tapi mungkin agak kurang kuat.
+221 Susu darimu waktu itu enak.
+222 Susu darimu waktu itu kental dan lezat sekali.
+223 Susu darimu waktu itu pasti yang terbaik di dunia. 
+224 Susu darimu waktu itu rasanya agak aneh. Tapi mungkin bagus kalau dijadikan keju.
+225 Susu darimu waktu itu biasa saja. Mungkin lebih enak kalau diolah.
+226 Susu darimu waktu itu cukup enak, tapi mungkin lebih enak kalau dijadikan mentega.
+228 Susu darimu waktu itu rasanya unik.
+229 Susu darimu waktu itu enak, tapi rasanya agak unik.
+230 Susu darimu kental dan lezat sekali. Aku mau lagi kalau ada...
+231 Keju darimu agak kecut. Tapi lama-lama mungkin aku suka...
+232 Keju darimu waktu itu susah didapat, lho. Unik dan istimewa sekali.
+233 Keju darimu waktu itu buatanmu sendiri?
+234 Mentega darimu gurih dan lezat sekali. Aku mau lagi kalau ada.
+235 Mentega darimu agak bau. Tapi lama-lama mungkin aku suka.
+236 Mentega darimu waktu itu susah didapat, lho. Luar biasa sekali.
+237 Mentega darimu waktu itu buatanmu sendiri?
+238 $1 darimu luar biasa enak. Buatanmu sendiri, kan?
+239 Masakanmu waktu itu lumayan.
+240 Ikan tangkapanmu kemarin luar biasa enak.
+241 Ikan tangkapanmu kemarin lumayan.
+242 Tanaman liar darimu kemarin enak sekali.
+243 Tanaman liar darimu kemarin lumayan.
+244 Pemberianmu itu... Rasanya sulit kugambarkan dengan kata-kata.
+245 Kelihatannya kerjamu makin baik. Kamu petani sejati.
+246 Kamu cukup pandai bertanam, ya? Sepertinya memang cocok untukmu.
+247 Kudengar kamu jago masak. Pasti bakat.
+248 Kamu sepertinya rajin mengurus sapimu. Kamu tampak lebih berwibawa.
+249 Bertanam itu pekerjaan berat, tapi kamu rajin. Kelihatan dari tanganmu.
+250 Kamu sering masak di rumah? Kudengar kamu jago masak.
+251 Sepertinya kamu mulai terbiasa beternak, ya?
+252 Sepertinya kamu sudah terbiasa bertanam, hmm?
+253 Sepertinya kamu sudah terbiasa memasak, hmm?
+258 Maaf, aku tak punya apa-apa untuk disuguhkan.
+259 Tolong jangan mondar-mandir begitu.
+260 Entah kenapa aku suka di sini... Kamu juga?
+261 Ada urusan di sini?
+262 Bagaimana pekerjaan di pertanian?
+263 Musim ini benar-benar nyaman.
+264 Di Lembah Forget-Me-Not ada empat musim, semuanya cukup nyaman. Tapi sekarang memang panas.
+265 Di musim ini, di atas laut selatan terlihat bintang-bintang yang cantik.
+266 Ini musim terbaik buatku. Tidak terlalu panas, tidak terlalu dingin.
+267 Indah sekali kalau daun-daun mulai berubah warna.
+268 Di musim ini kadang turun salju, bahkan di sini. Rasanya jadi bersemangat.
+269 Di daerah ini saljunya tidak sampai menumpuk, lho.
+294 Begitu ya... Tapi kali ini tidak dulu.
+295 Hujan, hujan, deras sekali...
+296 Hujannya deras sekali...
+297 Kudengar $1 dari Mineral Town punya anjing yang jago menangkap cakram.
+298 Kuda milik $1 dari Mineral Town menang sepuluh balapan... Katanya sih begitu.
+299 Festival ayam itu seperti apa, ya? Oh, kudengar petani di Mineral Town sudah menang 10 kali.
+300 Kudengar $1 dari Mineral Town punya sapi yang menang Festival Sapi 10 kali...
+301 Di festival domba itu ngapain, ya? Oh, kudengar petani di Mineral Town sudah menang 10 kali.
+302 Kudengar $1 dari Mineral Town sudah menang Festival Memasak sepuluh kali.
+303 Kudengar $1 dari Mineral Town jago sekali masak sampai ditantang koki profesional.
+304 Kudengar $1 dari Mineral Town mengalahkan koki profesional. Semua orang membicarakan masakannya.
+305 Kudengar sekarang $1 membantu orang-orang memasak. Kenapa, ya?
+306 Katanya orang yang ditolong $1 memberi rahasia tentang semacam makanan legendaris.
+307 Kudengar $1 pergi mencari semacam makanan legendaris. Tapi sepertinya sulit sekali.
+308 Katanya $1 berhasil menemukan semacam makanan legendaris.|Tapi saat semuanya tampak lancar, $1 kalah dari koki lain.
+309 $1 berangkat ke perjalanan terakhir... memenuhi wasiat gurunya.
+310 $1 pergi ke suatu tempat di Lembah Forget-Me-Not untuk melawan penyihir.
+311 Syukurlah... Berkat $1 yang mengalahkan penyihir itu...|Dunia kini bisa damai. Eh, bukannya dari dulu sudah damai?
+312 Mooooooo!!
+371 Tak usah dipikirkan./Dia memang selalu begitu.
+373 Semangat!/Andalkan aku!
+374 Itu foto Lumina?/Itu Romana waktu muda?/Itu foto ibumu?/Bingkai fotonya cantik!
+375 Heh heh heh. Akhirnya berhasil juga!
+382 .......Mmm.........Mmm.......
+383 TV Hewan... Sapi Moo dan Domba Mbek ada di TV...
+384 Cucumu yang sehat cepat sekali besarnya.
+385 =|$1 sudah memperluas rumahnya.
+386 Anak itu membantu di rumah. Yah, kadang-kadang sih...
+387 Pokoknya, aku menantikan masa depan.
+388 $1 nakal sekali. Tapi kurasa kamu juga begitu waktu seumur dia...
+389 $1 sepertinya mau meniru semua yang dilakukan $2.
+390 $1 anak yang pendiam dan lembut. Seperti $2...
+392 Dia pasti sayang sekali pada anak itu. Bertahun-tahun dia bekerja supaya bisa membuat kamar anak yang bagus.
+393 Mulai sekarang mereka pasti akan rajin bekerja. Aku juga harus berusaha sebaik mungkin.
+394 Pekerjaan di pertanian sepertinya lancar, sampai-sampai mereka menambah kamar anak.|Kalau sudah besar, anak memang perlu kamar sendiri.
+395 Putramu mulai benar-benar seperti seorang ayah.|Aku jadi merasa tua.
+396 ...$1 makin lama makin besar. Mengingatkanku padamu waktu seumur dia.
+397 Anak-anak memang tidak selalu tumbuh seperti harapan orang tuanya...
+398 Tapi $1 tampak sehat sekali. Itu yang penting.
+399 Siapa itu, tanyamu?|Itu si anak bandel...|$1. Anaknya $2.
+400 $1 sedang di masa sulit, masa memberontak pada segalanya. Kamu ingat rasanya, kan?
+401 =|Lho, itu...|$1. Anaknya $2.
+402 $1 sedang di masa sulit. Masa remaja -- di antara anak-anak dan dewasa. Kamu ingat, kan?
+403 Oh, dan lihat baik-baik...|Rumah putramu makin besar lagi.
+404 Anaknya sudah tak perlu terlalu dijaga, jadi mereka membuat kamar untuk berdua.|Waktu tetangga melihat $1 bekerja keras membangunnya, mereka ikut membantu.
+405 Aku yakin dia akan terus rajin bertani. Aku juga harus berusaha sebaik mungkin.
+406 $1 memang pekerja keras.|Karena anaknya sudah tak perlu terlalu dijaga, dia membuat kamar tidur yang bagus untuk dia dan istrinya.
+407 Putramu sudah jadi petani yang hebat.|Kamu mungkin mengira aku akan segera pensiun, tapi tidak. Aku masih kuat beberapa tahun lagi.
+408 Mereka cepat sekali besar, ya?
+409 Seperti apa ya rasanya melihat cucu sendiri tumbuh besar...|Pokoknya, $1 persis seperti $2. Dari wajah sampai cara jalannya sama semua.|Berarti mirip kamu juga.
+410 $1 sudah dewasa sekarang. Hebat ya, anak-anak akhirnya punya hidupnya sendiri.
+411 Pasti senang melihat anakmu tumbuh, tapi pasti agak sedih juga saat mereka tak lagi membutuhkanmu.
+412 Oh, soal pertaniannya.
+413 Putramu memang pekerja keras.|Awalnya kukira kami cukup beruntung kalau bisa bertahan. Tapi ternyata melebihi harapan.|Tentu saja aku jadi makin sibuk. Yah, akan kujalani selama aku mampu.
+414 Sekarang keadaan kami baik. Syukurlah putramu bekerja keras.|Keluarganya baik-baik saja, tak ada yang perlu dikhawatirkan.
+415 Sayangnya pertaniannya kurang berjalan baik.|Putramu sepertinya lebih suka bersenang-senang daripada bekerja keras di ladang.|Tapi tak apa-apa, kan? Kalau dia menikmati hidupnya, itu yang penting.
+416 Putramu sudah cukup tua.|Aku juga, tapi aku masih bertahan.
+417 $1 tetap muda dan cantik seperti dulu. Tak akan ada yang mengira anaknya sudah sebesar itu.
+418 $1 jauh lebih dewasa sekarang.
+419 Kurasa $1 sudah meneruskan $2... Mungkin sudah saatnya aku pensiun.
+420 Kejar./Jangan dikejar.
+421 Sepertinya putramu memang tidak cocok hidup bertani.|Tapi dia harus menjalani hidupnya sendiri, jadi mau bagaimana lagi.
+423 Di sini!
+424 Tanaman tak akan tumbuh kalau ditanam di sebelah pohon buah!|Pohon buah lebih tinggi dari tanaman lain, jadi menghalangi matahari! Lain kali hati-hati!
+425 Ada pesan dari Takakura:|"Hei, ada yang ingin sekali membeli tanaman aneh itu.|Katanya mereka juga mau membeli benihnya. Kalau kamu menanamnya lagi, masukkan ke peti ini. Nanti kujualkan."
+426 Isolasi sapinya?|Ya./Tidak.
+427 Beberapa hari yang sedih kemudian...
+428 Semuanya terjadi begitu tiba-tiba. Kami tak tahu sebabnya, tapi anakmu sudah tiada.|Kamu tidak datang menjemputnya, kan? Kalau iya, urutannya terbalik. Seharusnya aku duluan...
+429 Tapi putramu menjalani hidup yang baik. Semua yang harus dilakukannya sudah dia lakukan.|Pertaniannya masih berjalan, istrinya sehat, dan $1...|Ya, kurasa cucumu sudah memilih jalan hidupnya.
+430 Lembah Forget-Me-Not jadi sedikit lebih sepi, tapi kami tetap bertahan.
+431 Kamu ingat waktu pertama kali datang ke sini?|Lalu kapan ya aku tiba di sini bersama putramu?
+432 Anakmu mengikuti jejakmu. Itu pasti membuatmu bahagia, kan?
+433 Aku yakin sebentar lagi aku akan menyusulmu. Mungkin kita bertiga bisa bertani lagi di sana.
+434 Cucumu...|memutuskan mengikuti jejak $1.|$2 bekerja keras|belajar menjadi petani.|Mengingatkanku pada $1 waktu pertama kali kubawa ke sini.|Mirip sekali.|Hampir lucu rasanya...
+435 Tapi $1 memang lahir di pertanian.|Bisa dibilang petani berdarah murni.|$1 mungkin lebih hebat dari putramu.|Setidaknya kadang aku berpikir begitu.
+436 Dia mungkin tak suka aku bilang begitu.|Jangan-jangan dia akan datang menghantuiku.|Seram juga...|Maaf, $1. Kerjamu juga bagus.|...Oke?
+437 Sepertinya cucumu memutuskan meneruskan pertanian ini.|Kurasa $1 mau fokus bertanam.
+438 $1 akan akrab dengan $2.|Kemarin saja $2 memuji $1.|Mungkin $1 bisa menghasilkan tanaman yang bahkan $3 tak pernah tanam.
+439 Di sini ada tamu aneh.|Namanya $1, dan kalau diberi makan benih atau hasil panen, dia bisa mengubahnya jadi jenis baru.|$2 langsung membuat segala macam tanaman baru.
+440 Aku tetap berharap $1 lebih banyak meluangkan waktu untuk hewan-hewan.|Tapi...|Yah, tak apalah.
+441 Entah dari mana $1 mendapatkannya, tapi cucumu punya bakat musik.|Aku bahkan tak pernah mendengar $2|bernyanyi...|Dan kamu... Seingatku suaramu sumbang sekali.|Teriakanmu masih terngiang di telingaku.|Suaramu seperti kucing garong.|Pasti $1 mendapatkannya dari $3.|Bahkan $4 pun terkejut.
+442 Pokoknya, $1 dan $2 berteman baik.|Katanya mau membuat grup dan main "manggung" -- entah apa itu. Anak zaman sekarang...
+443 Mereka berdua mau musiknya didengar orang sebanyak mungkin, jadi mereka pergi tur.|Karena $1 bersama $2... kita jadi bertanya-tanya apa cucumu akan pulang lagi... Kurasa pasti pulang.
+444 Cucumu dari dulu memang tertarik pada seni. $1 sering mengobrol dengan $2.
+445 Aku tak tahu apa yang dibicarakan $1 dan $2, tapi sepertinya $1 punya banyak rencana.
+446 Suatu hari $1 meninggalkan surat lalu menghilang. $2 terkejut sekali. Yah, mungkin cuma sementara.|Bukannya aku tak bisa mengerti perasaan $1...
+447 Beberapa waktu kemudian, $1 menerima surat dari $2.|Mungkin ini yang namanya|"mencari jati diri" atau semacamnya. Entahlah...|Aku bukan seniman. .............................. Tapi kita harus percaya pada $2.
+448 Cucumu memutuskan untuk mengasah kemampuan olahraganya.
+449 $1 menyarankan $2 masuk tim olahraga di kota.|Aku mendengarnya belakangan dari $3,|tapi kemampuan $2 dan $4 sepertinya belum setara,|jadi $1 harus meminta tolong pelatihnya.
+450 Kemarin pertandingan pertama mereka tayang di TV.|Apa ya nama olahraganya?|Mirip bisbol, tapi agak berbeda juga.|Pelemparnya berdiri di sebelah pemukul.|Lalu waktu pukulan $1 tampak bagus sekali, katanya itu "foul." Aku tak paham.|Oh iya, namanya Pesapallo, kalau tak salah.|Akhirnya mereka kalah, tapi|dengan cucumu di tim itu, aku yakin musim ini mereka akan finis dengan kuat.|Mungkin aku agak berat sebelah.
+451 Cucumu itu memang suka belajar. "Buku, buku, buku." Begitu kata $1.
+452 Kadang $1 pergi ke lab $2 dan membantu percobaannya.|Atau mungkin $1 yang dijadikan percobaan... Susah dibedakan.
+453 Pokoknya, sekarang $1 mau kuliah di kota.
+454 Oh iya, kemarin aku menerima surat dari $1.|$1 mendalami robotika.|Kadang kupikir $2 memengaruhi|$1 dengan percobaannya.|Aku selalu agak khawatir kita akan punya ilmuwan gila lagi.
+455 Jujur saja, kukira aku yang akan menemuimu duluan, lalu kita bersama menjaga pertanian ini. Tapi ternyata tidak...
+456 Sekarang cucumu sudah meneruskan pertanian ini, akhirnya aku bisa pensiun dengan tenang.
+457 Bagaimanapun, $1 masih sehat.
+458 Aku yakin ibu dan anak itu akan terus menjalankan pertaniannya.|Kamu dan putramu sebaiknya mengawasi mereka dari atas sana.
+460 $1 bilang dia akan meneruskan pertanian ini untuk mengenang putramu.
+461 Kukira aku bisa segera pensiun, tapi sepertinya masih ada pekerjaan untukku.|Aku tak bisa membiarkan $1 mengurus pertanian sendirian.
+462 Oke! Waktunya mandi!/Mungkin lain kali.
+463 ...Beberapa hari kemudian...
+464 Semuanya berawal dari sepucuk surat...|Sudah lama sekali aku tidak menerima surat...|Amplopnya merah terang, dari putri seorang kawan lama.|Dia bercerita soal hidupnya di kota dan bertanya macam-macam soal pertanian. Di baris terakhir,|dia menulis begini...|"Aku mau|mencoba bekerja di pertanian."|Bagi gadis kota,|tempat seperti Lembah Forget-Me-Not pasti menarik, ya.
+465 Saat memikirkan itu,|aku jadi teringat|kawan lamaku.|Teringat wajahnya.|=|=|=
+466 ...Beberapa hari kemudian...|Begitulah awal hidup $1 di pertanian.|Kukira dia akan bosan, atau malah suka lalu menetap.|Pada akhirnya, pilihan ada di tangannya|=|=|=
+467 Potong?
+476 Kamu tak bisa masuk sambil memegang barang.
+477 Ikuti./Jangan ikuti.
+478 Sepertinya ada hal lain yang ingin dilakukan putramu dalam hidupnya.|Tapi dia harus memilih sendiri, jadi mau bagaimana lagi.
+479 Apa?|Aku mengkhawatirkan dia?|Dia akan baik-baik saja... Bagaimanapun, dia putramu.|Aku yakin suatu saat dia menemukan jalannya sendiri.|Seperti kamu yang menemukan pertanian.
+482 Yah, di tempatmu sana kamu tak perlu memikirkan hal seperti itu, ya.
+483 Waktu $1 menikah dengan putrimu,|=
+485 Tapi $1 membantu membangun dapur yang bagus untuk adik iparnya.|Cuma sepertinya dia tak sempat memikirkan hiasannya.
+487 Putrimu bekerja keras. Pertaniannya baik-baik saja.
+488 Mereka membangun dapur yang bagus. Dan $1 tampak senang sekali menikmati masakan putrimu.
+493 Semua orang tua punya harapan untuk anaknya. Kira-kira apa harapan mereka untuk anak itu, ya?
+494 Cucumu sudah jauh lebih besar.
+495 Oh, dan|$1 memperluas rumahnya.
+496 Anak itu membantu di rumah. Yah, kadang-kadang sih...
+498 $1 sedang nakal-nakalnya. Kamu mungkin juga begitu waktu seumur dia.
+500 $1 anak yang pendiam dan lembut. Seperti $2...
+502 Dia pasti sayang sekali pada anak itu. Bertahun-tahun dia bekerja supaya bisa membuat kamar anak yang bagus.
+504 Pekerjaan di pertanian sepertinya lancar, sampai-sampai mereka menambah kamar anak.|Kalau sudah besar, anak memang perlu kamar sendiri...
+505 Putrimu mulai benar-benar seperti seorang ibu.|Aku jadi merasa tua...
+506 $1 makin lama makin tinggi. Mengingatkanku padamu waktu seumur dia.
+507 Anak-anak memang tidak selalu tumbuh seperti harapan orang tuanya.
+509 =|=|=|Anaknya $2.
+510 $1 sedang di masa sulit. Kamu tahu, masa memberontak pada segalanya. Kamu ingat rasanya, kan?
+512 $1 sedang di masa sulit. Masa remaja. Di antara anak-anak dan dewasa. Kamu ingat, kan?
+513 Oh, dan lihat baik-baik.|Rumah putrimu makin besar lagi.
+514 Anaknya sudah tak perlu terlalu dijaga, jadi mereka membuat kamar untuk berdua.|=
+515 Aku yakin dia akan terus rajin bertani. Aku juga harus berusaha sebaik mungkin.
+516 =|Karena anaknya sudah tak perlu terlalu dijaga, dia membuat kamar tidur yang bagus untuk dia dan suaminya.
+517 Putrimu petani yang hebat. Kamu mungkin mengira aku akan segera pensiun, tapi belum dulu.
+519 Seperti apa ya rasanya melihat cucu sendiri tumbuh besar.|Pokoknya, $1 persis seperti $2. Dari wajah sampai cara jalannya sama semua.|=
+520 $1 sudah dewasa sekarang. Hebat ya, anak-anak akhirnya punya hidupnya sendiri.
+522 Oh, soal pertaniannya...
+523 Putrimu memang pekerja keras.|Awalnya kukira kami cukup beruntung kalau bisa bertahan, tapi ternyata hasilnya bagus sekali.|=
+524 Sekarang keadaan kami baik. Syukurlah putrimu bekerja keras.|Keluarganya baik-baik saja, tak ada yang perlu dikhawatirkan.
+525 =|Putrimu sepertinya lebih senang jauh dari ladang.|Tapi tak apa-apa, kan? Kalau dia menikmati hidupnya, itu yang paling penting.
+526 Putrimu sudah cukup tua.|Aku juga, tapi aku masih bertahan.
+527 $1 tetap tampak muda seperti dulu. Tak akan ada yang mengira anaknya sudah sebesar itu.
+529 Kurasa $1 akhirnya meneruskan $2 sebagai petani. Mungkin sudah saatnya aku pensiun.
+530 Beberapa hari yang sedih kemudian.
+531 Semuanya terjadi begitu tiba-tiba. Kami masih tak tahu sebabnya. Putrimu sudah tiada.|Kamu tidak datang menjemputnya, kan? Kalau iya, kamu keliru. Seharusnya aku duluan.
+532 Tapi putrimu menjalani hidup yang baik. Semua dilakukannya dengan berhasil.|Pertaniannya masih berjalan dan suaminya sehat. Cucumu juga sepertinya sudah memilih jalan hidupnya.
+534 =|Lalu kapan ya aku tiba di sini bersama putrimu?
+535 Anakmu mengikuti jejakmu. Itu pasti membuatmu bahagia.
+536 Aku yakin sebentar lagi aku akan menyusulmu. Mungkin kita semua akan bertani lagi di sana.
+537 Cucumu|=|=|=|Mengingatkanku pada $1 waktu pertama kali kubawa ke sini.|=|Hampir lucu rasanya.
+538 =|=|$1 mungkin melampaui putrimu.|=
+539 Dia mungkin tak suka aku bilang begitu.|Jangan-jangan dia akan datang menghantuiku...|Seram juga.|=|Oke?
+541 $1 akan akrab dengan $2.|=|$1 pasti bisa menghasilkan tanaman yang bahkan $3 tak pernah tanam.
+542 Di sini ada tamu aneh.|Namanya $1, dan kalau diberi makan benih atau hasil panen, dia bisa mengubahnya|jadi jenis baru.|=
+543 Aku tetap berharap $1 sedikit lebih banyak meluangkan waktu untuk hewan-hewan.|=|Yah, tak apalah...
+544 Entah dari mana $1 mendapatkannya, tapi cucumu punya bakat musik.|Aku bahkan tak pernah mendengar $2 bernyanyi.|Dan kamu... Suaramu sumbang sekali, kan?|Teriakanmu masih terngiang di telingaku.|=|Pasti $1 mendapatkannya dari $3. Bahkan $4 pun terkejut.
+545 Pokoknya, $1 dan $2 jadi teman akrab.|Katanya mau membuat grup dan main "manggung" -- entah apa itu. Anak zaman sekarang...
+546 Mereka berdua mau musiknya didengar orang sebanyak mungkin, jadi mereka pergi tur.|Karena $1 bersama $2... kita jadi bertanya-tanya apa cucumu akan pulang lagi...
+547 $1 mirip $2. $1 memang punya bakat musik.|Aku bahkan tak pernah mendengar $3 bernyanyi.|=|Teriakanmu masih terngiang di telingaku.|=|Suara $1 bahkan mengejutkan $4.
+548 $1 sering bernyanyi bersama $2... Mereka bahkan menggelar konser bersama.
+549 $1 bilang mau membawa musik ke orang sebanyak mungkin, jadi dia pergi tur.|Kita jadi bertanya-tanya apa cucumu akan pulang lagi. Kurasa pasti pulang.
+552 Suatu hari $1 meninggalkan surat lalu menghilang. $2 terkejut sekali. Mungkin cuma sementara.|=
+553 =|=|=|Aku bukan seniman. .............................. Kita harus percaya pada $2.
+554 Cucumu memutuskan untuk mengasah kemampuan olahraganya.
+555 $1 menyarankan $2 masuk tim olahraga di kota.|Aku mendengarnya belakangan dari $3, tapi kemampuan $2 dan $4 sepertinya belum setara,|=
+556 Kemarin pertandingan pertama mereka tayang di televisi.|=|=|=|=|=|=|dengan cucumu di tim itu, aku yakin mereka akan jadi kuat sekali.|Atau mungkin aku cuma berat sebelah.
+558 =|Atau mungkin $1 yang dijadikan percobaan. Susah dibedakan.
+559 Pokoknya, $1 mau kuliah di kota.|$2 khawatir soal uangnya,|tapi $1 mendapat beasiswa istimewa! Tak perlu uang.|Hebat sekali, kan.
+560 =|$1 belajar robotika.|=|=|=
+561 Jujur saja, kukira aku yang akan menemuimu duluan, lalu kita bersama menjaga pertanian ini. Tapi ternyata tidak.
+563 Bagaimanapun, $1 masih sehat...
+564 Aku yakin ayah dan anak itu akan terus menjalankan pertaniannya.|Kamu dan putrimu sebaiknya mengawasi mereka dari atas sana.
+566 $1 bilang dia akan meneruskan pertanian ini untuk mengenang putrimu.
+567 =|Aku tak bisa membiarkan $1 mengurus pertanian sendirian.
+572 "Jeng jeng jeeeng!"
+573 "Wah, wah, kamu mengumpulkan banyak 'kebaikan' untukku. Terima kasih."
+574 "Tapi aku Dewi Panen di banyak tempat, jadi mungkin tak bisa sering datang ke sini..."|"Maaf, ya."|"Mungkin ini tak cukup menggantinya, tapi aku sudah meminta supaya warga lembah ini hidup bahagia selamanya.|"Nah, teruslah bekerja keras untuk orang-orang di sini..." Kelip-kelip-kelip...
+575 "Jeng jeng j--!"
+576 "Aduh..."
+577 "I-iya, tapi... Kebaikannya di sini sepertinya belum cukup. Aku tak bisa keluar dari mata air. Kepalaku terbentur!"|"Aduh... Sakit."|"Cari lebih banyak kebaikan lagi, ya?" Kelip-kelip-kelip...
+580 Yah, sepertinya kulakukan sendiri saja.
+581 Beberapa jam kemudian.
+582 Berkat bantuan $1, mereka bisa membangun dapur yang bagus.|=

@@ -1,0 +1,160 @@
+0 Untuk jadi mata-mata hebat, aku harus melindungi hartaku dari orang jahat.|Aku perlu banyak keberuntungan!
+1 Ayah sepertinya makin tua... Aku agak terkejut. Hmm....|Sepertinya aku harus berusaha lebih keras. Pasti.
+2 Ada teman baru di kamarku, boneka beruang besar. Tapi rasanya|dia sebenarnya mata-mata.
+3 Ayah membelikanku boneka. Apa Ayah tak sadar aku sudah terlalu besar untuk itu?|Pokoknya, rasanya boneka beruang ini punya rahasia gelap. Pasti.
+4 Ada boneka baru yang aneh di kamarku. $1 yang membawanya ke sini, jadi aku yakin ada rahasia gelapnya.
+5 $1 larinya cepat sekali. Dia keren. Andai aku bisa lari|secepat $1.
+6 Aku tertarik pada banyak jenis olahraga dari seluruh dunia.|Atlet itu keren sekali. Andai ayahku atlet.
+7 Aku mencoba melompat ke dahan dan sepertinya tersentuh. Kalau aku berlatih melompat,|mungkin aku bisa menarik badanku dan duduk di dahannya.
+8 Aku mulai berpikir aku juga perlu olahraga.
+9 Supaya populer di antara cewek, aku harus olahraga. Tapi mungkin percuma di desa begini.
+10 $1 pakai sepatu merek apa, ya. Aku terus memikirkannya.
+11 Baru-baru ini aku sadar bajuku tidak cocok untuk olahraga. Sepatuku terlalu berat.|Mungkin bisa melatih otot kaki, tapi aku kurang yakin.
+12 Makanan itu penting untuk badan bugar. Perlu banyak protein, kalau tidak ototnya tidak tumbuh.|Tiap hari $1 makan apa, ya.
+13 Gerakan hewan bisa dipakai di olahraga. Andai gerakanku seluwes kucing.
+14 Sepertinya banyak orang di sini punya alat musik. Aku mau juga.|Tapi rasanya Ayah tak akan suka kalau kuminta belikan, jadi aku diam saja.
+15 $1 hebat main gitar. Dia keren sekali. Aku pasti senang sekali |kalau dia main khusus untukku.
+16 Kata Kakek $1, Ayahku buta nada. Jangan-jangan aku|buta nada juga.
+17 Aku suka alat musik. Dengan itu kita bisa melampiaskan rasa kesal.|Mungkin bisa membantu mengatasi perasaan aneh di dalam diriku ini.
+18 Kadang aku ingin mendengar musik yang keras dan berat. Rekaman Ayah tidak cocok. Apa $1 punya yang keren?
+19 Katanya musik bisa menyembuhkan. Kalau dipikir-pikir, jiwaku memang agak damai|waktu mendengarkan musik.
+20 Hidup dengan musik jauh lebih seru daripada hidup tanpa musik.|Tentu saja aku belum pernah hidup tanpa musik.
+21 Menarik juga musik apa yang didengarkan orang. $1 sepertinya suka musik|klasik, jadi aku kaget kalau dia mendengarkan musik pop. Ada musik yang cocok|dengan sifat tiap orang.
+22 Bunyi sulit digambarkan dengan kata-kata, karena kita tak tahu bagaimana orang lain mendengarnya.|Kadang aku ingin meminjam telinga orang lain. Apa aku bakal mendengar dunia bunyi yang benar-benar baru?
+23 Di buku gambarku banyak gambar waktu aku kecil. Tapi aku sama sekali tak tahu itu gambar apa.|Kata Ibu itu membangkitkan kenangan. "Kenangan" itu apa?
+24 Kemarin aku mulai menggambar laut. Tapi waktu kembali hari ini, warna lautnya beda sekali.|Aku tak paham kenapa.
+25 Aku sering lihat $1 berpikir di dekat batu di rawa. Menurutku itu indah sekali.
+26 Mengungkapkan diri itu seperti apa, ya? Menggambar sesuatu, mungkin?
+27 Aku mulai lebih suka warna gelap. Hitam, perak... Dua-duanya warna yang keren.|Semoga aku tidak sedang gila atau apa.
+28 Andai aku bisa menggambar dengan model wanita. Kalau dia mau jadi modelku, aku bakal membuat gambar terbaik.
+29 Apa tema di balik karya $1? Kenapa dia bersikeras membuatnya dengan tangan?
+30 Apa benda buatan akal manusia bukan bagian dari alam? Mungkin memang buatan,|tapi buatan dan alami tak harus berlawanan. Kita kan bagian dari alam? Sekarang aku bingung sekali.|Sepertinya cukup sekian hari ini.
+31 Apa yang membuat orang jadi seniman? Apa karena dia menyebut dirinya seniman? Lagi pula seni itu apa?
+32 Kucing $1 tak bisa keluar rumah sendiri. Kasihan.
+33 Pertanian kita lebih seru kalau ada segala macam hewan.
+34 Hari ini aku lihat kura-kura di rawa. Besar sekali! Orang jarang melihatnya|padahal sebesar itu. Pasti dia jago sekali main petak umpet.
+35 Aku makin merasa bahwa aku cuma hewan juga. Dan rasanya kucing $1 saja|lebih pintar dariku. Serius. Agak bikin murung.
+36 Aku lihat burung hantu di hutan. Burung pemangsa itu keren sekali!
+37 Apa cewek kota bakal tertarik pada cowok yang lahir dan besar di pertanian? Mungkin tidak.|Aku memang cuma anak kampung.
+38 Apa hewan lebih suka wajah tertentu, ya. Cuma penasaran. Sebenarnya ini bisa penting|dalam mengurus pertanian.
+39 Aku lebih mirip kucing atau anjing, ya... Mungkin kucing. Tidak, mungkin lebih mirip anjing.|Ayah mungkin anjing. Sepertinya.
+40 Sudah lama aku tidak lihat kadal. Kadal memang mirip dinosaurus. Apa mereka hasil evolusi?|Atau evolusinya belum cukup?
+41 Di ladang $1 tercium segala macam bau. Kadang bau sekali! |Tapi mungkin yang bau itu penting untuk menanam.
+42 Aku menemukan bunga cantik dan ingin memberikannya pada $1, tapi katanya dia tidak mau.
+43 Hari ini aku menemukan daun yang bentuknya lucu. Tapi ada serangganya, jadi kubuang.|Sayang sekali.
+44 "Aku" yang sekarang ini seperti kaktus berduri tajam.|Terlalu dekat, nanti sakit! Ya. Kaktus.
+45 Bisa menghargai keindahan bunga liar itu penting, tapi sekarang aku tak bisa.|Terlalu memalukan.
+46 Apa $1 ikut membantu di pertanian? Aku hampir tak pernah melihatnya. Bukannya berat bagi $2|bekerja sendirian di ladang sebesar itu? Tapi mungkin dia sanggup.
+47 Di dekat kota, sedang dikembangkan teknologi baru untuk pertanian masa depan. Aku ingin melihatnya sendiri.
+48 Hampir mustahil mendapat panen bagus tanpa kerja keras penanamnya.|Apa tak ada cara yang lebih mudah?
+49 Kalau tanaman tumbuh 10 kali lebih cepat, mungkin bertani jadi tidak seru.|Cuma ideku saja.
+50 Atap rumah $1 selalu berderak dengan bunyi aneh. Waktu hujan juga begitu.|Percobaan $1 sepertinya tak pernah berhenti.
+51 Aku suka belajar. Tapi $1 tidak. Kenapa, ya?
+52 Hari ini aku membuat penemuan besar. Suara Ibu berubah tergantung bicara dengan siapa.|Waktu bicara dengan orang lain, suaranya lebih tinggi daripada waktu bicara denganku. Kenapa, ya?
+53 Aku terus bertanya hal-hal konyol pada diri sendiri. "Kenapa", "untuk apa", "sejak kapan"...|Siapa saja, beri tahu aku jawabannya!
+54 $1 mungkin menanam sesuatu yang aneh di petak bunganya. Kapan-kapan aku harus tanya.
+55 Mungkin menarik meneliti masakan secara ilmiah. Cuma ideku saja.
+56 Orang dewasa pun masih harus banyak belajar. Coba sedikit saja, tahu-tahu sudah tenggelam di dalamnya.|Satu jawaban melahirkan 10 pertanyaan lagi. Mungkin begitu cara kita menambah pengetahuan.
+57 Mencari jawaban itu seru. Aku agak paham kenapa $1 suka sekali percobaannya.
+58 Buku di sini kurang banyak. Semuanya sudah kubaca dan aku mau lagi.|Pasti di kota ada banyak sekali buku.
+59 Ayah selalu kelihatan sibuk. Tapi Ayah baik sekali padaku. Ayah yang hebat.
+60 Mata Ayah lembut sekali waktu melihat hewan. Waktu melihatku juga lembut,|tapi beda dari waktu bersama hewan. Aku jadi merasa benci hewan.|Waktu kuceritakan ke Ibu, katanya "Kamu cemburu?" lalu aku ditertawakan.|"Cemburu" itu apa?
+62 Aku dan pertanian, mana yang lebih penting bagi Ayah? Pasti pertanian.|Yang dipikirkannya cuma pekerjaan.
+63 Kalau nanti aku meneruskan tempat ini, apa aku bisa sehebat Ayah?|Tidak, mungkin tidak... Ah, menyebalkan.
+64 Apa Ibu tidak mau membantu pekerjaan Ayah? Mungkin mereka tidak sedekat|yang kukira.
+65 Belakangan ini aku mulai berpikir Ayah benar-benar hebat. Aku lahir dan besar di pertanian ini,|jadi pekerjaan pertanian terasa wajar. Tapi Ayah meninggalkan hidupnya yang dulu dan mulai bertani di sini.|Pasti berat sekali. Lebih berat dari yang bisa kubayangkan.
+66 Apa Ayah berencana menyuruhku meneruskan pertanian, ya. Pasti begitu.|Dan mungkin memang harus...
+67 Belakangan ini aku mulai berpikir bahwa Ayah benar-benar hebat. Aku lahir dan besar di pertanian ini,|=|=
+68 Ayah hebat memakai cangkul. Bagiku cangkulnya terlalu berat. Menurutku Ayah luar biasa.
+71 Apa pendapat Ayah soal pertanian $1, ya. Jujur saja, dia kan saingan kita.|Apa semua orang dewasa munafik begini?
+72 Kukira ini peternakan sapi perah. Kenapa Ayah sibuk sekali menanam?
+73 Aku sering merasa Ayah memang cocok bekerja di pertanian.
+74 Ayah secepat siapa pun memakai cangkul, tapi di umurnya harusnya lebih hati-hati.|Aku khawatir punggungnya sakit. Pasti Ayah juga berpikir begitu.
+75 Menurutku pertanian ini bisa bertahan cuma dengan menanam.
+77 Ayah memang jago masak. Ibu saja bilang kagum. Menurutku pria yang bisa memasak|itu keren.
+80 Pria juga harus bisa memasak. Di situ Ayah dapat nilai tambah.
+81 Masakan Ayah enak sekali. Jauh lebih enak dari masakan Ibu. Ayah harusnya buka rumah makan.
+83 Melihat Ayah memasak aku jadi ingin mencoba, tapi gagal. Ayah memang luar biasa.|Aku tak akan pernah bisa memasak seperti Ayah.
+84 Ayah keren sekali waktu membersihkan ikan. Aku tak akan pernah bisa begitu.
+85 Melihat Ayah memasak aku jadi ingin mencoba, tapi gagal... Ayah memang luar biasa.|=
+86 Sepertinya Ayah kaya. $1 juga bilang begitu. Tapi bajuku itu-itu terus.|Andai kadang Ayah membelikanku baju baru.
+87 =|Andai kapan-kapan Ayah membelikanku baju baru.
+89 Ayah suka sekali uangnya. Mau dipakai apa ya uang sebanyak itu? Memangnya perlu di desa begini?
+90 Uang itu penting, di desa begini pun. Kadang Ayah membuatku takut.
+92 Uang Ayah sudah banyak sekali, kenapa ya Ibu tidak diajak liburan atau apa?
+93 Kadang aku ingin berteriak, "Uang tak dibawa mati, Ayah!"
+94 Harusnya uang kita cukup untuk hidup di desa begini. Atau aku yang terlalu polos?
+95 Ibu jarang bicara. Tapi kadang bicaranya banyak. Andai Ibu lebih sering bicara.
+98 Kenapa ya Ibu memutuskan menikah dengan Ayah? Ibu tidak kelihatan seperti orang|yang mau menikah. Bagiku itu misteri.
+99 Ibu sepertinya tak pernah tambah tua. Cuma perasaanku, atau wanita di sini memang awet muda?|Aneh.
+101 Aku jatuh cinta pada $1 mungkin karena dari kecil melihat Ibu yang bebas semaunya.|Sepertinya kebanyakan orang tidak jatuh cinta pada orang yang jauh lebih tua.
+104 Ibu selalu ceria dan tersenyum. Tapi kadang kelihatan capek sekali. Katanya pusing.|Aku agak khawatir.
+107 Kasihan Ibu. Ibu kurang kuat, ya? Kenapa Ayah tidak berbuat sesuatu? Hidup sedang berat.
+110 Ibu bakal jadi Nenek yang hebat. Tapi jadi Nenek sungguhan atau tidak, itu tergantung aku.
+111 Apa aku cinta $1 karena dia mirip Ibu, atau karena beda sekali? Pasti karena beda.|Lucu juga, ya?
+112 Misalnya aku menikah dengan $1. Ibu mungkin susah akrab dengannya.|Ah, mikir apa aku ini? Aku bahkan tak tahu dia suka padaku atau tidak.
+113 Ibu terus menyuruhku belajar giat. Tapi Ibu tak pernah mengajariku|cara belajar atau apa yang harus dipelajari. Andai Ibu mau.
+116 Ibu kurang pandai memasak. Aku mulai berpikir Ayah cuma terpikat wajahnya|waktu melamar Ibu.
+117 Ibu agak terlalu sering memarahiku. Mungkin Ibu cuma mau jadi ibu yang baik, tapi berlebihan. Ampun, deh!
+118 Waktu tidak pakai riasan, Ibu itu... Hmmm... beda. Apa Ayah tahu?|Kalau tahu, apa Ayah tetap menikahinya? Tapi kalau tidak, aku tak akan ada di sini.
+119 $1 agak mengingatkanku pada Ibu. Apa itu sebabnya aku tertarik? Apa pendapatnya tentangku, ya.|Aku kurang mau memikirkannya.
+120 Ibu terus menyebutku "anak ganteng", jadi aku bercermin cukup lama.|Sekarang aku tahu kenapa Ibu bilang begitu. Aku mirip sekali dengannya... Ibuku ternyata narsis.
+121 Ibu masih saja berantakan. Ibu ribut lagi soal saputangan yang hilang. Orang memang tak pernah berubah, ya.
+122 Kata orang dewasa aku tak boleh ke Blue Bar sendirian malam-malam. Aku ingin cepat dewasa.
+123 Ada yang bilang aku mirip ibuku. Aku kurang yakin. Aku laki-laki, Ibu wanita,|jadi mana mungkin mirip?
+124 Kadang Ayah jadi tak terlihat setelah makan jamur di hutan! Aku mau coba juga, tapi Ibu pasti|marah kalau aku makan yang kutemukan di tanah.
+125 Kemarin malam Ayah sepertinya mimpi buruk. Aku khawatir.|Mimpi apa, ya?
+126 Hari ini aku tanya Ibu bagaimana bisa bersama Ayah, tapi wajah Ibu memerah |dan tidak mau bilang apa-apa. Kenapa Ibu tidak mau cerita?
+127 Belakangan ini aku sering membantah Ayah. Bukannya aku tak merasa bersalah, tapi melihat Ayah saja aku kesal.|Kenapa, ya.
+128 Pasti Ayah menganggapku mengganggu. Pasti Ayah berharap aku tak pernah lahir. Aku hampir yakin.|~HAAAH~ Aduh, bikin murung.
+129 Aku ingin lebih hebat dari Ayah. Aku ingin cepat dewasa.
+130 Belakangan ini aku sering membantah Ayah. Bukannya aku tak merasa bersalah, tapi cuma melihat Ayah saja aku kesal.|=
+131 =|~HAAAH~ Bikin murung.
+132 Sepertinya aku sudah cukup umur untuk menikah. Tapi pacar saja aku tak punya.|Aku harus cepat menemukan gadis yang baik.
+133 Kepalaku sakit. Semalam kebanyakan minum satu gelas. Semoga aku tidak bilang hal yang menyinggung|orang. Aku tak ingat.
+134 Di luar lembah ini ada dunia yang tak kukenal. Aku bisa hidup tanpa melihatnya, tapi mungkin lebih baik|kalau kulihat.
+135 Kepalaku sakit sekali. Semalam kebanyakan minum satu gelas. Semoga aku tidak bilang hal yang menyinggung|=
+137 Lariku cukup cepat, jadi sepertinya suatu hari aku jadi atlet.
+138 Kata ayahnya $1 aku harus jadi atlet karena lariku cepat sekali.
+140 Aku cukup yakin. Suatu hari lariku lebih cepat dari $1...
+143 Sepertinya aku mulai melihat tujuanku. Aku ingin tahu sejauh apa aku bisa melangkah di dunia olahraga profesional.|Kecuali aku berubah pikiran, tentunya.
+144 Untuk jadi atlet profesional sungguhan, aku harus cari sponsor. Kalau aku cukup hebat,|sponsor pasti muncul cepat atau lambat. Sehebat apa ya aku ini? Apa aku cukup mampu bersaing?
+146 Kata Ibu nyanyiku cukup bagus. Mungkin suatu hari aku harus jadi penyanyi.
+147 Waktu aku bernyanyi, hewan datang berkumpul di sekitarku. Mungkin suaraku|punya keajaiban.
+148 Waktu burung bernyanyi, aku mendengar nada. Waktu sapi melenguh, aku juga mendengar nada. Menurutku semua bunyi itu nada.
+149 Falsetoku makin bagus. Kalau terus berlatih, aku bisa menyanyikan 4 oktaf dengan mudah.
+150 Aku sudah menemukan bakatku. Musik. Dari mana atau dari siapa ya datangnya...
+151 Kalau daguku kutarik, menyanyi nada tinggi jadi lebih mudah. Hebat sekali. Sekarang aku bisa menyanyikan lebih banyak lagu.
+152 Sepertinya aku mulai melihat tujuanku. Belum yakin sepenuhnya, tapi berkarier di musik kedengarannya menarik.|=
+153 Aku menonton acara khusus musik G. McCoy di TV. Aku berharap bisa menggugah orang dengan laguku, tapi dia bisa cuma dengan satu alat musik.|Aku kagum sekali dan sekarang ingin main alat musik juga.
+155 Gambarku kutunjukkan pada $1. Katanya aku pandai memakai warna. Aku jadi agak senang.
+156 Gambarku kutunjukkan pada $1. Katanya aku punya "potensi". "Potensi" itu apa? Enak tidak?
+157 Sekarang aku cukup pandai menggambar lingkaran, jadi Ayah kugambar cuma pakai lingkaran. Tapi tidak mirip.|Tidak gampang.
+158 Gambar $1 buatanku mirip sekali! Aku jenius, kan? Aku sendiri bingung kenapa ingin|menggambarnya.
+159 Menggambar mirip aslinya itu sulit, tapi menggambar abstrak juga sulit. Aku sudah bosan dengan yang mirip aslinya.|Sempat kucoba sedikit, tapi jelek jadi kubuang. Mungkin lain kali. Lain kali.
+160 Rasanya aku pandai menggambar, tapi perlu banyak sekali latihan supaya bisa menggambar sesuai keinginanku.|Gambarku perlu diperbaiki, dan cara memakai warnaku juga. Yang paling sulit,|aku tak bisa memutuskan apa yang ingin kuungkapkan. Harus kupikirkan dulu.
+161 Sepertinya aku tahu apa yang ingin kuungkapkan, tapi tak bisa dijelaskan dengan kata-kata. Mungkin karena itu harus kugambar.|Entah orang lain paham atau tidak, tapi kalau aku puas dengan suatu gambar, kemungkinan orang lain juga.
+162 Ada yang bilang berkarya itu bicara dengan jiwa sendiri, dan aku setuju sekali.|Untuk membuat sesuatu yang bagus, kita harus jujur pada perasaan sendiri, jangan terbawa pendapat orang.|Aku harus ingat ini, biarpun nanti jadi seniman profesional.
+163 Jujur saja, jadi seniman tak akan menghasilkan banyak uang. Tapi aku tetap ingin mencari nafkah|dengan karyaku sendiri. Dan aku tak bisa bergantung pada orang tua selamanya. Benar-benar dilema.
+164 Aku lahir di pertanian, jadi suatu hari aku bakal jadi petani hebat! Mungkin.
+165 Aku lihat kadal di hutan. Dia melihatku tapi tidak lari. Tapi dia bersembunyi di rumput|waktu ada orang lain datang.
+166 Aku lahir di pertanian, jadi sepertinya aku lebih cepat akrab dengan hewan daripada orang lain.
+167 Aku lebih hebat dari Ayah dalam pekerjaan pertanian. Aku yakin!
+170 Sepertinya suatu hari aku akan meneruskan pertanian. Belum yakin sepenuhnya, tapi rasanya itu masuk akal bagiku.|=
+173 Kata $1 aku pandai menanam karena aku cukup sabar.|Apa aku sabar? Aku kurang yakin.
+176 Apa tanganku memang yang biasa disebut "tangan dingin"? Aku harus coba menanam bunga diam-diam.
+179 Sepertinya aku mulai melihat tujuanku. Aku ingin bekerja dengan tanaman. Belum yakin sepenuhnya, tapi rasanya|inilah karier yang kumau. Kecuali aku berubah pikiran, tentunya.
+180 Sepertinya aku mulai melihat jalan hidupku. Aku ingin bekerja dengan tanaman. Belum yakin sepenuhnya, tapi rasanya|=
+181 Sepertinya aku mulai melihat tujuan hidupku. Aku ingin bekerja dengan tanaman. Belum yakin sepenuhnya, tapi rasanya|=
+182 Rasanya aku bakal menemukan sesuatu yang hebat dan jadi terkenal.
+185 Mungkin aku jenius. Aku paham lebih dari separuh ucapan $1. Hebat, kan?
+188 Sepertinya aku mulai melihat tujuanku. Aku ingin meneliti sesuatu. Belum yakin sepenuhnya, tapi rasanya|inilah karier yang kumau. Kecuali aku berubah pikiran, tentunya.
+189 =|inilah karier yang kumau. ...Kecuali aku berubah pikiran, tentunya.
+191 Kadang Ibu bernyanyi waktu mencuci piring di dapur. Nyanyinya bagus sekali.|Andai nyanyiku sebagus Ibu.
+192 Kata Nenek $1, dulu Ibu pandai sekali main piano.|Aku belum pernah mendengar Ibu main piano. Aku ingin sekali.
+193 Ibu biasanya baik, tapi kadang egois. Waktu kuceritakan ke Nenek $1, katanya|Ibu dibesarkan di keluarga terpandang. Maksudnya aku tidak dibesarkan di keluarga terpandang?
+194 Aku sering merasa Ibu, yang dari keluarga kaya, tak akan pernah benar-benar paham perasaanku.
+195 Aku tahu Ibu berhati-hati waktu bicara denganku. Kadang Ibu kelihatan seperti mau menangis.|Aku tahu Ibu cuma ingin membantu, tapi aku tak bisa mengubah sikapku.
+196 Kukira Ibu anak orang kaya, tapi kadang tidak kelihatan begitu. Waktu kecil Ibu tidak suka rok|jadi selalu pakai jins. Ibu benci anggapan bahwa anak perempuan harus pakai rok dan bersikap anggun.|Aku kaget Ibu juga pernah memberontak.
+197 Kalau dipikir-pikir, waktu Ibu seumurku, aku sudah lahir. Aku tak bisa membayangkan diriku yang sekarang|punya anak. Jadi orang tua itu berat.
+198 =|punya anak. Sepertinya jadi orang tua itu berat.

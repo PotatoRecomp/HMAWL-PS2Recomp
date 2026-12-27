@@ -1,0 +1,357 @@
+4 Met Taun Balu Ayah!
+5 Pagi Ayah!
+7 Oooh. Bagus cekali. Belapa halganya?|100G ya./Itu bukan untukmu.
+8 Ooh! Yah! Aku nggak punya uang!|Hihi!
+9 Hmph! Jahat!
+11 Yeee! Asyik!♪
+12 Yaaah... Beluca lagi, dong!
+13 Ayo cemua! Cemuanya mulah!!
+14 Cemoga banyak pembembeli!♪
+16 Nggak ada pembembeli?
+18 Itu buat dijual ke pembembeli!
+20 Toko
+21 Ayah, cayang Ibu?|Tentu saja./Menurutmu?
+23 Hihi. Ayah cayang, kan?|Kata Ibu, Ibu juga cayang Ayah!
+24 Aku mau cepat becal!
+25 Gu gu♪
+28 Kakek Takakuya gelap!
+29 Lagi ngoblol.
+30 Kakek Takakuya diam...
+32 Kakek Takakuya
+33 Nenek!
+34 Cantik!
+35 Lambut lucu!
+36 Lali?
+37 Kyis!
+38 Huuu!
+39 Kacamata kilau!
+40 Es klim!
+41 Aku aja!
+42 Jenggot lebat!
+43 Jabyik!
+44 Bunga cantik!
+45 Becal!
+46 Bulu-bulu!
+47 Dua dua!
+48 Moi moi!
+49 Mata kecil!
+51 Lambut meyah!
+52 Kilau!
+53 Muka bulu!
+54 Mooo!
+55 Kotak!
+56 Fowa?
+57 Vecta?
+58 Mawin.
+59 Celia peluk aku.
+60 Doktel!
+61 Mau bulu-bulu!
+64 Kakek Takakuya mana?
+65 Kangen Mukumuku!
+66 Mau ke Om!
+67 Mau ke nenek!
+68 Mau ke kakek!
+69 Mau ke Tante!
+70 Main! Main cama Om!
+72 Mau ke cana!
+73 Kakek Takakuya mana?
+74 Mukumuku...
+75 Om...
+76 Tante...
+77 Om mana?
+78 Mau ke nenek....
+79 Main cama Om...
+80 Cali cewek!
+81 Mau ke teman!
+83 Yee! Aku cuka!
+84 Yee! Hihi!♪
+85 Bagus!
+89 Bagus...
+90 Nggak! Nggak cuka!
+91 Nggaaak!
+92 Aku nggak cuka!
+93 Pelgi! Jelek!
+94 Nggak cuka!
+96 Grrr. Nggak!
+97 Bawa pelgi!
+98 Nggak mau!
+99 Grrr....
+100 =|Anjing celem!
+101 Nggaaaak!
+102 Takut!!
+103 Nggak! |Pelgi!
+104 Nggaaaaaak!!!
+105 Nggak! Nggak cuka!
+106 Aaah! Anjing celem!!
+107 Nggaknggaknggak!
+108 Weeek.....
+109 Ekol anjing kliting!
+110 Guk! Guk!
+111 Yee! Anjing empuk!
+112 Apa kabal, anjing?
+114 Anjing!♪
+116 Hihi! Lucu!♪
+118 Lucu!
+119 Aku baik, kan?
+120 Anak baik bobo cepat!
+121 Aku jadi anak baik.
+122 Ayah kelja hali ini.
+123 Gu gu!♪
+125 Paka paka!♪
+126 Upcii!
+127 Ngantuk!
+128 Lapal...
+129 Makan...
+132 Ayah kelja?
+133 Ayah kelja!
+134 Ibu kelja!
+135 Ibu mana?
+136 Ayah kelja.
+138 Moi! Moimoimoimoimoi!♪
+139 Hujan!
+140 Putih-putih tulun! Putih empuk!
+141 Hangat!♪
+142 Panas! Panas!
+143 Hangat enak!♪
+144 Lihat Bulan?
+145 Bintang cantik?
+146 Cepi...
+147 Kata Ibu, Ibu cayang aku!♪
+148 Ibu kelja.
+149 Ayah, Ibu, dadah!♪
+150 Belhacil!
+151 Ail! Cantik!
+154 Agak celem...
+156 Guk guk!|Anjing!
+157 Ekol anjing...
+158 Anjing anjing!♪
+159 Bunga cantik.♪
+160 Hijau!
+161 Bunga cantik.
+162 Hijau...
+163 Do♪ Le♪ Mi♪...
+164 ♪Dum Dum Dum♪
+165 Dengal mucik.
+166 ♪Lalalalaaa♪ ♪Hohohohooo♪
+167 TV kotak kotak!
+168 Bulan bulat!
+169 TV kotak...
+170 Bulan bulat cemua...
+171 Balap yuk!!
+172 Ciap... Ya!
+173 Ayah cuka hewan?|Tentu suka./Lebih suka kamu./Tidak terlalu.
+177 Hewan lucu!♪
+178 ...Menulut Ayah hewan lucu?|Tentu lucu./Lebih lucu kamu./Menurutku tidak terlalu lucu.
+180 Hihi..........♪
+181 Huuu!...
+183 .........Bulat..........Bulat..........
+184 Tuing tuing!
+185 Catu... dua.... tiga....
+186 Blem blem blem....
+187 Bilu..... Hijau..... Bunga.....|Oh! Gajah!
+188 Bunga cantik!
+189 Belalang!
+192 Ayah! Ayah pintal nyanyi?|Tentu saja./Tidak juga.
+193 Yee! Aku juga pintal! ♪Kalung... bunga putih...♪
+194 Nggak?|Minta ajal Ibu!
+195 Aku cuka nyanyi!♪
+196 Ayah kotak?|Tentu saja./Bukan.
+197 Hihi! Ayah kotak!♪ Aku bulat!
+198 =|Bulat, cegitiga, |kotak!
+199 Hihi! Kotak!♪
+200 Nggak kotak...
+201 Bulan bulat!♪ Gunung... cegitiga!♪
+202 Kaki panjang!
+203 Tangan Ayah becal!
+204 Pelut pelut!
+205 Tangan becal!♪
+206 Buku gambal! Buku gambal!
+207 Mata dua!
+208 Buku gambal...
+210 Nggak! Pelgi, Ayah!
+211 Weeek!
+212 Nggak! Pelgi!
+214 Lagi gambal!
+215 Lumah!
+216 Lagi gambal.
+217 Atap lumah cegitiga...
+218 Hihi! Aku yang gambal!♪
+219 Bunga!
+220 Hihi! Bunga...♪
+222 Bola becal!
+223 Bolaaaa...
+224 Aku bikin tinggi!♪
+225 Aku cuka balok!
+226 Aku cuka balok...♪
+227 Lihat! Balok!
+229 Blum blum! Tin tin!
+230 Ngeng ngeng! Tin tin!
+231 Hihi!♪ Cepat!♪
+232 Aku cuka mobilku...♪
+233 Aku mau naik mobil!
+234 Blum blum.♪
+235 Banyak Mukumuku.♪
+236 Banyak bunga.♪
+237 Buku gambal.
+238 ♪Lalalalalaaaa♪ Dumdedumdedum♪ Dumdedum♪
+239 ♪Laaalalaaalaaaa♪ ♪Dedumdumdedum♪
+240 ♪LaaLAAAlaaaaLAAAAA♪ Hik.
+241 ZZZZZzzzzzzz... ZZZZZZZzzzzzzz...
+242 ZZZZZzzzzzzz... Ibu! ZZZZZzzzzzzz...
+243 Zzz... Zzz...
+244 Zzz... Ibu... Zzzzzzzz...
+245 Nggaaaak! Jangan kucing!!
+247 Aku benci Ayah!
+248 Grrrrr!
+249 Nggaaak...
+251 Ekol kucing bulu-bulu!
+252 Kucing lucu!♪
+253 Lidah kucing kacal!
+255 Kucing cium, cium.♪
+256 Ooh! Kecil!
+259 Ciap-ciap empuk...
+260 Kecil mungil...
+261 Nggak! Ayam celem!
+262 Nggak!!! Celem!
+263 Nggaaak!!!
+264 Kepala ayam meyah!
+265 Beltelul?
+266 Ayam nggak apa-apa?
+268 Mulut ayam itu becal!
+269 Dyum?
+273 Kumbang!
+274 Celangga?
+275 Kumbang?
+278 Kilau... Hihi.♪
+279 Cantik...
+280 Ibu! Ibu!
+281 Cucu!
+282 Ibu?
+283 Ibu...
+284 Itu makan malam?
+285 Lucu!
+286 Makan malam?
+287 Bau...
+288 Cayul.
+289 Cayulcayul.
+290 Hmm... Jatuh!
+291 Cucu hewan!
+293 Cucu-cucu hewan!♪
+294 Apa itu?|Ini "benih"./Ini "benih" untuk ditanam.
+296 Tanam?|Hihi. Jadi bunga?
+297 Beni!
+298 =| Beni bunga?♪
+299 Beni...
+301 Dali cucu!
+302 Dali cucu.
+303 Bau acem!
+304 Kejuuuu!
+305 Keju-keju.
+306 Mentega!!
+307 Mentega cemangkuk becal!
+308 Nggak bau...
+309 Telul ayam!
+310 Dali ayam.♪
+311 Ayam netas dali telul ini?|Yang ini tidak./Ya.
+312 Nggak ada ayam...
+314 Telul.♪
+315 Oooh! Ayah tangkap?|=
+316 Oooh! Aku mau pancing juga!
+317 Ikan becal!
+318 Ikan?|Ya. Ikan./Ikan monster.
+319 Ikan becal!♪
+320 -------! Nggaaaak...!
+321 =|Ikan moncel?
+322 Ikan! Licin♪ Ikan ikan!♪
+323 Ikan-ikan...
+324 Pait!
+325 Itu pait!
+326 Ayah yang bikin?|Tentu saja!♪/Ibu yang buat.
+328 Ibu pintal macak!♪
+329 Oooooh! Enak!
+330 ....? Ayah yang bikin?|=
+331 Hihi. Enak! Pintal macak!
+332 Ooh. Enak.
+333 Baunya aneh...
+334 Uh oh. Belantakan...
+335 Makan malam!
+336 Cakul!|Ini "cangkul"./Ya, cakul!
+337 Cakung?| Cakung!
+338 Hihi! Cakul!
+339 Cakulcakulcakul.
+340 Cabit!|Ini "sabit"./Ya, cabit!
+341 Tabit?| Tabit!
+342 Hihi. Cabit.
+343 Cabit.
+344 Ail!
+345 Ici ail.
+346 Baunya kayak cucu!
+348 Buat capi!
+349 =|Bukan, untuk kambing./Untuk sapi!
+350 Buat kambing?
+351 Gunting!
+352 Ada hitam-hitamnya.
+353 Gunting gunting...
+354 Bzzzz! Bzzzz!
+355 Lobot!
+356 Belicik!
+359 Guntinggunting.
+360 Panjang!
+361 Panjang.
+362 Punyaku!
+363 Punyaku...
+364 Itu punyaku!!
+365 Huaaaaah.... Diambiiiiil...
+366 Ooh! Bola!
+367 Bulat!
+368 Bola!
+369 Ooh! Balok!
+370 Balok! Balok!
+373 Mobil blum blum!
+374 Cepat!
+376 Cepat cekali.
+377 Aku gambal bunga!
+378 Aku gambal Ayah!
+379 Aku gambal Ibu!
+380 Aku gambal bunga...
+381 Aku gambal Ayah...
+382 Aku gambal Ibu...
+383 Cantik! Kilau cekali!♥
+384 Kelip-kelip!♥
+385 Oooh. Kilau....
+387 Benjol-benjol!
+388 Gatal...
+389 Kacal cekali...
+390 Bunga cantik!
+391 Kilau-kilau!
+392 Kelip-kelip!
+393 Bunga!
+395 Ibu cedih...
+396 Ibu celem...
+397 Lempal aku tinggi!
+399 Lebih tinggi!
+402 Muka Ayah becal!
+404 Aku cayang Ayah...
+405 Ayah hangat.
+406 Peluk...
+407 Tuyunin...
+409 Nggak! Aku benci Ayah!
+410 Tuyun!
+411 Nggaaaak...
+412 Bau!
+413 Aku mau dibuang?
+414 Aku lihat ikan lompat!
+415 Capi becal.
+416 Capi kedip ke aku!
+417 Cium cium
+419 Daun cantik.
+420 Lihat! Kumbang kecil mungil!
+421 Kumbang!
+422 Aku baik!
+423 Tangan Ayah dingin.
+424 Mmmm. |Hoaaaaam. |Zzzzzz......
+425 Aku cama Ayah!
+426 Toko Ayah!
+427 Mau pulang.
+428 Pembembeli
+429 Ayah kelja.

@@ -1,0 +1,329 @@
+0 $1, makasih sudah mencari $2. Andai dia bisa tetap di <$3].
+1 Terima kasih banyak. Tapi mungkin $1 sudah pergi...
+2 Kerja bagus. Kalian berdua sudah bekerja keras.
+3 Halo, $1...
+4 Kamu lihat itu, ya? Malu sekali.|Itu sudah lama sekali. Fotonya diambil waktu kami pergi ke negeri jauh di selatan.|Waktu itu kami masih muda sekali...
+5 Oh, benar juga. Ini pemberian orang waktu kami bepergian.|Untukmu saja kalau mau.
+6 Kami tidak memakainya, jadi kalau kamu bisa, silakan ambil.
+12 Baiklah. Kalau bertemu $1, bilang kami sedang mencarinya. Dia cuma meninggalkan uang sewa lalu menghilang.
+13 $1 cuma meninggalkan uang sewa lalu pergi, padahal jangan begitu caranya. Menurutmu dia sudah pergi jauh?
+14 =|Tidak ketemu, ya?
+15 Um... $1... Soal uang yang kamu tinggalkan di kamar. Jumlahnya pas untuk uang sewamu, jadi...
+16 $1, jangan menggoda kami begitu. Yah, syukurlah. Ayo, Ruby. Masakkan sesuatu untuknya.
+17 =|Tadi malam ayahmu menelepon. Kubilang kami senang sekali kamu ada di sini.|Kutanya apa dia mau bicara denganmu, tapi katanya tidak lalu ditutup. Semoga tidak apa-apa.
+18 Oh, benar juga. Surat itu untukmu. Buka saja.
+19 Kenapa tiba-tiba begini? Yah, pasti tidak apa-apa. Pasti ada alasannya.
+20 Um... Nami?
+21 Tolong jaga $1 baik-baik. Dia sudah seperti putri kami sendiri.
+22 Jaga dirimu. Kami senang sekali kamu menginap di sini.
+23 Tentu saja. Kan sudah kubilang kamu seperti putri kami, $1?
+25 Maaf datang sepagi ini. Tapi ada yang mau kutanyakan padamu...
+26 Sebenarnya hari ini $1 berencana pergi. Bagaimana menurutmu, $2?
+27 $1, kudengar kamu pernah melamar $2.|Tapi kata $2 dia menyesal menolakmu.|Jadi kalau perasaanmu masih sama, kupikir...|Melamarnya./Tidak menikah.
+28 Wah, itu Bulu Biru.
+29 Aku belum pernah lihat. Langka sekali. Jadi kamu berhasil menemukannya, ya?
+30 Wah, hebat. Aku harus memberi tahu Ruby. Aku pulang dulu, tapi...
+31 Oh ya, tentu saja. Nah, ayo.
+32 Apa? Kamu tak mau menikah dengan siapa pun?
+33 Sebenarnya hari ini $1 berencana pergi.
+35 Tentu saja kami ingin $1 tetap di penginapan.|Tapi sayangnya kami tak sanggup menampung tamu yang tidak membayar. Tapi kupikir mungkin kamu bisa membantu.|Untungnya $1 sepertinya suka padamu, dan kamu suka padanya.
+36 Er, kukira begitu...|=
+37 Bagus! Hebat sekali, ya, $1?
+38 Apa? Melajang... selamanya? Begitu...
+39 =|Kata $2 dia menyesal menolakmu. Karena itu kubawa dia ke sini.
+40 Ada yang bisa kubantu hari ini?|Aku mau menemui $1./Aku mau mengobrol denganmu.
+41 Oh, sungguh! Terima kasih banyak.|Belakangan ini $1 kurang ceria, jadi kami khawatir.
+43 Aduh, dia tidak ada. Maaf, $1, tapi kamu harus menolong $2.
+44 Tolong hibur dia!
+45 Oh? Kamu mau bicara denganku? Wah, baik sekali kamu.|Sebenarnya aku agak khawatir soal sikap $1 belakangan ini. Dia kelihatan murung.
+46 $1 aneh sekali tadi!|$2, maaf, tapi bisa tolong hibur $1?
+47 Halo $1. Selamat datang.
+48 Uh, ya...
+49 Tentu... Terserah kamu...
+50 Ada apa ribut-ribut?
+52 Selamat datang kembali, $1. Kamu pulang!
+53 Hahaha. $1 pasti senang sekali.|Ayo masuk. Kamarmu masih seperti waktu kamu tinggalkan.|Rasanya sudah pernah kubilang, tapi kami ingin kamu menganggap ini rumahmu.
+54 Oh, $1. Pas sekali kamu datang...
+55 $1 meninggalkan uang sewa lalu menghilang begitu saja.|Menurutmu dia pergi untuk selamanya?|Maaf, tapi kalau bertemu $1, bisa bilang kami mencarinya?|Aku mengerti./Biar kucari dia.
+56 $1... Maaf masih pagi, tapi...
+57 S-sungguh?! Wah, itu... Terima kasih!!
+58 Aku lega mendengarnya. Kalau begitu, bisa tolong periksa tempat-tempat yang mungkin didatangi $1?|Kami berpencar dan ikut mencari.
+59 $1... Ada apa?
+60 Tidak ketemu, ya? Menurutmu dia sudah pergi?
+61 $1... Kamu pergi terlalu cepat...|Serahkan $2 pada kami dan beristirahatlah dengan tenang.
+62 $1, bisa nyanyikan lagu untuk mendiang sahabat kita, $2?
+63 Sebentar lagi aku mau tidur.
+65 Nah, selamat malam.
+66 Sebenarnya, sebentar lagi aku mau pergi.
+67 Maaf. Sekarang aku harus keluar. Jadi permisi dulu...
+68 Sampai jumpa...
+71 Oh, sayang sekali. Sepertinya baru saja habis.
+72 Sepertinya lain waktu saja aku kembali.
+73 Oh, aku cuma berharap ada bahan bagus untuk masakan kami.
+74 Jangan hiraukan aku. Cuma lihat-lihat.
+75 Hmm... Sepertinya tak ada bahan yang cocok dihidangkan di penginapan.
+76 Cuma ini barangnya? Hmm.
+77 Oh, bagaimana kalau ini?|Yah, mungkin tidak...
+78 Umm... Tidak jadi, deh. Maaf.
+79 Oh, kamu yang datang waktu itu, kan? $1, ya? Bagaimana Lembah Forget-Me-Not menurutmu?|Sebenarnya aku sudah berkeliling dunia, lalu entah bagaimana akhirnya mengurus penginapan ini.
+80 ........Haaah.......
+81 ....Oh, maaf. Aku cuma.... Hmm....
+83 Maaf, sekarang aku sibuk. Bisa lain waktu?
+84 Selamat pagi. Semoga harimu menyenangkan.
+85 Halo. Bagaimana pekerjaanmu?|Aku? Oh, yah, begitu-begitu saja...
+86 Selamat malam. Wah, kalau sibuk waktu cepat sekali berlalu, ya?|Yah, sebenarnya aku jarang sibuk... Cuma kadang-kadang...
+87 Halo, $1. Belum tidur?
+88 Halo, $1. Selamat datang. Sudah larut. Kamu mau menginap?
+89 Halo, $1. Selamat datang. Kami selalu senang ada tamu.
+90 Wah, kebetulan bertemu di sini. Sedang apa kamu?
+91 Halo, $1. Tak kusangka bertemu kamu di sini.
+92 Um... Apa itu boleh untukku? Aku suka sekali yang seperti itu.
+93 Oh, terima kasih! Aku tak sabar memakannya. Senangnya...
+94 Oh, begitu. Maaf. Tolong jangan dipikirkan.
+95 Itu salah satu kesukaanku. Aku sudah keliling dunia mencicipi banyak makanan enak, jadi aku pilih-pilih soal makanan.
+96 Kelihatannya enak sekali. Sungguh. Perutku sampai berbunyi.
+97 Kapan-kapan kamu harus menginap di tempat kami. Istriku akan memasakkan yang enak untukmu.
+98 Bahanlah yang menentukan enak tidaknya masakan, jadi aku memilihnya hati-hati sekali.
+99 Ooh, barangmu bagus. Sungguh, aku tahu soal ini.
+100 Aku suka sekali yang seperti itu. Malu sih, tapi memang benar...
+101 Hmm. Aku tidak terlalu pilih-pilih makanan, tapi aku tak tahan yang seperti itu.
+102 Tidak, ditunjukkan berapa kali pun, aku tetap tidak mau.
+103 Aku bukan orang yang pilih-pilih, tapi sayangnya perutku tak kuat yang begitu. Maaf.
+104 Oh, coba lihat itu.|Tapi sayangnya aku kurang tertarik. Maaf.
+105 Sungguh. Ditunjukkan berapa kali pun, aku tidak mau. Maaf.
+106 Wah, wah. Anak yang lucu. Mirip sekali denganmu.
+107 Anak-anak itu lucu sekali. Rock kami saja lucu waktu masih kecil...
+108 Wah, wah. Anak yang sehat. Mirip sekali dengan Muffy.
+109 Bagi anak, kesehatan itu yang terpenting. Rock kami sehat dan lucu sekali waktu kecil.
+110 Kamu harus menginap di tempat kami. Akan kami siapkan makanan bayi istimewa khusus untuk anakmu.
+111 Wah, wah. Anak yang sopan. Mirip sekali dengan Nami.
+112 Anak sopan pasti mudah dibesarkan. Rock kami merepotkan sekali sejak kecil.
+113 Wah, halo. Menurutku anjing itu kelihatan cerdas sekali.
+114 Um. Sebenarnya aku tidak suka anjing.|Hm? Yah, itu... Lebih tepatnya, aku agak takut.
+115 Aku tahu badan sebesar ini tak pantas takut anjing, tapi uh, malu sekali aku.
+116 Wah, kucing yang lucu. Asyiknya. Melihatnya saja aku jadi santai.
+117 Aku sudah keliling dunia dan melihat segala macam kucing, tapi... Semuanya lucu, ya?
+118 Kelucuan kucing itu seperti bahasa internasional...
+119 Itu ayammu? Wah, kelihatannya enak-- Maksudku, sepertinya telurnya bakal bagus.
+120 Kalau telurnya bagus, bisa kami pakai di penginapan. Kalau harganya cocok, tentunya.
+121 Wah wah. Bebekmu kelihatan enak-- maksudku, gagah.
+122 Tahu tidak, ada tempat yang makan bebek gemuk panggang api.|Tapi waktu aku ke sana, harganya terlalu mahal untukku. Padahal kelihatannya enak sekali.
+123 Benih itu kelihatannya bagus. Oh, kami juga menanam sedikit, jadi aku tahu soal ini.
+124 Semoga tumbuh baik. Kalau sudah panen, pasti bisa kami pakai di penginapan. Kalau harganya cocok, tentunya.
+125 Wah, itu hasil tanammu sendiri? Bagus sekali jadinya. Ya, menurutku kamu berhasil.|=
+126 Hmm. Kelihatannya enak sekali.
+127 Hasil panen itu banyak macamnya. Di penginapan, kami berusaha memakai sebanyak mungkin supaya menunya beragam.
+128 Wah. Itu susu dari pertanianmu? Kelihatannya segar dan enak.|=
+129 Susu baik untuk badan. Aku ingin istriku Ruby lebih banyak meminumnya.
+130 Susu itu kelihatannya segar sekali. Dan enak juga.
+131 Keju itu buatanmu sendiri?|Mengesankan! Kelihatannya lezat.|=
+132 Wah, ini mengejutkan. Di dunia ini tak banyak keju seperti ini.|Tidak, aku serius. Aku sudah keliling dunia, jadi aku tahu.
+133 Ya, keju itu kelihatannya lezat sekali. Pasti kamu memakai susu yang bagus.
+134 Ya, keju itu kelihatannya lezat sekali. Aku ingin menghidangkannya di penginapan.
+135 Ya, keju itu kelihatannya lezat sekali. Andai istriku Ruby mencobanya...
+136 Mentega itu buatanmu sendiri?|...Ya, baunya enak sekali.|=
+137 Mentega itu kelihatannya enak sekali. Aku ingin menghidangkan masakan dengan mentega ini di penginapan.
+138 Masakan dengan mentega itu enak sekali, ya? Buatan Ruby enak sekali sampai aku kebanyakan makan.
+139 Boleh mentega itu untukku? Tidak, mungkin mau kamu jual, jadi nanti kubeli saja.
+140 Telur itu dari ayammu?|=|=
+141 Di dunia ini ada segala macam masakan telur, dan semuanya enak.
+142 Omong-omong, masakan telur terbaik Ruby adalah...|Telur mata sapi! Katamu siapa saja bisa? Tidak, beda sekali dari telur mata sapi biasa. Kamu harus mencobanya.|Tapi kalau dipikir-pikir, belakangan ini dia tidak membuatnya...
+143 Salah satu masakan telur terenak yang pernah kumakan namanya "Katsu-don". Pernah coba?
+144 Oh, ikan itu tangkapanmu?|Kelihatannya enak sekali.|=
+145 Kelihatannya enak. Aku tak bisa membersihkan ikan, tapi bagi Ruby itu gampang sekali.
+146 Coba lihat, ikan itu bisa disemur, dibakar, atau bahkan dibuat Sashimi. Pasti enak.
+147 Ya, ikan itu kelihatannya enak. Paling cocok untuk masakan apa, ya...
+148 Oh, itu tanaman liar dari sekitar sini? Kelihatannya enak... Mungkin. Bisa dipakai memasak?
+149 Tanaman liar banyak jenisnya, dan beberapa berbahaya. Hati-hati, biarpun kelihatannya enak.
+150 Yah, kurasa kebanyakan yang ada di Lembah Forget-Me-Not aman.
+151 Kelihatannya enak sekali... ...Mungkin.
+152 Wah, kelihatannya lezat. Aku ini semacam ahli makanan, dan itu kelihatannya hebat.|=
+153 Memakai bahan yang bagus itu dasar masakan enak.|Omong-omong, akulah yang belanja bahan untuk penginapan kami.
+154 Ya, kelihatannya lezat. Ruby memang jago masak, tapi yang ini bisa menyainginya.
+155 Cangkulmu itu cukup bagus. Ya. Bagus sekali.
+156 Kamu mau bekerja di ladang sekarang? Kedengarannya berat.
+157 Kamu perhatian sekali pada alatmu, ya? Aku selalu kagum.
+158 Oh, itu cangkul dariku. Bagaimana, enak dipakai?
+159 Sabit itu cukup bagus. Kami tak punya yang sebagus itu. Terus terang aku agak iri.
+160 Kamu pasti tahu, tapi berbahaya mengayunkan itu di sini.
+161 Penyiram itu kelihatannya bagus. Kami tak punya yang sebagus itu. Terus terang aku agak iri.
+162 Bentuknya agak aneh. Mudah dipakai?
+163 Penyiram yang tidak biasa. Mungkin itu barang koleksi.
+164 Siapa yang memberimu itu? Rasanya aku pernah melihatnya.
+165 Oh, itu penyiram baru? Dipakai di ladangmu, ya?
+166 Penyiram itu sudah cukup sering kamu pakai. Tiap hari, ya?
+167 Kamu tidak berniat menyiram di sekitar sini, kan?
+168 Penyiram itu sudah sering sekali kamu pakai. Pasti tiap hari dipakai di ladang.
+169 Tua sekali penyiramnya. Tapi kelihatannya mudah sekali dipakai.
+170 Itu mesin untuk memerah sapi? Pasti praktis.
+171 Susu itu enak dan baik untuk badan. Aku iri. Di pertanian kamu selalu bisa minum susu segar.
+172 Sepertinya di sekitar sini tak ada sapi.
+173 Alat cukur? Oh, itu untuk mencukur domba?
+174 Wol dipakai di seluruh dunia, lho. Enak dan hangat.
+175 Alat cukur seperti itu sudah jarang ada sekarang.
+176 Itu alat cukur baru, ya? Jadi mulai sekarang kamu mencukur domba pakai itu?
+177 Bagaimana alat cukurnya? Sepertinya sudah cukup sering kamu pakai.
+178 =|Aku cukup suka wol, lho.
+179 Alat cukur itu sudah tua. Aku heran masih bisa dipakai.
+180 Alat baru awalnya memang sulit, tapi kalau tidak terus dipakai, tak akan jadi mudah.
+181 Dapat alat baru selalu membuatku senang.
+182 Makin sering dipakai, alat makin mudah digunakan.
+183 Kalau alatnya dipakai dengan baik, pekerjaanmu jadi jauh lebih ringan.
+184 Wah, alat itu memang sudah sering dipakai.
+185 Tiap melihat alat yang sering dipakai, aku membayangkan semua pekerjaan yang sudah dilakukannya.
+186 Hmm. Itu semacam batu langka? Di dunia ini ada segala macam batu.
+187 Tapi sebenarnya aku tak tahu banyak soal itu...
+188 Wow... Aku tak tahu itu apa, tapi jelas kelihatan mengesankan.
+189 Apa kamu mau memberikannya padaku?
+190 Terima kasih. Akan kujaga baik-baik.|Kupikir mau kupajang di penginapan. Ruby keberatan tidak, ya?
+191 Begitu... Sayang sekali, tapi aku mengerti. Jangan dipikirkan.|Tadinya mau kutaruh di penginapan, tapi sepertinya Ruby pasti keberatan juga.
+192 Kamu menemukannya di sekitar sini, ya? Mungkin enak untuk salad. Tapi biasanya aku tidak makan itu.
+193 Kudengar beberapa bunga liar di sini punya khasiat misterius... ...Tapi aku kurang paham maksudnya.
+194 Bunga itu... Err... Maaf. Aku tak tahu apa-apa soal bunga.
+196 Oh, rekaman? Sudah jarang ada.
+197 Itu rekaman apa? Dulu sekali aku suka mendengarkannya.
+198 Rekaman, ya? Waktu tinggal di kota aku suka mendengarkannya. Tapi sejak pindah ke sini tidak lagi.
+199 Agak malu mengakuinya, tapi aku dan Ruby punya lagu istimewa yang kami suka.
+200 Bumbu yang tidak biasa. Oh, dari Ruby? Begitu.
+201 Itu bisa untuk membuat masakan enak. Tapi agak pedas.
+202 Dulu Ruby memakai bumbu itu untuk memasakkanku macam-macam. Sebenarnya sekarang juga masih.
+203 Hmm. Bunyinya aneh.
+204 Aku sudah lihat alat musik dari seluruh dunia, tapi belum pernah mendengar yang itu.
+205 Ya. Gendang yang sangat tidak biasa. Dapat dari mana?
+206 Wah, medalimu cantik sekali.
+207 Kamu memenangkannya di lomba atau apa?
+208 Tahu tidak, aku pernah menang medali di kejuaraan atletik internasional. Apa, tidak percaya?|Oke, sebenarnya lomba makan, bukan atletik. Tapi mirip, kan?
+209 Hei... Kalau dipikir-pikir, rasanya aku pernah melihat medali itu...
+210 Wah, kalung yang tidak biasa.
+211 Di dunia ini ada segala macam kalung aneh. Aku bahkan pernah lihat yang dibuat dari untaian tengkorak kecil.
+212 Tapi kalung itu memang tidak biasa.
+213 Itu not musik yang kamu bawa?
+214 Maaf, aku tak bisa membaca not.
+215 Kamu mau memainkan sesuatu untukku dengan not itu?
+216 Itu petasan? Besar juga.
+217 Di pertunjukan kembang api di seluruh dunia, dipakai ratusan yang seperti itu. Pasti mahal sekali.
+218 Jangan lupa beri tahu aku kalau mau dinyalakan.
+219 Itu hadiah untukku? Tidak, makasih, tapi aku hargai niatmu.
+220 Tidak, sungguh, aku tak bisa.
+221 Oh, mau kamu berikan ke orang lain? Lalu kenapa ditunjukkan padaku?
+222 Bukannya itu hadiah untuk seseorang? Percuma ditunjukkan padaku.
+223 Aku mengurus penginapan di sini, tapi aku kurang yakin aku cocok. Kadang aku khawatir soal itu.
+224 Dulu aku pengelana dunia, tapi entah bagaimana akhirnya tinggal di sini.|Awalnya aku menyediakan kamar bagi sesama pengelana, jadi mengurus penginapan rasanya langkah berikutnya yang wajar. Mungkin...
+225 Penginapanku penuh benda menarik yang kukumpulkan waktu keliling dunia. Kamu pasti suka.
+226 Tahu kenapa masakan Ruby seenak itu? Dulu sekali ada lomba memasak. Salah satu jurinya bilang|masakan Ruby tidak enak. Ruby marah sekali dan bersumpah jadi yang terbaik di dunia.|Kalau tidak salah nama jurinya Gourmet Man. Namanya menyebalkan, ya?
+227 Pemberianmu itu enak luar biasa. Terima kasih.
+228 Um... Susah mengatakannya, tapi pemberianmu itu salah satu makanan yang paling tidak kusuka.|Maaf. Padahal kamu sudah repot-repot memberikannya.
+229 $1 darimu itu rasanya agak kurang pas. Maaf aku pilih-pilih.
+230 $1 darimu itu lumayan enak. Makasih.
+231 $1 itu yang terbaik! Aku sudah keliling dunia, tapi belum pernah makan yang seenak itu!|Terima kasih. Ruby juga terkesan.
+232 $1 darimu itu salah satu kesukaanku. Aku benar-benar menikmatinya. Terima kasih banyak.
+233 Susu darimu itu enak sekali. Makasih banyak.
+234 Soal susu darimu itu... Bukannya tidak sopan, tapi itu... Er... Makasih banyak.
+235 Soal susu darimu itu... Bukannya tidak sopan, tapi itu, uh... Makasih banyak.
+236 Susu darimu itu lumayan enak. Makasih banyak.
+237 Susu darimu itu enak luar biasa. Makasih banyak.
+238 Soal susu darimu itu... Bukannya tidak sopan, tapi itu... Er... Oh, tidak apa-apa...|...Mungkin susu seperti itu paling cocok dibuat keju?
+239 Susu darimu itu... Yah... Maksudku...|Ya. Begitulah.... ...Mungkin susu seperti itu paling cocok dibuat keju?
+240 =|Tapi... Pasti lebih enak lagi kalau dibuat keju.
+241 Susu darimu itu enak luar biasa! Makasih banyak.|=
+242 Susu darimu itu rasanya mahal dan enak, tapi memang agak encer.
+243 Susu darimu itu lumayan enak. Makasih banyak.
+244 Susu darimu itu kental dan enak sekali. Makasih banyak.
+245 Susu darimu itu hebat sekali! Makasih banyak.
+246 Susu darimu itu... Yah... Maksudku... Oh, tidak apa-apa...|Mungkin susu seperti itu paling cocok dibuat mentega.
+247 =|Ya. Begitulah...... Mungkin susu seperti itu paling cocok dibuat mentega.
+248 =|Tahu tidak, kalau dibuat mentega, pasti lebih enak lagi.
+249 =|Tapi bagiku memang sedikit terlalu kuat.
+250 Soal susu darimu itu... Bukannya tidak sopan, tapi itu... Er... Agak bau...
+251 Susu darimu itu lumayan enak. Tapi agak bau.
+252 Keju darimu itu kental dan enak sekali. Makasih banyak.
+253 Keju darimu itu agak bau, tapi enak sekali. Makasih banyak.
+254 Keju darimu itu sulit sekali didapat, kan? Makasih banyak.
+255 Keju darimu itu buatanmu sendiri, kan?
+256 Mentega darimu itu kental dan enak sekali. Makasih banyak.
+257 Mentega darimu itu agak bau, tapi enak sekali. Makasih banyak.
+258 Mentega darimu itu sulit sekali didapat, kan? Makasih banyak.
+259 Mentega darimu itu buatanmu sendiri, kan?
+260 $1 darimu itu hebat sekali! Terima kasih banyak!|Mungkin aku lebih suka itu daripada masakan istriku Ruby.
+261 Masakan darimu itu lumayan enak. Makasih banyak.|Setara dengan masakan istriku Ruby.
+262 Ikan tangkapanmu itu yang terbaik! Terima kasih banyak!
+263 Ikan tangkapanmu itu lumayan enak. Makasih banyak.
+264 Tiap hari kamu bekerja keras. Hebat. Sungguh. Sekarang kamu petani sejati.
+265 Kudengar kamu pandai sekali menanam? Hebat. Tanamkan banyak sayuran enak untuk kami, ya?
+266 Kudengar masakanmu enak sekali. Hebat. Mungkin kamu lebih jago dari Ruby.
+267 Tiap hari kamu bekerja keras. Hebat. Ya, sekarang kamu memang kelihatan agak beda.
+268 Kamu sering memasak di rumah? Kudengar kamu cukup jago. Tentu saja mungkin tidak sejago Ruby...
+269 Sepertinya kamu sudah terbiasa bekerja di pertanian. Teruskan kerja bagusnya. Kami mendukungmu.
+270 Sepertinya kamu sudah terbiasa menanam. Teruskan kerja bagusnya. Kami mendukungmu.
+271 Sepertinya kamu sudah terbiasa memasak. Teruskan kerja bagusnya. Kami mendukungmu.
+272 Suatu hari nanti aku ingin bepergian lagi. Bagaimana menurutmu?|Urus saja penginapanmu./Bepergian itu enak.
+273 Menurutmu begitu? Tapi rasanya aku memang lebih cocok jadi pengelana.|Tapi harus kuakui aku suka sekali Lembah Forget-Me-Not.
+274 Oh! Menurutmu juga begitu! Ya, bepergian memang enak sekali! Aku suka pergi ke berbagai negeri!
+275 Hmm... Mengurus penginapan memang ada serunya sendiri, tapi bepergian itu menggoda sekali.
+276 Aku sudah keliling dunia, tapi masih banyak tempat yang belum kudatangi.
+277 Sekali-sekali aku suka bersantai sambil minum. Mau menemaniku?
+278 Kesukaanku [Moon Trip].|Aku sudah ke banyak tempat, tapi aku ingin sekali pergi ke bulan!
+279 Lumayan seru. Minum, $1. Bersenang-senanglah.
+280 Banyak barang di lobi kami. Asyik, kan?
+281 Aku dan istriku Ruby memang tidak langsing, tapi tak ada apa-apanya dibanding Van! Bisa tidak ya dia disuruh diet?
+282 Belakangan ini jalan sedikit saja aku sudah capek. Sepertinya aku harus diet...
+283 Kamu ada urusan di sini juga?
+284 Bunganya cantik, ya? Di hari seperti ini perasaanku selalu enak. Dan kalau perasaan enak, nafsu makanku bertambah.
+285 Di musim ini perasaanku selalu enak. Dan kalau perasaan enak, nafsu makanku bertambah.
+286 Ada tempat yang panas terik sepanjang tahun, ada yang selalu tertutup salju. Tapi aku suka melihat musim berganti.
+287 Asyik sekali ya, makanan yang bisa dinikmati berbeda-beda tergantung musimnya?
+288 Hmmm... Aku ingin makan yang dingin.
+289 Aku tak tahan panas. Sekarang enaknya makan es krim.
+290 Di musim ini nafsu makanku selalu besar. Ya, lebih besar dari biasanya...
+291 Di luar sejuk dan enak. Rasanya nyaman. Dan kalau nyaman, nafsu makanku bertambah.
+292 Dingin? Tidak, aku tidak apa-apa. Tapi aku tak menolak minuman hangat.
+293 Hmm. Cuaca begini membuatku ingin makan yang hangat seperti semur.
+294 Masakan Ruby itu nikmat sekali. Kamu setuju, kan?
+295 Masakan Ruby yang terbaik! Aku sudah keliling dunia mencicipi berbagai masakan, jadi percayalah.
+296 Kadang rasanya hasil panen dari kebun kecil kami menghilang. Kamu lihat sesuatu yang aneh di sana?
+297 Mungkin cuma perasaanku. Tapi sepertinya beberapa hasil panen di kebun kami lenyap.
+298 Di kota aku pernah lihat segala macam makanan aneh. Misalnya...|Es serut disiram sirup. Dan paha kodok goreng... Itu sebenarnya lumayan enak.
+299 Sayuran dari pertanian memang hebat. Enak dan juga baik untuk badan.
+300 Waktu keliling dunia dulu, aku melihat segala macam hal aneh.|Orang yang menari hampir tanpa pakaian selain topeng,|atau negeri yang punya kuda besi dan burung besi yang terbang di langit... Ya, dunia memang luas.
+301 Sudah lihat koleksi kami yang dipajang di penginapan? Kami bangga sekali.|Yang itu, oh dan yang di sini... Semuanya sulit sekali didapat.|Tapi Rock malah memecahkan vas kami yang paling berharga. Anak itu harus diapakan, ya.
+302 Aku s-s-salah menilaimu! Haaah...
+303 Terima kasih. Makasih sudah mengizinkan $1 tinggal di rumahmu...
+304 Um... Maaf, tapi sepertinya lain waktu saja. Tapi makasih tawarannya.
+305 Aku tak tahan cuaca begini. Di hari seperti ini aku malas ke mana-mana.
+306 Kalau jalan-jalan dengan baju basah, nanti masuk angin.
+307 Kudengar $1 dari Mineral Town punya anjing yang jago sekali menangkap cakram...
+308 Kudengar $1 dari Mineral Town sudah 10 kali menang pacuan kuda...
+309 Festival ayam itu apa, sih? Oh, aku cuma dengar petani dari Mineral Town sudah 10 kali memenangkannya.
+310 Kudengar $1 dari Mineral Town sudah 10 kali menang festival sapi.
+311 Festival domba itu apa, sih? Oh, aku cuma dengar $1 dari Mineral Town sudah 10 kali memenangkannya.
+312 Yah, jangan khawatir. Hal seperti ini lebih baik dibiarkan saja.
+313 Hei Ruby...
+314 Mungkin sudah agak terlambat bertanya, tapi kamu yakin bahagia bersamaku?
+315 Waktu kita bertemu, aku cuma seorang pengelana.
+316 Waktu kita tiba di sini, aku memutuskan menetap.|Dan kamu. Kamu tetap bersamaku.
+317 Ruby.|Tak usah diteruskan. Itu sudah cukup.
+319 Tak perlu bilang apa-apa. Kami berdua tahu perasaanmu, Nami.
+320 Halo, $1. Aku mau membeli susu segar, tapi... |hari ini kamu tutup?
+321 Pasti sangat membantu kalau tokomu buka tiap hari.
+322 Van sedang susah payah diet, tapi kadang kupikir aku juga harus mencoba langsing.
+323 Dulu Van sempat tinggal di lantai dua penginapan kami. Pintunya bahkan kami rombak khusus untuknya.|Tapi sejak Rock pulang ke rumah, Van cuma datang di siang hari.
+324 Menurutku Van gemuk karena kebanyakan makan telur kesukaannya itu.|Telur itu tinggi kolesterol dan tidak baik kalau kebanyakan.
+325 Dulu aku tertarik pada arkeologi.
+326 Aku suka sekali mendengar cerita Carter. Aku selalu menunggu dia mampir ke sini.
+327 Tahu kalung di leher Carter? Kudengar itu terkutuk. Kalau dilepas, akan terjadi hal buruk.
+328 Halo, $1. Kamu juga datang mendengarkan permainan Gustafa?
+329 Gustafa pandai sekali main gitar. Aku jadi ingat masa aku bepergian.
+331 Maaf, aku tak tahan untuk tidak ikut bersenandung.
+332 ♪Dumdededumdededum♪
+334 Bentuk rumah Gustafa agak aneh, ya? Rancangannya masih dipakai kaum pengembara.
+335 Mungkin itu rumah yang sempurna untuk orang seperti Gustafa dan siapa pun yang suka bepergian ke mana-mana.
+336 Melihat rumah ini, aku jadi ingin bepergian lagi.
+337 Cuaca di sini cukup tenang, jadi tidak masalah, tapi rumah seperti ini kurang cocok di daerah berbadai.
+338 Kita bisa tahu banyak soal seseorang dari rumah yang ditinggalinya.
+339 Aduh. Kamar ini kami buat untuk tamu, tapi|tak ada yang bisa menginap selama Rock di sini. Harus bagaimana, ya...?
+340 Dulu Van tinggal di kamar ini, tapi sejak Rock pulang,|Van pindah dan cuma datang di siang hari untuk membuka tokonya.|Padahal pintunya sampai kami rombak khusus untuk Van. Tapi sekarang tak penting lagi.
+341 Kapan ya Rock bisa hidup mandiri sebagai orang dewasa?
+342 Patung kayu di dekat jendela itu dipakai suatu suku di banyak upacara mereka.|Agak seram, ya? Tapi jangan khawatir. Nanti juga terbiasa.
+344 $1! Hari ini perasaanku enak sekali! Enak sekali!
+345 Mungkin aku mau bepergian.
+347 Penginapan bisa kutitipkan ke Rock dan Ruby, lalu aku bepergian. Ya...

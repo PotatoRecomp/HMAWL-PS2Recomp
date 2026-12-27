@@ -1,0 +1,11 @@
+45 [$1 B ]/Musim tanam: Semi saja.|=
+49 [$1 A ]/Musim tanam: Semi saja.|=
+53 [$1 S ]/Musim tanam: Semi saja.|=
+69 [$1 B ]/Musim tanam: Panas saja.|=
+73 [$1 A ]/Musim tanam: Panas saja.|=
+77 [$1 S ]/Musim tanam: Panas saja.|=
+189 [$1 B ]/Musim tanam: Dingin saja.|=
+193 [$1 A ]/Musim tanam: Dingin saja.|=
+197 [$1 S ]/Musim tanam: Dingin saja.|=
+333 [$1 B ]/Tumbuh di tanah apa saja. Berbuah lebat di musim panas.
+334 [$1 A ]/Tumbuh di tanah apa saja. Berbuah lebat di musim panas.

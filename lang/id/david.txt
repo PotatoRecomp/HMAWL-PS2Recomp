@@ -1,0 +1,104 @@
+0 =|Ada waktu sebentar?
+1 <$1] masih tertidur.
+2 Banyak syarat yang harus dipenuhi supaya Dewi Panen datang.
+3 Makanya kami harus mengumpulkan banyak "kebaikan." Kami bersiap menyambut Dewi Panen.
+4 Baiklah! Ayo cari "kebaikan"!
+5 Di sini tidak ada.
+6 Kami mencari "kebaikan."
+7 Tidak ada.
+8 Coba tempat lain, yuk!
+9 Tidak. Di sini tidak ada.
+10 Kukira pasti ada di sekitar sini...
+11 Ternyata tidak...
+12 Ayo cari di tempat lain!
+20 Itu dia! Nyanyian itu bagus!
+21 Hebat, teman-teman! Ayo terus cari di tempat lain!
+22 Belum, ya.
+23 =|Hari ini kami menguji apakah Dewi Panen mau datang ke <$2].
+25 Kami harus mengumpulkan lebih banyak "kebaikan" lagi!
+26 Baiklah! Ayo terus semangat!
+27 Tapi siapa, ya?|Kurcaci Panen di sini kan cuma kami.
+29 Aku Nak. Salam kenal.
+30 Salah satunya, <$1] harus bersih.
+31 Anak sapimu sudah terlalu besar untuk tendanya.|Jadi tendanya kami simpan di <$1] dan anak sapinya pindah ke rumah barunya!
+32 Anak sapi di tenda sudah kami pindahkan ke rumah barunya. Jadi tendanya tak diperlukan lagi.|Kami simpan di <$1], ya.
+33 =|Dia harus tetap di kandang.
+34 Sebentar sebelum melahirkan, kamu harus mengisolasinya.|Mulai sekarang kamu harus melakukannya sendiri, $1.
+35 Semoga anak sapinya cepat lahir!
+36 $1! Ada kejadian buruk!
+37 =|Kasihan sekali.|Kamu harus lebih teliti merawat mereka...
+38 $1! Kita punya teman baru!
+39 Mau kamu beri nama apa?
+40 $1? Nama yang bagus!♪
+41 $1 kami taruh di tenda anak sapi, ya.
+42 Ini punyaku!
+43 Aku yang menemukannya!
+44 Itu karena aku tidak sadar kalau itu [Bulu Biru]!
+45 Hmph!
+46 Hmph!!
+47 Sedihnya.
+48 Aku yang akan memberikannya!
+49 Aku yang memberikannya!
+50 Apa? Kamu mau lewat sini?
+51 Kamu tak bisa lebih jauh dari ini.|Tapi kalau mau tahu apa yang terjadi di sana, coba sambungkan.|Mau menyambung ke game Game Boy Advance "Harvest Moon: Friends of Mineral Town"?
+52 Pertama, matikan Game Boy Advance dan pasang Game Pak "Harvest Moon: Friends of Mineral Town". Setelah disambungkan|ke Nintendo GameCube, nyalakan Game Boy Advance. Game ini hanya bisa|tersambung ke data dari "Friends of Mineral Town."|Dan hanya data yang belum pernah tersambung ke game lain.|Jadi, mau menyambung sekarang?
+53 Oke, kembali lagi nanti kalau mau menyambung.
+54 Baiklah...|Kembali lagi nanti kalau mau menyambung lagi.
+56 $1! Selamat datang.
+57 Semoga ada hal yang menyenangkan.
+58 Aku sedang memikirkan hal yang menyenangkan!
+59 Ajak bicara Flak juga!
+60 Ajak bicara Nik juga!
+61 Kamu teman kami, $1. Kamu orang baik, jadi aku suka kamu.
+62 Hal yang bahagia harus dibagi. Dengan begitu semua orang ikut bahagia.
+63 Kami sudah ada di sini sejak sebelum lembah ini ditinggali orang.
+64 Jangan ambil terlalu banyak makanan dari hutan. Nanti kami tidak kebagian!
+65 Orang-orang di <$1] itu lucu. Jadi kami sering sekali menengok mereka.
+66 Wah, hebat sekali.
+67 Itu tidak bisa dipakai di sini.
+68 Kami tidak perlu itu.
+69 Yang itu kami juga tahu.
+70 Kami membawanya ke mana-mana... supaya bunganya menyebar.
+71 Itu bayi tanaman.
+72 Itu makan malammu?
+73 Aku lapar...
+74 Sepertinya sebentar lagi kami makan.
+75 Itu hasil Pertanian $1? Hebat!!
+76 Pasti berat sekali menanamnya! Pasti lezat!
+77 Makanlah selagi segar dan enak!!
+78 Itu buatan Pertanian $1? Luar biasa!!
+79 Kamu merawat hewanmu dengan baik! Pasti lezat!
+80 Itu hadiah dari hewan-hewan untukmu, $1! Bersyukurlah!
+81 Apa itu??
+82 Itu dimakannya bagaimana??
+83 Itu bisa dipakai untuk apa??
+84 Hari ini kami menguji apakah Dewi Panen mau datang ke mata air.
+85 Dewi Panen?!
+87 Ya!
+88 ...Ternyata tidak.
+89 Oke, kita harus berusaha lebih keras!
+90 Aku juga!
+91 Jangan terlalu sering mengintip guci orang.
+92 Kamu ini penasaran sekali ya, $1?
+93 Kami senang sekali kamu datang menemui kami hari ini, $1!♪
+94 Kadang aku juga dimarahi karena mengintip guci.
+95 Tapi Flak anak baik, dia tak pernah berbuat salah.
+96 Pak Guci sudah ada di sini sejak sebelum kami datang.
+97 Kalau Pak Guci marah, dia menakutkan.
+98 Pak Guci selalu tidur.
+99 Yang banyak bicara itu Nik. Tapi yang selalu dimarahi aku...
+100 Kamu juga membuat Pak Guci marah, $1! Aku suka kamu!♪
+101 Kalau kamu mengalahkan Pak Guci, pasti ada hal baik! Semoga berhasil!
+102 Hei, apa Flak sudah tak mau jadi anak baik lagi?
+103 Pak Guci pasti akan mengabulkan permintaanmu.♪
+104 Pak Guci menakutkan kalau marah, tapi dia juga punya sisi lembut.♪
+105 Semoga permintaanmu terkabul.♪
+106 Pak Guci bertanya apa permintaanmu, $1. Jadi?|Kamu mau apa, $1?|Aku mau anak perempuan./Aku mau anak laki-laki.
+107 Sepertinya $1 mau anak perempuan.♪|Pak Guci, $1 teman baik kami, jadi tolong kabulkan permintaannya!♪
+108 Sepertinya $1 mau anak laki-laki.♪|=
+109 Kamu yakin mau berhenti?
+110 Tapi kamu belum menulis buku harian...|Tidak apa-apa./Oh, jangan dulu.
+111 Dadah.
+112 Semoga sukses di pertanian.
+113 Semoga berhasil!
+114 Masih banyak yang harus kamu kerjakan.

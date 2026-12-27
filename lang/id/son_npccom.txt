@@ -1,0 +1,230 @@
+0 Kudengar Kakek $1 punya 100 handuk! Semuanya sama lagi!
+4 Kata $1 perut ayahnya seperti kura-kura! Aneh, ya?
+5 Kudengar kaki ibunya $1 sakit sekali! Kasihan ibunya $1!
+6 $1 lagi "membelontak", atau apa gitu! Ibunya yang bilang!
+7 Rambut ayahnya $1 tak pernah berantakan, biarpun kena angin!
+8 Kudengar bubur buatan ibunya $1 enak sekali!
+9 Coba tebak! $1 itu cengeng!|Ayahnya yang bilang!
+10 Kudengar $1 tidak takut kuburan! Dia berani sekali!
+11 Kudengar di saku $1 selalu ada satu dua alat!|Alat itu untuk apa, ya?
+12 Kudengar $1 bisa mengubah bunyi apa saja jadi musik! Keren, ya?
+13 Kudengar rambut $1 berantakan sekali waktu bangun pagi!
+14 Kudengar $1 dan $2 seperti pinang dibelah dua!
+15 Kudengar rambut $1 lebih banyak dari $2!|Tapi aku tak bisa membedakannya.
+16 Ada yang bilang $1 sebenarnya tidak mau pulang ke desanya!|Benar tidak, ya?
+17 Kudengar dulu $1 itu "tukang main cewek". Apa dia mau mengajariku mainnya, ya?
+18 Dulu $1 kurus sekali! Kata $2!
+19 Kudengar $1 dari keluarga kaya! Kaya sekali!
+20 Kudengar keringat $1 banyak sekali!
+21 Kudengar $1 dapat gitarnya waktu masuk TV dulu sekali!
+22 Alis $1 itu sebenarnya "tato". Katanya lebih gampang begitu...|Menurutku tidak gampang...
+23 $1 bisa bicara dengan roh angin! Kata $2!
+24 $1 pernah menolak "perjodohan" - entah apa itu!
+25 Kudengar suami $1 lebih besar lagi dari dia! Aku mau lihat!
+26 Kudengar dulu $1 sakit-sakitan!
+27 Orang tua $1 galak. Galak sekali. Kata $2!
+28 Kudengar tas $1 penuh pisau dan semacamnya!
+29 Kata $1, dulu sekali $2 mungkin manusia!
+30 Harga di $1 lebih mahal dari di kota! Kata $2!
+31 Kami cuma mengobrol sebentar!
+32 Kakek $1 sering mimpi buruk. Ada hubungannya dengan handuk kuning.|=
+36 Kudengar ayahnya $1 bisa lebih cepat lagi kalau mau. Aku ingin melihatnya.
+37 Tahu tidak? Ibunya $1... ...........................|Oh, bukan apa-apa, kok.
+38 Kudengar dulu $1 sering mengompol.
+39 Kudengar ayahnya $1 suka mendengarkan rekaman.
+40 Kudengar ibunya $1 suka makanan ringan yang rendah lemak.
+41 Kudengar $1 benci belajar.
+42 Kudengar topi $1 itu buatan Nina.
+43 $1 sepertinya tertarik pada pertanian kita.
+44 Kudengar waktu kecil $1 sering diganggu.
+45 Kudengar $1 berpikir mau coba pakai alat.|Pasti berat jadi seniman.
+46 Kudengar $1 tak bisa terima kalau kalah.
+47 Coba tebak? $1 sebenarnya lebih suka baju yang dipakai $2. Dia terpaksa pakai bajunya itu karena|mereka bertanding, dan dia kalah.
+48 Kampung $1, Lembah Po-Po, itu tempat yang hangat dan nyaman sekali.
+49 $1 sayang sekali pada istrinya.
+50 Kudengar $1 menyembunyikan uang di suatu tempat.
+51 Kudengar orang tua $1 kaya sekali.
+52 $1 populer di antara gadis kota.
+53 Kudengar gitar $1 unik. Satu-satunya di dunia.
+54 Kata $1 dia selalu berusaha jadi wanita anggun. Apa maksudnya, ya?
+55 $1 mulai bosan dengan masakan $2...
+56 $1 punya "darah tinggi". Entah apa itu.
+57 $1 dulu pernah menikah dengan seseorang.
+58 Waktu muda $1 sering sakit.
+59 Kalau $1 dan $2 bertengkar, $3 yang bertugas melerai.
+60 $1 benci harus bergerak waktu udara dingin. Harusnya dia pakai celana dalam panjang.
+61 Tahu tidak? Kudengar $1 sebenarnya bisa bicara bahasa manusia.
+62 Kudengar $1 dan $2 bersaing.|Mereka memperebutkan apa, ya...?
+63 Kami cuma mengobrol.
+64 Kakek $1 lumayan keren.
+68 Ayahnya $1 harus pensiun dini jadi atlet.|Pasti berat.
+69 Rahasia ya, ibunya $1 jadi penyiar karena ingin menikah dengan atlet.
+70 Sepertinya $1 kadang ragu dengan cara latihan ayahnya.
+71 Kudengar ayahnya $1 kurang suka di rumah. Begitulah hidup.
+72 Rasanya ibunya $1 kurang suka padaku.
+73 $1 itu pintar sekali! Aku agak iri padanya.
+74 $1 merawat bonsainya baik sekali, hampir seperti anaknya sendiri.
+75 Kudengar di tempat $1 ada laboratorium rahasia di bawah tanah.
+76 Semua lagu $1 terinspirasi dari seorang wanita misterius!
+77 $1 jatuh cinta pada kerajinan besi waktu kira-kira seumurku.
+78 Kapan ya $1 mau meluncurkan kembang apinya.|Aku ingin sekali melihatnya!
+79 Kudengar $1 kena kutu air!
+80 Kudengar istri $1 cantik sekali!
+81 Tahu topi yang dipakai $1? Tahu kenapa dipakai terus?|Untuk menutupi rambutnya yang menipis!
+82 $1 pandai sekali menjahit.
+83 $1 gugup kalau bicara dengan wanita lain.
+84 Kudengar $1 kurang suka ayahnya...
+85 $1 mulai main gitar waktu kira-kira seumurku supaya disukai cewek!
+86 Kudengar tabungan $1 banyak dari waktu jadi sekretaris.
+87 Kata dr. Carter kalungnya punya banyak arti.|Menurutku kedengarannya mencurigakan.
+88 Kudengar $1 orangnya santai sejak kecil.
+89 Menurut $1, dia terlalu mandiri. Katanya pria jadi takut.
+90 $1 cukup tampan. Apa dia tak punya pacar di suatu tempat?
+91 $1 itu polos dan suci sekali,|kadang aku jadi malu pada diri sendiri. Pasti bosan hidup bersamanya.
+92 Kudengar $1 pakai lensa kontak yang menyala. Benar tidak, ya?
+93 $1 tidur jauh di dalam hutan sampai musim dingin.
+94 Kudengar $1 tak mau memotong kucirnya, apa pun yang terjadi.
+96 Kakek $1 keren sekali.
+100 Ayahnya $1 harus pensiun dini setelah jadi atlet.|Pasti berat jadi atlet.
+102 $1 kadang ragu dengan cara latihan ayahnya.
+103 Kudengar $1 kurang suka di rumah. Begitulah hidup.
+105 $1 itu pintar sekali. Kadang aku iri padanya.
+106 $1 merawat bonsainya baik sekali, seolah-olah itu istrinya.
+107 Kudengar di rumah $1 ada ruang bawah tanah...
+108 Semua lagu $1 terinspirasi dari seorang wanita misterius.
+110 =|Aku ingin sekali melihatnya.
+111 Kudengar $1 kena kutu air.
+112 Kudengar istri $1 cantik sekali.
+113 Tahu topi yang dipakai $1? Coba tebak kenapa dipakai terus.|Untuk menutupi rambutnya yang menipis.
+114 $1 pandai memakai jarum dan benang.
+116 Kudengar $1 kurang suka ayahnya.
+117 $1 mulai main gitar waktu kira-kira seumurku supaya cewek kagum.
+118 Tabungan $1 lumayan banyak, dari waktu jadi sekretaris.
+121 Menurut $1, dia terlalu mandiri. Katanya itu bikin pria takut.
+123 =|Kadang aku jadi malu pada diri sendiri.
+124 Kudengar $1 pakai lensa kontak yang menyala... Benar tidak, ya?
+125 $1 tidur jauh di dalam hutan sampai musim dingin.
+128 Suara Kakek $1 lumayan keren.|Bayangkan berbisik pada cewek dengan suara seperti itu!
+131 $1 bukan cuma kepala pelayan, dia juga penulis. Pasti berat.
+132 Kudengar sepatu ayahnya $1 pernah lepas di tengah lomba.
+133 Kudengar ibunya $1 cukup terkenal di kota sebagai penyiar. Mungkin aku harus minta tanda tangannya.
+134 Semoga $1 sukses jadi atlet.
+135 Wanita di tempat kerja ayahnya $1 semuanya pemarah.|Aku tidak iri padanya.
+136 Rahasia ya, ibunya $1 sepertinya menganggap ibunya $2 saingan.
+137 Setahuku $1 benci ayam.
+138 Kudengar $1 kadang merasa bonsai $2 lebih bagus dari punyanya, tapi dia tak pernah mau mengaku.|Menurutnya, kalah sungguhan itu cuma kalau kita mengaku kalah. Kocak, ya?
+139 $1 saja tak bisa memecahkan misteri hati wanita... Begitu katanya.|Pasti dia naksir seseorang.
+140 $1 belajar main alat musik sendiri, jadi kadang dia kesal pada orang yang belajar musik di sekolah.
+141 $1 bicara soal "kembali ke alam".|Lalu kenapa dia pakai besi?|Ini dalam. Coba pikirkan.
+142 Aduh. Orang ini mikir yang konyol lagi...
+143 Kembar bukan berarti sama. $1 itu tabah dan pekerja keras sekali, sedangkan $2 kakek tua yang malas sekali.
+144 Kata $1 dia kadang tak bisa membedakan lalatnya, Brad dan Janet.|Heran, bagaimana dia bisa membedakannya!
+145 Sepertinya $1 tak berniat mewariskan $3 pada $2.
+146 $1 jago masak karena dulu banyak makan makanan enak.
+160 Suara Kakek $1 keren sekali.
+164 Kudengar sepatu ayahnya $1 pernah lepas di tengah lomba. Tali sepatuku selalu kuikat dua kali.
+165 Kudengar ibunya $1 cukup terkenal di kota sebagai penyiar.
+167 =|Tempat kerjanya bikin stres sekali.
+169 $1 sudah bertahun-tahun menulis puisi. Buku catatannya yang penuh lebih dari 100.|Hebat, kan?
+170 Kudengar $1 kadang merasa bonsai $2 lebih bagus dari punyanya, tapi dia tak pernah mau mengaku.|Menurutnya, kalah sungguhan itu kalau kita mengaku kalah. Lucu, ya?
+172 Hari ini $1 tidak menyanyikan lagu untuk kita?
+173 =|Lalu kenapa dia pakai besi? |Ini dalam.
+174 Aduh. Orang ini mikir yang konyol lagi.
+175 Kembar bukan berarti sama. $1 itu tabah dan pekerja keras sekali, sedangkan $2 kakek lamban yang suka mengomel.
+177 Sepertinya $1 memang tak berniat mewariskan $3 pada $2.
+192 Kata Kakek $1, "Anak sehat itu anak baik".
+193 Kata $1 aku boleh datang kapan saja.
+196 Kata $1 aku harus coba lari juga.
+197 Coba minta dia meramal nasibmu.
+198 Kalau berlatih, apa aku bisa lari secepat $1?
+199 Jas dan dasinya itu seperti seragamnya.
+200 Dia tidak selalu mengatakan isi hatinya... Tapi aku tetap suka dia.
+201 Dia memarahiku lagi. Kenapa, sih?
+202 $1 benar-benar cinta istrinya, ya?
+203 $1 lucu sekali. Tapi dia terus menanyakan hal-hal aneh.
+204 Sepertinya aku mau alat musik juga.
+205 Aku suka suara $1. Rendah dan enak.
+206 $1 dan $2 mirip sekali, tapi sebenarnya mereka cukup berbeda.
+207 Aku tahu itu $1 biarpun dia tidak pakai baju!
+208 Semoga dia cepat bisa pulang. Tapi nanti aku kangen.
+209 Tadi dia bercerita soal perjalanannya.
+210 $1 baunya enak. Rasanya seperti sudah lama kenal. Hihi.
+211 Kalau $1 tidak kembali, aku tak bakal dengar cerita hebat ini.
+212 Dia bercerita banyak soal kota.
+213 Andai aku cukup umur untuk mencicipi koktail $1.
+214 $1 pasti bahagia. Dia tinggal bersama orang sebaik itu.
+215 $1 tahu segala macam hal!
+216 Aku mengantuk kalau bicara dengan $1.
+217 Aku khawatir kalau $1 sedih.
+218 $1 agak keren, ya?
+219 Katanya dia mau punya adik yang lucu, persis aku!
+220 $1 bercerita yang jijik lagi padaku.
+221 Aku baru tahu si bulu itu bisa bicara!
+222 Menurutku $1 harusnya tinggal di sini.
+284 $1 saja bilang ada yang tak bisa dia makan.
+288 Apa kakek $1 pernah menikah, ya.
+291 $1 itu tinggi sekali dan keren, ya?
+292 Ayahnya $1 bisa segala macam olahraga! Keren, ya?
+293 Ibunya $1 muda dan cantik sekali, ya?
+294 Andai lariku secepat $1.
+295 Mungkin aku harus minta ayahnya $1 mengajariku memasang dasi.
+296 Ibunya $1 lebih baik dari kelihatannya.
+297 Di rumah $1 bersikap seperti anak manis.|Mungkin orang tuanya harus kuberi tahu.
+298 Kenapa ya topi $1 tak pernah jatuh, padahal pakainya begitu.
+299 Tiap dekat $1 aku mencium bau gosong. Dia sedang percobaan apa, ya.
+300 Bunga yang dipakai $1 itu... asli tidak, ya...?
+301 Rumah $1 kecil, padahal orangnya sebesar itu.
+302 Apa $1 suka cewek, ya.
+303 Gaya rambut $1 menunjukkan dia benar-benar punya nyali!
+304 $1 orangnya baik.
+305 $1 dan $2 agak mirip.
+307 $1 keren sekali! Aku mau punya kakak perempuan seperti itu!
+308 Dandanan $1 bagus sekali! Aku harus minta diajari!
+309 Aku mau mendengar $1 main gitar!
+310 Wajah $1 dari samping bagus sekali!
+311 Yang di leher $1 itu... Andai dia mau memberiku satu.
+312 $1 selalu pakai celana pendek. Apa tidak digigit serangga?
+313 $1 besar sekali, ya!
+314 $1 agak mengingatkanku pada Kakek $2. Agak.
+315 Aku suka $1. Dia hangat dan baik.
+316 Celana dalam garis-garis $1 bikin dia kelihatan agak senang.
+317 Andai $1 datang ke sini juga.
+318 Aku tak sabar menunggu $1 mampir!
+319 Di sini banyak sekali orang yang seru!
+320 Kalau bicara dengan Kakek $1, rasanya jadi orang dewasa itu berat sekali.
+323 Orang seperti $1, yang selalu tersenyum dan ramah, sepertinya disukai banyak orang.
+324 Ayahnya $1 hebat!
+325 Ibunya $1 masih cukup muda.
+326 $1 itu rajin sekali.
+327 Apa ayahnya $1 ganti baju sebelum tidur, ya?
+328 Ibunya $1 kadang bilang hal yang tak kupahami.
+329 $1 bakal lebih imut kalau sedikit lebih manis.
+330 Andai $1 mau bercerita soal masa mudanya.
+331 $1 melakukan percobaan apa, ya?
+332 Bentuk gitar $1 dan gitar $2 berbeda.
+333 Bagian dalam rumah $1 kelihatannya panas sekali.
+334 $1 agak suka mengomel, tapi agak menarik juga.
+335 Menurutku $1 lebih enak diajak bicara daripada $2.
+336 Ada yang mendengung di sekitar $1, itu apa, ya... ?
+337 Siapa ya yang lebih jago masak, $1 atau $2?
+338 $1 orangnya baik dan hangat sekali.
+339 $1 agak dingin, tapi itu yang membuatnya keren.
+340 Aku suka mendengar $1 bicara.
+341 Apa harus sudah dewasa untuk datang ke konser $1?
+342 $1 selalu wangi.
+343 Apa $1 mau tinggal di tenda itu selamanya?
+344 Apa $1 bakal menikah dengan dr. $2?
+345 $1 dan $2 kurang mirip, ya.
+347 $1 orang baik.
+348 $1 agak seram.
+349 Apa $1 baik-baik saja, ya... Dia diincar $2, kan?
+350 $1 tidak mau menjual apa pun padaku, biarpun kuminta.
+351 Ada orang yang kusuka diajak bicara.
+352 Aku belajar lebih banyak waktu bicara dengan Kakek $1 daripada waktu bicara denganmu.
+383 Orang-orang di sini kelihatan bahagia sekali...
+415 Ada orang yang enak kuajak bicara.
+422 Waktu kecil, aku ingin punya kakak laki-laki seperti $1.
+423 $1 ingin $2 menikah dengan pria seperti apa, ya?
+424 Ibunya $1 kelihatan galak seperti biasa.
+425 Aku yakin $1 bisa jauh lebih menarik kalau dia berusaha.
+447 Di sini banyak sekali orang yang menarik!

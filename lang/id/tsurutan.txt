@@ -1,0 +1,85 @@
+1 Masih di sini aja?
+2 Mau ngobrol lagi? Aku sih ayo aja...
+3 Pagii.
+4 Siang. Gimana kabarnya?
+5 Hai, hei, halo, cangkul!
+6 Malem.
+11 Hoaaaam... Oh, pagi...
+13 Hoam... Capek banget...
+14 Zaman sekarang susah percaya orang. Kita harus lebih banyak ngobrol biar saling ngerti. 
+15 Belakangan ini aku kurang ngerti kamu, tahu? Kita benar-benar harus lebih banyak ngobrol.
+16 Hei, kok belakangan ini kamu dingin banget sama aku?' Bukannya ngeluh sih, tapi...
+17 Tahu nggak, aku mikir... Jangan-jangan kita berdua emang nggak ditakdirkan akur, ya?
+18 =|Aku mau yang seru./Cuma mau ngobrol./Aku khawatir sama kamu.
+19 Kalau kita udah lebih akrab, banyak yang bisa kutunjukin.
+20 =|Aku juga mau ngobrol, tapi biar kupikirin dulu sebentar lagi.
+21 Oh gitu? Makasih banyak, ya.
+22 Belakangan ini aku penasaran, menurutmu aku ini gimana?|Kamu aneh./Kamu lucu./Kamu baik.
+23 Udah kuduga. Aku mungkin agak aneh, tapi emang begini tumbuhnya...
+24 Emangnya aku kelihatan kayak pelawak? Nggak lah, itu bukan aku...
+25 Oh... Kamu beneran mikir gitu? Kamu ngerti aku banget. Dan aku mulai ngerti kamu.
+26 Hei, dengerin, $1. Menurutmu $2 itu gimana?|Dia orang baik./Dia kakek aneh./Kurang tahu.
+27 Beneran? Kita pasti akur. Dia emang baik, tahu.
+28 Iya, dia mungkin aneh, tapi orangnya baik. Dia kan bantuin kamu?
+29 Kurang tahu? Yah, bener juga sih. Dia emang agak susah ditebak. Tapi kayaknya dia baik.
+30 Aku laper. Ada sesuatu buatku, $1?|Ada dong./Sekarang nggak ada.
+31 Kasih makan dikit buat tanaman malang ini dong?|Oke./Nggak.
+32 Laper banget nih. Nggak ada dikit aja buat si $1 yang malang?|=
+33 Kudengar ada orang tua sama anaknya yang lari tiap hari. Iri deh.' Aku kan nggak bisa gerak.|Tapi suatu hari aku tetep pengin coba lari.' Kaget, kan?|=
+34 Jangan bilang siapa-siapa ya, tapi si Takakura kadang pulang malem kelihatan seneng banget. Ke mana sih dia?|Kalau tempatnya seasyik itu, ajak aku juga dong.
+35 Tahu nggak, ada burung kecil bilang orang namanya Ruby ngomongnya agak mirip aku...|Jangan-jangan kita dari daerah yang sama. Aku pengin ngobrol sama dia...
+36 Hei, hutan itu kayak apa sih? Pasti banyak tanaman kayak aku di sana...|Pasti rame banget.
+37 Waktu itu pas Takakura pergi, ada tiga makhluk kecil dateng, bikin ribut, terus pergi.|Namanya Flook, Nok, sama Neek... Kayaknya sih gitu. Mereka itu semacam peri, ya?
+38 Mau tahu sesuatu yang menarik? Kalau nemu bunga [Happy Lamp] atau [Gemsoil]...|Kasih ke aku bareng salah satu hasil panenmu... Pasti terjadi sesuatu yang keren.
+39 Yang bisa kumakan cuma hasil panen sama benih.|Pengin sih nyoba yang lebih enak dikit. Tapi badanku nggak bisa nerima.
+40 Jujur ya, aku nggak suka wortel. Kalau makan apa aja yang mirip wortel, aku jadi sakit.|Dan kalau lagi nggak enak badan, bisa-bisa aku muntahin yang aneh-aneh. Hati-hati.
+41 Mau tahu sesuatu yang menarik? Kalau aku makan $1 sama $2 barengan...|Pasti terjadi sesuatu yang keren.
+45 Hei, hei... Aku lumayan ganteng, kan?|Ganteng dong./Yang bener aja.'
+46 Hei $1, menurutmu aku ini cerewet, ya?|Nggak kok./Agak ganggu sih./Kadang-kadang.
+47 Tahu nggak, aku mikir... Nggak adil kan, tanaman nggak bisa jalan?|Bener banget./Nggak juga.
+48 Aku mau tanya nih... Kamu suka aku nggak, $1?|Suka/Nggak./.........
+49 Beneran?! Cuma kamu yang ngomong gitu ke aku. Makasih...
+50 Heh, heh, heh. Tentu aja cuma bercanda... Hiks...
+51 Beneran? Kita ini kayak pinang dibelah dua.
+52 Jadi kamu mikir gitu? Ya udahlah...
+53 Menurutmu juga gitu? Mungkin sih, tapi emang begini tumbuhnya aku.
+54 Udah kuduga! Udah kuduga! Kamu ngerti banget perasaanku, $1.
+55 Ngomong apa sih kamu, $1? Aku cuma pengin bisa jalan-jalan kayak kalian.
+56 Makasih, makasih. Aku juga suka kamu. Tapi bukan yang begitu...
+57 Kamu blak-blakan banget, ya? Nggak apa-apa, udah biasa. Nggak ada yang suka aku...
+58 Hei, aku nggak maksud apa-apa. Beneran... Kita cuma temen...
+59 Hmph... Bosen lihat pemandangan yang sama tiap hari, tiap hari... Cuma ngobrol sama kamu yang seru.
+60 Aku pengin pergi ke suatu tempat... Bukannya nggak suka di sini, tapi... Pengin keluar.
+61 Tanaman kan biasanya ditaruh di tempat yang kena matahari? Terus tempat ini apaan?|Yah, aku sih baik-baik aja, tapi sekali-sekali pengin kena sinar juga...
+62 Takakura ngasih aku air tiap hari, tapi aku lebih pengin yang enak-enak... Ayo dong, tolong tanaman ini...
+65 Mau lanjut kawin silang?|Ya./Udahan.
+66 Ada lagi yang mau diperiksa?|Ada./Nggak, itu aja.
+67 Apa? Mau minta sesuatu? Bilang aja.|Aku mau kawin silang./Tolong periksa sesuatu./Aku mau ngobrol.
+68 =|Tolong periksa sesuatu./Aku mau ngobrol.
+69 Yah, sementara kuterima aja deh. Ngomong-ngomong...
+70 Beneran? Mau ngobrol? Asyik.
+71 Jadi mau ngobrol lagi? Ngomong-ngomong...
+72 Mau terus ngobrol sama aku?|Tentu./Udahan.
+73 Oke deh, hari ini cukup. Sampai nanti ya.
+74 Oke deh, hari ini cukup. Aku udah kesepian nih.
+75 Aku nggak bisa kawin silang dari makan dua bunga.
+76 Yang ini nggak bisa kuapa-apain.
+77 Nih, kukembaliin.
+78 Tanaman ini nggak bisa dicampur sama bunga. Coba yang lain...
+79 Aku nggak tahu apa-apa soal ini.
+80 Enak!! Ini... oh iya, [Tomat], kan?!|Bener, kan?
+81 Oh gitu? Siapa sangka? Mungkin aku yatim piatu... Tahu nggak,|kayaknya kita emang ditakdirkan ketemu.|Tapi serius deh, Takakura, manggil aku "makhluk ini" itu agak nggak sopan, kan?
+82 Hmm? Jangan tanya aku.|Pasti ini takdir!
+83 Laper... Laper... Laper...
+84 Ha, ha, ha, ha! Maaf ya, berisik.
+85 Kayaknya kalian makannya enak-enak di sini!
+86 Takakura...|Bolehin aku tinggal dong.|Iya! Pasti seru!/Yang bener aja.
+87 Fiuh! Lega.' Udah kuduga kamu orang baik dari pertama lihat!|Nah, kalau gitu aku kenalan dan cerita soal diriku deh...
+88 Apa?! Emangnya aku kenapa sampai kamu nggak suka?!|Tolong, aku mohon. Bolehin aku tinggal di sini.|Yah, baiklah.../Nggak akan!
+89 Fiuh! Makasih!|Jangan bikin aku takut gitu dong. Kalau boleh, bilang aja dari awal.|Pokoknya, aku kenalan dan cerita soal diriku deh...
+90 Hmmm... Kamu keras kepala banget ya, $1?|Tapi aku belum kalah. Aku berakar di sini aja, apa pun katamu!|=|Hmm... Ada yang aneh nih...|Hei! Aku di dalam pot bunga!
+91 Fiuh! Syukurlah. Aku nggak akan lupa ini, Takakura.|Kalau mau dengar soal aku, bakal kuceritain apa aja!!
+105 Nggak bisa kawin silang kalau ranselmu sepenuh itu.
+106 Hei... Mau kuperiksa barang di tanganmu itu?|=
+107 Hmm? Barangmu bagus tuh. Boleh kumakan?|Hah?! Hei, nggak usah marah gitu dong... Cuma bercanda.
+108 Kalau perlu apa-apa lagi, nanti kita ngobrol lagi.

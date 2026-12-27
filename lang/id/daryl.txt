@@ -1,0 +1,256 @@
+0 Hmmm.|Ah...|=
+2 Aku sedang apa, tanyamu? Biasanya aku tak bercerita soal penelitianku ke orang awam, tapi...|Baiklah. Khusus untukmu.|Ada beberapa laporan soal makhluk aneh di daerah ini, jadi aku menyelidikinya.|Dari pengamatanku, memang ada makhluk mirip manusia yang berkeliaran di sekitar sini.
+3 Kurasa aku sudah tahu jati diri makhluk misterius itu, tapi aku ingin menangkapnya dan melakukan beberapa tes...
+4 =|Ada apa?' Kamu kelihatan agak pucat...
+5 Aaaaaaaaaaaarrrgggghhhh!
+6 I-|i-|i-|itu dia!!
+7 Hmm. Ya, menarik sekali...
+8 Ya, begitu! Jadi anak-anak begitu, ya! Luar biasa! Data ini menarik sekali.
+10 A-aku tidak melakukan hal mencurigakan, sungguh!
+11 Aku tidak tertarik meneliti perilaku anak-anak!
+12 Ah!
+13 Adududuh!
+14 Aku tak mengerti. Kok rahasiaku bisa bocor?|Penelitianku seharusnya aman sekali...
+15 =|=|Kukira kamu mata-mata yang mau mencuri ide penemuanku.
+16 Dengar. <$1] itu penemuanku, tapi tiruannya dijual di kota.|Pasti ada yang mencuri ideku.|Tentu saja! Akan kuberikan <$1] buatanku padamu.|Kalau kamu memakainya, terbuktilah betapa hebatnya <$1] buatanku!|Nah, karena sudah diputuskan, ayo mulai bekerja.
+17 Sekarang aku sedang meneliti petir.|Dengar, menurut hitunganku, satu sambaran saja cukup untuk menyalakan listrik desa ini setahun!
+18 Sebagai bagian rencana ini, aku harus menyempurnakan penyimpan listrik yang bisa menampung energi untuk satu bulan.
+19 Ya, ya!|Itu dia!|Terus simpan energinya di baterai bawah tanah lab!!
+20 Oooh!|Luar biasa!!|Tenaga yang dahsyat!!
+21 ......?! Ug|gg|gg|gg|ghhh!|Kesetrum!
+22 ...Hmmm... Sepertinya masih perlu diperbaiki.
+24 Oh, kamu. Ada perlu apa?|Tidak ada apa-apa./Tanya dia sedang apa.
+25 Begitu. Kalau begitu pergilah.|Aku mau memulai percobaan yang sangat penting.
+26 Saat ini aku meneliti baterai surya.|Kalau energi matahari bisa ditangkap, kita punya listrik tanpa polusi untuk seluruh desa ini - bukan - seluruh dunia!
+27 Untuk itu, aku harus menyempurnakan baterai surya yang bisa menghidupi desa ini.
+28 Dan inilah jantung penemuanku!
+29 Kamu beruntung sekali. Tak semua orang menyaksikan saat bersejarah seperti ini.
+30 Baiklah, kita mulai! Sakelar... NYALA!
+31 Baguuus! Tegangan stabil... Daya naik!
+32 .......Hmm? Gawat ini!
+33 Sepertinya sekringnya putus. Jangan khawatir. Sebentar lagi pindah ke generator.
+35 Hei, mau ke mana? Dengarkan aku.
+36 Aku sedang meneliti persediaan air kita.|Air minum desa ini terutama berasal dari bawah tanah.|Tapi itu pun tak akan bertahan selamanya.|Soalnya sebagian besar air dari mata air bawah tanah ini mengalir ke laut.
+37 Jadi aku berpikir...|Kalau ada tangki raksasa penampung air hujan, kebutuhan kita dan desa sebelah bisa terpenuhi semua!
+38 Tentu saja, air hujan mengandung zat berbahaya, jadi tak bisa langsung diminum.|Tapi kalau penjernih air bawah tanahku ini sempurna, kita punya semua air yang kita perlukan!
+39 Inilah alatnya!
+41 Oh, kamu. Pas sekali kamu datang.
+42 Ke sini sebentar.|Aku ada urusan.../Tidak.
+43 Ayolah, tidak merepotkan kok. Lagi pula tidak lama.|Sebentar saja, ya.../Tidak.
+44 Oh, ayolah. Tidak akan lama.|=
+45 Dengar, ya. Saat ini aku meneliti cara mencegah pemanasan global.|Kamu pasti tahu, kita menghirup oksigen dan mengeluarkan karbon dioksida.
+46 Oksigen di atmosfer bumi dibuat oleh fotosintesis tumbuhan.|Tapi karena hutan ditebangi, oksigen berkurang dan karbon dioksida bertambah, akibatnya bumi memanas.
+47 =|Kalau saja karbon dioksida bisa kuubah jadi oksigen, pemanasan global akan berhenti dalam semalam!
+48 Aku meneliti cara mendaur ulang alat elektronik rumah tangga.|Biasanya kalau alat seperti ini rusak, kita buang ke tempat sampah.|Tapi lahan untuk tempat sampah kan terbatas?
+49 =|Kalau alat rusak ini bisa diurai jadi bagian-bagian, lalu diurai lagi jadi lebih kecil, semuanya bisa dipakai lagi.|Dua masalah selesai -- sampah berkurang dan harga barang baru turun.
+50 Hmmmm. Sepertinya alat ini perlu energi lebih banyak dari perkiraanku.|Biayanya jadi lebih mahal daripada hasil daur ulangnya...|Rencanaku masih perlu sedikit perbaikan...
+51 Kamu beruntung sekali. Tak semua orang bisa menyaksikan...
+52 Apa? Hei!
+53 Hei! Mau ke mana kamu? Nanti ketinggalan acara besarnya!
+54 Heh, heh, heh.|Ha, ha, ha, ha!|Akhirnya...|Saatnya telah tiba.
+55 Sapi terkutuk, musuh bebuyutanku... Sebentar lagi akan kubalas dendamku padamu!
+56 Nah, coba lihat, yang mana dulu yang kupakai untuk percobaan...?
+57 La♪ La♪ La♪ Ladedum♪ Ladeda♪
+58 Sapi mana yang paling bagus, ya... La♪ La♪ La♪
+59 =|K-k-k-kamu! A-aku sama sekali tidak melakukan hal mencurigakan!
+60 A-aku tak punya masalah dengan sapimu. Aku cuma kebetulan lewat.... Ya...
+61 K-kalau ada waktu luang, silakan mampir ke laboratoriumku.
+62 Aku suka sekali hewan... Mereka l-lucu sekali... Sungguh. Sapi ini, misalnya...
+63 Aku...|Aku bisa...|terbunuh!!
+64 Hmmmmm. Hmhmhm...
+65 Kenapaaaaaaa!!
+66 Kenaaaaaaapaaaaaaaaa!!
+67 Tidak masuk akal. Pasti ada yang salah. Penelitianku seharusnya aman!|Bagaimana bisa bocor?! Hmmmmmmmmmm....
+68 =|O-oh, kamu. Jangan bikin kaget begitu.
+69 Kukira kamu mata-mata yang mau mencuri ide penemuanku.
+70 Dengar! <$1] penemuanku dijual di kota!|Pasti ada yang mencuri ideku. Ini sangat menyebalkan...|Aku harus memikirkan cara supaya dunia paham betapa hebatnya <$1] buatanku.
+71 Aku tahu! Kuberikan <$1] buatanku padamu.|=
+72 Bagus! Karena sudah diputuskan, ayo mulai bekerja.
+73 Baiklah! Selesai.
+74 Nah, aku harus kembali ke lab. Masih banyak penemuan yang harus kuurus!|Rawat baik-baik penemuanku! Semoga berguna untukmu!
+75 Dan di sini juga...
+76 Waktu itu aku lengah, tapi kali ini tak ada yang bisa menghalangiku menangkap karpet berjalan itu untuk percobaanku!
+78 Aku sedang apa, tanyamu? Yah, baiklah. Kuceritakan, tapi hanya karena ini kamu.|Aku akan menangkap makhluk berbulu yang kutemui beberapa waktu lalu.
+79 Kalau hitunganku benar, sekarang dia mulai lapar, jadi hampir pasti dia termakan umpanku!!
+80 Rencanaku: memancingnya ke lab, lalu saat dia sibuk dengan umpan, kusetrum sedikit!|Rencana kecil yang kunamai...|"Operasi: Setrum Bulu"! Itu ideku sendiri...|Hahahahaha!|Sempurna sekali!|Memuji diri sendiri memang, tapi...|Dia sudah seperti tertangkap. Kemungkinan gagalnya kurang dari satu banding sepuluh ribu!|Heh heh heh!|Wahahahaha!|Aku memang jenius!|Ugh.|Fiuh.|Aku terlalu bersemangat... Hilang sudah citraku yang tenang dan masuk akal.|Begitu dia aman di tanganku, akan kutunjukkan sesuatu yang luar biasa.
+81 =|Ada apa ini?
+82 =|sedang apa kamu?!|Aku tidak makan siang seminggu demi membiayai rencana ini!
+83 Kok bisa begini?! Semuanya berantakan!|Grrrrrr... Tak ada pilihan lain selain pulang dan menyusun rencana sempurna lagi!!|Awas dia...|Lain kali pasti kutangkap...
+84 Hari ini pasti kutangkap karpet berjalan itu.
+85 Aku sedang apa, tanyamu? Baiklah. Biasanya aku tak membagi rencanaku, tapi khusus untukmu.|Waktu itu kecelakaan tak terduga membuat rencanaku gagal, tapi hari ini makhluk berbulu itu pasti kutangkap.
+86 Belajar dari kegagalan lalu, kupilih umpan baru yang lezat untuk operasi ini.|Menurut penelitianku, makhluk ini sepertinya lebih suka makanan mentah.|Lagi pula dia sepertinya hanya tertarik pada sayuran yang baru dipetik atau ikan yang baru ditangkap...|Hei, kedengarannya enak juga...|Pokoknya!|Peluang si kelaparan itu masuk perangkapku 120%!
+87 Kupancing dia ke lab dengan makanan kesukaannya, dan saat dia lengah, kusetrum!|Rencana ini kunamai...|"Operasi: Bola Bulu"! Enak didengar, kan?
+88 Oho! Dia sudah tertangkap!
+89 Lihat!|Sempurna!|Kali ini aku melampaui diriku sendiri!|=|Makhluk berbulu itu sudah di tanganku!|=|Aku|memang jenius!!|Ugh...|Fiuh.|Mungkin aku harus mengurangi kopi...|Pokoknya, ini menghabiskan uang makan sebulan, tapi aku berhasil.|Kamu tak tahu betapa susahnya mendapatkan umpan istimewa ini.|Rencana ini harus berhasil supaya aku bisa berpisah dengan roti selai kacang tiga kali sehari!|Nanti kalau sudah kaya, aku makan apa, ya...? Nah, ITU yang paling KUPIKIRKAN...
+90 Waduh! Tidak bisa begini. Aku harus cepat memasang perangkapnya...
+91 =|=|Rencana super mewahku yang menghabiskan uang makan sebulan jadi berantakan!!
+92 Kok bisa begini?! Aku tak punya umpan cadangan! Tidak cukup untuk sampai ke lab!
+93 Grrrrr.... Tak ada pilihan lain selain pulang dan menyusun rencana sempurna sekali lagi!|Grrrrr...|Padahal tinggal sedikit lagi...
+94 Kali ini tak ada yang bisa menghalangiku menangkap karpet berjalan itu! Tak ada, kubilang!
+95 Aku sedang apa, tanyamu? Baiklah. Biasanya aku tak membagi rencanaku. Tapi khusus untukmu.|Waktu itu tinggal sehelai rambut lagi berhasil, tapi sekarang tak ada yang bisa menghalangiku menangkap si buluk itu.
+96 Belajar dari kegagalan lalu, kali ini kupilih umpan yang lebih murah. Begini...|Pengalamanku bertahun-tahun mengatakan hewan liar lebih suka banyak daripada enak. Dia pasti mau makan sampai kenyang.|Tak ada gunanya memberi hewan bodoh kaviar atau foie gras yang mahal.|Kali ini semuanya kupertaruhkan pada umpan sebanyak satu meja prasmanan!
+97 Lihat! Lihat semua makanan ini! Ini semua kesukaanku.|Kalaupun rencananya gagal, setelah itu aku tetap bisa makan enak! Bisa kuhabiskan dalam sekejap!
+98 ??? Pokoknya! Sekarang dia pasti mulai lapar. Peluang berhasilku 150 persen!!
+99 Kupancing dia ke lab dengan makanan kesukaanku, dan saat dia lengah, kusetrum!|=|"Operasi: Amukan Bulu"! Yah, tidak semuanya harus bagus...
+100 Hohohoho! Lihat itu!|Sempurna!|Aku begitu pintar sampai aku sendiri takut!|Hahahaha!|Si buluk itu sudah di tanganku!|Hahahahahahahaha!|Sudah kuduga, aku memang jenius!|=|Fiuh.|Aku sudah agak terlalu tua untuk ini...|Pokoknya, uang makan tiga bulan sudah kuhabiskan untuk rencana besar ini.|Kamu tak tahu betapa susahnya memasak sebanyak ini... Persiapannya saja tiga hari!|Rencana ini harus berhasil supaya aku bisa berpisah selamanya dengan mi instan! Mungkin umpannya kumakan saja...|Apa yang kukatakan! Aku mau memasang umpannya dulu...
+101 =|=|Rencana super mewah kelas satuku yang menghabiskan uang makan tiga bulan jadi berantakan!
+102 Kamu kira aku akan bilang begitu?
+103 Heh, heh, heh. Untuk berjaga-jaga, umpannya sudah kuberi obat tidur.|Dalam pertempuran, kita harus selalu dua langkah di depan musuh.|Mungkin ada yang ikut tertangkap, tapi rencanaku tidak terganggu.
+104 Coba kita lihat... Obat tidurnya seharusnya mulai bekerja sekarang.
+105 =|=|=|Ap-?|=
+106 Kenapa?!?! Kenapa dia tidak tidur?!|Tunggu -- tak mungkin! Sesibuk apa pun aku, tak mungkin aku sampai...|Tapi cuma itu penjelasannya!!
+107 Ughghghhg! Kok bisa begini!|Bukannya obat tidur, malah semua vitamin mahal yang baru kubeli yang kumasukkan!!
+108 Buruanku jadi makin sehat, makanannya habis, vitaminku pun habis!|Grrrrrr... Tak ada pilihan lain selain pulang dan menyusun rencana baru sambil makan sisanya!|Mungkin...|lab ini harus kugadaikan.
+109 Dasar orang sombong! Tiap hari dia bersama Flora, bekerja berdampingan dengannya...|Grrrr. Aku tak terima! Itu tidak pantas, tahu! Kenapa dia tidak pulang saja ke asalnya?|Aku juga benci kacamatanya! Juga cara jalan dan cara bicaranya!|Arkeologi! Hmph! Ilmu gadungan!|Dia akan jadi kelinci percobaan yang pas untuk Meriam Maser baruku. Komat-kamit...
+110 F-Flora!
+111 Orang ini keterlaluan! Menyuruh Flora memasak untuknya! Parah! ...............Aku iri sekali...
+112 S-sial! Mereka melihatku! Kembali ke lab!
+113 Energi bisa berubah bentuk, tapi tak pernah benar-benar hilang dari alam semesta...
+114 Dan materi hanyalah salah satu bentuk energi.
+115 Itu saja. Atau mungkin belum... $1?
+116 Hei, mau ke mana? Aku mau bercerita soal penelitianku...
+117 Hei, kenapa tak ada yang mau mendengarkanku?|Penelitianku bisa memecahkan masalah yang dihadapi seluruh dunia...|Penelitianku bisa mengatasi masalah energi dunia.|Sekali-sekali mungkin aku perlu bantuanmu, tapi...|Hei, kembali!|Aku belum selesai bicara!|Malam masih panjang...
+118 Kok bisa begini nasibku! Dia salah satu dari sedikit orang yang mengerti penelitianku!|Kalau sudah kaya dan terkenal, aku mau mentraktirnya makan mahal. Padahal sudah kunantikan...|Sekarang satu rencana lagi hancur! Hancur, kubilang!|=|Aha.... Aku harus mengubah arah penelitianku!|Kalau saja bisa... komat...kubiakkan DNA-nya... kamit... sebanyak yang kumau... Komat... sel aslinya... kamit...
+119 Hei, eh...$1, bagaimana kalau mainkan lagu yang bagus untuk $2?
+120 Sebentar lagi aku harus tidur...
+121 Sebentar lagi waktuku tidur. Bisa tolong pergi?
+122 Saatnya berpisah... Adios amigo!
+123 Um... Sebentar lagi aku mau keluar, jadi...
+124 Um... Kamu... Aku harus pergi sekarang, jadi... Sampai nanti...
+125 Nah, sampai nanti...
+126 Hei...
+127 Umm....
+128 Aku suka $1 ini. Berapa?|=
+129 Oh, sungguh?! Lumayan terjangkau. Baiklah, kubeli.
+131 Oke... tidak jadi.
+133 Sepertinya hari ini tidak dulu.
+134 Aku meneliti energi. Mungkin kapan-kapan kutunjukkan percobaanku.
+135 Maaf. Tolong jangan ganggu aku.
+136 Halo...
+137 Oooooooh! Itu salah satu makanan kesukaanku. Boleh untukku?
+139 Oh, begitu. Sayang.
+141 Oooooooh! Barangmu bagus juga. .. Untukku?
+142 Barangmu bagus juga.
+143 Aku tak perlu yang seperti itu.
+144 Sudah kubilang aku tak perlu yang seperti itu, kan?
+145 Hei! Kubilang aku tidak mau...
+146 Ini anakmu? Hmmm... Wajahnya sungguh menarik.
+147 Bagaimana reaksinya, ya... Bagaimana geraknya, ya... Hmm? Oh, bukan apa-apa. Abaikan saja aku...
+148 Aku tidak tertarik pada anak-anak...
+149 Aku belum meneliti perilaku anjing, tapi sepertinya mereka lebih pintar dari kucing...
+150 Mereka memang makhluk yang menarik.
+151 Perilaku kucing itu menarik, tapi banyak yang tidak kumengerti.|Mungkin mereka tidak memikirkan apa-apa....
+152 Mungkin ada gunanya meneliti perilaku kucing.
+153 Aku mau seekor ayam, untuk penelitian sekaligus makan malam, tapi... Tidak boleh, ya.|Belakangan ini makanku kurang baik...
+154 Aku ingin membuat ayam yang bisa terbang...
+155 Anak ayam, ya? Aku mau seekor untuk penelitian dan makanan di masa depan, tapi... Tidak boleh, ya.|Sudah lama sekali aku tidak makan yang layak...
+156 Kudengar ada ayam yang benar-benar bertelur emas. Mungkin patut diteliti...
+157 Bebek tak bisa mengerami telurnya sendiri. Jadi kalau mau mengembangbiakkannya, pelihara bersama ayam.
+158 Itu bebek mini?
+159 Dari sudut penelitian, bebek kurang menarik.
+160 Hei. Aku kurang tertarik pada itu.
+161 Hei. Aku tak punya waktu untuk meneliti yang seperti itu.
+162 Hei. Kamu mau aku apakan benda itu?
+163 Keju, ya? Aku tak suka susu, tapi keju pasti kuterima. Boleh?
+164 Keju bisa langsung dimakan, jadi cocok untuk camilan sambil bekerja.
+165 Mentega tak bisa dimakan begitu saja, jadi tidak usah.
+166 Aku tak perlu mentega.
+167 Hei. Telur itu untukku?
+168 Ada telur biasa dan telur tetas. Tapi telur tetas hanya ada kalau kamu punya ayam jantan.
+169 Aku juga tertarik meneliti ikan, tapi sekarang terlalu sibuk.
+170 Kudengar ikan di daerah ini punya ekologi yang unik.
+171 Ini masakanmu? Aku perlu kiriman makanan. Boleh untukku?
+172 Hei. Boleh untukku?
+173 Makanan itu kelihatan enak.
+174 Mungkin bisa kupakai untuk sesuatu, tapi aku benar-benar tidak tertarik.
+175 Hei. Aku tidak meneliti batu.
+176 Hei, itu piringan hitam... Barang-barangmu memang unik.
+177 Hei. Jangan-jangan itu lagu yang diputar di pertanianmu?
+178 ...Dia berbunyi sendiri... Bagaimana cara kerjanya, ya...
+179 Gendang yang aneh...
+180 Hei. Mau meledakkan apa dengan bom sebesar itu?|Kalau mau meledakkan laboratoriumku, lupakan saja. Pasti tak akan tergores sedikit pun.|Perlu lebih dari dorongan kecil untuk merusak labku!!|.....Tapi kalau lebih dari itu, mungkin gawat.
+181 Hei. Hati-hati dengan benda itu.
+182 Aku tinggal di sini supaya bisa melakukan penelitianku sendiri.
+183 Bidang penelitianku adalah energi dan perilaku makhluk hidup.
+184 Tujuanku menciptakan klon yang sempurna...
+186 Ini cuma kabar yang kudengar, tapi... Katanya petani dari Mineral Town itu cukup kaya.|Apa dia mau mendanai penelitianku, ya?
+187 Kudengar petani dari Mineral Town cukup disukai di kotanya. Tapi menurutku ada yang mencurigakan.
+188 Luar biasa dia bisa beternak dan menanam semua itu sekaligus. Oh, maksudku petani dari Mineral Town.
+189 Kudengar petani dari Mineral Town jago sekali memancing.
+190 Petani dari Mineral Town itu banyak sekali berjalan. Aku tak percaya padanya.
+191 Petani di Mineral Town mengabaikan ladangnya dan memancing terus. Benarkah itu?
+192 Kudengar selera petani Mineral Town agak jelek.
+193 Kudengar petani Mineral Town punya tiga pondok. Hmph.
+194 Hei. Aku suka sekali pemberianmu waktu itu. Bawakan lagi, ya.
+195 Hei. Keju darimu enak sekali. Aku mau lagi...
+196 Hei. Keju darimu agak bau. Tapi... mungkin lama-lama aku suka.
+197 Hei. Keju darimu enak. Aku mau lagi...
+198 $1 darimu luar biasa. Aku suka yang seperti itu.
+199 Makanan darimu enak. Aku tak keberatan kalau diberi lagi...
+200 Belakangan ini kamu rajin sekali. Aku juga harus rajin.
+201 Hei. Kamu rajin bekerja di pertanianmu? Sepertinya baik untukmu.
+202 Hei. Bagaimana pekerjaan di pertanian? Penelitianku berjalan lancar.
+203 Aku meneliti energi. Aku sudah mengembangkan sistem yang memakai panas bumi|Semua listrik kami dari situ.
+204 Kalau tertarik, penelitianku bisa kutunjukkan kapan saja. Asal waktunya pas...
+205 Hei. Jangan sentuh mesin-mesin itu.
+206 Hei. Jangan mondar-mandir.
+207 Hei. Aku sedang sibuk.
+208 Hei. Jangan berisik kalau aku sedang bekerja.
+209 Aku sedang berpikir.
+210 Komat-kamit...
+211 Tak ada ide bagus yang muncul... Komat-kamit...
+212 Belakangan ini panas sekali sampai aku tak bisa berpikir.
+213 Tetap tak berhasil. Oh, maaf. Cuma bicara sendiri.
+214 Penelitianku buntu...
+215 Dingin...
+216 Bisa tidak ya menyimpan energi musim panas untuk dipakai di musim dingin...?
+217 Pikiranku jernih, tapi... Badanku dingin. Terutama kakiku.
+218 Hei. Aku sedang di tengah penelitian, jadi sibuk.
+219 Penelitian ilmiah tak pernah benar-benar selesai. Aku tak bisa beristirahat. Jadi aku selalu sibuk.
+220 Hei. Jangan sentuh apa pun di sebelah sana.
+221 Hei. Sudah kubilang aku sibuk, kan?
+222 Hmm? Oh, aku cuma jalan-jalan.
+223 Karbon dioksida dari sendawa sapi ikut menyebabkan pemanasan global, lho.
+224 Pernah dengar soal kloning sapi?
+225 Begitu... Oh, bukan apa-apa.
+226 Masih banyak sekali yang harus kuteliti.
+227 Aku cuma melihat dari sini. Jangan khawatir. Aku tak akan masuk ke pertanianmu...
+228 Aku ingin makan ikan yang enak... Komat-kamit...
+229 T-tidak jadi. Cuma bicara sendiri. Abaikan saja.... Komat-kamit...
+230 A-aku... B-bukan apa-apa... Aku tidak memikirkan apa pun!
+231 Flora-- Oh, bukan apa-apa... Jangan ganggu aku...
+232 Kamu ada masalah? Kenapa tidak tinggalkan aku sendiri?
+233 Flora tidak ada... Mungkin dia bekerja, atau bersama si...|T-tidak! Aku harus berhenti berpikir begitu!
+234 A-apa? Aku sedang berusaha berpikir.
+235 Tinggalkan aku sendiri, kenapa sih?
+237 Ini perlu diteliti lebih lanjut.
+238 Apa masalahnya, ya?
+239 Kukira kali ini pasti berhasil.
+240 Aku perlu meneliti lebih banyak.
+241 Padahal tadi lancar sekali...
+242 Tiap ada kamu, percobaanku sepertinya selalu gagal...
+243 Akan kupikirkan lagi.
+244 Begitu... Sepertinya tidak dulu. Terima kasih, mungkin lain kali.
+245 Kudengar ada yang menang balap kuda 10 kali, terus kenapa? Hmm?
+246 Kudengar ada yang menang festival ayam 10 kali, terus kenapa? Hmm?
+247 Kudengar ada yang menang festival sapi 10 kali, tapi sapi buatanku nanti tak akan terkalahkan.
+248 Kudengar ada yang menang festival domba 10 kali, tapi domba buatanku nanti tak akan terkalahkan.
+249 Aku harus menyusun siasat selagi dia tidak di sini... Komat-kamit................
+250 Suatu saat pasti kutangkap... Si buluk itu... Komat-kamit...
+251 Kamu pernah lihat makhluk putih berbulu di sekitar sini?|Pernah./Kalaupun pernah, tak akan kuberi tahu.
+252 Sudah kuduga! Dia benar-benar ada! Akan kutangkap walau harus mati... Komat-kamit...
+253 .........Aha.......... Jadi kamu juga mau menangkapnya, ya?|Aku yang akan menangkapnya duluan. Jangan buang waktumu.|Urus saja sapi-sapi kecilmu. Sana, kembali bekerja.
+254 Sepertinya dia tidak takut pada manusia. Pasti banyak kesempatan.
+255 Coba lihat, rencana mana yang kupakai...?
+256 Ada apa? Aku sedang sibuk... Pergi sana.
+257 Kenapa kakek tua ini mengganggu percobaanku...? Komat-kamit......
+258 Kenapa tidak pulang saja, Kek? Komat-kamit...
+259 Aku tak bisa berkonsentrasi dengan semua orang ini... Komat-kamit...
+260 Aku suka ke sini untuk bersantai.
+261 Kura-kura raksasa di sini kurang cocok untuk penelitianku.
+262 Air di rawa ini bukan air tawar. Ada air laut yang tercampur.
+263 Bagaimana aku bisa santai kalau kamu mengajakku bicara terus...?
+264 Oh, kamu.
+265 Aku cuma jalan-malan. Eh, jalan-jalan!
+266 Aku jelas tidak berteman dengan kakek kecil itu.
+267 Hmph... Di sini bau kembang api.

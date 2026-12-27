@@ -3,6 +3,7 @@
 // loads and draws nothing, and during movies, which take the place of the window's textures.
 #include "../common/cheats.h"
 #include "../common/guest_call.h"
+#include "../common/language.h"
 #include "../common/settings_menu.h"
 #include "../common/smooth.h"
 #include "app/app.h"
@@ -207,6 +208,11 @@ std::string run_speed(int step) {
     return pick(cheats.run_speed, kSpeeds, step);
 }
 
+std::string language(int step) {
+    constexpr Named<uint32_t> kLanguages[] = {{0, "English"}, {1, "Indonesia"}};
+    return pick(game_language, kLanguages, step);
+}
+
 enum PageId { kMain, kDisplay, kGraphics, kSound, kCheats };
 void open_page(int id);
 void sdk_menu(ps2::CpuContext& ctx);
@@ -220,6 +226,7 @@ constexpr Row kMainRows[] = {
     {"Back to the Game", nullptr, [](auto&) { toggle = true; }},
 };
 constexpr Row kDisplayRows[] = {
+    {"Language", language},
 #ifndef PS2RECOMP_ANDROID
     {"Display Mode", display_mode},
     {"Resolution", resolution},

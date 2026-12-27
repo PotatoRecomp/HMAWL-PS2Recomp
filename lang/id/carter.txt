@@ -1,0 +1,164 @@
+0 Halo, $1. Sedang apa di tempat seperti ini?
+1 Oh, bukan apa-apa.|Begitu $1 pergi, $2 juga meninggalkan bar, jadi kami semua mengikutinya.
+4 Hei!|Bangun!|Penggalian hari ini sudah selesai!
+5 Cukup untuk hari ini...|=|Kerja bagus. Penggalian hari ini selesai.|Ayo kita kembali.
+6 =|Nah,|coba kulihat apa yang kamu gali hari ini...
+7 Apa ini?!|Ada tulisannya...|Mungkin dari peradaban kuno.
+8 Yang ini sebaiknya kusimpan.
+9 Sepertinya tak ada lagi yang penting. Boleh kamu ambil.
+10 =|Datanglah membantu kami kapan saja.
+11 Waduh.|Sepertinya temuanmu tidak muat semua di ranselmu.|Sisanya biar kuambil, ya.
+12 Hmm...|Sepertinya tak ada yang istimewa...
+13 Ambil saja hasil galianmu hari ini, terserah mau kamu apakan.
+14 =|Tidak menemukan apa-apa?|Yah, kadang memang begitu.|Jangan berkecil hati.|Kadang kamu bisa menemukan sesuatu yang unik di tempat yang sudah pernah kamu gali.|=|=
+15 Ada apa?|Kamu sudah mau berhenti menggali?
+16 Oke.|Kalau begitu ayo keluar.
+17 Oke kalau begitu.|Lanjutkan.
+18 Coba kita lihat.|Sepertinya aku mau pergi minum. Sampai nanti.
+19 Kamu yakin mau berhenti menggali?
+20 =|Aku mau kembali ke tenda. Sampai nanti.
+21 Hmm. Aku agak lapar. Maaf, bisa buatkan aku sesuatu?
+22 Dia sedang apa, ya?
+23 Pokoknya aku lapar. Makan! Kubilang aku mau makan!
+24 =|Fiuh.|Hari yang berat lagi. Bartender, beri aku minum.
+25 Hmm? $1?|Barusan aku lihat dia, tapi...
+26 Eh, um...|Y-yah... Barusan aku lihat dia. Di sebelah sana.
+27 Fiuh... Apa itu tadi? Bikin kaget saja.
+28 Aku perlu satu pembantu lagi, tapi... Siapa yang cocok, ya...?
+29 Aku tahu!
+30 Pas sekali kamu datang. Bagaimana kalau putramu membantuku?
+31 Pas sekali kamu datang. Bagaimana kalau putrimu membantuku?
+32 Maaf mendadak begini, tapi kemarin putramu datang ke situs galian dan kami mengobrol.|Dia ternyata cukup tertarik pada arkeologi.|Jadi aku mau menanyakannya padamu. Bagaimana menurutmu?
+33 Maaf mendadak begini, tapi kemarin dia datang ke situs galian dan kami mengobrol.|Dia ternyata cukup tertarik pada arkeologi.|=
+34 Begitu... Aku mengerti. Cuma, anakmu tampak bersemangat sekali...|Maaf. Tolong lupakan saja.
+35 Sayang sekali, ya.
+36 $1, kamu pergi terlalu cepat.|Hmm... Sudah waktunya kamu beristirahat selamanya. Tunggu kami di sana...
+37 Bartender, mau menyanyikan lagu untuk kami? Penghormatan untuk yang telah pergi?
+38 Hei, sepertinya kamu tak punya barang untuk dijual...
+39 Terima kasih, aku cuma lihat-lihat.
+40 Aku cuma lihat-lihat...
+41 Aku lumayan suka $1 ini. Harganya berapa?|=
+42 S-sungguh?! Murah sekali... Kubeli.
+43 Agak mahal... Yah, oke.
+44 Kalau begitu, tidak jadi.
+45 Aku mau $1 ini. Berapa?|=
+46 Hari ini tidak dulu.
+47 Halo. Kamu yang mengelola pertanian, kan? Aku Carter. Salam kenal.|Kalau mau membantuku menggali, datanglah ke situs galian. Pastikan saja aku ada di sana.
+49 Kenapa malam begini belum tidur?
+51 Kelihatannya lezat.
+52 Barangmu bagus juga. Boleh untukku?
+53 Sungguh? Terima kasih. Kuambil sebelum kamu berubah pikiran.
+54 ...Sayang sekali.
+56 Kamu menyuruhku memakan itu? Yang benar saja.
+57 Ih... Pergi sana.
+58 Benda apa itu?? Buang saja.
+60 Wajahnya lucu. Mungkin ini calon ilmuwan? Atau calon asistenku?
+61 Lucunya...
+62 Anjingmu hebat juga.
+63 Lucu.
+64 Aku tidak tertarik pada yang seperti itu.
+65 Memangnya kenapa?
+66 Ya? Ada apa dengan itu? Kalau untukku, kuterima...|Silakan./Bukan untukmu.
+69 Kamu menanam yang seperti itu di pertanianmu...?
+70 Susu segar pasti enak sekali.
+71 Bagaimana kalau keju? Tak punya keju?
+72 Rasa mentega berubah tergantung susu yang dipakai membuatnya.
+73 Mana yang lebih dulu, ayam atau telur? Siapa peduli?
+74 Di sekitar sini tumbuh tanaman liar yang aneh. Itu salah satunya.
+75 Itu agak terlalu besar untuk dipakai di penggalianku.
+76 Kalau kupakai itu untuk menggali, semua fosilnya bisa pecah.
+77 Bukankah agak berbahaya mengayun-ayunkan benda itu?
+78 Bukankah sudah kubilang berbahaya?
+79 Alat cukur? Kamu mau mencukurku?
+80 Aku tidak perlu alat cukur.
+81 Batu seperti itu banyak di galian, tapi aku tidak tertarik. Yang kucari kunci ke budaya kuno...
+82 Kalau mau batu seperti itu, bantu aku menggali.
+83 Mungkin itu ada artinya juga, tapi yang kucari lempeng batu.
+84 Dulu aku pernah menemukan beberapa yang seperti itu.
+85 Penemuan seperti itu bisa memberi petunjuk tentang peradaban kuno di daerah ini.
+86 Wah, bunganya cantik.
+87 Itu semacam bumbu? Baunya kuat sekali, ya?
+88 Baunya luar biasa.
+89 Kalung yang ganjil. Hmm... Bukankah Flora punya yang seperti itu?
+90 Itu dari Flora?
+92 Ya, memangnya kenapa?
+93 Itu... kembang api? Pasti buatan dua kakek itu.
+94 Sudah lama sekali aku mempelajari arkeologi, tapi penggalian di sini sepertinya akan jadi karya hidupku.
+95 Di zaman kuno, di Lembah Forget-Me-Not ini ada budaya yang makmur. Sebentar lagi akan kuungkap rahasianya.
+96 Sepertinya aku keturunan jauh keluarga kerajaan kuno dari daerah ini.|Mungkin karena itu aku merasa punya ikatan aneh dengan penggalian yang kulakukan di sini.
+97 Katanya petani di Mineral Town suka bekerja di ladang... Setidaknya begitu kabar yang kudengar.
+98 Kudengar petani dari Mineral Town jago memancing.
+99 Kudengar petani dari Mineral Town berjalan satu juta langkah. Entah apa hebatnya.
+100 Kudengar petani dari Mineral Town pemancing ulung.
+101 Tidak semuanya harus dibuat dari emas. Oh, maksudku pertaniannya $1.
+102 Bekerja di ladang itu berat, tapi sepertinya kamu berhasil.
+103 Kamu tertarik pada arkeologi?
+104 Baguslah.
+106 Mau dengar kuliahku?
+107 Baiklah, kita mulai. Begini, di Lembah Forget-Me-Not dulu ada peradaban maju...|Mungkin cukup untuk hari ini. Nanti kulanjutkan.
+108 Begitu. Mungkin lain kali.
+109 Berusahalah sebaik mungkin membantu penggalianku.
+110 Beberapa bulan terakhir ini... yang paling penting sepanjang hidupku...
+111 Jangan lupa bersenang-senang.
+112 Memang tak seberapa, tapi inilah pusat penggalian budaya kuno Lembah Forget-Me-Not.|Sekaligus rumahku.
+113 Kalau mau membantuku menggali, ajak saja aku bicara waktu aku di situs galian.
+114 Andai tendaku sedikit lebih besar...
+115 Hari ini aku segar sekali. Kamu juga baik-baik saja?
+116 Sumber tenagaku adalah matahari.
+117 Udara pedesaan penuh tenaga.
+118 Kamu tetap rajin walau panas begini.
+119 Situs galian agak dingin, jadi rasanya enak.
+120 Aku tak pernah bosan dengan pemandangan di sini, tapi musim ini memang paling cantik.
+121 Agak dingin, ya? Apa kabar? Aku sehat seperti biasa.
+122 Kadang di sini turun salju, tapi tidak menumpuk, jadi belum bisa disebut "negeri salju."
+123 Tiap hari begini, aku mendapat tenaga dari matahari.
+124 Aku sudah bisa merasakan tenaganya di tubuhku.
+125 Kamu juga harus coba. Rasanya enak.
+126 Oh, pas sekali. Mau membantuku menggali?|Ayo langsung./Mau, tapi jelaskan dulu caranya./Tidak jadi
+127 Baiklah, kuberi kamu sekop, jadi mulailah.
+128 Kamu mau? Kalau begitu kuberi penjelasan singkat. Sebenarnya mudah sekali.|Gali saja tanahnya dengan tombol <×]. Kadang kamu akan menemukan sesuatu. Temuanmu bisa dilihat di layar "Temuan".|Kalau mau berhenti lebih awal, berdiri di dekat pintu keluar, atau bicara denganku.|Kalau menemukan sesuatu yang penting, harus kusimpan untukmu. Oh, ada satu hal penting lagi...|Ranselmu tak boleh dibawa masuk. Makan yang banyak dulu sebelum mulai, supaya tidak lapar saat menggali.|Nah, ini sekopmu. Semoga berhasil.
+129 Begitu... Sayang sekali.
+130 Mau membantuku menggali?|=
+131 Banyak benda berharga terkubur di sini.
+132 Jangan bilang siapa-siapa, tapi Flora itu agak aneh.|Soalnya dia menghabiskan seluruh waktunya menggali di sini bersamaku.
+133 Belakangan ini aku agak bosan dengan masakan Flora...|Keberatan tidak kalau sekali-sekali kamu bawakan aku makanan?|Tapi jangan bilang Flora...
+134 Apa pun yang terjadi, jangan bilang Flora soal obrolan kita hari ini. Dia bisa marah besar.
+135 Kamu mau berhenti menggali?
+137 Baiklah, kalau begitu lanjutkan.
+138 Sekarang aku agak sibuk, tapi kalau mau berhenti menggali, silakan keluar.
+139 Hari ini rasanya aku tak begitu bertenaga.
+140 Mungkin tadi malam aku tidur terlalu larut.
+141 Atau jangan-jangan ini pertanda bencana?
+142 Oh, begitu. Tapi maaf, tidak bisa. Terima kasih, ya.
+143 Hari seperti ini aku tak bisa bersemangat.
+144 Aku harus kena matahari... Beri aku tenaga! Sepertinya berteriak pun percuma.
+145 Sebentar lagi aku mau tidur...
+146 Sudah waktunya aku tidur, jadi bisa tolong tinggalkan aku?
+147 Selamat tidur.
+148 Sebentar lagi aku mau keluar...
+149 Aku harus pergi sekarang. Jadi kalau tak keberatan...
+150 Sampai nanti...
+151 Flora!
+152 Tidak, jangan bilang apa-apa!
+153 Aku tahu perasaanmu. Kemarilah, kekasihku!
+154 Maaf membuatmu menunggu begitu lama. Cepat, kemarilah, kekasihku!
+155 Oh!
+156 Flora, tolong aku... Glek...
+157 Halo.|Kemarin aku menemukan piringan hitam di sini, tapi sayangnya di tendaku tak ada pemutarnya, jadi tak bisa kudengar.|Untukmu saja. Dengarkan waktu senggang.
+158 Mendengarkan musik itu asyik, ya? Di tendaku tak ada pemutar rekaman, jadi aku tak bisa.
+159 Musik menenangkan jiwa. Dengarkan yang banyak.
+160 Hari ini tidak jualan?
+161 Aku sedang mencari sesuatu, tapi...
+162 Di tempat lapang seperti ini, hatimu ikut terbuka, kan?|Biasa saja./Iya, benar!
+163 Pandangan yang membosankan.|Padahal kamu masih muda.
+164 Sudah kuduga! Rasanya enak sekali.
+165 Aku jadi ingin bernyanyi... Bagaimana kalau kamu menyanyi?|♪Hidup pelaut hidup bagiku...♪/........
+166 Ha, ha, ha! Suaramu sumbang sekali!
+167 Kalau kamu tak mau menyanyi, biar aku saja!|♪Hiiiidup pelaut hidup bagikuuu!♪
+168 Halo! Laut hari ini tenang sekali.
+169 Aku suka sekali laut!
+170 Sudah lama aku tidak berenang...
+171 Mungkin karena aku selalu bekerja di tempat sempit...|Tapi di tempat seperti ini aku merasa seperti anak kecil lagi.
+172 Di hari libur, aku suka ke sini menikmati masakan Ruby yang lezat.
+173 ...Oh, bukan berarti masakan Flora tidak enak, cuma...|Um, aku tak tahu cara mengatakannya dengan sopan.
+174 Di lantai dua sini ada beberapa kerajinan rakyat yang menarik. Kamu sudah lihat?

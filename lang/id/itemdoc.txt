@@ -1,0 +1,273 @@
+0 keterangan $1
+1 =|Taburkan ke tanaman dan rumput supaya tumbuh. Mutu panennya mungkin jadi lebih baik juga.
+2 [$1 ]/Tuang ke tempat pakan di kandang ayam supaya dimakan ayam-ayammu.
+3 [$1 ]/Makanan utama hewan di $2. Baunya segar.
+4 [$1 ]/Berikan ke sapimu supaya susunya lezat.
+5 [$1 ]/Obat untuk hewan. Berikan sekali sehari sampai sembuh.
+6 [$1 ]/Susu yang hanya keluar tepat setelah melahirkan. Tidak bisa dikirim.
+7 [$1C ]/Susu dari sapi normal. Mutunya kurang bagus.
+8 [$1 B ]/Susu dari sapi normal. Mutunya biasa.
+9 [$1 A ]/Susu dari sapi normal. Mutunya tinggi.
+10 [$1 S ]/Susu dari sapi normal. Sangat kental dan mutunya tinggi.
+11 [$1C ]/Susu dari sapi marble. Mutunya kurang bagus.
+12 [$1 B ]/Susu dari sapi marble. Mutunya biasa.
+13 [$1 A ]/Susu dari sapi marble. Mutunya tinggi.
+14 [$1 S ]/Susu dari sapi marble. Sangat kental dan mutunya tinggi.
+15 [$1C ]/Susu dari sapi star. Mutunya kurang bagus.
+16 [$1 B ]/Susu dari sapi star. Mutunya biasa.
+17 [$1 A ]/Susu dari sapi star. Mutunya tinggi.
+18 [$1 S ]/Susu dari sapi star. Sangat kental dan mutunya tinggi.
+19 [$1C ]/Susu dari sapi brown. Mutunya kurang bagus.
+20 [$1 B ]/Susu dari sapi brown. Mutunya biasa.
+21 [$1 A ]/Susu dari sapi brown. Mutunya tinggi.
+22 [$1 S ]/Susu dari sapi brown. Sangat kental dan mutunya tinggi.
+23 [$1 ]/Susu dari kambing. Baunya khas.
+24 [$1 ]/Susu dari kambing. Cocok untuk orang yang perutnya lemah.
+25 [$1 ]/Kusam dan mutunya kurang bagus.
+26 [$1 ]/Mutunya biasa.
+27 [$1 ]/Wol mengilap bermutu tinggi.
+28 [$1 ]/Telur biasa. Tidak akan menetas jadi anak ayam.
+29 [$1 ]/Telur yang sangat langka. Tidak akan menetas jadi anak ayam.
+30 [$1 ]/Kalau ditaruh di inkubator, telur ini akan menetas jadi anak ayam.
+31 [$1 B ]/Mutunya biasa.
+32 [$1 A ]/Lebih manis dari $2 B.
+33 [$1 S ]/Sangat manis dan bermutu tinggi.
+35 [$1 A ]/Sedikit lebih berair dari $2 B.
+36 [$1 S ]/Sangat berair dan bermutu tinggi.
+37 [$1 B ]/Mutunya biasa
+38 [$1 A ]/Lebih manis dari $2 B.
+39 [$1 S ]/Buah yang sangat manis dan bermutu tinggi.
+44 [$1 A ]/Lebih tajam dari $2 B.
+45 [$1 S ]/Mutunya sangat tinggi. Rasanya tajam dan berair.
+47 [$1 A ]/Lebih empuk dan lezat dari $2 B kalau dimasak.
+48 [$1 S ]/Mutunya sangat tinggi, dengan sedikit rasa manis.
+50 [$1 A ]/Lebih berair dari $2 B.
+51 [$1 S ]/Lebih manis dan berair dari biasanya.
+53 [$1 A ]/Sedikit lebih manis dari $2 B.
+54 [$1 S ]/Bermutu tinggi dan sangat manis.
+55 [$1 B ]/Rasanya agak pedas.
+56 [$1 A ]/Kurang pedas dan lebih berair dari $2 B.
+57 [$1 S ]/Lebih berair dari jenis lain, dengan sedikit rasa manis.
+60 [$1 S ]/Lebih terasa manis daripada pedas.
+61 [$1 B ]/Khas dengan rasanya yang segar dan manis.
+62 [$1 A ]/Manis seperti $2 B, dengan sedikit rasa asam.
+63 [$1 S ]/Manis dan asamnya seimbang sempurna, dan sangat berair.
+64 [$1 B ]/Cukup asam.
+66 [$1 S ]/Asamnya berkurang, manisnya bertambah.
+67 [$1 B ]/Khas dengan manisnya yang lembut dan berair.
+69 [$1 S ]/Lebih manis dan berair dari jenis lain.
+70 [$1 B ]/Rasanya agak kuat.
+71 [$1 A ]/Rasanya lebih lembut dari $2 B.
+72 [$1 S ]/Jauh lebih lembut dari jenis lain, juga lebih manis dan berair.
+74 [$1 A ]/Rasanya lebih lembut dari $2 B.
+75 [$1 S ]/Jauh lebih lembut dari jenis lain, manis dan berairnya pas.
+76 [$1 B ]/Khas dengan rasanya yang kuat dan pekat.
+78 [$1 S ]/Lembut, dengan rasa pekat yang halus.
+79 [$1 B ]/Khas dengan rasa pedasnya yang ringan.
+80 [$1 A ]/Lebih lembut dari $2 B, dan berair.
+81 [$1 S ]/Manis dan pedasnya seimbang sempurna.
+82 [$1 B ]/Rasanya sedikit getir.
+83 [$1 A ]/Tidak sepahit $2 B.
+84 [$1 S ]/Paduan sempurna antara manis\pahit.
+85 [$1 B ]/Rasanya pahit manis dan kecut.
+86 [$1 A ]/Paduan enak antara pahit dan manis.
+87 [$1 S ]/Manis dan pekat, sulit digambarkan.
+88 [$1 B ]/Rasanya khas dan menggigit.
+89 [$1 A ]/Paduan manis dan pahit yang bagus.
+90 [$1 S ]/Rasa kuatnya yang khas kini lebih pekat dan manis.
+91 [$1 B ]/Asam dan pedasnya akan membuatmu gemetar.
+92 [$1 A ]/Paduan enak antara manis dan pedas yang pas.
+93 [$1 S ]/Manis dan berair.
+94 [$1 B ]/Asam, dengan sedikit rasa manis yang lembut.
+95 [$1 A ]/Paduan enak antara manis dan asam.
+96 [$1 S ]/Asam dan berair.
+97 [$1 B ]/Rasanya sangat tajam dan getir.
+98 [$1 A ]/Asam manis dengan sedikit rasa getir.
+99 [$1 S ]/Berair dengan rasa buah yang seimbang.
+100 [$1 B ]/Sangat asam, dengan sedikit rasa pekat.
+101 [$1 A ]/Paduan asam dan manis yang bagus.
+102 [$1 S ]/Berair, dengan rasa asam manis yang pekat.
+103 [$1 B ]/Rasanya pedas dan tajam.
+104 [$1 A ]/Paduan enak antara manis dan pedas.
+105 [$1 S ]/Berair dan manis, dengan sedikit rasa pekat.
+106 [$1 B ]/Sangat lembut dengan sedikit rasa manis dan pahit.
+107 [$1 A ]/Manis yang nyaris pahit manis.
+108 [$1 S ]/Manis dan pekat.
+109 [$1 B ]/Pahit manis dan pekat.
+110 [$1 A ]/Getir, tapi manis.
+111 [$1 S ]/Manis yang pekat dengan sedikit rasa getir.
+112 [$1 B ]/Manis lembut dan kecutnya tertinggal lama di mulut setelah dimakan.
+113 [$1 A ]/Manisnya enak.
+114 [$1 S ]/Manis, dengan rasa pekat yang dalam.
+115 [$1 B ]/Rasanya cukup kuat.
+116 [$1 A ]/Asam manis yang tajam dengan sedikit pedas.
+117 [$1 S ]/Paduan enak antara asam manis yang berair dan pedas yang ringan.
+118 [$1 B ]/Asam yang tajam dengan sedikit manis dan pahit.
+119 [$1 A ]/Lebih lembut dari $2 B.
+120 [$1 S ]/Rasanya pekat dan seimbang.
+121 [$1 B ]/Rasanya asam dan getir yang kuat.
+122 [$1 A ]/Getirnya berkurang, dengan tambahan manis yang lembut.
+123 [$1 S ]/Paduan enak antara manis pekat dan asam getir.
+124 [$1 B ]/Rasa asamnya sangat kuat.
+125 [$1 A ]/Lezat, dengan asam manis yang agak kuat.
+126 [$1 S ]/Paduan manis pekat dan asam yang sempurna.
+127 [$1 B ]/Sangat pedas, tapi meninggalkan rasa manis yang sulit digambarkan.
+128 [$1 A ]/Berair dan kuat, paduan manis dan pedas.
+129 [$1 S ]/Rasa pedas yang pekat melengkapi manis berairnya dengan sempurna.
+130 [$1 B ]/Agak hambar, tapi ada sedikit rasa manis.
+131 [$1 A ]/Manis lembut dengan sedikit rasa pahit manis.
+132 [$1 S ]/Manisnya yang pekat akan memenuhi mulutmu.
+133 [$1 B ]/Paduan pahit pekat dan kecut.
+134 [$1 A ]/Manis yang dalam berpadu dengan pahit.
+135 [$1 S ]/Manis pekat berpadu dengan pahit dan kecut.
+136 [$1 B ]/Jenis yang sederhana dengan rasa manis.
+137 [$1 A ]/Berair dan manisnya lembut.
+138 [$1 S ]/Manis, berair, dan pekat.
+139 [$1 B ]/Manisnya lembut. Disukai karena bentuknya yang unik.
+140 [$1 A ]/Manisnya enak. Disukai karena bentuknya yang unik.
+141 [$1 S ]/Disukai karena manisnya yang pekat dan bentuknya yang unik.
+142 [$1 B ]/Sedikit getir. Buahnya bergoyang seperti bandul.
+143 [$1 A ]/Rasanya agak kuat. Buahnya bergoyang seperti bandul.
+144 [$1 S ]/Rasanya sangat kuat dan tajam. Buahnya bergoyang seperti bandul.
+145 [$1 B ]/Sedikit pahit. Ada dua buah di dalam cangkangnya.
+146 [$1 A ]/Rasanya cukup sederhana. Ada dua buah di dalam cangkangnya.
+147 [$1 S ]/Manis dan pahitnya lembut. Ada dua buah di dalam cangkangnya.
+148 [$1 B ]/Pahit sekali. Batangnya sepertinya punya khasiat istimewa.
+149 [$1 A ]/Sedikit pahit. Batangnya sepertinya punya khasiat istimewa.
+150 [$1 S ]/Rasanya agak pekat. Batangnya sepertinya punya khasiat istimewa.
+151 [$1 B ]/Lebih pedas dari kelihatannya. Ada beberapa buah di dalam polongnya.
+152 [$1 A ]/Jauh lebih pedas dari kelihatannya. Ada beberapa buah di dalam polongnya.
+153 [$1 S ]/Saking pedasnya, kamu menyemburkan api. Ada beberapa buah di dalam polongnya.
+154 [$1 B ]/Jenis yang sangat unik, dengan rasa pahit yang pekat dan kuat.
+155 [$1 A ]/Pahit pekat dan baunya yang unik membuat rasanya cukup kuat.
+156 [$1 S ]/Jenis yang sederhana, tidak ada yang istimewa.
+157 [$1 B ]/Rasanya sederhana, tidak ada yang istimewa.
+158 [$1 A ]/Jenis yang sederhana dengan manis yang lembut.
+160 [$1 B ]/Pahit dan pekat. Juga dipakai sebagai obat.
+161 [$1 A ]/Sangat pekat. Konon mengurangi rasa lelah.
+162 [$1 S ]/Pahitnya bikin meringis. Konon sangat baik untuk tubuh.
+163 [$1 B ]/Sangat tajam dan lengket.
+164 [$1 A ]/Asam manisnya yang kuat dan sifatnya yang lengket konon menyehatkan.
+165 [$1 S ]/Manis, asam, dan lengket. Konon memberi tenaga.
+166 [$1 B ]/Manis dan lezat. Bunyinya seperti lonceng.
+167 [$1 A ]/Manis dan pekat. Bunyinya seperti lonceng.
+168 [$1 S ]/Luar biasa manis dan pekat. Bunyinya seperti lonceng.
+169 [$1 B ]/Agak pedas. Bunyinya seperti marakas.
+170 [$1 A ]/Sangat pedas dan kuat. Bunyinya seperti marakas.
+171 [$1 S ]/Saking pedasnya, kamu lari ke sana kemari. Bunyinya seperti marakas.
+172 [$1 B ]/Cukup asam. Bunyinya seperti simbal.
+173 [$1 A ]/Asamnya luar biasa. Bunyinya seperti simbal.
+174 [$1 S ]/Saking kuatnya, air liurmu menetes. Bunyinya seperti simbal.
+175 [$1 B ]/Meninggalkan rasa kecut. Bunyinya seperti peluit.
+176 [$1 A ]/Pekat dan kuat luar biasa. Bunyinya seperti peluit.
+177 [$1 S ]/Rasanya pekat, rumit, dan getir. Bunyinya seperti peluit.
+178 [$1 B ]/Pahit pekat dan getirnya tertinggal di napasmu setelah dimakan.
+179 [$1 A ]/Rasanya seimbang. Setelah makan ini napasmu cukup bau.
+180 [$1 S ]/Rasanya rumit dan pekat. Disarankan makan permen mint sesudahnya.
+181 [$1 B ]/Rasanya agak getir. Kadang memakan serangga saat berbunga.
+182 [$1 A ]/Pekat dan tajamnya pas. Kadang memakan serangga saat berbunga.
+183 [$1 S ]/Pekat dan kuat luar biasa. Kadang memakan serangga saat berbunga.
+184 [$1 B ]/Manis. Versi raksasa dari $2.
+185 [$1 A ]/Sangat manis. Versi raksasa dari $2.
+186 [$1 S ]/Manisnya luar biasa kuat. Versi raksasa dari $2.
+187 [$1 B ]/Sedikit pahit. Jenis unik yang disebut Cordyceps.
+188 [$1 A ]/Pekat & pahit, pasti menyehatkan. Jenis unik yang disebut Cordyceps.
+189 [$1 S ]/Pahitnya yang nikmat bikin merinding. Jenis unik yang disebut Cordyceps.
+190 [$1 B ]/Manis pedas yang misterius. Berkedip dengan cahaya merah.
+191 [$1 A ]/Manis dan pedasnya sangat pekat. Berkedip dengan cahaya merah.
+192 [$1 S ]/Duel antara manis dan pedas. Berkedip dengan cahaya merah.
+193 [$1 B ]/Asam manis. Bersinar dengan warna biru yang aneh.
+194 [$1 A ]/Manisnya pekat dan kuat. Bersinar dengan warna biru yang aneh.
+195 [$1 S ]/Asam manisnya luar biasa. Bersinar dengan warna biru yang aneh.
+196 [$1 B ]/Paduan pedas dan asam. Berkedip dengan cahaya kuning.
+197 [$1 A ]/Rasanya sangat kuat. Berkedip dengan cahaya kuning.
+198 [$1 S ]/Rasanya luar biasa kuat. Berkedip dengan cahaya kuning.
+199 [$1 B ]/Pahit manis dan getir. Berkedip dengan cahaya putih.
+200 [$1 A ]/Getir dan pekat. Berkedip dengan cahaya putih.
+201 [$1 S ]/Getirnya bikin mulut mati rasa. Berkedip dengan cahaya putih.
+202 [$1 B ]/Bentuknya menarik, seimbang dengan pedasnya yang mengesankan.
+203 [$1 A ]/Manisnya yang pekat akan memikatmu.
+204 [$1 S ]/Manis dan pedas dalam satu gigitan, seperti dipuji lalu dimarahi.
+205 [$1 B ]/Sedikit pedas. Bunganya menghadap ke bulan.
+206 [$1 A ]/Sangat pedas. Bunganya menghadap ke bulan.
+207 [$1 S ]/Saking pedasnya, kamu berguling di lantai. Bunganya menghadap ke bulan.
+208 [$1 B ]/Sedikit pedas. Bunganya menghadap ke matahari.
+209 [$1 A ]/Sangat pedas. Bunganya menghadap ke matahari.
+210 [$1 S ]/Saking pedasnya, kamu tak bisa bicara. Bunganya menghadap ke matahari.
+213 [$1 S ]/Bermutu tinggi dan lebih manis.
+216 [$1 S ]/Bermutu tinggi dengan rasa asam manis.
+219 [$1 S ]/Bermutu tinggi dan jauh lebih manis.
+221 [$1 A ]/Sedikit lebih manis dari $2 B.
+224 [$1 A ]/Tidak seasam $2 B.
+225 [$1 S ]/Bermutu tinggi, manis dan asamnya seimbang.
+226 [$1 B ]/Rasa asamnya luar biasa kuat.
+227 [$1 A ]/Berair, paduan rasa manis dan asam.
+228 [$1 S ]/Asam manis yang pekat dan berair.
+229 [$1 B ]/Getir kuat yang pekat, dengan aroma asam manis yang lembut.
+230 [$1 A ]/Manis pekat dan kecut dengan sedikit rasa asam.
+231 [$1 S ]/Pekat, manis berair dengan sedikit rasa pahit.
+232 [$1 B ]/Asam manisnya yang lembut akan menyebar di mulutmu.
+233 [$1 A ]/Manis berair dengan sedikit rasa asam.
+234 [$1 S ]/Berair, dengan rasa manis yang pekat dan rumit.
+235 [$1 B ]/Cukup asam, dengan sedikit rasa manis.
+236 [$1 A ]/Berair, paduan manis pekat dan asam yang pas.
+238 [$1 B ]/Cukup asam, dengan sedikit manis dan pahit.
+239 [$1 A ]/Asam manis pekat dengan sedikit rasa pahit.
+240 [$1 S ]/Manis yang pekat dan berair dengan asam yang pas.
+241 [$1 B ]/Rasanya kuat dan sangat asam.
+242 [$1 A ]/Manis pekat dengan asam yang pas.
+243 [$1 S ]/Manis berair dengan sedikit asam yang pekat.
+244 [$1 B ]/Rasa asamnya keras.
+245 [$1 A ]/Berair, paduan rasa asam dan manis.
+247 [$1 B ]/Sangat asam dan getir.
+249 [$1 S ]/Manis yang pekat dan rumit, juga berair.
+250 [$1 B ]/Asam dan pahit yang kuat dengan sedikit rasa manis.
+251 [$1 A ]/Rasanya pekat dan seimbang.
+252 [$1 S ]/Rasa pekat yang sedikit manis dan berair ini tertinggal di mulutmu.
+253 [$1 B ]/Asamnya kuat dan bikin ketagihan.
+254 [$1 A ]/Asam manis dengan rasa kuat yang tertinggal di mulut.
+255 [$1 S ]/Asam yang berair tersembunyi di balik manisnya yang pekat.
+256 [$1 B ]/Penuh daging buah yang manis lembut.
+257 [$1 A ]/Manisnya mantap.
+258 [$1 S ]/Manis dengan rasa pekat yang berair.
+259 [$1 B ]/Asam manisnya kuat, dagingnya lengket di gigi.
+260 [$1 A ]/Asam manisnya pekat, dagingnya lengket di gigi.
+261 [$1 S ]/Khas dengan manis berair dan sedikit asam yang lembut.
+262 [$1 B ]/Pahitnya bertahan lama.
+263 [$1 A ]/Manis pekat dan pahitnya bikin ketagihan.
+264 [$1 S ]/Berair, manisnya terpusat dan pekatnya rumit.
+265 [$1 B ]/Manisnya unik dan baunya luar biasa kuat.
+266 [$1 A ]/Manis yang mantap ada di balik baunya yang tajam.
+267 [$1 S ]/Manis pekat dan baunya yang unik perlu dibiasakan dulu.
+268 [$1 B ]/Dilapisi cangkang keras, isinya sari buah asam.
+269 [$1 A ]/Dilapisi cangkang keras, isinya sari buah asam manis.
+270 [$1 S ]/Dilapisi cangkang keras, isinya sari buah manis yang pekat.
+271 [$1 B ]/Setelah manis yang pekat, datang rasa getir kuat yang bertahan lama.
+272 [$1 A ]/Manis lembut dan kecutnya tertinggal di lidah.
+273 [$1 S ]/Paduan sempurna manis dan kecut menghasilkan rasa pekat yang mengejutkan.
+274 [$1 B ]/Asam manisnya lembut.
+275 [$1 A ]/Asam manis tropis yang menyenangkan
+276 [$1 S ]/Berair dengan asam manis yang pekat.
+277 [$1 B ]/Manis, tapi menggigit. Dagingnya menyelip di gigi.
+278 [$1 A ]/Asam manisnya pekat. Dagingnya lengket di gigi.
+279 [$1 S ]/Manisnya yang pekat dan berair lumer di mulutmu.
+280 [$1 B ]/Asam.
+281 [$1 A ]/Ada sedikit manis di tengah rasa asamnya.
+282 [$1 S ]/Asamnya yang kuat akan memenuhi mulutmu.
+283 [$1 B ]/Musim tanam: Semi - Gugur.|Tumbuh di tanah apa saja. Laju tumbuh: Agak cepat.
+285 [$1 B ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak cepat.
+287 [$1 A ]/Musim tanam: Semi - Gugur.|=
+289 [$1 A ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak cepat.
+291 [$1 S ]/Musim tanam: Semi - Gugur.|=
+293 [$1 S ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Agak cepat.
+295 [$1 B ]/Musim tanam: Semi - Panas.|=
+299 [$1 A ]/Musim tanam: Semi - Panas.|=
+303 [$1 S ]/Musim tanam: Semi - Panas.|=
+307 [$1 B ]/Musim tanam: Gugur - Semi.|=
+311 [$1 A ]/Musim tanam: Gugur - Semi.|=
+315 [$1 S ]/Musim tanam: Gugur - Semi.|=
+319 [$1 B ]/Musim tanam: Panas - Gugur.|=
+323 [$1 A ]/Musim tanam: Panas - Gugur.|=
+327 [$1 S ]/Musim tanam: Panas - Gugur.|=
+331 [$1 B ]/Musim tanam: Panas - Dingin.|Tumbuh di tanah apa saja. Laju tumbuh: Cepat.
+333 [$1 B ]/Bisa ditanam di tanah dan musim apa saja. Laju tumbuh: Cepat.

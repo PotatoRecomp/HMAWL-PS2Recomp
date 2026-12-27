@@ -1,0 +1,139 @@
+0 Sepertinya aku mau tidur sekarang.
+1 Sudah waktunya tidur, lho. Sebaiknya kamu pulang sekarang.
+2 Mimpi yang indah.
+3 Sayangnya, aku baru mau keluar.
+4 Aku harus keluar sekarang. Sampai nanti.
+6 Halo? Permisi.
+7 Permisi, $1?
+8 Ah, sayang sekali. Sepertinya sudah habis terjual.
+9 Yah--sepertinya nanti aku tengok lagi saja.
+10 Oh, jangan hiraukan aku. Cuma lihat-lihat. Lihat-lihat juga menyenangkan, kan.
+11 Cuma ini barangnya? Hmm...
+12 Aku suka $1 ini. Berapa?|=
+13 Apa? Sungguh?! Wah, murah. Terima kasih!
+14 Ah, begitu. Baiklah--kuambil.
+15 Oh... Sayang sekali.
+16 Sepertinya hari ini cukup sampai di sini.
+17 Jadi kamu $1, pendatang baru itu. Aku dan suamiku Galen tinggal di Lembah Forget-Me-Not ini.|Kami datang untuk menghabiskan sisa hidup dengan damai dan nyaman.
+19 Ahh... Jadi tua itu tidak enak.
+21 Tinggalkan aku sendiri kalau tak ada perlu.
+22 Selamat pagi juga!
+23 Halo!
+24 Selamat malam juga!
+25 Selamat malam juga! Tapi sedang apa kamu di luar malam-malam begini?
+26 Ah, $1. Selamat malam.
+27 Ah, $1. Senang bertemu kamu.
+28 Sedang apa jam segini? Astaga!
+29 Ah, $1. Tak kusangka bertemu di sini!
+30 Eh? Itu untukku?|Senangnya! Itu kesukaanku.
+31 Hari ini aku beruntung! Terima kasih banyak.
+32 Oh, begitu... Sayang sekali, tapi aku mengerti. Tak usah dipikirkan.
+33 Oh! Ini kesukaanku.
+34 Astaga... kelihatannya hebat sekali.|Eh? Itu untukku?
+35 Aku benar-benar tak tahan kalau ada yang seperti itu...
+36 Yah, ah... Maaf, tapi aku kurang suka itu.
+37 Waktu muda aku suka, tapi makin tua selera orang berubah. Maaf, ya.
+38 Aku kurang tertarik pada itu.
+39 Sayangnya aku tetap kurang suka. Maaf, ya.
+40 Oh! Lucunya! Hewan memang menenangkan hati.
+41 Menggemaskan sekali! Mungkin kami juga harus punya peliharaan.
+42 Benih apa itu?
+43 Aku tak tahu itu benih apa, tapi pasti kamu bisa menumbuhkannya dengan baik.
+44 Itu hasil pertanianmu? Kelihatannya segar dan enak... Kapan saja boleh kamu bagi denganku.
+45 Wah, kelihatannya lezat.
+46 Dari pertanianmu, kan? Kelihatannya bagus dan segar. Pasti susu yang bagus sekali.
+47 Tulang tua maupun muda perlu kalsium dari susu. Jangan sampai lupa.
+48 Masakan itu kelihatannya lezat!|I--itu untukku?
+49 Lezatnya!
+50 Ah, cangkul? Wah, aku tak tahu apa-apa soal itu.
+51 Mau mengolah ladang sekarang? Jangan terlalu memaksakan diri.
+52 Pasti makin sering dipakai makin mudah. Tapi tidak untuk nenek seperti aku.
+53 Ah, sabit? Wah, aku tak tahu apa-apa soal itu.
+54 Mungkin kamu sudah tahu, tapi sebaiknya jangan diayun-ayunkan di sini.
+55 Aku jadi teringat penyiram milik suamiku.
+56 Penyiram itu kamu pakai untuk bonsai juga?
+57 Benda apa itu?
+58 Ah, jadi itu alat pemerah? Pasti karena itu susumu lezat sekali.
+59 Itu... alat cukur, kan? Hati-hati memakainya.
+60 Itu untuk mencukur domba? Hati-hati saja, ya?
+61 Nah, apa ini?
+62 Makin sering dipakai, alat makin mudah digunakan.
+63 Meski sudah nenek-nenek, aku tetap suka permata. Batu apa itu?
+64 Batu yang penuh misteri. Pasti permata mahal yang belum diasah.
+65 Wah! Bagus sekali!
+66 Kamu temukan di mana itu? Aku jadi bersemangat.
+67 Tanaman apa itu?
+68 Aku kurang paham seluk-beluknya.
+69 Apa itu, ya? Semacam kue kering raksasa?
+70 Memangnya mau kamu apakan kue kering raksasa itu?
+71 Apa itu, ya? Semacam bumbu?
+72 Mau kamu pakai untuk memasak sesuatu yang lezat untukku?
+73 Bunyinya aneh.
+74 Bunyinya menarik juga-- kamu temukan di mana itu?
+75 Itu semacam medali? Tunggu... rasanya aku pernah melihatnya?
+76 Aku tak tahu apa-apa soal medali.
+77 Ah, kalung! Sayangnya bukan gayaku.
+78 Mungkin cocok untukku kalau aku sedikit lebih muda.
+79 Buku apa itu? Penuh sekali dengan lambang...
+80 Aha, itu dipakai untuk musik? Apa namanya...? Not musik?
+81 Eh, itu semacam bom?! K-kamu sudah gila, ya?
+82 Kembang api, katamu? Nah, cukup. Bisa-bisa aku kena serangan jantung.!
+83 Eh? Itu untukku? Oh, tidak usah! Niatmu saja sudah cukup.
+84 Eh? Itu hadiah untuk seseorang?
+85 Dulu kami tinggal di kota. Setelah tua kami datang ke Lembah Forget-Me-Not supaya hidup lebih santai.
+86 Suamiku keras kepala dan pemarah, tapi dia benar-benar menjagaku. Aku wanita yang sangat beruntung.
+87 Sejak datang ke Lembah Forget-Me-Not aku terus mengurus suamiku. Dan akan kulakukan seterusnya.
+88 Pemberianmu yang terakhir benar-benar lezat. Terima kasih banyak!
+89 Pemberianmu yang terakhir... yah, bukan kesukaanku. Maaf, ya.
+90 $1 darimu itu, yah...hampir lezat.
+91 $1 darimu lumayan enak. Aku menantikan yang berikutnya.
+92 $1 darimu itu yang terenak yang pernah kucicipi! Hebat!
+93 $1 darimu itu salah satu kesukaanku. Hebat!
+94 Susu darimu itu... Aku tak tahu jenisnya, tapi sayangnya kurang cocok di lidahku.
+95 Susu darimu itu... Aku tak tahu jenisnya, tapi lumayan enak.
+96 Susu darimu itu... Aku tak tahu jenisnya, tapi enak sekali. Terima kasih!
+97 Susu darimu itu... rasanya yang terenak yang pernah kuminum! Hebat!
+98 Susu darimu itu... Aku tak tahu jenisnya, tapi agak bau.
+99 Susu darimu itu... sebenarnya lumayan juga. Tapi agak bau.
+100 Keju darimu itu... Aku tak tahu jenisnya, tapi lezat sekali! Terima kasih!
+101 Keju darimu itu... Buatanmu sendiri? Lezat sekali!
+102 Mentega darimu itu... Aku tak tahu jenisnya, tapi lezat sekali! Terima kasih!
+103 Mentega darimu itu... Buatanmu sendiri? Lezat sekali!
+104 Masakanmu itu enak sekali. Terima kasih!
+105 Pemberianmu yang terakhir enak sekali. Terima kasih!
+106 Kamu bekerja keras tiap hari, ya. Bagus! Kamu memang bisa diandalkan.
+107 Sudah terbiasa bekerja di pertanian? Pasti masih sulit, tapi kalau kamu rajin, ada hasilnya.
+108 Rasanya kami sudah lama sekali di sini... Lembah Forget-Me-Not memang tempat yang indah.
+109 Aku benar-benar merasakan betapa enaknya tempat ini--aku bisa tinggal di sini selamanya. Meski tak banyak kegiatan.
+110 Aku suka sekali Lembah Forget-Me-Not, jadi aku akan tinggal di sini sampai akhir hayatku.
+113 Santai saja, ya? Tapi memang tak banyak kegiatan.
+114 Maaf, aku kurang pandai menjamu tamu.
+115 Di sini aku benar-benar bisa santai. Hidup itu indah.
+116 Jadi kamu suka di sini juga? Syukurlah.
+117 Di musim ini aku teringat waktu aku dan suamiku datang ke Lembah Forget-Me-Not.|Bunga-bunga bermekaran indah sekali.
+118 Untuk orang tua, hidup di tempat santai seperti Lembah Forget-Me-Not itu mudah.
+119 Astaga, panasnya... tapi musim panas di Lembah Forget-Me-Not tidak separah di tempat lain.
+120 Wah, panas sekali. Orang tua seperti kami benar-benar merasakannya.
+121 Untuk orang tua seperti kami, inilah musim terbaik.|Oh iya. Aku sudah pernah cerita soal mimpiku?|Sudah/Belum
+122 Belakangan ini aku merasa agak kesepian. Mungkin cuma karena makin tua.
+123 Astaga, dinginnya...tapi musim dingin di Lembah Forget-Me-Not tidak separah di tempat lain.|=|=
+124 Kamu berhasil juga, ya.
+125 Hugh kecil itu lucu sekali! Memang agak nakal, tapi di situlah lucunya.
+126 Hugh selalu mengingatkanku pada cucuku di kota.
+127 Hugh selucu cucuku sendiri. Dia buah hatiku!
+128 Kamu tahu alat-alat yang kadang dibawa Van? Murah dan mutunya bagus.
+129 Kamu juga sering beli dari Van? Entah jadi apa Lembah Forget-Me-Not tanpa dia.
+130 Vesta selalu mampir mengantarkan barang untuk kami. Sangat membantu.
+131 Vesta sering mampir mengantarkan barang untuk kami. Kami berterima kasih sekali.
+132 Maaf, bisa lain hari saja?
+133 Hujannya deras sekali.
+134 Hari seperti ini punya suasana tersendiri.
+135 Kura-kura melawan manusia, ya? Aku takkan kalah!
+136 Aku menang!!
+137 =|=|=|=|Fiuh...
+138 Oh, kamu. Ada hal menarik yang mau kuceritakan.|Kamu tahu cara membuat [Marinasi]?|Tahu./Ajari aku.
+139 Oh, baiklah.|Padahal aku ingin sekali mengajarimu...
+140 Baiklah! Sudah siap?|Pakai Ikan, [Tomat], dan [Mugwort]. Coba juga [Lobak] sebagai ganti [Tomat]. Mudah sekali--cobalah!
+141 [Marinasi] itu masakan kesukaan Galen. Kalau sudah menguasai resepnya, pastikan dia mencicipinya.
+142 =|Mimpinya juga aneh sekali. Kurcaci Panen dan soal "Pak Guci" itu. Apa artinya, ya?
+143 Ah, bagus, bagus! Aku bermimpi aneh sekali, sekitar akhir musim dingin.|Ada 3 makhluk kecil dalam mimpi itu... merah, biru, dan kuning. Pasti mereka Kurcaci Panen.|Mereka membawaku ke rumahnya, ke semacam guci yang ada di sana. "Tolong, Pak Guci!" kata mereka.|Aku tak tahu pasti, tapi sepertinya mereka mau memberitahuku sesuatu...

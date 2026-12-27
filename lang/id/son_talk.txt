@@ -1,0 +1,909 @@
+0 Ayah! Selamat Tahun Baru!
+1 Selamat Tahun Baru, Ayah.
+2 Selamat Tahun Baru, Ayah. Semoga tahun ini sebagus tahun lalu.
+3 Selamat pagi, Ayah.
+4 Hai, Ayah.
+5 Hei Ayah! Itu berapa harganya?|Ini bukan untukmu./100.000G!/50G.
+6 Ayolah, Ayah! Jangan pelit!|Kalau sikapnya begitu, tak bakal laku!
+7 Ha ha! Mahal sekali!
+8 Jadi Ayah minta uang dari keluarga sendiri?
+9 Hai! Jual satu padaku, dong!|...Cuma bercanda, kok.
+10 Bagaimana kalau 500G?|Makasih!/Kamu bercanda, kan?
+11 Er...tentu saja!|Itu cuma bakal menambah uang saku Ayah.
+12 Yah, jangan pelit, dong.
+13 Semoga laku banyak!♪
+14 Kenapa Ayah pikir aku mau beli ini? Yang benar saja, Ayah...
+15 Ayo, jadilah kaya raya!|...Cuma bercanda.
+16 Ibu, peta dunia |di dinding kamar mandi itu agak kuno, ya?
+17 Ini benar-benar harus kupikirkan...
+18 Hewan-hewan sudah kuberi makan.
+19 Hewan-hewan sudah kukasih makanannya.
+20 Ladang sudah kusiram.
+22 Semoga kita dapat banyak sekali uang!
+23 Berikutnya kita jual apa, ya?
+24 Memangnya ada yang mau beli itu?
+25 Kita harus jual barang yang untungnya lebih besar.
+26 Kalau gadis cantik menawariku itu, pasti langsung kubeli tanpa pikir panjang...
+27 Ayah jualan ke gadis maskotnya sendiri!? . . . . . . . . . . . . . . . . . . . . .|Er..."anak maskot", deh.
+28 Aku tidak mau.
+29 Tak ada yang beli itu?
+30 Hmm? Kenapa aku?
+31 Iya, iya, aku tahu Ayah bekerja keras.
+32 Kalau sampai menjualnya padaku, Ayah pasti sudah putus asa sekali.
+33 Biar kutebak... Tidak laku.
+34 Bangun, dong! Aku ini bukan pelanggan Ayah.
+35 ...Ayah capek? Ini aku. Bukan pelanggan.
+36 Kalau secapek itu, sudahi saja hari ini.
+37 Tidak laku, atau bagaimana?
+38 Hei, itu untuk dijual ke pelanggan, kan? Kenapa ditunjukkan padaku?
+39 ...Ayo, bangun dan bekerja.
+40 ...Masa Ayah mau menarik uang dari keluarga sendiri? Ayolah!
+42 ...Ayah mau apa, sih?
+43 Apa gunanya menjual itu padaku?
+44 Tidak laku, ya?
+46 Itu mau Ayah jual juga.
+47 Ayah wangi!
+48 Aku mau bangun rumah yang lebih besar lagi dari punya Ayah!
+49 Ayah suka mandi?
+50 ...Hai, ada apa?
+51 Lututku sakit. Dan kalau malam sepertinya berbunyi.
+53 Andai aku punya adik perempuan yang lucu.
+54 Apa akan selalu ada tempat untukku di sini, ya.
+55 Kalau dipikir-pikir, aku orang pertama yang lahir dan besar di sini, kan?
+56 Wow, aku mau punya itu! Itu untukku?|Boleh, ambil saja./Tidak, maaf.
+57 Horeee! Makasih, Ayah! Aku suka sekali ini!
+58 ...Yah. Sudah kuduga.
+59 Jadi boleh untukku?|Yup! Untukmu!/Tidak, maaf.
+60 Wow, makasih! Aku suka sekali ini!
+61 Oh. Begitu.|Kukira mau diberikan padaku. Aku suka sekali itu, lho.
+62 Wow...!|...Er...Tidak, lupakan saja. Tidak, aku tidak terlalu mau, kok...
+63 Ayah tahu tidak aku suka sekali itu?
+64 Aku benar-benar suka itu!
+65 Wow... Andai aku punya itu.|Boleh minta satu?|Boleh, ini./Tidak, maaf.
+66 Makasih! Aku suka sekali ini!
+67 Sudah kuduga...|Aku benar-benar suka itu, lho.|=
+68 Wow, aku suka sekali itu!|Kalau suka, ambil saja./Memangnya kenapa?
+69 Ini untukku? Sungguh?|makasih! Aku suka sekali!
+70 Er... ...Bukan apa-apa, kok. Lupakan saja.
+71 Aku suka itu, lho.
+72 Ayah tahu tidak aku suka itu?
+73 Aku suka sekali itu!
+74 Ini untukku?|Yep./Tidak, cuma menunjukkan.
+75 Makasih. Aku suka sekali ini.
+76 Hmmm. Sudah kuduga.
+77 Ya? Ada apa?|Kamu mau ini?/Lupakan saja.
+78 Ya, mau. Makasih. Aku suka ini.
+79 Sudah kuduga.
+80 Sekarang aku tidak perlu apa-apa.
+81 Biar kutebak...Ayah mau menyogokku dengan "hadiah".
+82 Aku agak suka itu, asal Ayah tahu.
+83 Tidak, tidak usah.
+84 Wow, aku suka sekali itu.|Ini, ambil./Ya, Ayah tahu.
+85 Jadi Ayah tidak perlu? Kalau begitu makasih! Aku suka sekali ini.
+86 Beruntungnya. Aku suka sekali itu.
+87 Wow! Aku suka sekali itu!|Kalau begitu, ini./Maaf, ini Ayah perlukan.
+89 Kukira mau diberikan padaku. Ya sudah, deh.
+90 Coba tebak? Aku suka sekali itu.
+92 Kelihatannya enak! Heran, ada orang yang benci ini.
+93 Wow... Aku suka sekali itu...|Kalau begitu untukmu./Ayah tahu.
+94 Oh, makasih! Aku suka sekali ini!
+95 Benar-benar suka. Tak pernah bosan.
+96 Lihat apa yang Ayah bawa...|Kalau begitu untukmu./Tapi tidak untukmu.
+97 Jadi boleh untukku? Makasih, Ayah.
+98 Er...bukannya aku mau, sih, biarpun aku suka.
+99 Hei, lihat itu. Aku suka sekali itu.
+100 Yup, itu memang hebat.
+101 Aku suka itu.
+102 Iiih...!|Apa itu!?
+103 Aku tidak mau!
+104 Aku benci ini...
+105 Aku tidak mau itu!
+106 Kenapa Ayah selalu membawa yang kubenci!?
+107 ...Apa itu? Iiih...
+108 Aku tidak suka itu...
+109 ...Aku tidak mau itu.
+110 ...Iiih. Simpan di tempat lain, dong.
+112 Apa itu? ...Aku tidak mau.
+113 ...Apa itu? Jauhkan dariku.
+114 Aku tidak mau melihatnya.
+115 Aku tidak mau!
+116 Ayah... Mau membuatku marah, ya!?
+117 Hei, bisa disimpan tidak? Aku benci itu.
+118 Iiih. Aku tak tahan melihatnya.
+119 Tidak, tidak, makasih! Aku tidak mau!
+120 Tidak mau, bawa ke tempat lain.
+121 Jangan tunjukkan yang seperti itu.
+122 Apa itu? Aku tidak mau.
+123 ...Bisa dijauhkan dariku dan jangan dibawa lagi?
+124 Iiih... Aku tak tahan melihatnya...
+125 Tidak usah repot menunjukkan itu.
+126 Hiii... Aku tidak mau itu...
+127 Fiuh! Bikin kaget saja!!|...Yakin tidak menggigit?
+128 Hiii!|...Bukannya aku takut, ya!
+129 Apa-apaan...!?
+130 M...mau apa? A-aku...tidak...takut...!
+131 Ayah senang, ya!? Melihat aku ketakutan begini...!
+132 Pergi! Kalau $1 didekatkan lagi, Ayah tak akan kuajak bicara seumur hidup!
+134 Hmmm...?|A...apa itu?
+135 Kelihatannya... ...kelihatannya seperti mau menggigitku kapan saja!
+136 Aku benar-benar tidak suka anjing...
+137 ...Ada apa? Jauhkan itu dariku, ya?
+138 ...Pokoknya jangan dekatkan padaku.
+140 Hiii! Bikin kaget saja!|Aku tidak suka anjing...
+141 ...$1 tidak menggigit, kan?
+142 Aku berusaha merahasiakannya... Masa umur segini takut anjing...
+143 Hiii! |Ayah mau apa!? Aku benci anjing!
+144 Ayah sengaja, ya!?
+145 ...Pergi, dong?
+146 ...Dia tidak menggigit, kan?
+147 Aku tidak akur dengan anjing...
+148 Jangan menggigit...jangan menggigit...
+149 Tahu tidak, Ayah? Anjing tidak masalah dengan dingin!
+150 Aku ahli soal anjing!
+151 Apa $1 bisa menggali juga, ya?
+152 Tanya apa saja soal anjing padaku.
+153 Mereka tak bisa melihat jelas benda yang dekat. ...Sama seperti sebagian manusia.
+154 ...Kenapa tidak cari tahu sendiri saja?
+155 Menurut $1, dia itu di atasku atau di bawahku, ya...?
+156 Kalau tidak dilatih dengan benar, anjing mengira dialah majikannya.
+157 $1 sudah tua.
+158 Semoga $1 panjang umur.
+159 $1 tidak apa-apa?
+160 Lucu seperti biasa!
+161 Hei, bagaimana kabar $1?
+162 Pasti dia tak punya masalah apa-apa...
+163 Kamu selalu lucu sekali!
+164 $1, aku iri padamu, tahu?
+165 Anjing yang lebih besar mungkin asyik juga.
+166 Lucu sekali. Boleh kugambari alis?
+167 Apa dia mau makan buah, ya...?
+168 Lucu sekali!
+169 Dia suka padaku tidak?
+170 ...Pasti kamu tak punya masalah apa-apa.
+171 Benar-benar lucu.
+172 Harusnya kita punya lebih banyak hewan di sini.
+173 Dia sedang memikirkan apa, ya...?
+174 Hujan.
+175 Ah, hujan...
+176 Kapan ya hujannya berhenti.
+177 Ayah! Salju turun! Seru sekali!
+178 Ah, salju...
+179 Hmmm. Salju. Bakal menumpuk tidak?
+180 Cerah sekali!
+181 Cuacanya bagus hari ini.
+182 Cuaca bagus begini bikin aku ingin santai seharian.
+183 Panas sekali hari ini!
+184 Panas sekali... Aku tidak kuat panas...
+185 Panas ya hari ini...? Bakal bikin capek.
+186 Hangat dan nyaman ya hari ini?
+187 Hari ini memang hangat...
+188 Udaranya segar dan jernih!
+189 Ayah, Bulannya kelihatan tidak?
+190 Rasanya enak...
+191 Malamnya agak dingin, tapi ini waktu terbaik sepanjang tahun.
+192 Sekarang sejuk dan enak!
+193 Malam jauh lebih enak.
+194 Sekarang agak lebih sejuk. Andai tiap hari begini.
+195 Bintang indah sekali di musim ini!
+196 Sepi sekali.
+197 Malam yang benar-benar romantis.|Aku ingin bersama kekasihku...|=
+198 Ibu biasanya baik, tapi kadang memarahiku seperti orang kerasukan!
+199 Ibu cerewet soal hal sekecil apa pun. Aku tak tahan...!
+200 Apa dulu ada sesuatu antara Ibu dan $1...?
+201 Rasanya Ibu makin tua.
+202 Kata Ibu aku harus menjaga diri.
+203 Ibu tidak benar-benar peduli padaku. Aku yakin.
+204 Aku mulai paham bahwa Ibu memang sayang padaku, tapi dengan caranya sendiri.
+205 Katanya pria menikahi wanita yang mirip ibunya, atau yang beda sekali. Aku tipe yang mana, ya...
+206 Kadang aku tak paham pikiran Ibu.|Sebentar tersenyum,|lalu tiba-tiba marah.|Aku jadi bingung...
+207 Ibu masih menganggapku anak kecil... Bikin kesal saja...!
+208 Kata Ibu, cara Ibu jatuh cinta pada Ayah itu dramatis sekali.
+209 Ibu juga tak bisa menyembunyikan umurnya.
+210 Ayah, hari ini di rumah saja?
+211 Aku agak lapar...
+212 Bosan sekali!
+214 Rasanya aku ingin jalan-jalan jauh.
+215 Kita belum pernah liburan sekeluarga, ya?
+216 Apa sudah waktunya aku memikirkan menikah, ya.
+217 Kalau ada satu yang kurang di rumah, itu adik perempuan yang lucu...
+218 Ada apa ya di seberang laut?
+219 Bau laut tercium!
+220 Tempat ini membuatku sadar betapa kecil dan lemahnya aku...
+221 ...Tolong. Biarkan aku sendiri.
+222 Suara ombak menenangkan sekali.
+223 Anginnya bikin mukaku terasa aneh...
+224 Tempat ini membangkitkan banyak kenangan. Mungkin laut memang ibu dari semua kehidupan.
+225 Kalau dipikir-pikir, laut ini tak pernah ada badai atau apa...
+226 Pohon-pohon sedang mengobrol!
+227 Lihat, Mukumuku...!
+228 Tempat ini tenang dan enak.
+230 Kalau malam tempat ini kelihatan beda sekali.
+231 Waktu kecil aku agak takut tempat ini. Pohonnya besar-besar.
+233 ...Hmmm? Ini bacanya bagaimana, ya...?
+235 Ada yang kena! ...Tidak. Sayang.
+237 Ada apa, Ayah?|Aku agak sibuk sekarang.
+238 ...Yah!|Gambarku jadi rusak gara-gara Ayah...!
+239 Hari ini gambarku kurang bagus.
+240 Pergi dulu, dong? Konsentrasiku buyar.
+241 Ah, jangan mengintip!
+242 Maaf, belum bisa kutunjukkan.
+243 Aku sedang menggambar!
+244 Garis lurus itu susah sekali digambar!
+245 Menggambar sesuai keinginan itu tidak gampang.
+246 Entahlah... Kenapa garisnya jadi miring, ya? Hmmm...
+247 Aku? Cuma menggambar benda apa saja yang ada di sini.
+248 Aku susah menangkap bentuk benda di sana itu.
+249 Gambarku mungkin di antara "unik" dan "tak bisa dipahami".
+250 Mau tahu aku menggambar apa? Maaf, rahasia!
+251 Ini gambar terbaikku!
+252 Apa $1 mau beli gambarku, ya?
+253 Andai aku punya kuas baru...
+254 Berikutnya menggambar apa, ya?
+255 Andai aku bisa menggambar dengan wanita sebagai modelku.|Wanita cantik yang bergaya cuma untukku. Ehm, lupakan. Lupakan ucapanku tadi.
+256 Perasaan memengaruhi warna yang dipakai. Perasaan di balik beberapa gambarku jelas sekali, sampai malu rasanya.
+257 Hari ini aku mau menggambar sesuatu yang hebat!
+258 Aku suka sekali kalau garisku rapi!
+259 Oh, ada apa? Aku sedang menggambar, jangan ganggu!
+260 Pergi sana!
+261 Tolong jangan ganggu aku, Ayah.
+262 Ayolah, pergi dulu!
+263 Buku ini seru sekali!
+264 Aku mau baca lebih banyak buku lagi!
+265 Buku ini hebat. Gambarnya sedikit, tapi rasanya kejadiannya hampir kelihatan.
+266 Aku tak sabar membaca halaman berikutnya!
+267 Aku sedang baca buku.
+268 Buku ini benar-benar bikin kita berpikir...
+269 Kalau membaca, aku sering lupa waktu.
+270 Paling tidak aku bisa membaca. Di sini jarang ada kabar baru...
+271 Maaf, sekarang tak bisa mengobrol. Ini lagi bagian yang seru.
+273 Tiap selesai membaca buku, rasanya pengetahuanku bertambah. ...Atau cuma perasaanku?
+274 Aku bersyukur menemukan buku ini. Aku harus berterima kasih pada $1 juga.
+275 Ayah sedang membaca sesuatu juga?
+276 Di rakku ada beberapa buku menarik. Coba Ayah lihat.
+277 Kalung dari... bunga putih...
+280 Cintaiii akuuu, Cintaiii aku selamanyaaa...!
+282 Cintaiii aku selamanyaaa! Hmmm...nadanya terlalu tinggi. Hei, Ayah barusan menertawakanku?
+283 (Jangan berisik!|Hampir dapat!)
+284 (Jalannya berjinjit!|Kalau ikannya kabur, itu salah Ayah!)
+285 Ssst! Pergi dulu, hampir dapat.
+286 (Kalau hari ini tidak dapat apa-apa, itu semua salah Ayah...)
+287 Hari ini banyak sekali yang kena! Ayah memancing juga, dong?
+288 Ayah tidak mau memancing? [$1] bisa dibeli dari $2. Ayah belum beli?
+289 Ayo memancing bersama! Hari ini bagus untuk memancing!
+290 Belakangan ini aku jarang memancing...
+291 Andai aku bisa dapat ikan yang besarnya cukup untuk mematahkan pancinganku.
+292 Ssst! Pergi dulu. Di bawah sana ada yang besar.
+293 Ayolah,| aku lebih suka memancing sendirian.
+294 ...Mau memancing bersamaku?
+295 Ayah tidak memancing?
+296 Aku sebenarnya menikmati menunggu ikannya menggigit.
+297 Aku suka saat-saat begini, waktu aku memusatkan pikiran pada satu hal saja.
+298 Maaf, aku ingin memancing sendirian.
+299 …Hari ini aku sedang sial.
+300 Hai Ayah. Mau memancing di sini bersamaku? Hari ini kelihatannya bagus!
+301 Ayah tidak memancing? Hari ini kelihatannya bagus!
+302 Kalau joran dibiarkan waktu ikan menggigit, rasanya kita terhubung dengan ikannya.
+303 ZZZ..............
+304 ZZZ...........ZZZ...........
+305 ..........Wow, hebat........... ZZZ..........ZZZ.........
+306 ..........Ah, ayolah.......... ZZZ..........ZZZ.........
+307 ........Sudah...kenyang....... ZZZ........ZZZ........
+308 Aduh... Aku benci kucing!
+309 Tolong! Pergi sana!
+310 Ah, ayolah! Jauhkan dariku!
+311 Ini disengaja, ya?
+312 ...Entah Ayah sedang menikmati ini, atau mau membuatku kesal.
+313 Tolong! Aku bakal dicakar...!
+314 Ah, ayolah! Aku benci Ayah!
+315 ...Pergi sana!
+316 Kucing punya wilayah sendiri, lho. Kalau tidak dijaga, mereka bisa mati!
+317 Dunia kucing pasti keras...
+318 Mereka lari kalau didekati, tapi datang sendiri kalau kita tunggu. ...Rasanya aku agak paham.
+319 Kucing tidak semandiri kelihatannya.
+320 Kadang kucing perlu makan rumput juga.
+321 Kucing sering menjilati badannya sampai bersih. Lalu mereka perlu makan rumput|supaya bisa memuntahkan bulu yang tertelan.
+322 Ekor kucing menunjukkan perasaannya. Kalau ekornya tegak lurus, artinya dia senang.
+323 Tentu saja ekornya tak bisa tegak kalau sedang digendong. Mungkin dia jadi tidak senang.
+324 Kucing itu lucu sekali! Cakarnya, matanya...
+325 Andai aku bisa hidup bebas seperti kucing.|...Aneh tidak kalau anak-anak berpikir begitu?
+326 Dia mendengkur! Lucunya!
+327 Bagaimana ya mereka membuat suara itu. Dengkurannya berirama sekali...
+328 Kalau kumisnya banyak, lebih lucu.
+329 Wow! Kecil sekali! Bisa muat di mulut!
+330 Aku harus hati-hati jangan sampai menginjaknya.
+331 Kalau sudah besar beda sekali. Seperti dua hewan yang berbeda.
+332 Kapan ya warna sayapnya berubah.
+333 Yang ini kenapa?
+334 Waktu kecil lucu sekali!
+335 Kalau sudah besar jadi judes. ...Pasti Ayah merasa begitu juga soal aku.
+336 Lucunya cuma sebentar.
+337 Menjelang besar tampangnya agak aneh. Tapi sekarang masih lucu.
+338 Cuma anak ayam biasa. Memangnya kenapa?
+339 Kapan anak ayam itu menetas?
+340 Hewan dan manusia sama saja,|waktu kecil lucu.
+341 Kembalikan ke induknya, dong. Tidak dengar dia menangis?
+342 Cepat besar ya, kecil!
+343 Hiii! Ayam itu galak dan bau sekali. Aku benci!
+344 Sudah kubilang aku benci ayam! Pergi sana!
+345 Bawa ke tempat lain!
+346 ...Aku benci ayam. Kakinya kurus dan keriput. Jijik.
+347 Pokoknya aku benci.
+348 Katanya ada ayam yang lahir untuk bertarung! Ayam itu keren sekali!
+349 Ayam itu lumayan galak!
+350 Di beberapa negara, waktu orang menikah, si pria memberi ayam pada keluarga istrinya.
+351 Kalau terlalu stres, mereka berhenti bertelur. Mungkin jangan terlalu sering digendong.
+352 Andai dia bisa terbang.
+353 Dia punya sayap, jadi bisa terbang sedikit, kan?
+354 Aku benci ayam...
+355 ...Bawa saja ke tempat lain.
+356 Ayah mengejekku, ya!?
+358 Jengger ayam jantan itu mencolok.
+359 Ayam di sekitar sini jenggernya kecil, tapi katanya ada ayam betina yang jenggernya sebesar ayam jantan.
+360 Ayah ini kenapa, sih! Kan tahu aku benci ayam!
+361 .................... Ayah tahu aku benci ayam, tapi tetap begitu, ya?
+362 Ada ayam yang dipelihara untuk dipamerkan. Ekornya ekstra panjang dan semacamnya.
+363 Cakar ayam juga tumbuh, lho.
+364 Hei, Petok, apa kabar hari ini? Ya, aku tahu namanya bukan Petok.|Tapi bagiku semua ayam itu Petok.
+365 Cara mereka menggerakkan leher itu unik. Secepat kilat...
+366 Hiii! Aku benci bebek, tahu?
+367 Aku benci ini! Hus! Hus!
+368 Aduh... Aku benci bebek...
+369 Katanya bebek tidak mengerami telurnya. Orang tua macam apa itu!
+370 Ada burung namanya kukuk... Mereka juga tidak mengerami telurnya.
+371 Aku suka sekali cara bebek berjalan! Lucu sekali!
+372 Anak bebek yang mengikuti orang tuanya juga lucu sekali!
+373 Aku benci bebek, tahu...
+374 Kalau bebek liar dan bebek ternak dikawinkan, jadinya apa, ya...?
+375 Kalau tidak salah, bebek ternak aslinya tidak hidup di alam liar.
+376 Kelihatannya bunyinya bakal bagus!
+377 Hasil panen itu lucu!
+378 Kelihatannya bunyinya mungkin bagus.
+379 Hasil panen itu menarik.
+380 Kelihatannya bisa bergerak kapan saja!
+381 Seram kalau waktu dipegang tiba-tiba bergerak.
+382 Benda itu agak seram...
+383 Wow, serangga! Sudah mati?|Yup, sudah mati./Sebenarnya hasil panen./Bukannya sudah pernah Ayah tunjukkan?
+384 Sudah? Kalau begitu harus dibuatkan kuburan, kan?
+385 Oh ya? Aneh! Kukira serangga mati!
+386 Oh ya? Itu semacam hasil panen, kan?
+387 Kelihatannya agak menjijikkan!
+388 Menjijikkan, ya?
+389 Aku merinding melihatnya.
+390 Wow, seperti bola lampu!
+391 Berguna kalau gelap.
+392 Hihi, bentuknya aneh!|(...Badannya lebih bagus dari Ibu!)
+393 Ayah, nanti orang-orang melihati kalau Ayah bawa itu ke mana-mana!
+395 Ayolah, Ayah. Bikin malu saja...
+396 Pasti rasanya aneh juga.
+397 Tanah yang bagus itu penting untuk hasil panen yang bagus.
+398 Tanah ladang kita lebih bagus di dekat hutan. Di sana tanahnya lebih gelap.
+399 Tanaman jangan diberi [$1] terlalu banyak!
+400 Lebih baik pakai secukupnya!
+401 Ayah yang menanam itu, kan? Andai aku bisa menanam juga.
+402 Pasti ada yang mau beli itu.
+403 Itu salah satu hasil panen kita, kan?
+404 Iiih... Menjijikkan, ya?
+405 Itu salah satu hasil panen kita?
+406  Wow...|Tidak, bukan apa-apa. Sumpah, bukan apa-apa!
+407 ...Lekuknya aduhai...|...Tidak, bukan apa-apa.
+408 Kata $1, tanamannya ditanam tanpa bahan kimia.
+409 Hasil panen yang banyak serangganya memang agak jijik,|tapi lebih baik dari yang ditanam dengan banyak bahan kimia...
+410 Susu banyak kalsiumnya! Kata Ibu aku tak bisa tinggi kalau kurang kalsium!|Aku harus minum banyak susu!
+411 Susu itu kaya gizi, kan?
+412 Susu itu kaya gizi, kan? Aku harus minum banyak.
+413 Kadang pria dewasa sakit perut setelah minum susu!
+414 Susu dari sapi yang berbeda rasanya juga beda.
+415 Kalau besar nanti, aku mau memelihara segala jenis sapi, dan minum segala jenis susu!
+416 Itu Ayah perah sendiri, kan? Ayah suka memerah sapi?|Ya, lumayan./Seru sekali!/Merepotkan.
+417 Begitu! Pasti kerja berat!
+418 Wow! Aku baru tahu! Kalau besar nanti, aku mau memelihara sapi juga!
+419 Oh ya? Bekerja itu memang berat, ya.
+420 Susu segar itu enak sekali!
+421 Begitu. "Lumayan", ya?
+422 Kalau seseru itu, kapan-kapan aku mau coba juga!
+423 Begitu. Mungkin memang begitulah bekerja. Aku belum terlalu paham, sih...
+424 Aku mau coba susu yang dijual di kota.
+425 Katanya susu sapi Star bagus untuk mentega dan keju.
+426 Katanya susu yang banyak lemaknya bagus untuk membuat mentega.
+427 Susu itu ada banyak jenisnya.
+428 Aku sedang belajar membedakan jenis-jenis susu.
+429 Ini susu dari pertanian kita, kan?
+430 Di beberapa tempat, pemenang balapan disiram susu.
+431 Kalau disiram susu, pasti sesudahnya bau. Tapi mungkin kulitnya jadi halus.
+432 Susu sapi Brown bagus untuk mentega, dan susu sapi Marble bagus untuk keju.
+433 Ayah, benih itu masih perlu tidak?|Tidak, untukmu saja./Ya, Ayah perlu.
+434 Horeee! Mau kutanam di tempat yang cuma aku yang tahu!
+435 Sudah kuduga. Benih kan bagian dari pekerjaan Ayah.
+436 Serunya benih itu menunggunya tumbuh setelah ditanam!
+437 Makasih. Kapan-kapan kucoba tanam. ...Di tempat rahasia.
+438 Itu mau Ayah tanam, kan?
+439 Pohon buah jangan ditanam di dekat tanaman lain.
+440 Pohon buah lebih kuat dari benih tanaman biasa.
+441 Katanya ada keju yang berjamur! Apa tidak bikin sakit perut?
+442 Pasti keju berjamur yang "enak" cuma bisa dinikmati orang dewasa!
+443 Kata $1 keju cocok dengan anggur. Tapi aku belum boleh minum anggur.
+444 Kalau sudah cukup umur, aku mau buktikan sendiri keju cocok dengan anggur atau tidak!
+445 Hebat sekali kalau makan keju lalu bisa menebak dari susu jenis apa.
+446 Kalau sapi diberi makan keju, apa susunya jadi rasa keju?
+447 Ini dibuat bagaimana?|Pakai mesin./Pakai susu./Semoga kamu suka.
+448 Pembuat mesin itu pasti hebat! Jangan-jangan itu ciptaan $1?
+449 Hei, aku tahu itu!|Ada susu yang bagus untuk keju, ada yang bagus untuk mentega, kan?
+450 Heh, Ayah bercanda, ya?|Tapi makasih. Tentu saja aku suka!
+451 Banyak yang dibuat dari susu, ya?
+452 Begitu. Sebenarnya mesin itu kerjanya apa, ya. Apa $1 bisa menjelaskannya?
+453 Orang pertama yang berani makan keju pasti nekat sekali. Keju zaman dulu pasti rasanya aneh.
+454 Keju pertama yang dimakan manusia pasti rasanya asam sekali.
+455 Andai aku bisa segera makan itu dengan anggur.
+456 Kalau keju dimasukkan ke air panas lalu dikeraskan, waktu meleleh jadi molor.
+457 Keju gosong juga enak.
+458 $1 tidak menyajikan anggur di tempatnya. Aku ingin tahu anggur cocok dengan keju atau tidak.
+459 Keju dari susu kambing baunya kuat sekali. Ada orang yang tidak tahan.
+460 Mentega itu aneh. Susunya putih, tapi waktu jadi mentega berubah kuning.
+461 Warna kuning pada mentega mungkin dari zat gizi yang sama dengan di sayuran...
+462 Mentega lebih enak kalau masih segar.
+463 Mentega ini buatan Ayah, kan?
+464 Warna kekuningan mentega berasal dari beta-karoten. Ayah tentu tahu, kan?
+465 Lemak dalam mentega mudah diserap tubuh.
+466 Mentega ini buatan Ayah, kan? Memangnya kenapa?
+467 Ya? Memangnya kenapa?
+469 Ya? Kenapa dengan itu?
+470 Ada telur yang menetas jadi anak ayam, ada juga yang tidak pernah menetas. Aku tahu banyak, kan?
+471 Yang itu kelihatannya bakal menetas... ...tapi belum bisa dipastikan.
+472 Menurutku telur paling enak setengah matang.
+473 Anak ayam mengira yang pertama dilihatnya setelah menetas itu ibunya.
+474 Pantas telur penuh gizi! Kan bakal jadi anak ayam.
+475 Ayahnya $1 menelan telur mentah bulat-bulat. Luar biasa ya dia...
+476 Waktu ayam bertelur, ujung yang lancip keluar duluan.
+477 Burung itu misterius, ya? Bayangkan, mereka membuat telur di dalam tubuhnya...
+478 Ada sedikit telur yang mengandung salmonela, jadi sebaiknya dipanaskan paling tidak 1 menit di atas 70 derajat.
+479 Benda putih seperti tali yang menempel di kuning telur namanya "kalaza". |Itu menjaga kuning telur tetap di tengah.|...Ayah tentu tahu, kan?
+480 Ayah bisa tahu telur itu dari ayam yang mana cuma dari melihatnya?|Tidak. Mana mungkin./Tentu saja bisa!
+481 Sudah kuduga. Semuanya kelihatan sama.
+482 Wow, hebat. Aku baru tahu Ayah bisa begitu. Apa suatu hari aku bisa juga, ya?
+483 Wow! Besar sekali! Ayah tangkap sendiri?|Tentu saja!/Dari $1.
+484 Ayah hebat! Kapan-kapan ajari aku tempat memancing yang bagus, ya!
+485 Dari $1? Pasti dia menangkapnya pakai tangan.|Aku tak pernah lihat $1 pakai pancingan!
+486 Sungguh? Mungkin itu caranya berterima kasih!
+487 Besar sekali! Andai aku bisa dapat ikan sebesar itu.
+488 Ikan lebih enak kalau diolah dengan baik.
+489 Ayah tangkap sendiri?|Ya, sendiri./Memangnya kamu belum pernah?
+490 ...Hmmm. Sebenarnya tidak terlalu besar.|Kapan-kapan kutunjukkan tempat yang ikannya besar sekali.
+491 Aduh, bikin kesal. Ikan itu sama sekali tidak besar!
+492 Ikan itu belum apa-apa!
+493 Wow, besar juga. Ayah yang tangkap?|Bukan./Yep.
+494 Oh, kukira Ayah yang tangkap. Jarang ada yang sebesar itu. Kapan-kapan kita lomba memancing, yuk.
+495 Wow, hebat. Suatu hari tunjukkan tempat memancing yang bagus, ya.
+496 Jarang dapat yang sebesar itu.
+497 Aku bingung harus bilang apa kalau ada orang memancing di sebelah, lalu kita dapat yang besar duluan.
+498 Rasanya seperti dibuat untuk orang dewasa.
+499 Wow, Ayah yang masak itu?|Tentu saja!/Bukan.
+500 Ayah jago masak! Aku bangga!
+501 Oh. Kukira Ayah yang masak.
+502 Masakan Ayah paling enak sedunia!
+503 Itu masakan yang cukup sulit, kan?
+504 Wow, Ayah bisa masak segala macam! Aku kagum.
+505 Hmmm... Lumayan jago juga, ya.
+506 Wow, kelihatannya enak!
+507 $1 itu jago masak.
+508 Tentu saja? Berantakan sekali! Ayah harus minta $1 mengajari masak.
+509 Sudah kuduga. Kalau Ayah pasti lebih bagus.|Benar-benar berantakan, ya.
+510 Itu bisa dimakan tidak, ya?
+511 Kalau aku makan itu, pasti sakit perut.
+512 Ayah kurang enak badan? Lain kali pasti lebih bagus.
+513 Ha ha ha! Ayah payah sekali memasak!
+514 Ayah kurang jago masak, ya?
+515 Kelihatannya enak!
+516 Oh. Lumayan juga.
+517 Oh. Bukan Ayah.
+518 Kelihatannya enak sekali.
+519 Lumayan, deh.
+520 Kelihatannya enak.
+521 Tidak perlu sombong begitu. Ayah masih harus banyak belajar.
+522 Oh. Bukan Ayah. ...Pokoknya itu benar-benar berantakan, ya?
+523 Apa itu? Baunya...unik sekali.
+524 Jangan bawa ke sini! Aku jadi mual.
+525 Kalau dimakan, paling cuma dapat sakit perut.
+526 Wow, lumayan? Pasti Ayah sejago $1!
+527 Lumayan. Ayah bisa buka restoran.
+528 Hmmm. Kelihatannya cukup enak.
+529 Tentu saja? Bangun, dong... Kok bisa warnanya menjijikkan begitu?
+530 Oh. Bukan Ayah. Pokoknya warnanya menjijikkan sekali. Pasti lalat saja tidak mau menyentuhnya...
+531 Hiii!| Iiih...jijik!|Apa itu...!?| Ah...bau sekali!
+532 Warnanya...unik...sekali.
+533 Ayah minta $1 mengajari salah satu resep terbaiknya?
+534 Itu jarang Ayah pakai, ya? Kelihatan.
+535 Mulai kotor, ya? Pasti sudah enak sekali dipakai.
+536 Kelihatannya sudah sering dipakai! Pasti sekarang sudah seperti bagian dari Ayah.
+537 Wow, cangkul yang aneh! Pasti memberi Ayah kekuatan khusus!
+538 Cangkul itu kelihatannya berat sekali! Kalau sudah terbiasa, pasti Ayah jauh lebih kuat!
+539 Dulu orang melihat mata cangkul dan sabitnya untuk meramal cuaca. Keren, ya?
+540 Apa itu? Kelihatannya aneh.
+541 Iiih, kotor sekali! Aku tak mau memakainya. Beli cangkul baru saja, dong?
+542 Kenapa dengan cangkul itu?
+543 Sabit itu kelihatannya aneh. Dulu siapa yang memakainya, ya?
+544 ...Benar-benar kotor. Pasti gagangnya bau aneh juga.
+545 Itu punya Ayah, kan? Memangnya kenapa?
+546 Wow, itu tua juga. Beli yang baru saja, dong?
+547 Aku disuruh membantu? Sekarang tidak bisa. Aku agak sibuk...
+548 Iiih, sabitnya kotor sekali! Beli yang baru saja, dong?
+549 Jangan sampai terluka, Ayah.
+550 Penyiram dari kayu? Agak aneh, ya?|Memangnya itu dibuat untuk jadi penyiram...
+551 Wow, penyiram itu sudah tua sekali. Apa tidak bocor? Beli yang baru saja, dong?
+552 Itu penyiram Ayah, kan? Memangnya kenapa?
+553 Penyiram itu dari kayu, kan? Belum pernah lihat yang begitu.
+554 Pasti penyiram itu bocor.
+555 Katanya kalau sapi diperdengarkan musik waktu diperah, mereka santai dan susunya lebih banyak. Benar tidak, ya?
+556 Cara kerjanya bagaimana, ya?|Ini penemuan hebat.
+557 Kambing, sama seperti sapi, memberi lebih banyak susu kalau diperah berirama.
+558 Sudah cukup tua, ya? Masih berfungsi dengan baik tidak, ya...?
+559 Itu untuk memerah hewan, kan? Kalau itu sih aku tahu!
+560 Kalau ambing sapinya bengkak, bagian yang berurat paling banyak susunya.
+561 Kambing punya dua puting. ...Pasti Ayah sudah tahu. Iya, kan?
+562 Sekarang sudah tua sekali, ya?
+563 Aku disuruh membantu?|Er...aku lebih suka memerah pakai tangan.
+564 Aku disuruh membantu? Er...aku tak mau merebut pekerjaan Ayah.
+565 Hmmm? Di sela pisau alat cukur itu ada rambut hitam. Memangnya kita punya domba hitam?
+566 Kenapa ada rambut hitam di situ, ya. Aku tahu, Ayah pakai ke orang! Iya, kan?
+567 Di beberapa tempat ada lomba mencukur, lengkap dengan hadiahnya.
+568 Bisa tidak ya untuk memotong rumput.
+569 Kalau dipakai mencukur domba tiap hari, mungkin tangan jadi lebih kuat.|Ups, mungkin jangan tiap hari. Bulu domba tidak tumbuh secepat itu.
+570 Bisa tidak ya untuk menggunting kertas? Mungkin tidak. Terlalu besar...
+571 Domba kelihatan sedih sekali setelah dicukur. Melihatnya aku jadi agak sedih juga.
+572 Sekarang sudah tua sekali! Hati-hati jangan sampai terluka, Ayah.
+574 Apa aku sudah harus mulai bercukur, ya... Lupakan, bukan apa-apa. Cuma bicara sendiri.
+575 Kalau dipakai mencukur domba tiap hari, mungkin tangan jadi lebih kuat.|Kalau dipikir-pikir, mungkin itu alat olahraga yang ideal.
+576 Domba kelihatan kedinginan sekali setelah dicukur. Aku agak kasihan.
+577 Masih bisa memotong dengan baik?
+578 Entah kenapa, aku bersemangat kalau melihat alat-alat kecil seperti itu.
+579 Aku agak bersemangat kalau melihat pisau.|...Bukan berarti aku aneh, ya!
+580 Enak rasanya melempar umpan jauh-jauh. Aku ingin lebih jauh lagi, tapi itu cuma bisa di laut.
+581 Enak rasanya waktu pelampungnya terbang tinggi, melayang di udara.
+582 Aku menikmati waktu menunggu ikan menggigit!
+583 Aku bersemangat sekali kalau pelampungnya tenggelam!
+584 Aku tak bakal kaget kalau jorannya patah sekarang juga.
+585 Pasti tak banyak dapat pakai joran selemah itu. ...Apa? Bisa?
+586 Wow, joran itu sudah sering dipakai. Pasti sudah dapat banyak ikan, ya? Andai aku juga bisa.
+587 Hei, itu joran yang sama dengan di acara TV Greg! Bagaimana? Ada yang menggigit?
+588 Andai aku bisa naik perahu dan menangkap ikan besar sekali dengan joran yang lebih besar lagi.
+589 Ikan kecil pun tarikannya kuat sekali di dalam air. Hebat.
+590 Menurutku joran itu sudah siap pensiun. Tapi memang cocok untuk Ayah.
+591 Pakai itu tak bakal dapat yang besar.
+592 Joran itu pasti sudah lama sekali Ayah pakai. Pasti sudah dapat banyak ikan besar.
+593 Heh, tak bakal dapat apa-apa kalau kemampuannya tidak sebagus jorannya.
+594 Boleh pinjam joran itu kapan-kapan? Sudah dapat banyak, kan?
+595 Aku suka sekali kalau mereka makan dari tangan kita!
+596 Aku suka ada hewan di sekitarku,|tapi kadang sedih karena tahu mereka datang cuma demi makanan.
+597 Yang mereka lihat cuma makanannya. Kadang aku agak takut.
+598 ...Aku ini bukan hewan, tahu.
+599 ...Aku bukan hewan.
+600 Persediaan makanannya cukup? Ayah harus sering memeriksanya.
+601 Pupuk itu banyak jenisnya, tapi tanah di sini cukup bagus, jadi cukup satu jenis saja.|Kata $1 begitu!
+602 "Pupuk?"|"Percuma pakai lebih dari yang perlu!"|...Begitu kata orang padaku.
+603 Kata Kakek $1, pupuk yang kita pakai dibuat dari bahan "alami".
+604 Pupuk yang dipakai di dekat kota itu buatan pabrik!
+605 Hmmm. Memang bau sekali. Tapi kalau ini membantu hasil panen, mungkin bisa kutahan.
+606 Aku benci kalau bau pupuknya masih ada setelah dipanen.
+607 Iiih! Bau! Aku tidak mau!
+608 Sedikit saja sudah manjur, tapi kalau kebanyakan malah rusak. Mungkin semua hal juga begitu.
+609 Di balik bau itu ada pertumbuhan yang membuat semuanya sepadan.|Barusan Ayah menertawakanku, ya?
+610 Bau. Bawa pergi.
+611 Itu "pupuk organik", kan? Katanya gizinya bagus sekali untuk tanaman.
+612 Kenapa dengan pupuknya?
+613 Sapi suka sekali itu, kan?
+614 Sapi memang suka sekali itu.
+615 Isinya macam-macam. Persis seperti semur atau apa.
+616 Ternyata sapi suka makanan "mewah" juga.
+617 Makanan untuk sapi, kan? Memangnya kenapa?
+618 Diberi ini saja tidak cukup. Ayah tahu, kan?
+619 Pasti burung mau makan ini juga. Harus kucoba beri sedikit. ...Hei, cuma bercanda.
+620 Aku tidak mau. Aku bukan sapi, tahu?
+621 Beri sapi makanan dan camilan yang seimbang, nanti susunya bagus.
+622 Sapi kelihatan senang sekali waktu makan ini.
+624 Supaya obat manjur, harus dipakai sekali sehari selama beberapa hari.|Terlalu banyak obat itu tidak baik, jadi harus hati-hati!
+625 Obat diberikan sekali sehari. Mungkin belum langsung sembuh, jadi perhatikan hewannya beberapa hari!
+626 Obat itu dibuat dari apa, ya. Katanya sekali sehari, jadi pasti isinya kuat.
+627 Ada hewan yang sakit...? Semoga cepat sembuh.
+628 Wadahnya lucu! Apa hewan merasa lebih baik kalau wadahnya lucu, ya?
+629 Jangan memberi hewan obat lebih dari sekali sehari, ya.
+630 Sekali diberi obat mungkin belum cukup menyembuhkan hewan yang sakit.
+631 Apa obat bisa menyembuhkan patah hatiku?
+632 Itu obat untuk hewan, kan? Memangnya kenapa?
+633 Hewan harus sering diperiksa. Kalau mereka sakit, itu salah kita.
+634 Cara memakai sikatnya menunjukkan pada hewan seberapa besar sayang kita!
+635 Menyikat hewan harus lembut dan hati-hati!
+636 Wow, itu sudah sering dipakai, ya? Semoga hewannya tahu Ayah sayang mereka.
+637 Pasti sikat itu sekarang sudah seperti bagian dari badan Ayah.
+638 Hei! Itu mainanku! ...Cuma bercanda. Aku kan bukan anak kecil lagi.
+639 Nanti kembalikan ke kotak mainan, ya?
+640 Yang itu terserah Ayah, tapi jangan ambil hartaku!
+641 Yang itu tidak apa-apa, tapi jangan menyelinap ke kamarku lagi, dong.
+642 Aku sudah tidak main itu lagi, tahu.
+643 Kalau dipikir lagi...lupakan saja.
+644 Sekarang aku belum bisa menerimanya.
+645 Ternyata aku tidak mau.
+646 Er...maaf, Ayah. Ternyata aku tidak mau itu.
+647 Ups, sekarang itu tak bisa diberikan padaku. Maaf.
+648 Kalau lihat bola menggelinding, mau tak mau aku mengejarnya!
+649 Aku tidak tertarik itu. Aku bukan bayi, tahu.
+650 Seru kalau ditumpuk tinggi sekali!
+651 Omong-omong, $1 pernah bilang soal memperbaiki mobil atau semacamnya.
+652 Itu punya Ayah, kan?
+653 Ada batu yang warnanya beda waktu dilihat dan waktu digosokkan ke sesuatu!
+654 Batu itu bisa digosok sampai mengilap tidak, ya?|Pertanyaan bagus./Kalau digosok dengan benar, mungkin berkilau.
+655 Pasti berkilau!
+656 Ada banyak cara menggosoknya?
+657 Kelihatannya cantik!
+658 Tahu tidak, ada batu yang lebih keras dari batu lain?
+659 Apa batu itu yang paling keras di dunia?|Bukan berlian, jadi mungkin bukan./Mungkin saja.
+660 Begitu!|Andai aku bisa menemukan berlian asli!
+661 Sungguh? Lain kali kalau menemukannya, mau kubenturkan ke batu besar untuk membuktikan.
+662 Berapa lama ya batu itu terbentuk?
+663 Batu yang cantik.
+664 Katanya warna bedak kadang berasal dari batu.
+665 Pasti lebih cantik lagi kalau disorot cahaya.
+666 Batu yang keras belum tentu sulit pecah, kan?
+667 Aku merasakan kekuatan aneh di batu ini.
+668 Berkilau di mana-mana. Cukup cantik.
+669 Batu yang sama bisa beda warna dan nama tergantung kandungannya.
+670 Siapa ya yang pertama terpikir menggosok benda ini.
+671 Ada batu yang menghasilkan listrik kalau dipanaskan atau digosok.
+672 Alam perlu waktu lama sekali membuat batu ini, tapi kita langsung mengambilnya begitu ketemu. Apa itu benar?|Tentu saja aku tidak menyalahkan Ayah.
+673 Pasti lebih berkilau lagi kalau digosok.
+674 Katanya fosil tak harus terbuat dari batu untuk disebut fosil.
+675 Ketemu di mana?|Beli dari $1./Ketemu di $2.
+676 Wow! Menurut Ayah dia mau menjual satu padaku juga?
+677 Sungguh!? Andai aku boleh menggali di sana juga. Apa $1 mengizinkan, ya.
+678 Hebat ya, benda dari zaman dulu sekali masih ada sampai sekarang.
+679 Aku benci terus-terusan memikirkan masa lalu, tapi kuakui aku tertarik pada benda begitu.
+680 Bayangkan kita sendiri digali sebagai fosil, dan membuat orang membayangkan dunia sekarang. Lucu juga, kan?
+681 Di sini memang tidak ada, tapi banyak rumput liar yang beracun dan bikin gatal kalau disentuh.
+682 Bunga bukan cuma cantik, ada yang mengandung zat khusus.
+683 Jangan memetik terlalu banyak.|Kata $1, nanti para peri marah.
+684 Itu dipetik di dekat sini, kan?
+685 Bunga itu kuat sekali, akarnya mencengkeram tanah, tahan hujan dan angin.
+686 Bunga bukan cuma cantik, tahu?
+687 Itu mau diberikan pada seseorang?
+688 Aku iri pada orang yang bisa menghargai keindahan bunga apa adanya...
+689 Kenapa dengan bunga itu?
+690 Beri Ibu beberapa, dong?
+691 Ada bunga yang mengandung zat khusus, dan di kota dipakai untuk macam-macam hal.
+692 Rasanya bunga itu membuat kebanyakan wanita senang.
+693 Banyak bunga namanya romantis, tapi ada juga yang namanya apa adanya sekali.
+694 Ibu mungkin senang kalau diberi beberapa.
+695 Hai Ayah. Ada yang beli itu?|Tentu saja!/Sebenarnya tidak banyak...
+696 Wow! Pasti Ibu senang juga!
+698 Semoga itu laku banyak!
+699 Kalau aku berdiri di sini dan menyambut orang, apa pembelinya bertambah, ya?
+700 Ya? Ayah sedang bekerja, kan? Jangan buang waktu mengobrol denganku.
+701 Ayo, kembali bekerja!
+702 Begitu! Pasti Ibu senang juga!
+703 =|Tapi pasti sebentar lagi laku. Jangan menyerah!
+704 Semoga itu laku banyak sekali.
+705 Ya? Ayah sedang bekerja, kan?
+706 Ayah harus memusatkan pikiran pada pekerjaan.
+707 Sepertinya Ibu sakit. Ibu bakal baik-baik saja, kan?|Apa aku minta $1 datang saja?
+708 Aku khawatir sekali kalau Ibu kurang sehat...
+709 Ibu kurang enak badan...
+710 Apa Ibu bakal baik-baik saja, ya...
+711 Hei Ayah, Ibu sedang kesal. Hati-hati kalau bicara!
+712 Kalau suasana hatinya jelek, Ibu selalu membentakku. Andai tidak begitu...
+713 Hmmm...Kenapa ya suasana hati Ibu jelek sekali...?
+714 Suasana hati Ibu sedang jelek...
+715 Itu salah satu rekaman Ayah, kan? Memangnya kenapa?
+716 Itu salah satu rekaman Ayah, ya?
+717 Itu salah satu rekaman Ayah, kan? Nanti kita dengarkan, yuk!
+718 Nanti tolong diputar, ya!
+719 Andai $1 jualan rekaman juga...
+720 Nanti rekaman itu diputar, dong?
+721 Hmmm. Rasanya aku ingat bau ini...|Aku tahu! Makanan di <$1]!
+722 $1 itu jago sekali masak.
+723 Hei, baunya sama dengan makanan di <$1].
+724 Botol kecil kotor itu apa, sih...?
+725 Isi botol ini baunya aneh!
+726 Aku senang kalau rekaman kita banyak sekali.
+727 Kalau rekaman sedang diputar, aku selalu ingin menaruh sesuatu persis di tengah piringannya...|Er...maksudku waktu masih kecil.
+728 Musiknya bisa melompat kalau rekamannya tergores. Harus hati-hati.
+729 Aku belum pernah dengar orang yang benci musik, tapi jenis musik yang didengarkan tergantung orangnya.
+730 Kadang nada tambahannya mengganggu, jadi sulit membedakan bunyinya.
+731 Aku mual kalau bunyinya meleset 1 hertz saja...
+732 Pasti aku bisa menemukan lebih banyak rekaman kalau pergi ke kota.
+733 Apa itu? Aku tidak mau itu.
+734 ...Apa itu? Tolong bawa saja ke tempat lain.
+735 Melihatnya saja aku tidak mau!
+736 ...Ayah sengaja mau membuatku marah?
+737 ...Ya? ...Bisa dibawa ke tempat lain saja?
+738 ...Bisa tidak jangan dibawa ke sini?
+739 Ayah, tolong simpan itu, ya? Aku benci itu.
+740 Iiih. Aku tak tahan melihat itu...
+741 Ah, ayolah, bawa saja ke tempat lain.
+742 Bukannya sudah kubilang aku benci itu?
+743 Sudah kubilang aku tidak mau!
+744 Tidak usah repot ke sini untuk menunjukkan itu.
+745 Hiii! Bikin kaget saja!!|=
+746 A...apa...! A-aku...aku tidak takut! Mana mungkin!
+747 Ayah menikmati ini, ya? Dikira aku bakal takut! Aku benci Ayah!
+748 Ah, ayolah! Sekarang aku benar-benar benci Ayah!
+751 Horeee! Makasih, Ayah! Aku suka sekali ini!
+753 Apa dia mau makan buah-buahan, ya...?
+754 Aduh...aku benci kucing!
+757 Iiih...itu serangga, kan? Sudah mati?|=
+758 Sudah? Fiuh... Mungkin jahat, sih, tapi aku benci serangga hidup. Aku takut...
+759 Hasil panen? Sungguh? Kelihatannya menjijikkan...
+760 Oh ya?|...Ayah menunjukkan ini karena dikira aku bakal takut?|Ih...Ayah jahat sekali!
+761 Kelihatannya menjijikkan...
+762 .................. .................. Ayah nakal, tahu?
+763 K...kenapa Ayah bawa itu ke mana-mana? Ayah nakal, tahu?
+764 Sungguh? Serius? Makasih banyak! Aku sayang Ayah!
+765 Wow, hebat sekali! Aku baru tahu Ayah bisa begitu! Apa suatu hari aku bisa juga, ya?
+766 Ayah hebat! Aku tak bakal kuat mengangkat ikan sebesar itu!
+767 Ayah hebat! Aku baru tahu Ayah bisa begitu! Wow!
+768 Wow, Ayah bisa masak segala macam. Ayah hebat.
+769 Tentu saja? Berantakan sekali! Ternyata Ayah juga punya kelemahan.
+770 ...Berantakan sekali. Mungkin Ayah tidak cocok memasak.
+771 Mungkin mau bagaimana lagi. Ayah kan laki-laki. Cuma bercanda! Jangan menyerah.
+772 ...Mungkin masaknya serahkan ke orang lain saja...
+773 Baunya parah... Sulit dipercaya ini membuat hasil panen jadi enak...
+774 Wow, cantik sekali! Semoga aku bisa memakai yang begitu kalau sudah besar...
+777 Ayah... Itu memang menjijikkan, ya?
+779 Kalau dapat yang seperti itu lagi, tunjukkan padaku, ya!
+780 Pria yang jago masak itu luar biasa!
+781 Kata Ibu itu masakan yang cukup sulit. Ayah hebat!
+782 Sekarang aku bisa melempar umpan sejauh anak laki-laki! Hebat, kan?
+783 =|Aku pernah dimarahi tiga Kurcaci Panen kecil waktu melakukannya.
+784 Kalau besar nanti, aku mau minta suamiku membelikan yang seperti itu!
+787 ........Kena......! .............Tidak. Sayang.
+788 Andai aku dapat ikan yang besarnya cukup untuk mematahkan pancinganku, tapi entah kuat kuangkat atau tidak...
+789 Aku mau menikah dengan orang yang membangunkan rumah lebih besar dari punya Ayah!
+790 ZZZ......... ZZZ........
+791 .......mau menikah...dengan... ZZZ........ ZZZ........
+792 Wow, makasih. Aku suka sekali ini.
+795 Ya, mau. Makasih! Aku suka sekali ini!
+796 Mereka tidak bisa melihat jelas benda yang dekat. Sama seperti sebagian manusia.
+797 Aduh! Jauhkan dariku!
+798 Ayolah! Ini disengaja, ya?
+799 ...Ayah menikmati ini, ya? Jangan jahat begitu, dong!
+800 Kucing lari kalau didekati, tapi datang sendiri kalau kita tunggu!
+801 Pohon buah jangan ditanam di dekat tanaman lain. Nanti tanamannya layu dan mati.
+802 ...Ayah! Kenapa bawa itu ke mana-mana?|Nanti semua orang mengira Ayah aneh atau apa! Simpan sana!
+803 Orang pertama yang terpikir makan keju pasti berani sekali.|Keju zaman dulu pasti rasanya aneh sekali.
+804 Ayah tangkap sendiri?|Siapa lagi kalau bukan Ayah?/Bukan, bukan Ayah.
+805 Wow, Ayah hebat! Nanti kalau dimasak, aku minta, ya!
+806 Oh, begitu. Kukira Ayah yang tangkap. Tapi tetap saja besar sekali!
+807 Wow, Ayah hebat! Aku tak bakal bisa membuatnya sendiri. Aku harus berusaha lebih keras!
+808 Hmmm. Lumayan, deh. Ayah hampir sejago aku! ...Cuma bercanda. Lupakan saja.
+809 Hihi! Berantakan sekali! Lain kali pasti lebih bagus. Jangan menyerah!
+810 Iiih...bau apa itu...? Aku jadi mual... Bisa dibawa ke tempat lain?
+811 Oh, hasilnya kurang bagus, ya. Pasti lain kali lebih bagus. Jangan menyerah!
+813 Penyiram itu dari kayu? Aku belum pernah lihat yang seperti itu.
+814 Gadis mana pun pasti senang diberi yang seperti itu.
+815 Wow, andai aku punya itu!|Kamu mau?/. . . . . ./Ayah temukan di suatu tempat.
+816 Hmmm...tidak usah. Ayah perlu, kan? Tapi makasih sudah menawari.
+817 ...Ayah, semoga Ayah tidak selingkuh dari Ibu! Aku khawatir apa kata Ibu nanti...|...Tapi tenang saja. Tak akan kuadukan.
+818 ...Sungguh? Bukannya itu dari wanita entah siapa?
+819 (Ssst! Pergi dulu! Di bawah sana ada yang besar!)
+820 Hai Ayah! Mau memancing bersamaku?
+821 Kenapa Ayah pikir aku mau beli ini? Yang benar saja, dong...
+823 Ya, ya, aku tahu Ayah bekerja keras!
+824 Ayo, semangat dan bekerja.
+825 Ya? Sekarang aku tidak perlu apa-apa. Tapi makasih.
+826 Hari ini aku sudah puas! Mungkin besok? Makasih, Ayah!
+827 Coba tebak, aku tahu sedikit soal anjing!
+828 Hai, bagaimana kabar $1?
+830 Pasti kamu tak punya masalah apa-apa. Aku iri padamu.
+831 Lucu sekali! Bulunya lembut sekali!
+832 Kenapa dengan yang itu?
+833 Aduh... Tolong bawa saja ke tempat lain!
+834 Pohon buah lebih kuat dari tanaman biasa.
+835 Aku tak bakal bisa makan itu. Kelihatannya menjijikkan sekali...
+836 Ayolah, Ayah, simpan saja!|Nanti aku dikira aneh juga!
+839 Jadi ikan di <$1] sebesar itu!
+841 Kelihatannya lezat.
+842 Kalau aku makan itu, pasti sakit perut...
+844 Kambing punya dua puting! ...Pasti Ayah sudah tahu. Iya, kan?
+845 Aku tidak suka bunyinya. Tengkukku jadi geli.
+846 Aku juga mau menangkap ikan besar. Aku bakal disebut "Pemancing PRO". Bayangkan saja!
+847 Ikan kecil pun tarikannya kuat sekali di dalam air. Aku kagum!
+848 Wow, joran itu kelihatan tua. Kalau ikannya terlalu besar pasti patah.
+850 Joran itu pasti sudah lama sekali Ayah pakai. Pasti sudah dapat banyak ikan besar!
+851 Pakai joran seperti itu ikan apa pun bisa didapat, sebesar atau seberat apa pun!
+852 Ayolah, Ayah. Aku ini bukan hewan, tahu.
+853 Sudah kubilang aku tidak mau makan itu. Tapi mungkin cocok juga untuk diet.
+854 Iiih, bau...! Cepat dihabiskan, dong...!
+855 Ayah, biarpun sapi suka sekali makan ini,|mereka harus diberi [pakan] juga. Ayah tahu, kan?|...Hihi. Cuma sok pintar, kok!
+856 Pasti burung mau makan ini juga. Aku harus coba memberi mereka. ...Hei, cuma bercanda.
+857 Jangan memberi hewan obat lebih dari sekali sehari, ya. Obat bisa berbahaya.
+858 Kalau aku minum itu, apa beratku turun?|Hei, cuma bercanda! Tak akan kuminum! Biarpun belakangan ini badanku makin besar...
+860 Yang itu terserah Ayah, tapi jangan menggeledah kamarku, dong.|Aku ini sudah gadis dewasa, tahu.
+861 Tahu tidak, Ayah? Batu keras belum tentu paling sulit pecah.
+862 Ada batu yang justru mudah pecah karena keras. Harus hati-hati memegangnya.
+863 Indah ya, benda-benda kuno ini masih ada sampai sekarang!
+864 Bunga liar itu kuat sekali! Akarnya di tanah, tahan hujan dan angin. Semoga aku bisa sekuat itu!
+865 Bunga bukan cuma cantik. Tapi Ayah tentu sudah tahu. Iya, kan?
+866 Itu mau diberikan pada seseorang? Aku tahu Ibu pasti mau.
+867 Semua orang harusnya bisa menghargai keindahan bunga. Aku tahu Ayah bisa!
+868 Aku sudah cukup besar untuk pantas memakai itu, kan?|Belum? Kurang feminin?|Hmmm. Berarti harus kuusahakan...
+869 Ayo, jangan buang waktu denganku! Kembali bekerja!
+871 Maaf, Ayah. Sekarang aku ingin memancing sendirian...
+872 Aku sebenarnya menikmati menunggu ikannya menggigit!
+873 Hujan lagi...lembap begini rambutku jadi mengembang, padahal sudah lebat begini...
+874 Hujan. Semoga bagus untuk tanaman. Bagiku agak menyebalkan...
+875 Lihat, salju turun! Serunya!
+876 Saljunya bakal menumpuk tidak, ya?
+877 Udara kering kurang baik untuk kulit.
+878 Panas sekali hari ini! Aku tak tahan.
+879 Malam ini enak sekali!
+880 Di malam seperti ini, aku selalu berharap ada kejadian romantis!
+881 Belakangan ini Ibu sering sekali membentakku, aku tak tahan!
+882 Andai Ibu sedikit lebih memikirkan kita!
+883 Ibu tak berhenti-berhenti mengomel!|Bilang ke Ibu, nanti keriputnya tambah parah!
+884 Tahu tidak, Ayah? Rasanya Ayah bau. Cuma perasaanku, atau...
+885 Aku agak malas. Aku tahu... Andai badanku sedikit lebih bugar...
+886 Kalau tinggal di kota, aku bisa beli segala macam baju. Aku juga ingin berdandan lebih bagus...
+887 Kenapa sih ibu-ibu begitu?|Apa aku bakal seperti Ibu kalau punya anak? Semoga tidak!
+888 Belakangan ini aku lapar terus. Kalau makan semauku, badanku pasti jadi besar sekali, ya?
+889 Pernah ingin menangis membayangkan aku menikah dan tinggal di tempat lain? ...Mungkin tidak. Belum, paling tidak.
+890 ...........Ah, ayolah.......... ZZZ..........ZZZ..........
+891 Wow, makasih! Aku suka sekali ini!
+892 Hiii! Kukira Ayah tahu aku tidak suka anjing!
+893 Dia tidak menggigit, kan?
+894 Hei, Pipi, apa kabar hari ini? Ya, aku tahu namanya bukan Pipi.|Tapi bagiku semua ayam itu Pipi.
+895 Iiih...apa itu? Benar itu salah satu hasil panen?
+896 Ayah! Kenapa bawa itu ke mana-mana? Kelihatannya konyol! Siapa yang mau beli?
+897 $1 tidak menyajikan anggur di tempatnya. Aku ingin tahu anggur cocok dengan keju atau tidak...
+898 Wow, besar juga! Ayah yang tangkap?|Bukan./Ya, betul.
+899 Oh, kukira begitu. Lain kali tunjukkan tangkapan besar Ayah, ya!
+900 Hebat! Aku tak bakal kuat mengangkat yang sebesar itu!
+901 Kelihatannya enak. Ayah bisa buka restoran.
+902 Hmmm... Sebenarnya kelihatannya cukup enak.
+903 =|Masuk akal juga. Ayah kan jago masak!|Pokoknya warnanya menjijikkan sekali. Pasti lalat saja tidak mau menyentuhnya...
+904 Iiih...bau!| ...Bau sekali! Apa itu?| Iiih...!! Kok bisa jadi begitu?
+905 Andai ada pria tampan di suatu tempat yang memberiku itu... Aku sudah cukup umur, lho.|=
+906 Tahu tidak, Ayah? Aku ingin menggambar sesuatu yang lebih bergaya kota, paham kan maksudku.|Boleh tidak aku ke kota sendirian?|Boleh, kenapa tidak?/Tidak boleh sendirian!
+907 Boleh!? Sungguh!?|Maksudku, masa Ayah tidak mau mencegahku? Putri tersayang, di tempat asing.|Padahal ini ideku, tapi aku mulai merasa kesepian.
+908 Hihi, cuma bercanda! Aku belum siap pergi sendirian. Aku tak bakal merasa aman.
+909 Andai gambarku bisa lebih bergaya kota, paham kan maksudku...
+910 Mau tahu aku menggambar apa? ...Bukan apa-apa. Cuma yang ada di sini.
+912 Maaf, sekarang tak bisa mengobrol. Ini lagi bagian yang seru sekali.
+913 Jadilah kaya raya, Sayang! Cuma bercanda!
+914 Kalau pria tampan menawariku itu, pasti langsung kubeli tanpa pikir panjang...
+915 Ayah jualan ke anak maskotnya sendiri!?
+917 Ayah, ini aku. Bukan pelanggan. Yang benar saja, dong?
+918 Masa Ayah mau menarik uang dari keluarga sendiri? Ayolah!
+922 Dia sedang memikirkan apa, ya?
+924 Ini, makan yang banyak supaya cepat besar!
+927 Laki-laki suka yang begitu, ya? Ayah juga, kan?
+928 Harusnya itu dibagi dengan tetangga! Pasti mereka senang!
+929 Ah, nikmatnya memancing... Romantis sekali, ya.
+930 =|Mereka pasti kesal, apalagi kalau yang dapat gadis sepertiku.
+931 Seleraku pasti berubah sejak aku besar.|Belakangan ini menurutku itu enak sekali.
+933 Aku disuruh membantu? Er...aku tak mau merebut|pekerjaan Ayah yang berharga.
+934 Kalau melihat alat begitu, aku tiba-tiba ingin membongkarnya dan melihat isinya...aku aneh, ya?
+935 Bisa tidak ya itu dipakai menggunting kertas...tidak, terlalu besar.
+936 Boleh pinjam joran itu kapan-kapan? Sudah dapat banyak, kan? Mungkin aku juga bisa.
+937 Persediaan makanannya cukup? Jangan lupa sering memeriksanya.
+940 Waktu sedang diet dulu, aku sempat berpikir mau minum itu. Serius.
+941 Kalau aku punya anak dan jadi ibu, anakku mau kubelikan mainan seperti itu.
+942 Gambar anak-anak entah kenapa menenangkan pikiran. Seperti membersihkan jiwa, atau semacamnya.
+943 Ada bunga yang dipakai membuat parfum. Andai aku bisa memakai parfum Trick Blue, sekali saja.
+945 Coba pusatkan pikiran pada pekerjaan Ayah.
+946 Aku susah menangkap bentuk benda yang di sana itu!
+947 Hari ini bukan hari beruntungku.
+949 Rambutku berantakan lagi... Aku benci udara lembap begini...
+950 Andai $1 jualan sampo yang menjaga rambut tetap rapi waktu hujan...
+951 Ah, salju! Romantisnya!
+952 Salju turun tak terdengar, tapi kadang aku tahu salju turun biarpun aku di dalam rumah.
+953 Sepertinya ini hari yang cocok di tepi laut! Mungkin aku mau mampir ke pantai...
+954 Udaranya segar dan jernih, tapi udara kering tidak baik untuk kulit. Harus dijaga tetap lembap!
+955 Tangan dan kakiku dingin sekali... Apa aku makin tua, atau kenapa...?
+956 Malam yang benar-benar romantis... Bintang bersinar terang...!
+957 Andai aku bisa lihat bintang jatuh. Malam ini sepertinya tidak ada.
+958 Ayah, tolong jangan jodohkan aku.|Aku mau jatuh cinta lalu menikah seperti Ayah dan Ibu!
+959 Enak ya kalau punya kakak laki-laki, atau adik perempuan yang lucu...
+960 Apa akan selalu ada tempat untukku di sini, ya...
+961 Ups, sekarang itu tak bisa diberikan padaku...|Maaf.
+962 Ibu makin mirip nenek-nenek kecil yang lucu, ya?
+963 Ibu makin seperti teman bagiku. Seolah-olah beda umur kami makin lama makin kecil!
+964 Umur Ibu mulai kelihatan di kulitnya, tapi Ibu tetap lucu seperti dulu!
+965 Apa sudah waktunya aku memikirkan menikah, ya... Hmmm...
+966 Hei Ayah, pasti dulu Ayah ingin anak laki-laki.|Pasti agak kesepian tak ada laki-laki lain di keluarga.
+967 Ibu dibesarkan sebagai anak orang kaya. Mana mungkin Ibu paham perasaanku yang sebenarnya.

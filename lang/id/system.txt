@@ -1,0 +1,476 @@
+1 Kamu tak bisa membawa ini lebih banyak lagi.
+2 Ranselmu penuh.
+3 Itu tidak bisa dibuang ke tempat sampah.
+6 $1 sepertinya sakit.
+8 Terdengar suara patukan pelan dari dalam telur.
+9 Sepertinya masih agak lama sampai telur ini menetas.
+10 $1/Taruh [$2] di sini dan beberapa hari lagi akan menetas.
+11 Telur itu tidak dibuahi.
+12 $1 sudah penuh.
+13 $1 sebentar lagi penuh.
+14 Beberapa hari lagi telurnya akan menetas.
+15 Di sini ada buku harian dan buku status. 
+16 Anak sapinya akan segera lahir.
+17 Dia akan segera melahirkan.
+18 $1 sepertinya akan melahirkan beberapa hari lagi.
+19 $1 akan melahirkan sebentar lagi.
+20 $1 akan segera melahirkan.
+21 Anak sapinya akan lahir beberapa hari lagi.
+22 Dia akan melahirkan sebentar lagi.
+23 Dia akan melahirkan sebentar lagi.
+24 $1 akan melahirkan beberapa hari lagi.
+25 $1/Akan melahirkan beberapa hari lagi.
+26 $1/Anaknya akan lahir beberapa hari lagi.
+27 Tinggal beberapa hari lagi sampai anak sapinya lahir.
+28 $1/Beberapa hari lagi akan melahirkan.
+29 Anak sapinya akan lahir beberapa hari lagi.
+30 Ambing $1 mulai memerah. Dia harus segera diisolasi.
+31 Ambingnya mulai kemerahan. Dia harus segera diisolasi.
+32 Ambing $1 sudah merah dan penuh susu. Dia harus segera diisolasi.
+33 Ambingnya sudah merah dan penuh susu. Dia harus segera diisolasi.
+34 $1 dan anaknya tampak baik-baik saja.
+35 $1 si induk sapi tampak baik-baik saja.
+36 $1 dan anaknya tampak sehat.
+39 Sejak bunting, keadaannya sepertinya kurang baik.
+44 $1 sekarang bunting!
+45 Sepertinya dia bunting.
+46 Sepertinya $1 sekarang bunting!|=
+47 Rupanya sapi ini sudah bunting! Ambingnya mulai kemerahan. Dia harus segera diisolasi.
+49 Rupanya sapi ini sudah bunting!
+50 $1 baru saja diberi Ramuan Ajaib. Tunggu sebentar lagi untuk melihat hasilnya.
+51 $1/Apa Ramuan Ajaibnya berhasil?
+53 Sapi ini baru saja diberi Ramuan Ajaib. Tunggu sebentar lagi untuk melihat hasilnya.
+54 Apa Ramuan Ajaibnya berhasil?
+55 Apa Ramuan Ajaibnya berhasil...?
+56 $1 entah kenapa sulit tenang...
+57 $1/Tidak ada yang salah, tapi ada yang aneh darinya...
+59 Dia tampak agak aneh. Apa terjadi sesuatu padanya?
+61 Dia tampak agak aneh. Apa terjadi sesuatu padanya..?
+62 $1 sekarang bunting.|Ambingnya mulai memerah. Dia harus segera diisolasi.
+63 Sapi ini sekarang bunting. Ambingnya kemerahan. Dia harus segera diisolasi.
+64 $1 sekarang bunting. Dan ambingnya mulai memerah.
+65 Sapi ini sekarang bunting. Dan ambingnya mulai memerah.
+66 Rupanya $1 sekarang bunting! Dan ambingnya mulai memerah.
+67 Rupanya sapi ini sekarang bunting! Dan ambingnya mulai memerah.
+68 $1/Awasi terus sampai obatnya bekerja.
+69 $1/Hari ini belum diberi obat.
+70 $1/Pakai [$2] untuk menyembuhkan penyakitnya.
+71 $1/Sakit.
+72 $1 sakit. Pakai [$2] untuk menyembuhkan penyakitnya.
+73 $1 akan dijual.
+74 $1 akan segera pergi.
+76 Yang ini akan dijual.
+77 Yang ini akan segera pergi.
+78 Yang ini akan segera dijual.
+79 $1/tampak gelisah.
+80 $1/tampak gelisah. Pasti sedang stres.
+81 $1 sedang stres.
+82 Sapi ini entah kenapa tampak stres.
+83 Sapi ini entah kenapa tampak gelisah. Pasti sedang stres.
+84 Sapi ini sepertinya agak stres.
+85 $1 sedang sangat senang.
+86 $1/tampak sangat bahagia.
+87 Mata $1 berbinar-binar.
+88 $1/tampak sangat sehat.
+89 Bulu $1 mengilap dan dia tampak cukup sehat.
+90 $1/Normal.
+91 $1 baik-baik saja dan tampak sehat.
+92 $1 baik-baik saja dan tampak cukup bahagia.
+93 $1 tampak cukup bahagia.
+94 $1 baik-baik saja dan tampak cukup nyaman.
+96 $1/tampak kesal.
+97 $1/sepertinya sulit tenang.
+98 Domba ini sedang agak stres.
+99 Domba ini tampak kesal.
+100 Sepertinya dia sulit tenang.
+103 Mata $1 berbinar terang.
+105 $1/sepertinya sedang sangat senang.
+106 $1 baik-baik saja.
+107 $1 baik-baik saja dan tampak sehat.
+108 $1 baik-baik saja dan kesehatannya tampak bagus.
+109 $1 cukup sehat.
+110 $1 baik-baik saja dan sepertinya sedang cukup senang.
+114 Kambing ini pasti sedang stres.
+115 Kambing ini gampang kesal.
+116 Kambing ini sepertinya sulit tenang.
+121 $1/kondisinya tampak sangat bagus.
+124 $1 baik-baik saja dan sepertinya sedang cukup senang.
+125 $1 baik-baik saja dan tampak sehat.
+126 $1 tampak cukup sehat.
+128 $1 sedang kesal.
+129 $1 sepertinya sulit tenang.
+130 Dia sedang stres.
+131 Dia sedang kesal.
+132 Entah kenapa dia sedang kesal.
+133 $1 tampak sangat bahagia.
+135 $1 sehat sekali.
+137 Bulu $1 mengilap dan matanya berbinar terang.
+138 $1 tampak baik-baik saja.
+139 $1 tampak baik-baik saja dan sehat.
+140 $1 tampak cukup sehat.
+142 $1 baik-baik saja dan sedang senang.
+143 Ambingnya merah dan dia akan segera melahirkan. Dia harus segera diisolasi.
+144 Dia sedang bunting. Tidak lama lagi dia melahirkan, jadi harus segera diisolasi.
+145 Dia bunting! Tidak lama lagi dia melahirkan, jadi harus segera diisolasi.
+146 Dia bunting! Ambingnya merah dan membengkak...
+147 Dia sedang bunting. Ambingnya merah dan membengkak...
+148 Ambingnya merah dan membengkak...
+150 Ini kucing dari Vila. Kamu tak boleh membawanya keluar.
+152 Simpan
+153 Tidur
+154 Jam Weker
+155 Ubah Tata Letak
+156 Bercermin
+157 Aset
+158 Bab Berikut
+159-161 ==
+162 Bab Berikut
+163 Mau menyimpan dulu sebelum tidur?
+164 Mau tidur?
+165 Suara   $1/Panduan Tombol $2/Getaran   $3
+166 Ubah $1 jadi "$2"?
+167 $1/$2/$3/Lihat-lihat lagi.
+168 Kamu menemukan buku harian $1. Mau membacanya?
+169 Tidak ada apa-apa lagi di sini.
+170 Tidak ada mainan di dalamnya.
+171 Mainan mana yang mau dikeluarkan?
+172 Di dalam kotak mainan ada:/[$1 $2/$3 $4]
+173 Keluarkan [$1]?
+175 Mau memutar [$1]?
+176 [$1] terpasang di pemutar. Mau mematikannya?
+177 Mau mengambil [$1]?
+178 [$1] terpasang di pemutar. Mau menyalakannya?
+179 Tidak ada piringan hitam di pemutar.
+180 "Sedang Tidur"
+181 Ini tidak bisa dibuka.
+182 "Tidak ada orang di dalam."
+183 Tidak terdengar suara apa pun di atas. Mereka pasti sedang keluar.
+184 Terdengar dengkuran keras.
+185 "Segera Buka"
+186 "Tutup"
+187 Sepertinya terkunci.
+188 Sepertinya ini tidak dipakai.
+190 "KHUSUS PEREMPUAN"
+191 Terlalu kecil untuk kamu masuki...
+192 A-ada apa? Putriku sedang tidur. Lain kali saja, ya.
+193 $1 sedang tidur. Maaf.
+194 Maaf, itu kamar tidurku.
+195 Maaf, itu kamar gantiku.
+196 ...../$1 sudah tidur. Hari ini pulang saja dulu.
+197 $1 sedang tidur. Bisa datang lain waktu?
+198 $1 sudah tidur. Datang lagi besok.
+199 Maaf. Dia sudah tidur pulas.
+200 Nggak...$1,/T-takut...
+201 Maaf, sudah waktunya tidur. Berkenankah Anda pulang?
+202 Penyimpanan susu/Lampunya berkedip kalau ada susu di dalam. Sekarang ada $1 botol di dalamnya.
+203 Takakura meninggalkan pesan untukmu.|=
+204 Takakura pergi membeli:/$1/Dia akan kembali nanti.
+205 Takakura pergi membeli/$1/$2|Dia akan kembali nanti.
+206 =|$3/Dia akan kembali nanti.
+207 =|$3/$4/Dia akan kembali nanti.
+208 Tidak ada pesanan yang belum selesai.
+209 Mesin Pakan/Tekan tombol <×] untuk mengambil [$1].
+210 =|Tersisa $2.
+211 Sumur/Tekan tombol <×] sambil memegang [Penyiram] untuk mengisinya dengan air.
+212 Sampah/Tekan tombol <×] sambil memegang [Barang] untuk membuangnya.
+213 Tenda Anak Sapi/Tenda untuk melindungi anak sapi yang baru lahir.
+214 Pagar Isolasi/Memisahkan sapi sebelum dia melahirkan.
+215 Peti Kirim/$1 memakainya untuk membawa barang ke kota dan menjualnya.
+216 $1/Taruh [$2] di sini dan beberapa hari lagi akan menetas.
+217 Pintunya tertutup rapat...
+218 Di foto ini Takakura yang masih muda dan seorang perempuan cantik sedang tersenyum.
+219 Kamu bisa kena masalah kalau mengintip-intip...
+221 Tidak ada apa-apa...
+222 Kamu menemukan uang kuno.
+223 Kamu menemukan semacam tulang.
+224 Kamu menemukan sesuatu yang aneh.
+225 Kamu menemukan batu yang cantik.
+226 Kamu menemukan prasasti batu bergambar.
+227 Sudah ada [$1] di dalamnya.
+228 Tenda ini melindungi $1. Tekan tombol <X] sambil memegang [$2] untuk memasukkannya.
+229 Tenda ini melindungi $1.
+230 Tempat pakan $1/Sudah ada pakan di dalamnya.
+231 Tempat pakan $1/Tekan tombol <×] sambil memegang [$2] atau [$3] untuk mengisinya.
+232 Pakannya masih cukup di sini.
+233 Tempat Pakan Unggas/Tekan tombol <×] sambil memegang [$1] untuk mengisinya.|Semua ayam makan bersama dari sini.
+234 Ada makanan di dalamnya.
+235 Mangkuk Makan Piaraan/Tekan tombol <×] sambil memegang [Makanan] untuk mengisinya.
+236 $1 sekarang sedang diisolasi.
+237 Pagar Isolasi/Pagar untuk memisahkan sapi bunting disimpan di sini.
+238 Dapat $2 sepanjang $1 sentimeter.
+239 Memuat.../Harap tunggu...
+240 Harap tunggu, data sedang dimuat.
+241 Ada banyak gambar hewan piaraan yang lucu.
+242 Kambing itu tangguh dan mudah dirawat. Habitat aslinya pegunungan, jadi bisa memanjat ke tempat tinggi.
+243 Sapi Normal: Belang hitam putih./Sapi Brown: Cokelat, perutnya terang./Sapi Star: Ada tanda bintang di dahi.
+244 - Artemisia capillaris (menahun) -/Tumbuh di dasar sungai kering atau pasir pantai. Bunganya banyak dan sederhana.|- Calystegia soldanella (menahun) -/Tanaman merambat di pasir pantai.
+245 Daun dandelion bisa dimakan kalau direbus dulu untuk menghilangkan rasa pahitnya. Akarnya baik untuk perut|dan bisa dipakai untuk tumisan.
+246 "Pohon hanya sekuat akarnya." Seperti kata pepatah itu, bagian terpenting dari tanaman adalah akarnya.|Tanah yang baik sangat penting agar akarnya tumbuh dengan baik.
+247 Ada banyak jenis olahraga di dunia. Pernah dengar yang ini? Unicurl, ESCI Tennis, Pesapallo...
+248 Saat berlari, usahakan pinggangmu tidak naik turun. Dengan begitu larimu bisa sedikit lebih cepat!|Supaya lompatanmu tinggi, angkat lengan dan kaki yang berlawanan dengan kaki tumpuan. Hasilnya lebih tinggi!|Kalau mau melempar jauh, pandanglah jauh ke depan. Lemparanmu akan sedikit lebih jauh!
+249 Sebelum berolahraga, pemanasan yang cukup itu wajib. Lari kecil dulu untuk menghangatkan tubuhmu.|Kalau meregangkan badan sebelum hangat, kamu bisa cedera. Tapi tujuannya bukan sekadar berkeringat,|jadi memakai baju berlapis-lapis supaya keringatan tidak dianjurkan.
+250 - Okarina -/Alat musik kecil dari tanah liat, ciptaan Giuseppe Donati. "Ocarina" berarti|"anak angsa."
+251 Komponis besar G. McCoy lahir di musim gugur tahun XXXX dan sejak kecil sudah berbakat musik.|Umur 3 tahun dia menggubah "Prelude in G". Saat wafat di tahun XXXX, dia sudah menggubah lebih dari 5000 lagu,|dan "MISTAKE" mungkin yang paling terkenal. Baru-baru ini, alat musik yang pernah dipakainya, "ogritch",|yang dikira sudah hilang, ditemukan di sebuah loteng...
+252 "Untuk Kekasihku", lagu rakyat/♪Seuntai kalung...♪/♪Dari bunga paling putih...♪
+253 Kamu tahu warna-warna ini?/"biru cornflower" "pirus"/"mauve"...
+254 Saat melukis orang, ingatlah:/Bentuk bersudut terkesan maskulin./Bentuk membulat terkesan feminin.
+255 Oleskan warnanya dengan lembut supaya kertasnya tidak rusak dan catnya menempel di tekstur kertas.
+256 Berapa 12345679 x 9?/Wah! Sungguh misterius!/Hasilnya 111111111 !
+257 Cahaya bintang yang kita lihat di langit sebenarnya sudah lama sekali meninggalkan bintangnya. Menarik, kan?
+258 - kenaifan -/Sifat atau keadaan yang naif.
+259 "Tolong kami, Horaemon!"/"Kali ini tamat riwayat kita..."/Cop cop cop♪|"Dia pakai baling-baling kumis!"/"Wah! Kamu hebat, Horaemon!"/..........................
+260 Sesuatu yang belum pernah kamu lihat. Saat kusorot dengan senter, benda itu mulai bergerak....
+261 Lalu sang raja tampil di depan para penasihatnya. "Bukankah ini baju terbaik yang pernah kalian lihat?" katanya.|Seorang penasihat muda angkat bicara. "Maaf, Paduka, apa Paduka tidak merasa masuk angin?"
+262 Fakta yang jarang diketahui: hiu harus terus berenang supaya bisa bernapas.
+263 Armadilo bungkuk barat/Spesies yang sangat langka, diburu karena cangkang dan dagingnya yang lembut.
+264 Kalau susu sapi dipanaskan lebih dari 40 derajat Celsius, akan terbentuk lapisan kulit. Inilah "Fenomena Ramsden."
+265 - Buttercup -/Kalau termakan, bisa menyebabkan sakit perut atau muntah.|Getah batangnya melukai kulit./- Narsis -/Kalau termakan, bisa menyebabkan|sesak napas, demam, bahkan kematian.
+266 - Bunga lawang -/Sangat beracun. Terutama buahnya, bisa menyebabkan kejang atau kematian.|- Lili laba-laba merah -/Konon berkhasiat obat, tapi jangan dimakan. Bisa membuat muntah.
+267 Air yang banyak mengandung klorin sebaiknya diendapkan semalaman di ember sebelum dipakai.
+268 ---HASIL---/Juara 1: Docker, 2.43m/Juara 2: Simon F, 2.40m|Juara 3: Penn, 2.30m/Peringkat 4: Oggie, 2.24m/Peringkat 5: Jacob. 2.20m
+269 Hasil pertandingan:/000 102 002 5/000 080 00X 8x
+270 Metode Angkat Beban:/1. Set: Tambah beban tiap kali/2. Piramida: Tambah beban|  sampai puncaknya, lalu/  kurangi./3. Multi: Kurangi beban|  tiap set, tapi tambah jumlah/  setnya tanpa istirahat./4. Sirkuit: Pilih sedikitnya lima|  bagian tubuh yang dilatih/  per kelompok otot, lalu/  bergiliran tanpa istirahat.
+271 Rumput terbaik untuk seruling rumput antara lain spathiphyllum dan pothos.|Jangkauan nada seruling rumput paling banyak 2 oktaf, dan suaranya ringan ceria.
+272 ♥Cari Anggota!♥/Band kami memainkan segala jenis musik! Dicari vokalis perempuan yang menarik!
+273 (G)/Giocoso: Riang atau jenaka./Giusto: Tepat, dengan tempo yang pas.
+274 Saat memilih barang untuk menata rumah, yang terpenting adalah apakah nyaman ditinggali. Contohnya warna:|Oranye: membangkitkan selera makan./Kuning: menumbuhkan perasaan positif./Krem: memberi kesan santai.
+275 - Mode Bulanan, Daftar Isi -/♥Biru Muda -- Hitam yang Baru?♥/♥Padu Padan Keren♥.....
+276 Saat membuat desain, penting untuk duduk di posisi yang bisa melihat model sekaligus gambarmu...
+277 Kalau gaya diberikan pada suatu benda, benda itu mulai bergerak makin cepat.
+278 Ada diagram tubuh manusia.
+279 ........Era Kenozoikum/    Era Mesozoikum/    Era Paleozoikum.........
+280 Di sini digambarkan perbedaan tubuh laki-laki dan perempuan. Termasuk beberapa organ dalam.
+281 Romanda berbisik di telingaku. "Aku butuh kamu, sayang..." Aku membalas sentuhannya dan...
+282 Banyak hal yang sedang populer di kota diperkenalkan dengan banyak gambar.
+283 - Lomba Cakram Anjing ke-14 -/Juara 1: Antonio (Border Collie), 57/Juara 2: RUNE (Border Collie), 54|Juara 3: Boss (Welsh Corgi), 51
+284 Ada banyak gambar kuda...
+285 Penyakit Sapi Gila (BSE)/Gejala: Setelah masa tidur 2 tahun atau lebih, penyakit ini|berujung kematian dalam 6 bulan.
+286 {056}Penanam Benih Otomatis GC-007/  Mudah dipakai -- tinggal angkat/  gagangnya!| Pesan di 1-800-xxx-xxxx!/{056}Kursi Kerja Sitmaster 2000/ Bertani jadi santai dan asyik!| Pesan di 1-800-xxx-xxxx!
+287 - Rekayasa Genetika -/Proses mengubah DNA tanaman atau hewan|untuk memberi sifat yang secara alami tidak ada pada jenis itu.
+288 - Halaman Iklan -/Growmaster 2000 -- cukup sedikit saja untuk membantu tanamanmu tumbuh!
+289 -- Wawancara Usai Laga: Mr. Nun --/Jujur, kondisiku hari ini kurang bagus, tapi Masala banyak|membantuku./Aku gugup sekali, jadi dia menenangkanku dengan memesan|benih./Benih apa?/Itu rahasia dagang... Heh heh...
+290 Smith, pelari maraton ternama itu, muncul di dunia olahraga bak komet lalu lenyap sama cepatnya.|Konon sekarang dia melatih seorang pemuda untuk menggantikannya.|Mungkin kita belum mendengar yang terakhir darinya.
+291 Bagian penting lutut dan kaki:/Ligamen patela/Paha, tulang paha, tempurung lutut...|Saat meregangkan badan, pastikan kelompok otot besar teregang tapi tidak|berlebihan.
+292 - Di Gereja Mineral Town -/Malam pertama pentas. Begitu namaku disebut, aku jadi tenang.|Lalu lagu pertamaku, kupikir... Apa? Itu bukan suaraku yang biasa! Hari itu aku sedang tidak prima...
+293-293 ==
+294 Kelihatannya seperti musik piano. Ditulis di kertas partitur.
+295 - Kayu untuk Seni Pahat -/Pinus: Untuk pemula/Cedar: Indah, perlu alat khusus.|Cendana: Kilaunya tenang,/      lebih harum dan mahal.
+296 ♥KABAR SENIMAN♥/Seniman ternama H. Osma dari Pulau St. Miracle berpameran di Pantai SanPote!
+297 - Ilusi Kisi Herman -/Kalau kamu menggambar kisi putih di kertas hitam, tampak titik abu-abu di tiap persilangan.|Ini terjadi karena kontras kedua warna dan mata manusia yang berusaha mengisi bagian kosong.|Efek ini dikenal sebagai "Ilusi Kisi Herman".....
+298 ...Fraktal dan Teori Kekacauan.../Mengandung banyak unsur paradoks.../Mekanisme munculnya kekacauan adalah...
+299 Isinya tulisan yang sangat sulit...
+300 Robot Pertama Jepang/Robot Jepang pertama bernama Gakutensoku, karya Prof Nishimura.
+301 Ulang Tahun Pernikahan/Ke-1: Kertas/Ke-5: Kayu|Ke-7: Tembaga/Ke-10: Aluminium/Ke-15: Kristal|Ke-25: Perak/Ke-50: Emas/Ke-75: Berlian
+302 Malam itu, kuputuskan tidur di Amethyst Square. Tidur di luar di negeri asing|ternyata cukup mendebarkan.
+303 - Snow Country -/1\2 Vodka, 1\4 White Curacao/1\4 Jus Limau, 1 ceri hijau|Tambahkan gula pasir sesuai selera.
+304 Pootchie si sapi: Normal/Dory si domba: Normal
+313 Papan Tulis/Menampilkan kondisi kuda, sapi, domba, atau kambingmu.
+314 Pengukur Cinta Celia
+315 Pengukur Cinta Muffy
+316 Pengukur Cinta Nami
+317 Pengukur Cinta Lumina
+323 Buka toko?]
+324 $1 ada di sini, jadi kamu tak bisa buka toko.
+325 Tidak ada yang bisa kamu jual.
+326 Tutup tokomu?
+327 Dapur ini ternyata bersih sekali. Ada catatan di sini.|"Gabungkan dua jenis buah dengan Susu untuk hidangan penutup yang enak."
+328 Ini tiruan, tapi mirip aslinya. Ada catatan tertempel.|"Goreng Ikan dengan Mentega untuk menu utama yang lezat."
+329 Baunya seperti kapur barus.
+330 Meja ini sepertinya dari negeri asing. Ada catatan di sini.|"Masukkan Lobak, Bashota, dan Ikan ke dalam sup."
+331 Anak kecil di antara laki-laki dan perempuan di foto ini tidak mirip Rock.
+332 Dapur ini luas dan nyaman dipakai.
+333 Panci ini sudah sering dipakai.
+334 Kulkas besar. Ada catatan tertempel.|"Cara membuat sup sederhana:/[Sup Ubi] cukup Ubi saja./[Sup Tomat] pakai Tomat dan Wortel.
+335 Baunya enak sekali. Mungkin ada bumbu istimewa di dalamnya.
+336 Ada piring dengan berbagai motif di sini. Mungkin $1 dan $2 mengoleksinya?|Ada catatan tertempel. "Cara membuat salad sederhana: [Acar Ringan] cukup Lobak saja."
+337 Banyak botol anggur dari tahun yang sama. Mungkin tahun saat $1 dan $2 menikah?
+338 Tong ini berbau anggur. Ada catatan tertempel.|"Cara membuat salad sederhana:/[Salad Tomamelo]: Tomat dan Melon./[Salad Tomacarro]: Tomat dan Wortel."
+339 Banyak sayur segar di dalam kotak bertulisan "Ditanam oleh $1."
+340 Terkunci.
+341 Radio yang tampak tua. ...Apa masih menyala...?
+342 Tas besar. Apa ini punya $1?
+343 Benda aneh. Sepertinya semacam alat musik.
+344 Ada kain menyembul dari pintu.
+345 Hiasan kayu. Baunya seperti semacam obat.
+346 "Kurcaci Panen bermain api"/karya Jeff
+347 Yang kiri laki-laki, yang kanan perempuan. Mungkin... Ada catatan tertempel.|"Hidangan pembuka bisa dibuat dari Ikan saja."
+348 Ada tulisan "Oleh-oleh Tentsukaku".
+349 Apa $1 merajut ini untuk $2...?
+350 $1 tersenyum di foto ini. Ada catatan tertempel.|"Gabungkan Tomat, Susu, dan Telur untuk hidangan penutup yang unik."
+351 Bonsai ini terawat sebaik punya $1.
+352 Lemari laci yang sangat tua. Pasti mahal.
+353 $1 yang masih muda tersenyum di depan kapal besar.
+354 "Karya Gauguin"
+355 Lukisan gedung yang indah. Tapi ada sesuatu di baliknya. Ada catatan tertempel.|"Pakai Kentang dan Wortel untuk sup yang bergizi."
+356 "Pelayan Ideal, karya $1"
+357 Dapur tua, tapi terawat baik.
+358 Belum ada makanan yang disiapkan.
+359 Banyak piring yang tampak mahal di sini.
+360 Cara membuat $1:/Ikan, $2, dan $3 atau $4.
+361 Orang di foto ini mirip $1 waktu muda.
+362 Kotak perhiasan antik.
+363 Ada kepik di atas daun.
+364 Tutsnya menguning dimakan usia. Mungkin terbuat dari gading gajah.
+365 Lukisan yang cantik. Ada coretan di sini.|"Kamu bisa membuat hidangan penutup dengan 3 buah."
+366 "Jalan Sepi" karya Teppei
+367 "Menuju Cahaya" karya Shou/"Permainan Air" karya Ravel
+368 "Mentari Tersayang" karya Nicholas Wada/"Kampung Halaman" karya Michael
+369 Ada benang wol diikat di dahannya. Apa $1 yang melakukannya?
+370 Terawat baik sekali. Ada secarik kertas di sini.|"Kamu bisa membuat hidangan pembuka dengan dua jenis sayur dan mentega."
+371 Dapur yang cukup modern. Apa $1 hobi memasak?
+372 Kulkas, lengkap dengan pembuat es. Ada catatan tertempel.|"Cara membuat salad lezat:|Campur Telur dan Tomat dengan Gretoma."
+373 Ada piala dan buku rekor di sini.
+374 Penghitungnya diatur ke "26 mil."
+375 Sepertinya sering dipakai. Joknya sudah aus.
+376 "Ayah"/"Ibu"/"$1"
+377 Tertulis "Sekitar 4,5 kg."
+378 Salah satu pedalnya hilang.
+379 Ada keset dapur yang nyaman di lantai.
+380 Alas makannya dari linen. Ada catatan di sini.|"Mentega, Susu, dan Telur bisa jadi hidangan penutup yang lezat."
+381 $1 bisa marah kalau kamu membukanya.
+382 "Pengetahuan Wajib Pengusaha"/"Ekonomi Jadi Mudah"/Apa ini buku $1?
+383 Lemari yang berventilasi baik.
+384 Ada coretan di sana-sini di meja.|"Kamu bisa membuat hidangan pembuka dengan Stroberi, Mentega, dan Telur."
+385 Ada banyak novel dan komik. Ada catatan di sini.|"Buat kue dengan Wortel, Susu, dan Telur."
+386 Ini boneka hewan dengan bulu yang lembut.
+387 Bunganya sepertinya dari kain.
+388 Lemari laci yang sangat tua.
+389 Ada sayuran yang tahan lama di dalamnya.
+390 Dapur yang sangat sering dipakai.
+391 Bonsai yang dipangkas dan dirawat dengan sangat baik.
+392 Ranjang sederhana. Mungkinkah dulu dipakai di rumah sakit...?
+393 Ada banyak obat di sini.
+394 Ada banyak buku kedokteran di sini. Ada catatan tertempel.|"Kamu bisa membuat omelet dengan Telur dan Mentega."
+395 Pisau bedah dan alat operasi lain bercampur dengan piring.
+396 Gelas kimia dan labu berserakan di wastafel.
+397 Ada lembaran plastik bening di meja. Di bawahnya ada diagram anatomi manusia.
+398 Bonsai ini terawat sebaik punya $1.
+399 "$1 $2 2 kotak/ $3 $4 1 kotak"/...begitu isi catatannya.
+400 Ada kertas bertulisan "Ke Flower Bud Town" tertempel di kotaknya.
+401 Ada kertas bertulisan "Kembalikan ke Mineral Town" tertempel di kotaknya.
+402 Kotak ini berisi sayur yang akan segera dikirim.
+403 Kertasnya bertulisan "Barang Rusak."
+404 Bak cuci yang sangat dalam.
+405 Peti buatan tangan.
+406 Ada banyak buku tentang tanaman di sini. Ada catatan tertempel.|"Pakai Kentang, Wortel, dan Bumbu Ruby untuk membuat kari."
+407 Ada tanaman dengan buah kecil.
+408 Peti ini cukup bergaya.
+409 Tanaman pot yang terawat baik.
+410 Kembang api ini sebentar lagi jadi.
+411 Kembang api ini masih dibuat.
+412 Isinya bahan kembang api.
+413 Kaki kursinya agak melengkung. Tidak kuat menahan berat $1.
+414 Ada coretan di meja.|"Kamu bisa membuat hidangan pembuka unik dengan tanaman bercahaya dan Ikan."
+415 Alat-alat ini sepertinya jarang dipakai.
+416 Ada air di dalamnya. Untuk mendinginkan besi panas?
+417 Nanti $1 juga akan memberi kehidupan pada benda ini.
+418 Sepertinya semacam alat...
+419 Sofanya berbau bahan kimia.
+420 Ada banyak buku tebal di sini.
+421 "CH3CHO"/"CH3COOCH2CH(CH3)2"/"C9H20"|"Selai Magenge"/"Selai Phurum"
+422 CH2{062}CHC(O)NHC(CH3)2/    CH2C(O)CH3/Simbol seperti ini terus berlanjut...|Tunggu, apa di bawahnya tertulis "$1"?
+423 Ada nodanya, mungkin bahan kimia?
+424 Kelihatannya seperti pintu. Mungkinkah ada ruang rahasia di sini?
+425 Bisa bahaya kalau disentuh...
+426 Ini pipa.
+427 Ada alat musik mini di atas peti.
+428 Alat musik mirip gendang, namanya tabla.
+429 Gitar kesayangan $1. Ada catatan di belakangnya.|"Buat salad dengan 2 buah dan Tomat."
+430 Dari mana ya asal alat musik ini?
+431 Dulu $1 mencari nafkah dengan ini.
+432 Temuan yang sedang diteliti ada di sini.
+433 Berisi catatan rinci tentang temuan mereka.
+435 "Rumah $1"
+436 Bebek mandi di sini.
+437 Kalau kamu memegang [$1] di sini, kamu bisa memandikan hewan di dekatmu.
+438 Entah kenapa ada beberapa koin di dalamnya.
+439 Sepertinya ini untuk meluncurkan kembang api.
+440 Ada noda hitam di sana-sini.
+441 Ini peralatan yang tidak muat di dalam.
+442 Ada cairan yang tidak jelas di dalamnya.
+443 Sepertinya ini untuk percobaan.
+444 Sumur yang tampak sangat dalam.
+445 Sudah lama tidak dipakai, penuh sarang laba-laba.
+446 $1 beristirahat dengan tenang di sini.
+447 Terasa udara hangat berembus dari dalam.
+448 Ini pasti sudah lama sekali ada di sini.
+449 Apa yang mereka buat di tungku ini?
+450 Agak berbau anggur. Ada sobekan catatan di sini.|"Pakai Gretoma dan Wortel untuk..."
+451 Kalau muncul pilihan "Jual", tekan <×] untuk membuka tokomu sendiri.
+452 Perahu siapa ini?
+453 Apa $1 memakai ini untuk percobaannya?
+454 Baru dicat... Bohong!
+455 Meja yang manis.
+456 Rak yang manis.
+457 Sepertinya ada sesuatu di dalamnya...
+458 Bagaimana ini bisa menyala?
+459 Meja sederhana. Pasti Takakura yang membawanya.
+460 Peti kecil.
+461 $1 yang membawa peti ini.
+462 Ranjang yang empuk dan nyaman.
+463 Ini dulu ranjang $1.
+464 Dapur berukuran sedang. Kamu bisa memasak di sini.
+465 Taplak meja ini selera $1.
+466 Ada piring untuk tiga orang di sini.
+467 Dapur besar yang bagus. Kamu bisa membuat hampir apa saja di sini. Tergantung yang memasak.
+468 Ada tulisan anak kecil di sini.
+469 $1 membeli baju lagi.
+470 Pot mahal yang kamu beli dari Van. Ada secarik kertas tertempel.|"Coba buat hidangan penutup dengan Jeruk."
+471 Karya seni yang kamu dapat dari Cody.
+472 Air untuk hewan-hewan.
+473 Tempat minum yang dangkal untuk unggas.
+474 $1 yang membawa pemutar piringan hitam ini. Kamu bisa memutar [Rekaman] di sini.
+475 $1/Masukkan [Susu] untuk membuat [Keju].
+476 $1/Masukkan [Susu] untuk membuat [Mentega].
+477 Mesin ini menghasilkan listrik untuk pertanian.
+478 Pemerah Otomatis/Mesin ini memerah sapi secara otomatis untukmu.
+479 Susu dari pemerah otomatis didinginkan di sini.
+480 Susu di dalam tangki dimasukkan ke kaleng di sini.
+481 Di sini kamu bisa memeriksa apakah sapi bisa diperah.
+482 [$1] mekar di sini.
+483 [$1] tumbuh di sini.
+484 Ada [$1] di sini.
+485 Kamu tidak bisa turun di sini.
+486 Catatan Takakura/Pengaturan
+487 Hewan/Tanaman/Usaha
+488 Sapi/Domba/Ayam
+489 Merawat sapi/Memerah/Jenis
+490 Merawat domba/Mencukur
+491 Merawat unggas/Telur/Jenis
+492 Menanam/Merawat tanaman/Memanen
+493 Mengirim/Memesan/Menjual
+494 (Makanan)/Sapi makan [$1]. Kalau [$1] di tempat pakannya habis, isi lagi.|Kalau setengah hari berlalu dan pakannya tidak berkurang, sapinya tidak makan dan harus disuapi.|Kamu bisa menambah [$1] dengan memotong rumput. Ambil dari mesin pakan di <$2].|(Merumput)/Saat cuacanya bagus, sebaiknya hewanmu dilepas di luar.|Itu mengurangi stres dan menyehatkan. Untuk memindahkan sapi, dorong ke arah yang kamu mau. Tapi jangan dilepas saat hujan.|Kalau ada rumput di padang, sapi akan memakannya, jadi tidak perlu pakan.|(Melahirkan)/Kalau punya sapi dan kamu memesan Ramuan Ajaib, sapimu mungkin akan bunting.|Sekitar 18 hari kemudian anaknya lahir. Selama kira-kira 10 hari dia tinggal di Tenda Anak Sapi.|Selama itu dia hidup dari susu.|(Sakit)/Kalau terlalu stres atau lapar, sapi bisa jatuh sakit.|Kalau sakit, pakai [$3]. [$3] cuma manjur sekali sehari.|Bisa sembuh dalam sehari, tapi yang parah perlu tiga kali atau lebih. Kalau dibiarkan bisa mati, jadi awasi kesehatannya.|Supaya tetap sehat, belai sapimu, sikat, dan ajak bicara untuk tahu perasaannya.|(Kedekatan)/Sapi yang bahagia butuh kedekatan. Sikat dan mandikan mereka.|Sapimu pasti senang. Membelai mereka juga bagus. Tapi jangan bangunkan mereka saat tidur.
+495 Sapi betina bisa diperah sekitar 40 hari setelah melahirkan. Tapi sebelum melahirkan cuma bisa beberapa hari.|Untuk memerah, dekati sapi dari samping lalu perah dengan tangan atau [$1].|Jumlah dan mutu susunya tergantung kondisi sapi, jadi jaga supaya mereka sehat dan bahagia.
+496 Yang bisa kubeli:/Sapi Normal/Sapi Star|Sapi Brown/Sapi Marble/di kota.|Susu tiap jenis berbeda-beda, dan ada yang lebih cocok untuk diolah.
+497 (Makanan)/Domba makan [$1]. Kalau [$1] di tempat pakannya habis, isi lagi.|Kalau setengah hari berlalu dan pakannya tidak berkurang, dombanya tidak makan dan harus disuapi.|=|=|Itu mengurangi stres dan menyehatkan. Untuk memindahkan domba, dorong ke arah yang kamu mau. Tapi jangan dilepas saat hujan.|Kalau ada rumput di padang, domba akan memakannya, jadi tidak perlu pakan.|(Sakit)/Kalau terlalu stres atau lapar, domba bisa jatuh sakit.|=|=|Supaya tetap sehat, belai dombamu, sikat, dan ajak bicara untuk tahu perasaannya.|(Kedekatan)/Domba yang bahagia butuh kedekatan. Sikat dan mandikan mereka.|Dombamu pasti senang. Membelai mereka juga bagus. Tapi jangan bangunkan mereka saat tidur.
+498 Pakai [$1] untuk mendapat [$2] dari domba. Setelah dicukur, [$2] tumbuh lagi sekitar 10 hari.|Mutu [$2] tergantung kondisi dombanya, jadi selalu jaga kesehatan dan kebahagiaannya.
+499 (Makanan)/Ayam makan [$1]./Kalau tempat pakannya kosong, isi lagi.|Aku bisa membeli [$1] di kota. Semua ayam makan dari satu tempat pakan.|(Melepas di luar)/Saat cuacanya bagus, sebaiknya ayammu dilepas di luar.|Di luar mereka mencari makan sendiri dan jadi lebih bahagia dan sehat. Tapi jangan dilepas saat hujan.|(Sakit)/Kalau terlalu stres atau lapar, ayam bisa jatuh sakit.|Kalau sakit, pakai [$2]. [$2] cuma manjur sekali sehari.|=|Supaya tetap sehat, belai ayammu dan ajak bicara untuk tahu perasaannya.
+500 Ayam betina yang sehat bertelur kira-kira satu [$1] sehari. Kalau kamu juga punya ayam jantan,|kamu mungkin dapat [$2] juga. Taruh [$2] di <$3] dan telurnya akan menetas.
+501 Aku bisa membeli ayam betina dan jantan di kota.
+502 (Benih)/Ada banyak jenis benih, dan masing-masing harus ditanam pada waktu tertentu|dan di jenis tanah tertentu. Kalau benihnya kamu periksa, kamu bisa tahu tanah dan musim terbaiknya.|(Tanah)/Tanah di sini makin jauh dari rumahmu makin bagus.|Ladang yang paling besar paling subur.|(Musim)/Sebaiknya tanam benih secepatnya begitu musimnya cocok.|Kalau musimnya habis sebelum panen, tanamannya akan layu.|(Perhatian)/Jangan menanam benih di sebelah pohon. Nanti layu.
+503 Setelah menanam benih, kamu harus menyiramnya. Siram lagi kalau tanahnya kering. Setelah panen tidak perlu disiram.|Pohon tidak perlu disiram. Ingat juga, banyaknya air yang bermanfaat ada batasnya.
+504 Buah dan sayur bisa dipanen beberapa waktu setelah bunganya mekar. Umbi-umbian bisa dipanen|saat bunganya layu. Pohon tumbuh tinggi dan berbuah banyak saat musimnya.|Kalau buahnya sudah siap dipetik, goyangkan pohonnya lalu pungut buah yang jatuh.
+505 Kamu bisa mengirim [Susu], [Telur], [Hasil Panen], dan [Benih]. Untuk mengirim, periksa|<$1] di <$2], lalu pindahkan barang dari ranselmu ke peti, atau langsung masukkan saja.
+506 Kalau ada yang ingin kamu titip beli di kota, tulis di Formulir Pesanan di <$1].|Ingat, bangunan perlu waktu untuk didirikan setelah dipesan.
+507 Kalau mau menjual sesuatu yang tak bisa kujual di kota, masukkan ke ransel dan jual sendiri.|Untuk membuka toko sendiri, pergi ke tanah kosong di dekat <$1]. Orang yang lewat mungkin membeli barangmu.
+508 Keluarkan $1?
+509 Ranselmu tidak cukup tempat.
+511 Ambil berapa?
+512 Kamu memasukkan $1ke ranselmu.
+513 Tombol Kandang/Memindahkan semua hewan kembali ke kandang.
+514 Pindahkan semua hewan ke kandang?
+515 Tombol Padang Rumput/Memindahkan semua hewan ke padang rumput.
+516 Pindahkan semua hewan ke padang rumput?
+517 Boneka yang kamu beli dari Van.
+521 Ganti baju?
+523 $1/<$1] mengubah sampah menjadi [$2].|Persediaan sekarang: $3 [$2].
+524 Perlu lebih banyak sampah.
+525 "Kamu... menang..."
+526 "Kamu.../hebat juga...
+527 "Sudah kubilang jangan kembali..."
+528 "Pergi./Atau..."
+529 "Kamu pikir kamu siapa?/Kamu mengganggu tidurku!"
+531 "Aaap... appaa.../......kamuu........"
+532 Cairan itu kelihatan aneh...
+533 Cairan di dalamnya bergerak...
+534 "Akan kukabulkan keinginanmu./Jadi jangan pernah kembali!"

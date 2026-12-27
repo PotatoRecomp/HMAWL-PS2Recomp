@@ -1,0 +1,228 @@
+0 Ap--?!
+1 O-oh, kamu rupanya. Jangan bikin kaget begitu.
+2 Oh, ini? Dulu sekali kupakai untuk operasi. Mata pisaunya lumayan, kan?
+3 Sudah tak kupakai lagi. Tapi tetap kuasah tiap hari.|Tapi apa gunanya alat sebagus ini kalau tidak dipakai?|Nih, ambillah. Mungkin nanti berguna. Ayo, ambil.
+4 Sampai jumpa.
+5 Hei?!|Kamu tidak apa-apa??
+6 Jadi, kamu sudah sadar?
+7 Kamu kelelahan. Untung kamu pingsan di dekat rumahku.|Jangan khawatir. Kamu sudah baik-baik saja. Aku dokter. Percayalah.
+8 Oh, hampir lupa. Mungkin kamu sudah tahu, tapi... aku baru pindah ke sini. Salam kenal.
+9 Aku ada urusan, jadi tak bisa menjagamu lagi. Tapi hati-hati di jalan pulang, ya?
+10 ...Aku turut berduka...
+11 Tak kusangka orang yang jauh lebih muda dariku pergi lebih dulu...
+12 Hei $1, bagaimana kalau satu lagu untuk $2?
+13 Sudah hampir waktunya tidur...
+14 Hei, kubilang aku mau tidur. Bukankah kamu sebaiknya pulang?
+15 Aku mau tidur.
+16 Sebentar lagi aku harus pergi...
+17 Nah, aku mau keluar. Kamu sebaiknya pulang.
+18 Nah, sampai jumpa.
+19 Hei, ke sini sebentar.
+20 Hei! Di sini.
+21 Kamu tak punya apa-apa, ya?
+22 Hari ini sudah habis terjual?
+23 Kalau sudah habis, kenapa tidak tutup saja tokonya?
+24 Oh, aku cuma lihat-lihat.
+25 Barangmu tidak banyak, ya?
+26 Soal $1 ini... Harganya berapa?|=
+27 Hmm... Lumayan juga. Kubeli.
+28 Sudah kuduga... Ya sudah, kubeli.
+29 Jangan bawa barang yang tidak bisa dijual!
+30 $1 ini harganya berapa?|Untuk kamu, $2G./Harganya $3G/Ini tidak dijual.
+31 Hari ini aku tak beli apa-apa lagi.
+32 Halo, aku Dr. Hardy. Salam kenal.
+33 Hari ini aku kurang enak badan... Dokter kok sakit... Menyedihkan, ya...?
+34 .Maaf, bisa tinggalkan aku sendiri?
+36 Ada perlu apa?...
+37 Hari ini sebaiknya jangan ajak aku bicara.
+38 Belakangan ini aku gampang kesal.
+40 Hei, ada apa?
+42 Ada apa ke sini jam segini?
+43 Oh, barangmu bagus juga. Untukku?
+44 Sebenarnya tidak boleh, tapi... Terima kasih.
+45 Hmph. Padahal aku sudah berharap.
+46 Barangmu bagus juga. Kamu tahu apa yang kusuka...?
+47 Aku suka yang seperti itu. Tolong diingat.
+48 Aku tidak suka itu.
+49 Sebagai dokter aku selalu bilang jangan pilih-pilih makanan, tapi aku benci itu.
+50 Aku tidak suka yang seperti itu. Ingat itu.
+51 Aku tidak tertarik pada yang seperti itu.
+52 Benda apa itu?
+53 Tak ada yang lebih menarik?
+54 Hmm... Anak yang sangat sehat. Ya, tak ada masalah sama sekali.
+55 Anak yang berani. Biasanya mereka menangis melihat wajahku, lho.
+56 Wajahnya tampak cerdas.
+57 Wajahnya tampak nakal.
+58 Wajahnya tampak lembut.
+59 Kebanyakan anjing menggonggong melihat wajahku, tapi...|Yang ini sopan juga.
+60 Anjing itu kelihatannya cukup sehat.
+61 Tentu saja, hewan bukan keahlianku.
+62 Kucing sepertinya tak keberatan denganku, jadi aku suka mereka.|Ya, ya. Lucunya.
+63 Kucing itu kelihatannya cukup sehat.
+64 Kesehatan ayammu harus kamu pantau sendiri.
+65 Aku tidak mengobati anak ayam.
+66 Kurasa dia tidak sakit, tapi aku ini dokter manusia, bukan dokter hewan.
+67 Kesehatan bebekmu harus kamu pantau sendiri.
+68 Apa itu?
+69 Benar-benar tak ada gunanya menunjukkan yang seperti itu padaku.
+70 Ini hasil tanammu? Kelihatannya enak.
+71 Kamu mau membaginya denganku?
+72 Begitu, begitu... Tentu saja, aku mau.
+73 Begitu. Jadi kamu orang yang seperti itu, ya?
+74 Itu organik, kan?
+75 Susu? Langsung dari pertanian?|Pasti segar sekali.
+76 Susu itu pasti enak sekali.
+77 Keju itu buatanmu?|Kelihatannya enak.
+78 Kamu tahu, keju yang bagus cocok dengan makanan apa saja.
+79 Keju baik untuk tubuh, jadi makanlah sepuasnya.
+80 Mutu telur ayam berubah tergantung cara ayamnya dipelihara.
+81 Telur mengandung kolesterol, jadi jangan makan terlalu banyak.
+82 Itu tanaman liar dari sekitar sini? Rasanya bisa lezat sekali.
+83 Tanaman liar di sini termasuk makanan istimewa. Sekali cicip, langsung ketagihan.
+84 Ini masakanmu? Kelihatannya lezat...
+85 Kelihatannya enak, tapi aku lebih suka masakan ikan. Ingat itu.
+86 Ada apa dengan sabit itu? Kelihatannya susah dipakai...
+87 Entah dari mana kamu gali benda itu, tapi kelihatannya tidak begitu tajam...
+88 Bagaimana sabitnya?|Aku suka./Tidak kupakai./Mau kukembalikan.
+89 Oh, baguslah. Memang cukup tajam, kan.
+90 Apa? Padahal sudah berbaik hati kuberikan?
+91 Begitu... Yah, kalau tidak perlu ya tidak perlu. Suatu hari nanti kupakai untuk operasi...
+92 Jangan ayun-ayunkan sabit begitu. Nanti terluka. Tentu saja akan kuobati, tapi...
+93 Pakailah sabit itu untuk memotong rumput. Untuk itulah kuberikan padamu.
+94 Mau apa kamu dengan sabit itu?
+95 Jangan lari sambil memegang sabit. Nanti terluka. Tentu saja akan kuobati, tapi...
+96 Jadi itu yang kamu pakai memerah sapi, ya? Kalau ada yang untuk manusia, para ibu pasti terbantu, bukan?
+97 Mesin yang hebat...
+98 Alat cukur, ya? Aku tidak memerlukannya.
+99 Kalau mau memakai alat cukur, datangi orang yang punya rambut.
+100 Kamu mau memakai alat cukur sebesar itu di kepalaku?
+101 Apa, kamu mau mencukur kulit kepalaku?
+103 Bisa tunjukkan yang sedikit lebih menarik?
+104 Itu batu yang sangat langka. Bisa dijual mahal.
+105 Batu yang unik.
+106 Kudengar beberapa rumput liar di sini punya khasiat misterius. Kapan-kapan mau kuteliti.
+107 Rumput liar di sini tidak bisa dimakan, tapi mungkin ada gunanya.
+108 Itu piringan hitam. Jarang ada di sini.
+109 Itu bukan untuk dilempar, lho.
+110 Apa itu? Baunya benar-benar khas.
+111 Untuk memasak mungkin agak terlalu kuat.
+112 Hmm? Hmmmm??|Bunyinya bagus.
+113 Gendang yang bagus sekali.
+114 Bukankah itu medali milik Wally?
+115 Medali seperti itu tak banyak gunanya di pertanian.
+116 Wah, kalung... Kamu memberikannya untukku?
+117 T-terima kasih... Tapi maaf, harus kutolak. Aku yakin sebentar lagi kamu bertemu orang yang baik...
+118 Heh heh. Cuma bercanda.
+119 Kalungnya cantik.
+120 Aku dokternya Romana, tapi nenek itu keras kepala sekali... Menyuruhnya minum obat susahnya setengah mati.
+121 Aku jauh lebih suka merawat Romana di sini daripada di rumah sakit kota yang selalu kewalahan.
+122 Kamu tahu dokter di Mineral Town? Dia salah satu temanku, lho.
+124 Bagaimana kabarnya, ya. Katanya dia menemukan gadis yang dia suka di Mineral Town.|Bagaimana kelanjutannya, ya? Dia dokter yang terampil, tapi soal begitu agak terlambat.|Banyak yang kuajarkan padanya, tapi kami tak sempat bicara soal perempuan. Semoga dia baik-baik saja.
+125 Kudengar pemilik pertanian di Mineral Town serakah sekali.
+126 Kudengar pemilik pertanian di Mineral Town cukup disukai di kotanya.
+127 Kudengar $1 sudah menamatkan pekerjaan ladangnya. Apa maksudnya "tamat", ya...
+128 Kudengar pemilik pertanian di Mineral Town merawat hewannya dengan sangat baik. Kalau kamu?
+129 Kudengar pemilik pertanian di Mineral Town menggali banyak lubang. Tambang tua itu tak ada dasarnya, lho.
+130 Katanya pemilik pertanian di Mineral Town jago memancing. Apa dia sudah jadi pemancing ulung, ya.
+131 Kudengar $1 dari Mineral Town sudah berjalan satu juta langkah. Terus kenapa?
+132 Kudengar Pertanian $1 di Mineral Town sudah berjalan 50 tahun. Lama sekali.
+133 Katanya pemilik pertanian di Mineral Town mengabaikan pekerjaannya dan memancing terus.
+134 Tidak semuanya harus diubah jadi emas. Oh, bukan kamu. Maksudku Pertanian $1.
+135 Katanya pemilik pertanian di Mineral Town punya tiga pondok.
+136 Kudengar di Mineral Town ada pandai besi yang membuat alat luar biasa. Mungkin dia mau membuatkanku pisau bedah...
+137 Makanan darimu enak sekali. Silakan beri aku lagi kapan saja.
+138 Makanan darimu parah sekali. Jangan lagi, terima kasih.
+139 $1 darimu waktu itu lumayan. Tapi tidak sebaik hasil panen Vesta.
+140 $1 darimu waktu itu cukup enak. Aku mau lagi kalau ada.
+141 $1 darimu luar biasa. Bahkan lebih enak dari hasil panen Vesta. Tapi tolong jangan bilang dia.
+142 $1 darimu persis seperti yang kusuka. Aku suka sekali yang berair seperti itu.
+143 Susu darimu lezat. Susu segar memang terbaik. Tapi sepertinya perutku jadi mulas.
+144 Susu darimu lezat. Tapi mungkin bagus juga kalau dijadikan keju.
+145 Susu darimu luar biasa lezat. Sapi-sapimu pasti bahagia sekali.
+146 Susu darimu enak, tapi mungkin agak terlalu kuat untukku.
+147 Susu darimu baunya agak tidak enak.
+148 Keju darimu luar biasa. Aku mau lagi.
+149 Keju itu baunya agak aneh. Kurasa perlu dibiasakan dulu.
+150 $1 darimu persis seperti yang kusuka.
+151 Makanan itu cukup enak.
+152 Tanaman liar darimu rasanya agak unik. Tapi aku suka yang seperti itu.
+153 Tanaman liar darimu enak sekali.
+154 Wajahmu belakangan ini berubah. Kamu tampak seperti petani sejati.
+155 Orang-orang bilang tanganmu dingin untuk bertanam.
+156 Semua orang suka masakanmu. Mungkin kamu sebaiknya jadi koki?
+157 Belakangan ini kamu tampak lebih berwibawa, seperti petani sejati.
+158 Kamu bekerja keras di ladang. Kelihatan dari tanganmu.
+159 Kurasa kamu makin pandai memasak. Kudengar masakanmu enak.
+160 Sudah terbiasa hidup di pertanian? Kamu tampak lebih santai dari dulu.
+161 Bagaimana pekerjaan di ladang? Sepertinya kamu sudah terbiasa.
+162 Masakmu makin pandai? Pasti sekarang sudah terbiasa.
+163 Ada apa? Kurang enak badan?|Aku baik-baik saja./Perutku keroncongan./Aku gampang pusing.
+164 Oh, baguslah.
+165 Kamu punya makanan? Coba makan tanaman liar. Itu cukup membantu.
+166 Tidak bisa begitu. Kamu perlu istirahat yang cukup. Makan dan tidur yang baik, nanti juga pulih.
+167 Tubuh manusia itu luar biasa. Kalau perlu tidur, makan, atau istirahat, tubuhmu akan memberi tahu.|Kalau itu terjadi, dengarkan tubuhmu. Kalau kamu abaikan, suatu hari dia akan berhenti bekerja.
+168 Orang jadi lelah kalau lapar. Kalau sedang bekerja, pastikan kamu makan dengan benar.
+169 Mata kiriku mengganggumu? Mungkin kapan-kapan kuceritakan.
+170 Meja di sini besar sekali, ya? Dulu kupakai untuk operasi.
+171 Dokter juga pergi ke bar. Oh, minuman yang dijual di sini baik untuk kesehatan. Kujamin.
+172 Kalau rasanya tak bersemangat atau lelah, coba minum sesuatu di tempat ini.
+173 Kusarankan Stone Oil, tapi mungkin agak terlalu keras untukmu.
+174 Yang paling pas harganya di sini Moon Trip. Namanya saja sudah indah.
+175 Kalau perlu obat, beli dari Van. Obat yang dia jual itu|racikanku sendiri, lho.
+176 Jaga kesehatanmu.
+177 Silakan lihat-lihat bonsaiku.
+178 Kadang aku harus mendatangi rumah pasien.
+179 Aku sedang mengunjungi pasien.
+180 Bagaimana badanmu? Jangan terlalu memaksakan diri.
+181 Sayang sekali kami tak bisa menyelamatkan Nina. Kita harus pastikan Galen berumur panjang.
+182 Bagaimana badanmu? Kalau datang ke rumahku, paling tidak aku bisa memberi saran kesehatan.
+183 Aku ke sini untuk memeriksa Romana. Tapi melelahkan juga. Perjalanannya jauh.
+184 Di sini banyak orang aneh, jadi aku tak terlalu mencolok. Iya, kan?
+185 Lihat apa kamu? Jangan menilai orang dari penampilannya.
+186 Di cuaca sepanas ini kamu harus menjaga kesehatan.
+187 Panas sekali...
+188 Bagaimana badanmu? Tidurmu cukup?
+189 Di musim ini banyak sekali makanan enak. Tapi hati-hati jangan kekenyangan.
+190 Dingin. Hati-hati jangan sampai masuk angin.
+191 Kakiku kedinginan...
+192 Begitu... Tapi tolong, jangan sekarang.
+193 Hmm. Begini...
+194 Apa mata ini memang sejelek itu?
+195 Ini? Hmm... Hubunganku dengan mata ini dimulai sudah lama sekali.
+196 Dulu sekali, aku punya pasien dengan penyakit menular yang parah.
+197 Waktu itu dokter tertular penyakit pasiennya bukan hal yang aneh.
+198 Keadaannya parah sekali waktu dia datang padaku. Aku sempat berpikir untuk menyerah.|=|Umurnya sama persis dengan putriku.
+199 Dia terlalu muda untuk mati.|Kuputuskan melakukan apa pun yang kubisa untuk menyelamatkannya. Dan aku berhasil.
+200 Tapi mataku direnggut penyakit itu.
+201 Hmm?
+202 Oh, mungkin memang kurang enak dilihat. Tapi sebenarnya aku cukup bangga. Itu harga yang kecil|untuk nyawa seorang gadis.
+203 Hei. Kamu...|Kamu kelihatan agak pucat.
+204 Biar kusuntik. Tak usah malu, anak muda.
+205 Yang begini tak boleh diabaikan! Tunggu!!
+206 =|Eh...|Kostum apa itu? Lepaskan.
+207 Hmmm?
+208 Oh! Hei!!
+209 Kamu tahu, waktu bekerja di kota aku memeriksa banyak pasien.|Sebagian anak-anak yang tumbuh dengan AC, akibatnya mereka tak bisa berkeringat dengan benar.|Kalau panas, kamu harus berkeringat supaya tubuh bisa mengatur suhunya. Terlalu dingin juga tidak baik.
+210 Galen dan Nina sama-sama sehat, tapi mereka sudah berumur.|Tiap kali ke sini aku selalu menyempatkan diri menengok mereka.
+211 Katanya dulu sekali Romana bermain piano.|Sudah kucoba membujuknya main lagi. Itu baik untuk pikirannya. Tapi dia selalu menolak. Benar-benar, deh.
+212 Kucing-kucing di sini lucu, ya? Aku pernah terpikir membawa pulang seekor, tapi pasti dia tak suka.|Mungkin dia belum pernah keluar rumah sama sekali.
+213 Nenek itu tak mau mendengar sepatah kata pun dari dokternya. Andai saja kamu bisa melakukan sesuatu.
+214 Nenek itu bilang dia akan hidup lebih lama dariku. Menurutmu bagaimana?|Tidak, tak usah dijawab. Orang yang tidak menurut pada dokternya biasanya tidak panjang umur.
+215 Aku memang dokter pribadi Romana, tapi kalau ada keluhan, temui aku kapan saja.
+216 Kamu tahu, tiap kali ke sini aku berpikir ingin tidur di ranjang seperti itu, sekali saja.
+217 Taman di sini terawat sekali. Sebastian itu memang terampil.
+218 Taman ini cantik, tapi jalan ke sini berat. Kenapa orang kaya selalu mau tinggal di tempat setinggi ini?
+219 Kudengar dua kakek kembar itu dulu lahir menempel satu sama lain.|Bagaimana ya cara memisahkan mereka sebagus itu. Sebagai dokter, aku penasaran sekali.
+220 Katanya dulu mereka menguji kembang api di sini. Tapi itu sudah lama sekali.
+221 Kakek-kakek yang tinggal di sini sehat walafiat. Mereka tak gampang tumbang.
+222 Apa? Ada perlu?|Kalau tidak, pergilah. Hari ini aku tak mau bicara dengan siapa pun.
+223 Ada apa? Kamu sakit?|Kalau sehat, pergilah. Hari ini aku tak mau bicara dengan siapa pun.
+225 Sejak Nina meninggal, keadaan Galen memburuk. Aku khawatir.
+226 Kakek itu bersemangat kalau bicara soal bonsai, tapi keras kepala sekali. Yah, aku juga sih...
+227 Tiap kali ke makam, aku teringat betapa tak berdayanya dokter. Kurasa kamu tak akan mengerti.
+228 Nina juga pernah membantumu? Ya, dia orang yang baik...
+229 Kalau kamu ikut merawat makamnya, dia pasti senang.
+230 Kamu tahu, waktu aku berziarah kemarin, rasanya aku mendengar jeritan perempuan.
+231 Memandang laut seperti ini selalu membuatku tenang. Kalau kamu?
+232 Pernah terpikir pergi sampai ke seberang laut ini? Berenang, tentu saja.
+233 Bonsai Galen mengesankan sekali. Tapi punyaku lebih bagus lagi. Kapan-kapan kutunjukkan.

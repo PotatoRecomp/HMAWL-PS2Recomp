@@ -1,0 +1,189 @@
+0 Oh, halo.
+1 Oh iya.|Kalau cuacanya sebagus ini, cucian cepat sekali kering. Aku suka.
+2 Oh, entahlah.|Sejak Hugh punya teman main seumuran, sepertinya tiap hari dia pulang penuh lumpur.|Anak kami laki-laki jadi tidak masalah, tapi anakmu kan perempuan.. Jangan sampai dia terluka.
+3 Benar juga, ya. Hi Hi Hi.
+4 Betul.|Tak ada mobil seperti di kota, jadi asal tahan sedikit repot, lingkungannya bagus sekali.
+5 Oh, kasihan suamimu. Hi Hi Hi.
+6 Ya, dulu dia pelari maraton, jadi dia ingin anak kami mengikuti jejaknya dan jadi atlet profesional.
+8 Oh, sudah selesai membuat makan malam?
+9 Aku juga belum.
+10 Ya, mungkin aku coba juga untuk keluargaku.
+11 Wah, baik sekali kamu. Hi Hi Hi.
+12 Senang mengobrol denganmu. Nah, sampai nanti.
+13 Suamiku latihan terus dengan Hugh, jadi baju dan handuk cepat sekali habis...
+14 Tidak, dia masih serba bergantung padaku. Andai dia lebih dewasa sedikit.|Kalau soal itu, $1-mu sepertinya sudah pintar sekali.
+15 Yah, dia kan anak perempuan. Tapi lucu, kan? Hi Hi Hi.
+16 Betul. Hi Hi Hi.
+18 Ya. Sepertinya dia malah lebih bersemangat daripada Hugh.
+21 Les? Menurutku tidak begitu perlu.|Kalau dibiarkan berkembang sendiri, kemampuan anak itu tak terbatas. Tak perlu semuanya ditentukan sedini itu.
+22 Omong-omong, sudah menyiapkan makan malam?
+24 Kalau begitu, sebagai terima kasih untuk waktu itu, bawalah sedikit masakanku.
+25 Sama-sama. Semoga saja kamu suka.
+26 Oh, begitu? Hi Hi Hi.
+27 Aku juga. Sampai nanti.
+28 =|=|Suamiku latihan terus dengan Hugh, jadi baju dan handuk|cepat sekali habis, aku mencuci terus-terusan.
+29 Oh, hari ini sudah habis terjual? Ya sudah...
+30 Kalau memang tak ada, apa boleh buat.
+31 ...Hmm... Barangnya sedikit, ya?
+32 =|Untuk kamu, $2G./Harganya $3G./Ini tidak dijual.
+33 Sungguh?! Lumayan murah.
+34 Yah, baiklah...
+35 Oh, begitu... Kalau begitu tidak jadi...
+36 Aku mau $1 itu, tapi berapa harganya?|=
+37 Aku sedang berpikir mau masak apa untuk makan malam.
+38 Oh, $1. Bagaimana pertaniannya? Aku selalu mencari susu enak, asal harganya terjangkau.
+41 Oh, selamat datang.
+42 Astaga! Itu salah satu kesukaanku! Boleh untukku?
+43 Oh, baik sekali! Hi Hi Hi! Terima kasih banyak.
+44 Oh... Begitu...
+46 Aku lemah terhadap yang seperti itu. Boleh... untukku?
+48 Maaf. Aku benar-benar tidak suka itu.
+49 Aku kurang suka yang seperti itu. Maaf.
+50 Maaf. Aku tidak begitu suka yang seperti itu.
+51 Dari mana kamu dapat itu?
+53 Mau kuramal nasib $1?
+54 Hmm... Ah!|Hmm... Ummmhmmm... Begitu...|Anak ini cerdas dan lembut. Ya, kulihat masa depannya cerah.
+56 Ya, kulihat masa depannya cerah.
+58 =|=|Kurasakan bakat olahraga yang luar biasa. Anak ini akan sehat dan lincah. Tapi mungkin agak liar...
+60 Anak ini pasti akan sehat.
+62 =|=|Rasa ingin tahu anak ini tak terbatas. Kurasakan minat besar pada banyak hal. Tapi mungkin kurang mandiri...
+64 Menarik melihat seperti apa dia kalau sudah besar.
+65 Oh, anjing kecil yang lucu.
+66 Ya.|Wajah anjing ini cukup tampan.|Masa depannya cerah.
+67 Anjing yang lucu.
+68 Kucing yang lucu.
+69 Hmmm...|Telinga kucing ini runcing dan hidungnya basah... Masa depannya cerah.
+71 Buatku wajah semua ayam sama saja, jadi tidak bisa kuramal.
+72 Buat apa aku meramal nasib bebek?
+73 Itu semacam benih, ya?
+74 Kalau sudah panen, beri aku sedikit, ya.
+75 Itu hasil tanammu sendiri? Boleh untukku?
+76 Sungguh?! Terima kasih. Ternyata tak ada ruginya bertanya...
+77 Oh, begitu. Tentu saja. Mau dijual, kan?
+78 Mungkin nanti kubeli.
+79 Buah dan sayuran segar itu enak, ya?
+80 Itu susu dari pertanianmu? Boleh untukku?
+81 Susu segar memang enak.
+82 Keju itu buatan pertanianmu, kan? Boleh untukku?
+84 Mentega itu buatan pertanianmu, kan? Boleh untukku?
+85 Enak sekali dioles di roti.
+86 Itu telur ayammu? Boleh untukku?
+87 Suamiku suka telur, soalnya.
+88 Tanaman liar yang tumbuh berubah mengikuti musim.
+89 Oh, masakan itu buatanmu? Kelihatannya enak.
+90 Kamu pandai memasak, ya.
+92 Jangan tunjukkan itu terus. Aku jadi lapar...
+93 Cangkul yang aneh...
+94 Cangkul itu sudah cukup tua, ya?
+95 Cangkul itu masih baru, ya.
+96 Aku tidak tahu apa-apa soal cangkul.
+97 Kelihatannya cangkul biasa.
+98 Bentuk sabitnya aneh.
+99 Sabit yang aneh...
+100 Sabit itu masih baru, ya?
+101 Aku tidak tahu apa-apa soal sabit.
+102 Kelihatannya sabit biasa.
+103 Penyiram itu kamu pakai tiap hari untuk tanamanmu, kan?
+105 Apa pun itu, sudah cukup tua.
+106 Oh, alat cukur itu mengingatkanku pada masa lalu.
+107 Dulu Wally memakainya untuk memotong rambut Hugh.
+108 Alat cukurmu bagus.
+109 Oh, untuk mencukur domba. Begitu.
+110 Aku kurang tahu soal alat.
+111 Ada yang istimewa dari itu?
+112 Wah, batunya cantik. Boleh untukku?
+113 Wah! Baik sekali! Mungkin kujadikan liontin.
+114 Pelit.|O-oh, aku tidak bilang apa-apa.
+117 Aku suka sekali mendengarkan musik. Tapi suamiku sepertinya tidak tertarik.
+118 Itu semacam bumbu? Baunya agak aneh.
+119 Itu dipakai untuk masakan apa?
+120 Itu bukannya medali yang dulu dimiliki suamiku?
+121 Itu salah satu kenangan suamiku.
+122 Kembang api? Itu buatan dua kakek aneh itu?
+123 Pasti cantik kalau dinyalakan.
+124 Bekerja di kota bisa menyenangkan, tapi kalau memikirkan suami dan anakku, aku yakin di sinilah tempat terbaik untuk kami.
+125 Meramal itu hobiku. Kapan saja akan kuramal nasibmu.
+126 Semoga Hugh bisa jadi atlet hebat seperti suamiku, Wally.
+128 Kalau dipikir-pikir, di kota ada orang bernama Rod yang mencari obat untuk istrinya yang sakit.|Kudengar dia keliling dunia mencarinya. Tapi pasti istrinya lebih ingin dia ada di sisinya...
+129 Kudengar petani di Mineral Town cukup kaya.
+130 Kudengar petani di Mineral Town terkenal sekali. Benar tidak, ya...
+131 Masih disebut petani tidak ya, kalau seharian menggali di tambang? Oh, aku cuma bicara soal Mineral Town...
+132 Kudengar $1 dari Mineral Town jago memancing.
+133 Kudengar petani di Mineral Town mengabaikan pertaniannya dan memancing terus. Masa sih?
+134 Kudengar petani di Mineral Town punya tiga pondok. Apa disewakan, ya.
+135 Kudengar di Mineral Town ada pandai besi yang membuat alat luar biasa.
+136 Pemberianmu waktu itu enak sekali. Aku mau lagi, kalau boleh.
+137 Pemberianmu waktu itu kurang enak.
+138 $1 darimu agak mengecewakan.
+140 $1 darimu enak sekali. Aku serius.
+141 Susu darimu terasa bergizi sekali.
+142 Susu darimu rasanya... Bagaimana, ya? Tidak seenak yang kuharapkan...
+143 Susu darimu lumayan.
+145 Susu darimu agak mengecewakan. Rasanya terlalu tajam buatku.
+146 Susu darimu rasanya agak tajam.
+147 Susu darimu enak, tapi mungkin lebih baik dijadikan keju...
+148 Susu darimu enak sekali.
+149 Susu darimu enak.
+151 Susu darimu kental dan lezat.
+152 Susu darimu paling enak yang pernah kuminum. Di kota tidak ada susu seperti itu.
+153 Susu darimu rasanya agak mengecewakan. Mungkin lemaknya terlalu banyak.
+154 Susu darimu lumayan enak. Tapi agak tajam.
+155 Susu darimu cukup enak. Tapi menurutku lebih baik dijadikan mentega...
+156 Susu darimu enak sekali. Tapi mungkin sedikit terlalu kental...
+157 Keju itu agak bau.
+158 Mentega itu agak bau.
+159 $1 darimu persis kesukaanku. Itu buatanmu sendiri?
+160 Masakan darimu lezat.
+161 Kamu bekerja keras, ya? Kata suamiku kamu petani yang hebat.
+162 Kamu pandai memasak. Semua orang bilang begitu.
+163 Sepertinya kamu mulai terbiasa dengan hidup di pertanian.
+164 Kata orang masakanmu enak.
+165 Suamiku atlet, jadi dia sangat menjaga kesehatannya. Tapi aku yang jadi repot.
+166 Wanita yang bekerja itu berat, lho.
+167 Mau kuramal nasibmu?
+168 Hmm… Ah!|=|Ada seseorang yang kamu suka, kan? Aku yakin orang itu juga menyukaimu. Kalau kamu berusaha, semuanya akan baik-baik saja.
+169 Oh, sayang sekali. Padahal aku cukup jago...
+170 =|=|Kamu berpikir mau mengubah sesuatu dalam hidupmu? Tenang. Masih ada waktu.
+171 Ramalanku sering terbukti, lho.
+172 Sekali-sekali keluar minum itu menyenangkan.
+173 Rasanya enak...
+174 Kapan-kapan datang lagi, ya. Akan kuramal nasibmu.
+175 Tinggal di sini cukup nyaman, tapi perjalanan ke kota lumayan melelahkan.
+176 Di musim ini hutannya sejuk dan enak sekali.
+177 Aku benci pergi ke kota di musim ini.
+178 Di musim ini ada bintang-bintang cantik di atas air terjun...
+179 Kami baru membicarakan dua kakek perancang kembang api itu.|Katanya Kassey dan Patrick pembuat kembang api terbaik di dunia.|Tapi suatu hari waktu menyalakan kembang api besar, ada kecelakaan dan mereka terlempar sampai ke sini.|Kira-kira berapa banyak yang benar, ya.
+180 Kami baru membicarakan Sebastian. Menurutmu dia pakai rambut palsu, tidak?
+181 Dengar... Ini soal Hugh... Sepertinya dia sedang masa pemberontakan.|Dia jarang bicara dan tidak mau mendengar kami. Menurutmu ini cuma sementara?
+182 Wanita itu suka mengobrol, lho.
+184 Aneh. Aku sudah melempar segala macam barang ke mata air di sini,|tapi Dewi Panen tidak muncul juga. Padahal sudah persis seperti kata legenda...
+185 Mungkin persembahanku kurang bagus...
+186 Karya seni Cody seperti menyatu dengan alam. Rasanya hampir hidup.
+187 Tiap kali di sini, rasanya ada tenaga mengalir dalam tubuhku.
+188 Nina itu orang baik, ya? Sekali-sekali aku suka mampir untuk berziarah.
+189 Kamu juga berziarah ke makamnya?
+190 Oh, aku sibuk sekali... Sekarang tidak dulu, ya.
+191 Kudengar $1 dari Mineral Town punya anjing yang jago menangkap cakram.
+192 Kudengar $1 dari Mineral Town punya kuda yang menang pacuan 10 kali.
+193 Festival ayam itu apa, ya... Oh, cuma kudengar petani dari Mineral town sudah menang 10 kali.
+194 Kudengar $1 dari Mineral Town sudah menang festival kuda 10 kali...
+195 Festival domba itu apa, ya... Cuma kudengar $1 dari Mineral town sudah menang 10 kali.
+196 $1 itu orang baik... Aku pasti merindukannya...
+197 $1, bisa mainkan lagu untuk kami?
+198 Aku mau tidur...
+199 Sudah waktunya aku tidur, jadi bisa tolong pulang?
+200 Selamat tidur.
+201 Sebentar lagi aku harus pergi...
+202 Aku harus pergi sekarang, jadi permisi dulu, ya...
+203 Dadah! (Sampai nanti, ya!)
+204 =|=|Ya, ini memang anak Lumina. Kurasakan keanggunan dan kelembutan alami.|Anak ini akan sukses di bidang yang sejarahnya panjang...
+205 Oh $1! Kamu suka musik, kan?|Yah, memang kita belum pernah membicarakannya.|Tapi kamu kelihatan seperti pencinta musik!|Nih, kuberi piringan hitam lagu pernikahan paling terkenal di kota.|Yah, cuma lagu instrumental, tapi...|Pasti membuat hatimu senang. Ini dia.♪
+206 Aku suka sekali musik. Membuat hatiku senang.
+207 Oh, selamat datang!♪
+208 Hei, kamu tahu cara membuat [Kue Stroberi]?|Beri tahu aku!/Aku tahu.
+209 Hi hi hi. Kamu suka yang manis-manis juga sepertiku, ya?♪|Tentu saja kuberi tahu. Catat, ya?|Kamu cuma perlu oven, [Stroberi], Susu, dan Telur, lalu jadi. Mudah, kan? Cobalah!♪
+211 Kalau [Kue Stroberi]-nya berhasil, aku harus mencicipinya, ya.
+212 Eh, kamu tahu resep [Es Krim]?|Tidak tahu/Aku tahu.
+213 Nah, biar kuberi tahu. Dengarkan baik-baik.|[Es Krim] dibuat dari [Susu Brown] dan [Susu Star].|[Susu Star] dari Sapi Star, dan [Susu Brown] dari Sapi Brown.|Enak sekali. Kamu harus coba.
+214 Oh, begitu. [Es Krim] memang enak, ya?|Itu hidangan penutup paling disukai nomor dua di antara gadis-gadis <Kota]♪. Omong-omong, nomor satunya [Kue Stroberi].
+215 Anakku Hugh juga suka sekali [Es Krim].

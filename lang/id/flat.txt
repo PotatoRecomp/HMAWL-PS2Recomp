@@ -1,0 +1,83 @@
+0 Mungkin dia cuma kesiangan?
+1 Salah satunya, kita harus mengumpulkan banyak "kebaikan"!
+2 "Kebaikan" itu apa, sih?
+4 Tidak, di sini tidak ada.
+5 Itu kebaikan?
+7 Ayo kita cari.
+8 Tidak ada sama sekali.
+10 ...Tidak ada.
+11 Ayo cari.
+16 Tidak, tidak ada.
+19 Horee! Iya.
+20 Ayo kita cari!
+21 ...Yaaah.
+22 Tapi dia masih belum datang. Apa tahun ini juga tidak datang, ya?
+23 ...Sayang sekali.
+24 Ayo kumpulkan lagi!
+25 Hore! Ayo!
+26 =|Aku belum pernah lihat Kurcaci Panen ini.
+27 Siapa itu?|Siapa itu?
+28 Oh, begitu!♥
+29 Aku Flak. Salam kenal.
+31 Iya, kandang!
+32 Ajak bicara sapimu, dan kalau menurutmu dia perlu diisolasi, ambil pagar isolasi di <$1].
+33 Semoga lahirnya selamat!
+34 Cepat!
+35 Iya!
+36 Cepat datang!♪
+37 Nama yang gagah!♪
+38 Salam kenal!♪
+39 Tenda anak sapi!♪
+40 Beri nama yang manis!♪
+41 =|Ke sini sebentar!
+42 Mereka berdua mulai bertengkar. Kacau sekali.
+43 Jangan bertengkar, dong!
+44 Sudah cukup!!
+45 Kalau [Bulu Biru] diberikan ke orang yang kamu suka, akan terjadi hal yang indah.|Tapi kalau disimpan salah satu dari mereka, tak ada hal indah yang terjadi!!
+46 Kita berikan ke $1 saja.
+47 Ranselmu penuh, $1.
+48 Supaya tidak hilang, kami taruh di <$1], ya!
+49 Aku berhasil!
+50 Apa kamu selalu bersama orang yang kamu suka, $1?
+51 Kami bahagia karena selalu bersama. [Bulu Biru] ini kami berikan untukmu, $1.
+52 Hentikan!!
+53 Kali ini tidak ada data baru.
+54 Sepertinya kali ini akan ada hal baru.
+55 Sepertinya sebentar lagi akan ada banyak hal baru.
+56 Nilai sambunganmu sekarang:♥.
+57 Nilai sambunganmu sekarang:♥♥.
+58 Nilai sambunganmu sekarang:♥♥♥.
+59 Nilai sambunganmu sekarang:♥♥♥♥.
+60 Nilai sambunganmu sekarang:♥♥♥♥♥.
+61 Nilai sambunganmu sekarang:♥♥♥♥♥♥.
+62 Sepertinya Ruby punya resep untukmu.
+63 Sepertinya Van akan membawa barang baru untukmu.
+64 Sepertinya kamu akan mendengar kabar tentang orang-orang.
+65 Mungkin kamu akan mendengar kabar tentang pertanian itu.
+66 Jangan lupa dilihat, ya!♪
+74 Kami sudah ada di sini sejak sebelum tempat ini ditinggali orang.
+75 Jangan ambil terlalu banyak makanan dari hutan, nanti kami tidak kebagian!
+85 Kami juga mau makan malam!
+95 Tapi dia tidak ada... Dewi Panen tidak ada di sini.
+96 Baiklah!
+99 Ayo!
+100 Jangan lupa menyimpan!.
+101 Ini hadiah karena kamu memberi begitu banyak "kebaikan" ke semua orang!
+102 Sepertinya kamu tertarik pada guci.
+105 Nak pernah tersangkut di dalam guci, lho. Heh.
+106 Hati-hati jangan sampai kamu juga jatuh ke guci, $1.
+107 Aku Kurcaci Panen yang baik, jadi tidak jatuh ke guci.♪
+108 Pak Guci menakutkan kalau marah...
+109 Nik sering dimarahi Pak Guci.
+110 Aku Kurcaci Panen yang baik, jadi tidak pernah dimarahi.♪
+111 Kamu berani, $1. Luar biasa!
+112 Pak Guci pun kewalahan menghadapimu, $1! Luar biasa!
+113 Karena sudah sejauh ini, semoga kamu menang! Maaf ya, Pak Guci...
+114 Yah, mimpi memang bisa jadi kenyataan, lho!
+115 Pak Guci tak pernah bohong!♪
+116 Aku kagum padamu, $1. Kamu mengalahkan Pak Guci!♪
+118 $1 mau anak perempuan!♪ Dengar itu, Pak Guci?|$1 menang!♪ Luar biasa!♪
+119 $1 mau anak laki-laki!♪ Dengar itu, Pak Guci?|=
+120 Takakura dan ayahmu akan sedih.|Iya, tapi aku berhenti./Aku tidak jadi berhenti.
+121 Ini perpisahan.
+124 Masih banyak pekerjaan menantimu.

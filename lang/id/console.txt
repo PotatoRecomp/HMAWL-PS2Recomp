@@ -1,0 +1,240 @@
+0 [$1] dipindahkan ke kategori yang benar.
+1 Kamu sudah punya banyak [$1]. Ranselmu tidak muat lagi.
+2 Ranselmu sudah memuat barang sebanyak mungkin. [$1] tidak bisa ditambahkan.
+3 Kamu tak bisa memegang barang saat berkuda.
+4 [$1] adalah barang dari kategori lain.
+5 [$1] di sini sudah banyak. Tidak bisa dipindahkan lebih banyak lagi.
+6 Isinya sudah penuh dengan barang. [$1] tidak bisa ditambahkan.
+7 Batalkan pesanan $1?
+8 Batalkan Ramuan Ajaib untuk $1?
+9 Batalkan Ramuan Ajaib antara $1 dan $2?
+10 Pesan Ramuan Ajaib untuk $1?
+11 Mau memesan $1?
+12 Batalkan pesanan $1?
+13 Pesan $1?
+14 Batal menjual $1?
+15 Jual $1 $2?
+18 {058}: $1 ($2)/{057}: $3 ($4)/Pasangan ini sudah benar?
+19 Pesan sapi yang mana?
+20 Kamu hanya bisa memesan jantan.
+21 Pesan ayam yang mana?
+23 Pesan alat yang mana?
+24 Pesan barang yang mana?
+25 Berapa banyak?/★Sekarang kamu punya $1.
+26 Pesan bangunan yang mana?
+27 Jual sapi yang mana?
+28 Jual domba yang mana?
+29 Jual ayam yang mana?
+30 Jual bebek yang mana?
+31 Pesan hewan yang mana?
+32 Mau memesan apa?
+33 Jual hewan yang mana?
+34 Banteng mana yang mau dipakai untuk Ramuan Ajaib?
+35 Mau dipakai pada sapi yang mana?/$1 ($2)
+36 Kamu tidak punya sapi betina.
+38 Sudah ada anak sapi lain yang akan lahir di waktu yang hampir sama. Tunggu sebentar lagi.
+39 Uangmu tidak cukup.
+40 $1 masih terlalu muda untuk punya anak.
+41 $1 sedang sakit, jadi tidak bisa bunting.
+42 $1 sedang bunting.
+43 $1 baru saja melahirkan. Beri dia waktu untuk beristirahat.
+44 $1 sedang kamu jual.
+46 Anak sapi akan segera lahir, dan $1 akan penuh.
+49 Telur akan segera menetas dan $1 akan penuh.
+50 $1 sudah kamu pesan.
+51 Takakura sedang pergi membeli $1.
+52 Kamu sudah punya satu $1.
+55 Keluarkan dulu $1 dari $2.
+56 Kamu tak bisa menaruh $1 lagi di $2.
+58 $1 akan penuh.
+61 Tidak ada hewan yang bisa kamu jual.
+62 $1 sedang sakit.
+64 $1 sudah dijadwalkan untuk Ramuan Ajaib.
+65 $1 sedang disiapkan untuk Ramuan Ajaib.
+66 Kamu sudah punya semua bangunan.
+67 Kamu harus menunggu sampai $1 selesai.
+70 Kamu tidak punya banteng.
+73 $1 masih terlalu muda untuk Ramuan Ajaib.
+74 $1 sedang sakit, jadi tidak bisa dipakai untuk Ramuan Ajaib.
+76 $1 baru saja melahirkan. Beri dia waktu untuk beristirahat.
+77 $1 akan dijual.
+78 $1 masih terlalu muda untuk Ramuan Ajaib.
+79 $1 sedang sakit, jadi tidak bisa dipakai untuk Ramuan Ajaib.
+81 Kamu sudah punya semua barang yang bisa dipesan.
+83 Kamu tidak punya hasil panen.
+84 Ambil benihnya?
+85 Masukkan hasil panen?
+86 Sepertinya masih agak lama.
+87 Sepertinya perlu sedikit waktu lagi.
+88 Benihnya sebentar lagi jadi.
+89 Sudah ditaruh di sini.
+90 Masukkan ke dalam?
+91 Hanya ada satu benih yang bisa diambil. Tidak apa-apa?
+92 Pilih hasil panen yang mau diambil benihnya.
+93 Pilih tempat untuk benihnya.
+94 Mau ambil berapa?
+95 Itu tempat pakan $1.
+96 Tempat pakannya di sini saja?
+98 Masukkan $1 ke ransel?
+99 Taruh $1 di sana?
+100 Kamu mengeluarkan $1.
+101 Kamu memasukkan $1 ke ransel.
+102 Ranselmu tidak muat.
+103 Kamu tidak punya $1.
+104 Kamu belum punya itu.
+105 Sudah benar?
+106 Berhenti memasak?
+107 Paduan ini sudah benar?
+108 Periksa barang ini?
+109 Berhenti menyilangkan?
+110 Berhenti memeriksa?
+111 Buku Harian $1
+113 Pertanian $1
+114 Tahun $1
+116    Hari $1
+118 Tidak ada Buku Harian.
+119 Ruang kosongnya tidak cukup.
+120 Berkasnya terlalu banyak.
+121 memory card (PS2) dipasang di slot MEMORY CARD 1.
+122 Memory Card dicabut dari Slot $1.
+123 Format gagal. Memory Card di Slot $1 dicabut.
+124 Format berhasil.
+125 Memory Card yang dipasang berbeda.
+126 Data di Memory Card Slot $1 berhasil diperbaiki.
+127 Gagal memulihkan data di Memory Card Slot $1.
+128 Pilih Memory Card.
+129 Pilih Buku Harian yang mau dibuka.
+130 Data selesai dimuat.
+131 Gagal memuat. Data Buku Harian rusak.
+132 Pilih Buku Harian untuk menyimpan.
+133 Gagal menyimpan. Memory Card di Slot $1 dicabut.
+134 Selesai disimpan ke Buku Harian $1 di Slot $2.
+135 Gagal menyimpan.
+136 Gagal memuat dari Memory Card di Slot $1.
+137 Memeriksa Memory Card...
+138 Memeriksa data Memory Card. Jangan sentuh Memory Card atau tombol POWER.
+139 Memformat Memory Card. Jangan sentuh Memory Card atau tombol POWER.
+140 Mengakses Memory Card... Jangan sentuh Memory Card atau tombol POWER.
+141 Memuat…/Jangan cabut memory card (PS2) di slot MEMORY CARD 1 atau mematikan daya.
+142 Menyimpan data. Jangan sentuh Memory Card atau tombol POWER.
+143 Membuat berkas sistem. Jangan sentuh Memory Card atau tombol POWER.
+144 Tidak ada Memory Card di Slot A atau Slot B.|Kalau dimulai seperti ini, permainanmu tak bisa disimpan. Tidak apa-apa?
+145 Memory Card di Slot $1 perlu diformat.|Memformat Memory Card akan menghapus semua data simpanan. Mau diformat?
+146 Kalau dimulai seperti ini, permainanmu tak bisa disimpan ke Memory Card di Slot $1. Tidak apa-apa?
+147 Memory Card di Slot $1 rusak dan tidak bisa dipakai.|=
+148 Ruang kosong di Memory Card Slot $1 tidak cukup.|Permainan ini perlu 28 blok untuk tiap simpanan.|Mau mengatur Memory Card-mu?
+150 Memory Card di Slot $1 rusak dan perlu diformat. |=
+151 Memory Card di Slot $1 tidak akan bisa dipakai. Tidak apa-apa?
+152 Tidak ada Memory Card di Slot A atau Slot B. Batal memuat. Tidak apa-apa?
+153 Batal memuat. Tidak apa-apa?
+154 =|Pakai Memory Card ini?
+155 Tidak ada Memory Card di Slot A atau Slot B. Batal menyimpan?
+156 Batal menyimpan. Tidak apa-apa?
+157 Timpa Buku Harian ini?
+158 Tidak ada berkas sistem "Harvest Moon: A Wonderful Life SE" di Memory Card Slot $1.|Buat berkas sistemnya?
+159 Gagal membuat berkas sistem.
+160 Simpan lagi?
+161 Berkas sistem "Harvest Moon: A Wonderful Life SE" di Memory Card Slot $1 rusak.|=
+162 Kamu tidak akan menyimpan lagi?
+164 Data di Memory Card Slot $1 tidak lengkap. Mencoba memperbaiki.|Jangan sentuh Memory Card atau tombol POWER.
+165 Tidak ada Memory Card di Slot $1.
+166 Perangkat di Slot $1 salah. Pasang Memory Card.
+167 Data di Memory Card Slot $1 rusak dan tidak bisa dipakai.
+168 Tidak ada Buku Harian yang bisa dimuat di Memory Card Slot $1.
+169 Tidak ada Buku Harian di sini.
+176 Nama ini sudah benar?
+177 Namanya belum diisi.
+178 $1 sudah bunting.
+181 Pertanian $1./Ada rumah $2 dan Takakura.
+182 Daerah permukiman./Wally dan yang lain tinggal di sini.
+183 $1./Penginapan milik Tim dan Ruby.
+184 $1./Kamu bisa membeli benih di sini.
+185 $1 di hutan./Ada makhluk misterius yang tinggal di sekitar sini.
+186 $1 milik Romana./Kadang terdengar Lumina memainkan piano.
+187 Rumah pembuat kembang api yang sudah tua./Rumah panggung, jadi kamu harus naik memakai tali.
+188 Seniman bernama Cody tinggal di sini. Kelihatannya seperti karavan.
+189 Rumah ilmuwan bernama Daryl./Dia selalu sibuk dengan percobaannya.
+190 $1./Kadang ada kura-kura raksasa mampir ke sini untuk minum.
+191 $1./Profesor Carter dan asistennya, Flora, menggali benda kuno di sini.
+192 Galen tinggal di sini supaya bisa merawat makam istrinya, Nina.
+193 Musisi bernama Gustafa tinggal di sini. Tempatnya mirip tenda yurt.
+194 $1./Dulu para nelayan berlayar dari sini.
+195 Tempat usaha Griffin, $1./Dia menyajikan minuman enak.
+196 Dulu musisi bernama Gustafa tinggal di sini. Tempatnya mirip tenda yurt.
+197 Tidak ada yang istimewa.
+200 Tampilkan semua barang.
+201 Tampilkan makanan saja.
+202 Tampilkan benih saja.
+203 Tampilkan hasil panen saja.
+204 Tampilkan hasil ternak saja.
+205 Tampilkan alat saja.
+206 Tampilkan barang lainnya.
+207 Tampilkan peta daerah.
+208 Tampilkan keterangan barang yang ditunjuk.
+209 Pesan hewan baru atau Ramuan Ajaib untuk sapimu.
+210 Pesan obat, pakan hewan, atau alat.
+213 Pesan bangunan baru. Perlu waktu sampai selesai dibangun.
+214 Jual salah satu hewanmu.
+215 Kembali ke buku kas.
+216 Tampilkan barang yang kamu titipkan ke $1.
+217 Buka layar pesanan.
+218 Buka peti kirim hasil panen.
+220 Buka peti kirim hasil ternak.
+221 Tampilkan hanya hasil panen di ranselmu.
+222 Tampilkan hanya benih di ranselmu.
+224 Tampilkan hanya barang lain di ranselmu.
+225 Keterangan tentang kamu dan keluargamu.
+226 Daftar bangunanmu.
+227 Daftar hewan ternakmu.
+228 Daftar ayam dan bebek di pertanianmu.
+229 Daftar hasil ternak.
+230 Daftar hasil panen.
+231 Catatan keuangan.
+232 Daftar ikan, rekor, dan temuan galianmu.
+233 Rekor mini-game.
+234 Rekor $1/ $2  $3cm
+235 Nyalakan dan matikan dengan tombol R1. Tekan tombol <×] untuk menggeser jarumnya ke waktu tertentu.
+236 Masukkan hasil panen untuk dijadikan benih. Setelah beberapa hari, hasil panen itu berubah menjadi benih.
+237 Pilih jenis masakan yang mau dibuat.
+238 Pilih bahan yang mau dipakai lalu tekan tombol START.
+239 $1 dijadwalkan untuk jasa pejantan.
+241 Kamu sudah memesan Ramuan Ajaib. Anaknya akan lahir hampir bersamaan dengan yang lain, jadi tunggu dulu.
+243 $1 sudah terjual.
+244 Simpan permainanmu?
+245 Ubah data Mesin Benih./Pasang Memory Card di Slot A dan pilih berkas.|Berkas 1 (Atas)/Berkas 2 (Bawah)
+246 Gagal memproses Memory Card.
+247 Mesin Benih sudah diubah.
+248 memory card (PS2) dipasang di slot MEMORY CARD 1.
+249 memory card (PS2) di slot MEMORY CARD 1 dicabut.
+250 Data Buku Harian yang rusak sudah dihapus.
+251 Berhasil disimpan.
+254 Pilih tempat menyimpan.
+255 Sudah selesai menyimpan?
+256 Berhenti menyimpan?
+258 Muat Buku Harian ini?
+259 Batal memuat?
+260 Tidak ada memory card (PS2) di slot MEMORY CARD 1.|Untuk menyimpan, perlu ruang kosong sedikitnya 572KB di memory card (PS2). Tetap mulai permainan?|Ya\Tidak
+261 memory card (PS2) di slot MEMORY CARD 1 rusak. Untuk menyimpan, pasang memory card (PS2) dengan|ruang kosong sedikitnya $1KB./Tetap mulai permainan?
+262 memory card (PS2) di slot MEMORY CARD 1 belum diformat. Untuk menyimpan, pasang memory card (PS2) dengan|=
+263 Ruang di memory card (PS2) di slot MEMORY CARD 1 tidak cukup. Untuk menyimpan|data, pasang memory card (PS2) dengan ruang kosong sedikitnya $1KB./Tetap mulai permainan?
+264 Kontroler analog DUALSHOCK(R)2 tidak terdeteksi. Pasang kontroler analog DUALSHOCK(R)2 di port kontroler 1.
+265 Tidak ada memory card (PS2) di slot MEMORY CARD 1. Batal memuat?
+266 memory card (PS2) di slot MEMORY CARD 1 rusak. Batal memuat?
+267 memory card (PS2) di slot MEMORY CARD 1 belum diformat. Batal memuat?
+268 Tidak ada data Buku Harian di memory card (PS2) di slot MEMORY CARD 1. Batal memuat?
+269 Data Buku Harian ini rusak. Batal memuat?
+270 Gagal memuat Buku Harian. Coba muat lagi?
+271 Gagal menyimpan Buku Harian. Batal menyimpan?
+272 =|Untuk menyimpan, perlu ruang kosong sedikitnya 572KB di memory card (PS2). Batal menyimpan?|=
+273 memory card (PS2) di slot MEMORY CARD 1 rusak. Perlu memory card (PS2) dengan ruang kosong|sedikitnya $1KB untuk menyimpan Buku Harian. Batal menyimpan?
+274 memory card (PS2) di slot MEMORY CARD 1 belum diformat.|Format memory card (PS2) di slot MEMORY CARD 1?
+275 Format gagal. Coba format lagi?
+276 Ruang di memory card (PS2) di slot MEMORY CARD 1 tidak cukup.|Perlu ruang kosong sedikitnya $1KB di memory card (PS2) untuk menyimpan Buku Harian. Batal menyimpan?
+277 Berkas "Buku Harian $1" di memory card (PS2) di slot MEMORY CARD 1 rusak.|Hapus "Buku Harian $1"?
+278 Memeriksa memory card (PS2) di slot MEMORY CARD 1. Jangan cabut memory card (PS2) di slot MEMORY CARD 1 atau mematikan daya.
+279 Memformat memory card (PS2) di slot MEMORY CARD 1. Jangan cabut memory card (PS2) atau mematikan konsol.
+280 Menyimpan... Jangan cabut memory card (PS2) di slot MEMORY CARD 1 atau mematikan daya.
+281 Memuat Buku Harian. Jangan cabut memory card (PS2) atau mematikan konsol.
+282 Memuat...
+283 Gagal memuat. memory card (PS2) di slot MEMORY CARD 1 dicabut.
+284 Format gagal. memory card (PS2) di slot MEMORY CARD 1 dicabut.

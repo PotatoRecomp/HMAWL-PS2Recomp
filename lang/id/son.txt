@@ -1,0 +1,310 @@
+0 Ayah, gendong! Gendong!
+1 Ayah, gendong aku...
+2 Gendong!!!
+3 Ayah, lagi!!
+5 Sekali lagi!
+6 Bobo! Bobo!
+7 Bobo...
+8 Ayo bobo!
+9 Met bobo, Ayah!
+10 Met bobo...
+11 Met bobo!
+12 ...Huaah......
+13 Pagi!
+14 Hore!
+15 Met bobo, Ayah!
+16 Ga ngantuk! Belum ngantuk!
+17 Huaah.... Bobo dulu......
+20 Ngantuk...
+21 Belum...!
+22 Ngantuk......
+23 Met bobo.
+25 Pagi!
+27 Met bobo, Ayah!
+28 Tidak! Aku mau main!!
+30 ...Tidaaaak. Ayo bobo!
+31 Met bobo! |=
+32 ...Huaaah.
+34 Pagi. Ayah bangun pagi sekali.
+35 Pagi, Ayah, Ibu. Kalian bangun pagi sekali.
+36 Sudah waktunya aku tidur...|=
+37 Huaaaah.......
+40 Sudah waktunya aku tidur.|=
+41 .......Huaaaah.........
+42 Pagi...
+43 Hei! Ayah bangun pagi sekali!
+44 Hei kalian berdua! Bangunnya pagi sekali!
+45 Mau tidur?|=
+46 Gu-guuu?
+47 Mmmmm...
+48 Heheh!
+50 Zzzzzzzz...
+51 ...Memerah sapi itu... Zzzzzz......
+52 ♪Kalung...♪ ♪Dari bunga putih...♪
+53 Ayah...
+54 Aku lagi latihan lali...
+56 ...Kelihatan, kan?
+57 Semangat!!
+58 Ya...
+60 Semangat!!!
+61 Kamu pintar sekali bernyanyi, $1.
+63 ♪Dahulu kala... Di tepi mata air... Dua gadis kecil... Mengenal bahagia yang dibawa |cinta...
+64 $1 sedang mengajariku beberapa lagu.
+66 Ayah pintar sekali bernyanyi...
+68 ♪Dahulu kala... Di tepi mata air... Dua gadis kecil... Mengenal bahagia yang dibawa--
+70 ...Sedang apa kamu?
+71 Hei... Sedang apa kamu?
+72 =|Aku suka bentuk ini.|...Sepertinya.
+74 ...Oke, nanti aku kembali.
+75 Fiuh... hah hah hah... ....Tapi... hah hah hah... ...Aku kalah.... hah hah hah...
+77 Aku mau menyikat sapi...|Aku suka pekerjaan pertanian. Kalau sudah besar aku mau membantu.
+78 Aku mau menanam benih...|=
+79 Ya, tentu...
+80 Kalau begitu tinggalkan aku sendiri.
+81 Oke, oke...|Selalu itu-itu saja. Aku bosan mendengarnya.
+83 ...Sekarang aku sedang malas. Bisa pergi saja?
+84 ...Tapi kita kan masih bicara. Masih banyak yang mau kutanyakan...
+85 Oke. Sampai nanti.
+87 Ada yang mau kubicarakan...
+88 Aku suka sekali bekerja di pertanian.|Jadi aku ingin belajar banyak, dan juga ingin bisa membantu Ayah.
+89 Tapi Ayah selalu sibuk...
+90 Oke. Aku akan begitu.
+93 Ya, aku tahu.
+94 Ya, kalau mendengar gitar $1, rasanya enak sekali!
+95 Oh! Aku baru saja mendengarkan $1 main gitar.
+96 Yah, sebenarnya aku yang minta dia main, tapi...
+97 Wah, sudah semalam ini? Kalau sedang mendengarkan musik aku jadi lupa waktu.
+98 Nah, sebaiknya aku pulang.
+99 Aku sedang mendengarkan $1 main gitar. Bersama $2. Dah...
+100 Aku sedang mendengarkan $1 main gitar. Bersama Ayah... Dah...
+101 Ibu... Benda bulat bisa kelihatan kotak, tidak?
+102 Benda bulat bisa kelihatan kotak, tidak?
+103 Itu lho... Ibu tahu besi bulat besar yang ada di depan rumah $1?
+104 Itu salah satu karya seni $1.
+105 Dia mengerjakan benda itu terus.
+106 ...Tapi bentuknya sama sekali tidak pernah berubah, kan?
+107 Selalu bulat. Tapi bagi $1, bentuknya berubah sedikit demi sedikit.
+108 Katanya sudah mulai kelihatan kotak. ...Jadi hampir selesai.
+109 ...Sepertinya aku mulai paham. Waktu $1 bilang sudah mulai kelihatan kotak...|Maksudnya bukan bentuknya, tapi hakikatnya.|Dia berusaha meniupkan gambaran di pikirannya ke bongkahan besi itu.
+110 ...Paham? Menurutku itu keren sekali.
+111 Oh, waktunya pas sekali...
+112 Ayolah. Tidak apa-apa, kan?
+113 Kapan saja.
+114 Bagaimanapun kucoba... hah hah... aku tak bisa mengalahkan $1... hah hah
+115 Yah, akan kupikirkan.
+116 Oh, hai!
+117 Ssst... $1 sedang berpikir.
+118 Memukulnya, memanaskannya...
+119 Tapi kenapa malam-malam ke sini...? Oh, aku paham. Ibu khawatir, ya?
+120 Kalau begitu sepertinya aku harus pulang.
+121 Aku sedang mendengarkan $1 bercerita soal penelitiannya. Soal energi. Nah, dah...
+122 Kenapa Ayah memulai pertanian?
+123 Siapa itu?
+124 Sungguh?! Aku punya kakek...?|Jadi apa yang terjadi padanya?
+125 Kata Ayah bagaimana?
+126 Kalau begitu...|Aku juga mau bekerja di pertanian untuk mengenang kakekku.
+127 Sisanya biar aku. Ayah pulang dan istirahat saja, ya?
+128 Hari ini Ayah bekerja keras.
+129 Ayah mau mandi sekarang?|Sudah tadi./Ya.
+130 ...Oh. Kalau begitu, tidak jadi.
+131 Kupikir enak kalau aku yang menyiapkannya untuk Ayah…
+132 Tapi mungkin lain kali.
+133 Kupikir mungkin...|aku bisa menyiapkannya untuk Ayah?|Ya, tolong.♪/Tidak usah./Aku bisa sendiri…
+134 Ups, kebanyakan air dingin. Gawat kalau begini...|Nanti Ayah jadi es batu, ya?
+135 Kalau dipikir-pikir...| aku harus lebih sering membantu Ayah.
+136 Aku ingat, lho|=
+137 Seingatku waktu kecil bak mandinya lebih besar...
+138 Rasanya aku selalu sibuk dan tak pernah sempat berendam santai...|Agak sedih, ya...
+139 Kutambahkan banyak busa supaya Ayah santai.
+140 Busanya sudah cukup...|Yah, mungkin sedikit lagi...|=|=|=
+141 Ayah... Jaga kesehatan, ya. Ayah sudah tidak muda lagi.|...Oke, sudah siap.
+143 Oke, aku cuma mau membantu...
+145 Harus ada yang berbuat sesuatu untuk Ayah.|Ayo, cepat.
+146 Oh, Ayah...
+148 Ayah...
+149 =|Boleh bicara sebentar...?|Ada apa?/Ayah sibuk. Nanti saja./Tak ada uang untukmu.
+150 Aku mengerti.|Lupakan saja.
+151 Bukan itu yang mau kubicarakan.
+153 Ayah kenal Kate, kan?| Menurut Ayah dia |dan Hugh|itu berpacaran?|Sepertinya ya./Sepertinya tidak./Maksudmu kamu suka Hugh?!
+154 Ya,| sepertinya begitu.|=
+156 Apa aku salah jatuh cinta padanya, padahal dia bersama Hugh?|Kamu cuma salah pilih orang./Tak usah khawatir soal itu!
+157 Sepertinya aku harus|menyerah, ya?
+158 Apa? |=|=|=|=|Ayah serius? Tapi dia dan Hugh...
+159 Menurut Ibu, Kate dan Hugh bagaimana?
+160 Aku harus memikirkannya lagi.|Harus kupikirkan soal diriku...|Dan dia...
+161 Makasih, Ayah!
+162 =|Kalau saja aku bisa jadi lelaki sejati, pasti...!
+163 Ayah, Ayah lelaki sejati, kan?
+164 =|benar!| Mereka cuma teman baik! Aku masih ada peluang, kan?|Yah, entahlah kalau itu.../Tentu saja!
+165 =|Kenapa Ayah bilang begitu?|Cuma bercanda./Kamu tak ada peluang.
+166 Ayah! |Ini bukan bahan tertawaan! Tapi...|Hugh memang lebih tampan dariku...
+167 Hugh itu saingan yang berat...
+168 Berarti aku harus berusaha jauh lebih keras!
+170 ................... Lupakan saja...|Bodoh sekali aku tanya Ayah.
+171 Umm...............
+172 Menurut Ayah lucu tidak, jatuh cinta pada orang yang 10 tahun lebih tua?|Tidak sama sekali./Hahaha! Lucu sekali!
+173 ...Ayah benar-benar berpikir begitu?|Kalau mengganggumu, menyerahlah./Tidak kok./Siapa orang yang kamu suka?
+174 Dia...|Lumina... Bagaimana menurut Ayah?
+175 Ibu...
+176 Aku jadi agak lega.|=
+178 Ayah tak akan paham perasaanku...
+179 =|Lumina, ya?/Romana, ya?/Takakura, kan?
+181 Ayah! Kenapa?! Ayah!
+182 Ayah.....!
+183 ...Ayah....
+184 Oh, Ayah!
+185 Lihat! Lihat!
+186 Tongkat ini ajaib!|Lihat, hebat kan tongkat ini?
+187 Pasti ada penyihir yang menjatuhkannya.|Aku pernah lihat tongkat sihir persis begini di buku.|Kalau berlatih, aku juga bisa jadi penyihir! Keren, kan?|Keren sekali!/Itu kotor. Boleh Ayah buang?/Kamu mau pakai sihir apa?
+188 Tentu saja!|Heheh. Ini harta karunku!
+189 Nanti kalau sudah bisa pakai sihir, kuberi tahu. Jadi kita bisa pakai bersama!
+190 Aku mau pipis!
+191 Ini tidak kotor! Ini harta karunku! Tidak kotor!|Coba patahkan./Oke, oke...
+192 Ayah! Jangan! Hentikan!
+193 Tak akan kubuang! Aku benci Ayah!!
+194 Tak akan kubuang...
+195 Dan Ayah jangan coba-coba membuangnya!
+196 ...Kue jahe.|=|=|Rumah ini akan kuubah jadi rumah kue jahe!|Semuanya jadi permen dan kue, lalu kumakan sampai habis!|Lalu kita tinggal di mana?/Kedengarannya enak!
+197 Umm... Ini kan sihir, jadi biarpun rumahnya kita makan, tidak akan hilang!|Malah makin besar dan makin besar!
+198 Heheh... Bisa kuhabiskan tidak, ya...|=
+199 Sekarang aku mau pipis.♪
+200 Ada apa, Ayah?|Kotak apa ini?/Oh, bukan apa-apa.
+201 Aku menemukannya di pantai.|Belum kubuka, tapi pasti ada peta harta karun di dalamnya.|Ayah, kalau sudah besar aku mau berburu harta karun!|Jadi kotaknya tak akan kubuka sampai aku dewasa! Mau kusimpan!|Pasti cuma kosong./Ayo buka sekarang!/Mungkin isinya yang lain...
+202 ...Tidak, aku yakin isinya peta.|Itu kotor. Buang saja./Sepertinya kamu benar.
+203 Tidak. Aku tak mau membuangnya!
+204 Jangan dibuka atau dibuang waktu aku|di kamar mandi atau apa!|=
+205 Ayah tidak akan membuangnya waktu aku tidak lihat, kan?
+206 Ayah, aku mau pipis.
+207 Ayah, dengar tidak? Aku tidak mau membukanya!
+208 Jangan dibuka, ya?
+210 Menurut Ayah begitu...?
+211 Tapi kalau mau berburu harta karun harus ada peta, jadi pasti ada di dalam.
+212 Ayah,| menurut Ayah isinya apa?|Yah, entahlah.../Masa depanmu./Uang.
+213 Oh... Uang...?
+214 Kuharap sesuatu yang lebih bagus...
+215 Tapi belum tentu isinya uang...|=| mungkin memang...
+216 Masa depanku...?|Kalau begitu jangan dibuka sekarang.|Aku tak mau tahu akhirnya bagaimana.
+217 Kalau sudah besar aku jadi apa, ya.|=|=|=|Harus kupikirkan sekarang mau jadi apa...|Hmm... Sepertinya aku mau|=|=|=|pipis!
+219 Ayah, aku mau pipis. Jangan sentuh apa-apa di kamarku.
+220 Ayah!
+221 Mandi! Ayo mandi!
+222 Hore! Mandi! Mandi!
+224 Aku sedang mandi!♪♪ Mandi penuh sabun!♪♪ Bersama Ayah!♪ Hore!
+225 Satu...Dua...Tiga...Empat Lima...Enam... Um... Tujuh....Delapan Sembilan....Sepuluh!!!
+226 Yeah! Sudah bersih!
+227 Horeee...
+228 Ayah.
+229 Boleh aku mandi...?
+230 Hihi... Mandi!♪
+231 Hihi.
+232 Hihi. Geli, Ayah. Mmmmm..... Hihi.
+233 Hihi. Sudah bersih...
+235 Apa? Jangan asal masuk ke sini!
+236 ...Jangan asal masuk begitu.
+237 Ada apa, sih?! Sudah kubilang jangan masuk!
+238 Sudah kubilang jangan masuk!
+239 Ayah, jangan....
+240 Gendong aku!
+243 Lagi!
+244 Hi, hi...
+246 Ngantuk. Ngantuk...
+247 Waktunya bobo.
+248 Waktunya tidur!
+250 Malam....
+252 Pagi, Ayah.
+253 Hewannya sudah kuberi makan.
+254 Tanamannya sudah kusiram.
+257 Aku muak!
+258 Kalian selalu begitu! Kalian tak peduli padaku sama sekali!
+259 Kalian tak peduli padaku, kan? Sama sekali tidak!
+260 Tidak! Aku selalu merasa terasing dari semuanya!
+261 Terserah aku mau bilang apa. Kalian itu...
+263 Minggir, Ayah!|Tenangkan dengan lembut./Peluk.
+265 ...Maaf.
+267 ...Maaf aku kasar.
+268 Lepaskan aku, Ayah.
+269 Tinggalkan aku sendiri...
+270 Kenapa Ayah tidak punya pekerjaan?!
+271 Ayah...!|Memangnya seharian Ayah ngapain saja, sih?!
+272 =|Ayah yang normal tidak begitu!
+273 Ayah persis seperti anak kecil!|Tapi kedengarannya tidak buruk juga, sih...
+274 Aku tidak mau dengar! Aku tidak dengar!!
+275 Pergi! Tinggalkan aku sendiri!
+276 Tidak dengar, ya?|Kubilang tinggalkan aku sendiri!|Halo? |=
+277 Ternyata kalian memang sayang padaku...|Maaf, Ibu, Ayah...
+278 ...Ap-?!|Lepaskan...
+279 Aku sudah bicara jahat sekali...|Makasih. |Ayah membuatku sadar.|=
+280 Ayah tak akan pernah paham perasaanku.
+281 Ayah dan aku beda. Ayah kolot sekali!
+282 Tidak! Ayah cuma mau orang yang menuruti semua kata Ayah!
+283 Aku tak bisa jadi anak seperti yang Ayah mau!|Dan biarpun bisa, aku tak mau!
+284 Aku tak akan pernah menuruti kemauan Ayah, jadi lupakan saja!
+285 Ayah dan aku beda!
+286 =|Belakangan ini aku sering begini. Aku jadi marah sekali, dan ingin|menghina kalian....| Maaf.
+287 ...Ayah selalu berusaha mengaturku. Tapi mungkin hari ini aku agak keterlaluan...
+288 ...Sepertinya aku harus membuka mata, ya? Akan kucoba tenang.
+289 ...Aku akan melakukannya dengan caraku.
+290 Ingat itu.
+291 Sepertinya ini...| peta!|Pasti. Ya.|Peta apa, ya...
+292 =|Di kamar mandi ada peta dunia! Kalau kupelajari, |mungkin nanti berguna...
+293 Jadi itu, ya! Aku sama sekali tidak tahu.
+294 =|Aku akan berusaha!
+295 Ayah! Gendong aku! Gendong!
+296 Ayah! Lagi!
+297 Ngantuk, ngantuk!
+298 Malam, Ayah!
+300 Kalian egois sekali!
+301 Tidak! Bukan begitu!
+303 Aku tak mau mengerjakan tugas rumah lagi!
+304 Tidak! Aku benci sekali! Aku tak tahan membantu di rumah!
+305 Agggghhhhh! Tidaktidaktidak!!!
+306 Aku tak tahan! Ibu cuma mau aku membantu supaya bisa bersantai, kan?
+307 Aku tak perlu pacar! Aku mau sendirian seumur hidup! Aku tak perlu bisa memasak!
+308 Aku tak mau membantumu lagi...
+309 Aku ingin tinggal di Vila. Jadi aku tak perlu mengerjakan tugas rumah!
+310 Sebastian pasti tidak berpikir begitu!
+312 Hatiku sakit...
+313 Bukan sakit perut! Tapi tiap kali melihat dia, rasanya aku sesak napas...
+314 Tidak... Hmmm... Sepertinya sebentar lagi aku tahu jawabannya...
+315 Oh, Ayah.
+316 Sekarang aku sedang malas bicara dengan Ayah. Ayah tak akan paham.
+318 Belakangan ini aku....
+319 Bukan, bukan itu. Sepertinya...ada orang yang kusuka...
+320 Apa?! Kok tahu?!
+321 A-aku tak akan pernah bisa! Memikirkannya saja aku sudah gugup.
+322 =|A-aku harus bagaimana...? Bagaimana caranya...?
+323 ...Oke. Akan kucoba.
+325 Rahasia.
+327 Aku...Sepertinya aku jatuh cinta...
+328 P-pasti bercanda!
+329 T-tidak! Kami cuma mengobrol saja.
+330 Aku tahu! Si licik Kate itu tinggal tepat di sebelahnya!
+331 Ya! Benar! Akan kubuat Hugh memperhatikanku!|Pertama, aku harus mulai olahraga...
+333 Sekarang aku tak ada waktu bicara denganmu. Aku harus dandan, mengecat kuku, dan...!
+336 Aku.... Ini soal Hugh....
+337 Sepertinya aku mencintainya.
+338 Belakangan ini kenapa?
+339 Maksudnya Ibu juga pernah merasakan sakit di hati seperti ini?
+340 Hihi. Lambat sekali Ibu sampai tidak sadar. Orangnya dari sini? Sebastian, mungkin?
+342 A-apa? Sekarang aku sedang malas bicara dengan Ayah. Maaf.
+343 Hari ini Ayah bekerja keras.
+345 Oh. Kalau begitu, tidak jadi.
+346 Kupikir enak kalau aku yang menyiapkannya untuk Ayah...
+348 =|aku bisa menyiapkannya untuk Ayah...?|Ya, tolong./Tidak usah./Aku bisa sendiri...
+350 Kalau dipikir-pikir....|=
+353 =|Agak sedih, ya...
+355 =|Yah, mungkin sedikit lagi...|=|=|=
+356 =|...Oke, sudah siap.
+360 Aku ingin sekali membantu. Harus ada yang berbuat sesuatu untuk Ayah.|=
+368 Huaah... Bobo dulu...
+369 ...Huaaaah......
+371 Pagi, Ayah. Ayah bangun pagi sekali.
+372 Pagi, Ayah, Ibu. Kalian berdua bangun pagi sekali.
+373 Ayah, aku capek.|=
+376 Oke, oke, aku tahu.|Selalu begitu... Aku bosan mendengarnya...
+377 Sekarang aku sedang malas. Tinggalkan aku sendiri.
+378 =|Jadi aku ingin belajar banyak, supaya bisa ikut membantu juga.
+379 Ya. Aku tahu.
+383 Itu salah satu karya seni $1.
+398 ...Sisanya biar aku. Ayah pulang dan istirahat saja.
+399 Ayah! Kenapa? Ayah!

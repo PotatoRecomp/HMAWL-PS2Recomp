@@ -1,0 +1,359 @@
+0 $1, sedang main sama Ibu, ya?
+1 =|Kupikir mungkin $2 harus meneruskan Pertanian $3. Bagaimana menurutmu?|Pasti./Itu terserah $2.
+2 Tentu saja.♪ $1 kan lahir di pertanian. Anak itu pasti jadi petani hebat.
+3 ...Yah, benar juga. Mungkin aku terlalu buru-buru... Yang terpenting tumbuh sehat.
+4 $1, mau tidur?
+6 $1, isi kulkas tinggal sedikit. Bisa tolong ditambah?|=
+8 $1 baru saja berangkat ke alam mimpi.
+9 ...Omong-omong... Belakangan ini $1 sering sekali menonton TV.
+10 ...Hei, menurutmu anak itu tertarik meneruskan pertanian?|$1 kelihatan tertarik sekali pada berita pertanian... Bagaimana menurutmu?|=
+11 Ya. Pasti sebentar lagi anak itu sudah membantumu di pertanian.|=
+12 ...Benar juga. Tapi kalau kita pancarkan cukup banyak energi positif soal pertanian, pasti $1 jadi suka bertani.
+13 ♪Kalung dari♪ ♪bunga putih...♪
+15 $1, sebentar lagi Ibu pulang, ya?
+16 $1, hebat! Mau kamu nyanyikan untuk Ibu?
+17 $1! $2 penyanyi yang luar biasa!|Anak itu cepat sekali hafal lagunya. Pasti $2 berbakat.|=
+18 Itu baru anakku!|Aku tak sabar menunggu masa depan...
+19 Hmm....|Benar juga.|Tapi kalau tanpa latihan saja nyanyinya sebagus itu, kita harus membantunya, kan?
+21 ......Ibu???|....Bagus sekali...
+22 $1 yang menggambar ini. Menurutmu ini apa?|=
+23 Ya. Bunga...... Tapi menurutku ada aura bakat di sini, tahu kan?|Sepertinya anak itu berbakat...
+24 ....Sungguh? Kalau kamu bilang begitu, $1...|....Woah!|Jangan-jangan $2 itu semacam jenius?!
+25 ....Hmmm. Bagiku kelihatan seperti bunga. Tapi kata $1 ini "Ibu".
+26 Tapi tergantung cara melihatnya, mungkin $1 memang berbakat.|...Pasti orang dewasa saja yang tak bisa menghargainya.|...Mungkin malah jenius...
+28 Kamu rajin sekali.
+29 Hei $1, sepertinya $2 pandai olahraga. Iya, kan?|=
+30 Aku yakin. Anak itu suka sekali lari dan lompat. ...Pasti nanti jadi bintang olahraga...
+31 Tentu. $1 kan anakmu. |Pokoknya, kita harus membantunya!
+32 Hei $1, $2 suka sekali buku.|Anak itu benar-benar kutu buku. Kemarin saja...
+33 Hei $1, sedang baca buku?|=
+34 Hei, buku apa itu?
+35 Aku mau menyiapkan air mandi.
+36 Hei $1, masih membaca?
+37 Kamu suka buku, ya?
+38 $1 suka sekali belajar, kelihatan. Menurutmu anak itu bakal jadi cendekiawan?|Menurutku begitu./Kamu kan ayahnya...
+39 Asyik. ...Cendekiawan terkenal di keluarga kita...
+40 Hahaha. Benar juga. Mungkin aku memihak. Tapi menurutku kita harus mendukung $1.
+41 $1, ada yang mau kutanyakan.|Aku ingin kamu melakukan apa maumu, tapi...|Pertanian lancar, kan? $2 khawatir karena kirimanmu sedikit.|=
+43 Kamu bercanda, kan?|Aku bercanda./Aku serius!
+44 Kamu serius?! Kamu tak peduli apa yang terjadi pada pertanian?|=
+47 Hei, aku tidak keberatan tinggal di yurt dan tak pernah mandi, tapi sepertinya kamu perlu uang untuk hidup...
+49 T-Tapi...
+51 ...Oke, aku paham maksudmu. Lakukan sesukamu.
+52 ...Aku cuma suka bernyanyi.|Hei, bagaimana kalau kamu bernyanyi bersamaku?
+53 Gampang. Sebentar juga hafal. Ikuti saja aku.|=
+54 ♪Dahulu kala....... Di dekat mata air........ Dua gadis muda..... Mengenal bahagianya cinta...♪
+55 Hei $1, jangan-jangan $2 berbakat musik...|Mungkin ini cuma karena aku cinta musik, tapi...|=|=
+56 Sudah kuduga kamu bilang begitu. Semoga $1 berhasil.
+57 Aku yakin anak kita akan jadi musisi hebat...
+58 =|Tapi suara nyanyi anak kita memang bagus. Menurutku kita harus mendukungnya.
+59 Aku yakin anak kita akan jadi musisi hebat.
+60 ...Apa $1 punya jiwa seni, ya... Jangan-jangan anak kita jadi seniman?|=|=
+61 Kalau $1 bilang begitu, bagiku cukup...|=
+62 =|Tapi kalau anak kita punya jiwa seni seperti kata $1, menurutku kita harus mendukungnya..
+63 Woah, bikin kaget saja...
+64 Yah, tentu saja kamu tak bisa mengalahkan $1, dia jauh lebih tua darimu...
+65 Lari $1 cepat sekali.|Kata $2 begitu. Jangan-jangan anak kita jadi atlet?|=
+66 $1 sepertinya suka olahraga... Mungkin bintang olahraga...!|$2 juga cocok jadi teman latihannya.
+67 ...Mungkin. Tapi aku belum pernah lihat anak seumur $1 lari seperti itu.|Anak itu sepertinya suka olahraga. Menurutku kita harus mengasah bakatnya.
+68 =|Sepertinya anak itu cukup pintar. $1 haus sekali akan pengetahuan, ya?|Mungkin saja./Dia cuma penasaran.
+69 Ya. Pasti anak kita jadi cendekiawan terkenal.|Kita harus membantu semampunya mengasah bakat ini.
+70 =|Tapi kalau $1 tertarik pada sesuatu, kita harus berusaha mendukungnya.
+71 $1, aku agak khawatir. ...Pertanian baik-baik saja?|Mungkin ini bukan urusanku, tapi sebenarnya bagaimana keadaannya?|=
+75 Aku agak lega setelah kamu bilang begitu.
+76 Astaga, bikin kaget saja... Tapi sekarang aku lega.
+77 Anak itu makin besar, dan aku ingin merombak rumah. Kita akan baik-baik saja, kan...?
+81 ...Aku mengerti. Lakukan sesukamu.
+82 Begini, aku paham maksudmu...
+83 Tapi bisa tidak sekali-sekali dengarkan kata kami?
+84 Astaga!!
+86 Bagaimana kalau jalan-jalan?
+87 ...Hm?
+88 ...Kenapa serius sekali?
+89 Kalau begitu, tanya saja Ibumu. Pasti Ibu senang menunjukkannya.
+90 =| ...Aku tahu.|Biar kutanyakan untukmu. Nanti kalau ada kesempatan, tanya sendiri, ya?
+92 $1 kelihatan tertarik sekali pada pekerjaanmu.|Jadi kalau $1 bertanya, luangkan waktu untuk anakmu, ya.|=
+93 =|Ajari anak itu sebanyak mungkin soal pertanian, ya.
+94 Karena itulah $1 awalnya tidak mau bertanya padamu.|...Baiklah. Kalau memang sesibuk itu, kenapa tidak minta $1 membantumu?|Bisa, kan?
+96 Sepertinya $1 kurang tertarik pada pekerjaan pertanian. Bagaimana menurutmu?|=
+97 =|Tapi kalau $1 suka hal lain, tidak apa-apa juga. Semua orang harus menemukan jalan hidupnya sendiri.
+98 =|Tapi kalau $1 suka hal lain, tidak apa-apa juga.|Semua orang harus menemukan jalan hidupnya sendiri.
+99 ....Bagaimana keadaan belakangan ini? Maksudku pertaniannya.|=
+101 Hmm... Bagaimana, ya?|$1 juga makin besar tiap hari...
+102 Musik memang bagus, tapi kadang bantu ibumu juga, ya.
+103 Seni memang bagus, tapi kadang bantu ibumu juga, ya.
+104 Olahraga memang bagus, tapi kadang bantu ibumu juga, ya.
+105 Belajar memang bagus, tapi kadang bantu ibumu juga, ya.
+107 Yeah! Hebat! Musik langsung memang yang terbaik!
+108 Oh, sudah malam. Maaf.
+109 Soal musik, $1 benar-benar mirip aku.|...Mungkin anak itu bakal jadi musisi...
+110 Maaf. Kami berdua terlalu asyik dengan musik sampai lupa waktu.
+113 Hei, dingin sekali sikapmu. Masa aku tak boleh bertanya sedikit?
+116 Ya, sudah kuduga.
+117 Begini, $1 tiba-tiba bertanya itu padaku...
+118 ...Apa katamu?
+119 ...Bicara apa kamu?
+120 Hmm... Entahlah.
+122 Apa anak kita ingin jadi seniman, ya... Menurutku $1 cukup berbakat...
+125 Siap.
+126 Siap?
+131 =|=|Sudah malam sekali. Di mana anak itu!|=
+132 =|Baiklah, aku pergi./$1 sebentar lagi pulang.
+133 Bagus. Aku ikut mencari.
+134 $1 sepertinya suka $2... Tertarik pada penelitian $1 tidak apa-apa, tapi keluar sampai malam begini...|...Apa anak itu berpikir mau jadi cendekiawan, ya...
+136 Hei! $1 pulang!
+137 Dari mana saja kamu?
+138 Hei, tunggu sebentar...
+141 =|Aku tak tahu rinciannya, tapi itu sebelum kamu lahir... Kalau tidak salah di musim semi.|$1 dan ibumu datang ke sini.|Tapi sebelumnya $1 pernah ke sini bersama seorang pria...
+142 =|Tapi orang itu ayah dari ibumu. Berarti dia kakekmu.|=
+144 ....Sepertinya dia tak mau membicarakannya. Katanya dia bekerja di pertanian ini untuk mengenang kakekmu.
+145 Sungguh? ...Ibumu pasti senang.
+146 Sedang lihat apa?
+149 $1 sudah dewasa, dan kita berdua makin tua...
+150 Wah, rambutmu sudah putih semua dan kamu keriput! Heheh.
+151 =|Kamu juga keriput./Kamu setampan dulu.
+152 Hei...!|=
+153 Oh? Wah, hari ini kamu baik sekali...
+154 Tapi pekerjaan kita masih banyak. $1 saja masih bekerja keras tiap hari...
+155 $1... $1... Kenapa? $1! $2!!|$3! Cepat panggil $4 ke sini!!!
+156 ...Bertahanlah...
+157 ...Bagaimana dia?
+158 Tidak....
+159 Jadi... Bagaimana jualannya?|Lumayan laris./Tidak buruk./Parah...
+161 Yah, tidak apa-apa. ...Daripada tidak sama sekali.
+162 ...Begitu.|Yah, tidak apa-apa. Pasti sebentar lagi ada yang datang.
+163 Kalau tak ada yang mampir, mungkin sebaiknya tutup toko saja.
+164 Jangan hiraukan aku.
+165 Oh, hari ini habis semua?|...Kerja bagus.
+166 Kalau sudah habis semua, bagaimana kalau pulang saja?
+167 Ayo, tutup tokonya.
+168 Aku boleh lihat-lihat saja, kan?
+169 Jangan hiraukan aku...
+170 Aku suka $1 itu, tapi percuma aku beli darimu. Lupakan saja.
+171 Apa aku mengganggu jualanmu?|Tentu tidak./Tidak juga...../Ya, mengganggu.
+172 Sungguh? Oke, aku lihat-lihat sebentar lagi.
+173 Sepertinya iya, ya? Sebentar lagi aku pergi.
+174 Sudah kuduga. Maaf. Sebentar lagi aku pergi, tenang saja...
+175 Aku lihat sebentar lagi. ...Sedikit lagi saja.
+176 ...Haaah. Hari ini aku agak murung.
+177 ...Bisa tinggalkan aku sendiri?
+181 Hei, kelihatannya enak. Boleh kumakan?
+182 Sungguh? Makasih. Nanti kumakan.
+183 Oh, begitu... Tidak apa-apa.
+185 ...Kelihatannya enak.
+188 Sungguh? ...Makasih. Kutambahkan ke koleksiku.
+189 Oh.... Kamu mengumpulkan itu juga, $1?
+190 Menurutku mengumpulkan yang seperti itu bagus.
+191 Barangmu bagus juga.
+192 Oh, maaf. Aku kurang suka yang seperti itu. Padahal kamu sudah repot-repot, tapi...
+193 ...Hmmm. Aku tahu harusnya tidak pilih-pilih, tapi... Aku tak tahan yang itu.
+194 ...Aku memang tidak suka itu.
+197 ...Aku tidak tertarik pada itu. Bisa tunjukkan yang lebih menarik?
+198 Hai, $1. Apa kabar?|=|=|=|Begitu. Wah, syukurlah.
+199 Anak itu lucu, persis kamu, $1. Kapan-kapan kita harus bernyanyi bersama.
+200 ...Hei $1, kamu kelihatan senang digendong Ibu.
+201 Hai, $1.
+202 Anak baik. Hm? Apa katamu?|...Ya, begitu... Lalu?|...Wah, syukurlah.
+203 $1 cukup pintar. Pasti cepat belajar trik.
+204 Aku suka sekali hewan.
+205 Keren sekali, sobat kucingku.
+206 ...Apa kabar, kucing?|...Oh, begitu?|=
+207 ...Kucing yang gagah.
+208 Mengejar ayam itu lumayan seru.
+209 Apa ayam kita bakal bertelur emas, ya?
+210 Banyak ayam membuat suasana jadi ramai.
+211 Kalau banyak anak ayam, aku khawatir menginjak salah satunya.
+212 Kita harus pastikan anak ayam kecil ini tumbuh besar dan kuat...
+213 Muka anak ayam lumayan, tapi muka ayam dewasa agak seram, ya?
+214 Apa kabar, Pak Bebek?
+215 Kalau menatap mukanya sebentar... |=|=|=|Mau tak mau jadi tersenyum.
+216 Bebek itu menarik. Tampangnya kocak.
+217 Benih itu bakal jadi tanaman apa, ya...
+218 Menanam benih lalu memanen itu hebat. Kita jadi benar-benar merasa bagian dari alam.
+219 Kalau itu benih silang, mungkin jadinya menarik...
+220 Itu hasil panen kita? ...Bagus jadinya.
+221 Hasil panen segar, penuh kebaikan alam... Aku jadi terdengar seperti iklan...
+222 Itu organik, tentunya. Iya, kan?
+223 Mau memasakkan yang enak untukku pakai itu?
+224 Hei, keju itu kelihatannya enak. Kamu yang buat? ...Bagus.
+225 Boleh kucicipi sedikit keju itu?
+226 Sungguh? Oke, nanti kunikmati pelan-pelan.
+227 ...Ya, mungkin tidak boleh, ya. Itu kan untuk dijual.
+228 Katanya susu yang dipakai memengaruhi rasa keju... Yah, sudah jelas, ya.
+229 Kalau itu keju dari pertanian kita, pasti enak.
+230 Itu dari pertanian kita, kan? Pasti enak untuk masakan.
+231 Boleh kucicipi mentega itu?
+232 Katanya ada jenis susu yang paling cocok dibuat mentega.
+233 Kalau ada susu dan mentega, bisa membuat segala macam masakan.
+234 Telur dari ayam yang sehat rasanya kuat dan lezat.
+235 Telur bebek dan telur ayam tak bisa dibedakan cuma dari melihat. Harus ditunggu sampai menetas.
+236 $1 suka telur tidak?
+237 Masakan itu buatanmu, $1? Boleh kuminta?
+239 Kamu jago masak, ya, $1.
+240 ...Cangkul yang tidak biasa.
+241 Aku tak tahu banyak soal alat, tapi sepertinya itu punya kekuatan misterius.
+242 ...Cangkul itu tua sekali.
+243 Cangkul itu seperti menyimpan jiwa orang yang memakainya...
+244 Mungkin makin sering dipakai, alat makin pas di tangan... Alat musik juga begitu.
+245 ...Kelihatannya cangkul biasa. Ada yang salah?
+246 Aku tak tahu banyak soal alat, tapi cangkul itu sepertinya biasa saja.
+247 ...Sabit yang aneh.
+248 Jangan terlalu diayun-ayunkan. Berbahaya.
+249 ...Sabit yang tidak biasa.
+250 Kelihatannya tajam, padahal sudah setua itu.
+251 Itu cuma sabit biasa... Kan?
+252 Sepertinya tak ada masalah...
+253 Bentuk penyiramnya aneh.
+254 Penyiram itu besar, tapi berarti bisa menyiram banyak tanaman, ya?
+255 Mau menyiram?
+256 Penyiram besar yang terbaik. Tak perlu bolak-balik mengambil air.
+257 ...Kelihatannya penyiram biasa. Memangnya kenapa?
+258 ...Itu untuk memerah sapi, kan?
+259 Aku lebih suka pakai tangan.
+260 ...Alat yang aneh...
+261 ...Sepertinya sakit kalau dipakai di kepala...
+262 Itu untuk mencukur domba, kan? ...Jangan coba-coba dipakai padaku.
+263 Jangan coba-coba dipakai pada $1.
+264 ...Mungkin cocok jadi kalung yang cantik...
+265 Aku baru tahu batu seperti itu ada di sekitar sini.
+266 ...Apa itu? Kamu menemukannya sendiri?
+267 ...Kelihatannya semacam fosil.
+268 Kelihatannya cukup aneh.
+269 Itu tumbuh di mana-mana di sini.
+270 Itu semacam bumbu? ...Baunya enak.
+271 Pasti bisa untuk membuat masakan enak.
+272 Aromanya membangkitkan selera makan.
+273 ...Bunyinya enak, ya?
+274 ...Aku senang kamu suka.
+275 ...Kamu jadi agak bahagia, tidak?
+276 Apa itu? Kurang cocok dengan seleraku.
+278 ...Kamu mengumpulkan itu?
+279 Kalung yang aneh. Ada ceritanya tidak, ya...
+281 Asyik. ...Makasih. Akan kusimpan baik-baik.
+282 ...Begitu. Mungkin memang lebih cocok untukmu, $1.
+283 Padahal aku agak suka...
+286 ...Kelihatannya lagu itu sulit dimainkan.
+287 Bagiku juga kelihatan agak sulit. ...Biasanya aku main tanpa melihat not...
+288 Wow, petasan besar. ...Mau kamu apakan?
+289 ...Sekali saja, aku ingin menyalakan petasan besar seperti itu...
+290 Kelihatannya agak seperti bom, ya?
+291 Kalau jatuh, meledak tidak?
+292 ...Apa itu?
+294 Yang kubutuhkan cuma musik dan keindahan alam. Aku menemukan tempat ini waktu berkelana.|=
+296 Aku sudah bertemu banyak orang, tapi orang di sini yang terbaik. Benar-benar berjiwa bebas. Yeah...
+298 $1 darimu itu enak sekali. ...Itu salah satu kesukaanku.
+299 Keju yang kucicipi waktu itu enak luar biasa. Yang terbaik yang pernah kumakan.
+300 Keju darimu itu keju kambing, ya? Enak, tapi agak bau...
+301 Keju darimu waktu itu rasanya kuat sekali.
+302 Keju yang kucicipi waktu itu lumayan enak.
+303 Mentega darimu sudah kucoba. Pasti mahal, ya? Aroma dan rasanya hebat.
+304 Mentega darimu itu agak bau. Pasti dari susu kambing, ya?
+305 Ingat waktu aku mencicipi mentega itu? Rasanya agak tidak biasa. ...Itu bukan mentega biasa.
+307 $1 yang kumakan itu bumbunya pas sekali. Aku suka sekali yang seperti itu.
+308 Masakan buatanmu untukku itu enak luar biasa. Aku mau lagi.
+309 Ikan tangkapanmu untukku itu enak.
+310 Pemberianmu itu lezat.
+311 Waktu pertama bertemu aku tidak berpikir begini, tapi belakangan kamu benar-benar seperti petani.|...Aku sendiri tak pernah berubah, sih.
+312 Belakangan ini aku berpikir... Kamu memang jago masak.|Sudah hampir seperti koki sungguhan.
+313 Menanam itu tidak mudah, tapi kamu berusaha keras. Kelihatan dari tanganmu.
+314 Belakangan ini masakanmu makin enak, ya? Sepertinya resepmu bertambah...
+315 Suatu hari aku ingin keliling dunia bersamamu. Setelah $1 besar.
+316 $1 sudah besar sekarang, jadi aku ingin bepergian bersamamu ke suatu tempat...
+317 Sepertinya kita sudah cukup lama di pertanian ini... Waktu cepat berlalu.
+318 Kamu sedang memikirkan masa depan, kan? Jadi ada yang kamu tunggu di masa depan?
+319 Begitu... Jangan murung kalau semuanya tidak persis seperti rencanamu, ya.
+320 ...Sama sepertiku. Aku cuma ingin menikmati saat ini. Masa depan akan mengurus dirinya sendiri.
+321 Aku sering main gitar, kan? Nah, bagaimana musikku menurutmu?|Bukan seleraku./Aku jadi senang./Aku kurang tahu.
+322 ...Begitu. Ya, mungkin benar. Kalau begitu, perdengarkan musik kesukaanmu padaku. Mungkin lewat rekaman?
+323 Sungguh? Makasih. Rasanya itu pujian tertinggi bagi musisi...
+324 ...Tak perlu dipahami. Musik itu bukan untuk dipahami. Musik itu untuk dirasakan.
+325 Mungkin sudah agak terlambat bertanya, tapi kenapa kamu memilihku?|...Oh, entahlah./...Karena aku cinta kamu./Itu semacam kesalahan.
+326 ...Entahlah...? Yah, tidak apa-apa, sih.|Yang penting kita bersama. Alasannya tak perlu dipikirkan.
+327 Sungguh? ...Aku jadi senang sekali.
+328 Ha ha ha... Kesalahan? Yah, semua orang pernah salah...
+329 Sampai sekarang pun kadang aku kembali ke yurtku. Aku suka sekali. ...Suasananya enak.
+330 Enak ya, selalu banyak hewan di sini.
+331 Jangan bekerja terlalu keras. Jalan-jalanlah di Hutan atau ke pantai. ...Hidupmu cuma sekali. Nikmatilah.
+332 ...Hei, $1. Bekerja keras itu bagus, tapi enak juga bersantai di tempat seperti ini, kan?
+333 Griffin jago sekali main gitar. Gayanya beda dariku, sih. Sudah pernah dengar dia main?
+334 Begitu. Jadi bagaimana? Sebenarnya dia tidak sehebat itu, tapi ada sesuatu pada dirinya...
+335 Wah, kamu harus dengar dia main. Tapi dia cuma main kalau sedang ingin, sih.
+336 Musik enak dan minuman enak... Itu hadiah terbaik bagi seorang pria.
+337 ...Asyik?
+338 Kalau $1 sudah besar, kita harus minum bersama.
+339 Bersenang-senang dengan banyak teman itu enak, tapi sendirian juga enak.
+340 Kapan-kapan aku ingin main musik bersama Griffin...
+341 Sejak datang ke Pertanian $1, aku mulai bangun pagi. ...Ternyata enak juga, ya?
+342 Kalau tinggal di pertanian, harus ikut jadwal... Agak aneh rasanya. Tapi mungkin baik untuk badan...
+343 Aku suka yurtku, tapi rumah kayu begini juga enak.
+344 Aku sudah ke mana-mana, tapi baru kali ini tinggal di rumah sungguhan.
+345 Enak bisa mendengarkan rekaman.
+346 Oh, $1... Ada apa?
+347 Kadang aku suka mampir ke sini. Kamu juga?
+348 Aku cuma sebentar di sini. Sebentar lagi pulang.
+349 Berkelana di hutan itu enak, tapi kadang aku suka mengobrol dengan orang, atau santai di rumah.
+350 Kamu juga jalan-jalan? ...Pepohonannya cantik, ya.
+351 Waktu berjalan sambil melihat pemandangan, segala macam melodi muncul di kepalaku.|Sekarang rasanya seperti...|♪Lulalalalulaalalaa♪ Tahu kan?
+352 Dulu Musim Semi disebut "Musim Hijau" karena semuanya hijau. ...Bagus, ya?
+354 Pemandangan Lembah Forget-Me-Not bagus, tapi bukitnya banyak sekali, jadi agak melelahkan.
+355 Mau ke mana, $1?
+356 =|=|♪Badabum de de bum bum♪ Tahu kan?
+357 Sudah lihat bintang merah besar itu? Cuma kelihatan di musim ini. Harusnya ada di atas laut.
+358 Kudengar orang di daerah ini dulu menyebut Musim Panas "Musim Merica". Mungkin karena panas sekali...
+359 Tempat terbaik main gitar itu di bawah pohon yang teduh. Tapi kadang sudah ada orang lain di sana...
+360 Kamu pernah menulis puisi? Ini musim yang sempurna untuk itu.
+361 Kalau dapat puisi bagus, aku selalu ingin menyanyikannya. Melodinya datang sendiri... Misalnya...|♪Sinar mentari menembus pepohonan, menari di wajahmu yang terlelap...♪|...Tahu kan?
+362 Kudengar orang di daerah ini dulu menyebut Musim Gugur "Musim Ambar". Soalnya daun-daun jadi cokelat dan kuning.
+363 Sudah lihat bintang kuning cantik itu? Cuma kelihatan di musim ini. Harusnya ada di atas gunung timur.
+364 Kalau udara dingin dan jernih begini, gitarku terasa lebih merdu.
+365 Di musim ini suara terdengar jauh lebih jernih. Jadi aku memikirkan segala macam melodi baru.|Misalnya...|♪Sya sya skabadidudaa♪ Tahu kan?
+366 Kudengar orang di daerah ini dulu menyebut Musim Dingin "Musim Nila". Biru memang warna dingin, ya?
+367 Bintang malam cantik sekali di musim ini. Terutama yang biru di atas air terjun.
+368 Tak ada yang lebih enak dari main gitar sambil memandang bintang... Tapi sekarang agak dingin...
+369 Kadang aku memasak, tapi tak ada apa-apanya dibanding masakanmu, $1.
+370 Kalau kamu sibuk, aku bisa masak sendiri asal ada bahan di kulkas.
+371 $1 suka makanan apa, ya? Aku sendiri suka yang pedas dan kuat rasanya...
+372 Memasak itu benar-benar seni. Segala macam bahan dipadukan jadi satu mahakarya.
+373 Kamar anak itu cukup menarik. ...Segala macam barang ada di dalamnya...
+374 Nanti $1 mau jadi apa, ya... Aku tak sabar menunggunya.
+375 Sebenarnya apa pendapat $1 tentangku, ya... Mungkin aku ini orang tua aneh...
+376 Lucu ya, anak-anak bisa sayang pada benda paling aneh. Dulu aku juga mengumpulkan segala macam barang...
+377 $1 sepertinya membaca buku yang cukup sulit... ...Anak kita sudah besar, ya.
+378 Aku ingin memperlihatkan segala macam hal pada $1. Pasti ada yang membuatnya tertarik.
+379 Sepertinya sekarang kita harus mengetuk dulu sebelum masuk kamar anak itu. Cepat sekali besarnya, ya?
+380 Kadang aku suka ke sini dan bermain dengan alat musikku.
+381 Ini mungkin cuma tenda kecil, tapi bagiku dunia di dalamnya lebih luas dari semua yang di luar.
+382 Kalau dikelilingi alat musik dan mendengarkan baik-baik, rasanya mereka bermain sendiri...
+383 Dulu sekali aku mengunjungi kaum pengembara. Mereka mengajariku membuat tenda seperti ini, jadi kubuat satu untukku.
+384 ....Zzzz..... Zzzz.....
+385 .......Hoaam.......
+386 Rasanya aku bukan tipe "ayah". ...Aku lebih suka kami seperti dua sahabat...
+387 Apa $1 suka musik, ya? Suatu hari aku ingin sekali main bersama anakku. ...Mungkin itu cuma impian egoisku...
+388 Aku jarang menonton TV, tapi waktu kunyalakan kemarin, ada yang main tabla!
+389 Kemarin waktu kunyalakan TV, ada yang main ogritch! ...Aku kaget.
+390 Jangan bekerja terlalu keras, ya.
+391 Aku ingin membantu pekerjaan pertanian, tapi mungkin cuma menghalangi. Kalau bersih-bersih sesekali bisa, sih...
+392 Menyentuh tanah itu enak rasanya...
+393 Sepertinya makin dekat ke Hutan, tanahnya makin subur. Ladang di sana itu begitu, kan?
+394 Melihat tanaman tumbuh membuat kita sadar waktu berjalan. Waktu tak pernah berubah. Terus saja melangkah.
+395 Aku suka bunga. Beberapa tanaman kita bunganya cantik sekali, lho.
+396 Melihat rumput cukup menenangkan.
+397 Rumput tumbuh baik di sini. Pasti hewan bisa merumput di sini terus.
+398 Makasih. ...Tapi sepertinya sekarang tidak dulu.
+400 Kalau hujan, biarkan saja badanmu basah. Kalau tidak suka basah, tunggu sampai reda sebelum keluar.
+401 Hari begini tak perlu menyiram tanaman, ya?
+403 Kupikir sekali-sekali aku membersihkan kandang...
+404 Kurang berhasil, sih, tapi kupikir kalau ada yang bisa kulakukan, harus kulakukan.
+405 Bekerja di pertanian itu tidak mudah, ya?
+406 Udara di sini bersih dan segar. Bau pohon dan air benar-benar menenangkan badan.
+407 Hutan selalu agak gelap, biarpun siang. Agak mendebarkan... Seperti ada yang bakal melompat keluar...
+408 Dulu sekali ada dewi yang tinggal di sini. ...Sekarang masih ada tidak, ya...
+409 Kamu juga sering ke sini? Aku suka di sini. ...Menenangkan sekali.
+410 Bagaimana lagu tadi menurutmu?|Lagunya bagus./...Kurang bagus./Kamu jago main gitar.
+411 Menurutmu begitu? Makasih. Itu salah satu kesukaanku.
+412 ...Yah, selera musik orang beda-beda. Mungkin nanti kucoba lagu lain.
+413 Hahaha... Aku cuma memetik sembarangan. Tapi makasih sudah bilang begitu.
+414 Mau bernyanyi bersamaku? Jangan khawatir soal liriknya. Ikuti saja melodinya.
+415 Waktu aku main gitar, asyik kalau kamu ikut bernyanyi...
+416 ...Bagus.
+417 ♪Lalalalalalalaaaaa♪ ♪Lalalaladedumdedaaa♪

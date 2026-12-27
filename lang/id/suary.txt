@@ -1,0 +1,129 @@
+0 =|Pas sekali kamu datang.|Mau alat cukur ini?|$1 makin memperhatikan penampilannya dan tak mau kucukur lagi pakai ini.|Tapi kupikir mungkin berguna di pertanianmu.
+1 Pakailah baik-baik. Dah.
+2 Hmm. Waktu yang lumayan.
+3 Kamu memang cepat. Tapi penting untuk mengangkat lutut tinggi-tinggi.|Sebentar lagi $1 bakal punya saingan berat. Teruslah berlatih.
+4 =|Kamu salah satu gadis tercepat yang kulihat tahun ini. Soalnya kamu bisa mengimbangi $1.|Biarpun kamu perempuan, itu bukan alasan untuk tidak terus berlatih.
+5 Kami bertiga baru saja membicarakan lomba lari.
+6 Kami ingin kamu yang memberi aba-aba.|Oke, terima kasih banyak.
+7 Hugh itu... hah hah...|berlatih... tiap hari... hah hah...|Tapi bisa... mengimbangi $1...|Larimu pasti hebat juga. Fiuh. | Mengesankan. Hah hah...|Aku sudah terlalu tua untuk ini... Hah...
+8 Hugh itu… hah hah...|=|=|Larimu pasti hebat juga... Fiuh. |=|Aku sudah terlalu tua untuk ini. Hah...
+9 Tidak... hah hah... Serius...|Aku mau jadi pelatihmu... hah.... Kamu mau tidak|berolahraga... hah... bersama $1? Sekarang banyak sekali olahraga baru.|Pasti kamu berpeluang dapat medali.
+11 Sungguh?!|Bagus juga.
+12 Oke, sepertinya kuambil.
+13 Agak mahal. Ya sudah, oke.
+14 Begitu... Ya sudah...
+15 Aku mau $1 ini. Harganya berapa?|=
+16 Hai, apa kabar?
+17 Hei! Selamat pagi!
+18 Halo. Bagaimana keadaanmu hari ini?
+19 Malam-malam masih di luar, ya.
+21 Oh, itu salah satu kesukaanku. Untukku?
+22 Wah, terima kasih banyak.
+23 Kalau begitu jangan ditunjukkan padaku.
+24 Ooh! Kelihatannya enak! Boleh untukku?
+26 Barangmu bagus juga. Mau kamu berikan padaku?|Berikan./Jangan berikan.
+27 Baiklah! Makasih banyak.|Akan kusimpan baik-baik.
+28 Dasar kamu!
+29 Bagus sekali. Tidak mau kamu berikan padaku, kan?|Untukmu saja./Tentu tidak.
+30 Iih. Jauhkan itu dariku.
+31 Anak yang lucu. Persis Celia. Kalau sudah besar, dengan senang hati kulatih dia.
+32 Ayo lari bersamaku! ...................................... Mungkin masih terlalu dini, ya?
+33 Beberapa tahun lagi, anakku Hugh pasti senang berlomba dengan anakmu.
+34 Anak yang lucu. Persis Muffy. Kalau sudah besar, dengan senang hati kulatih dia.
+35 Anak yang lucu. Persis Nami. Kalau sudah besar, dengan senang hati kulatih dia.
+36 Anjing yang lucu. Mau lomba lari, anjing manis?
+37 Memang anjing yang lucu.
+38 Aku kurang suka kucing. Apa dia bisa lari lebih cepat dariku, ya?
+40 Anak ayam yang lucu. Mau lomba lari? Apa?
+41 Anak ayam yang lucu.
+42 Lupakan ayamnya, bawakan aku telurnya.
+43 Bebek larinya lambat, jadi sepertinya tak akan seru.
+44 Aku tak tahu banyak soal tanaman, tapi itu semacam benih, kan?
+45 Itu hasil panen pertanianmu? Kalau segar, dengan senang hati kuterima. Kalau kamu tidak keberatan.
+47 Sayuran segar baik untuk badan.
+48 Tanaman liar baik untuk badan. Banyak seratnya.
+49 Oh, itu salah satu tanaman liar, ya.
+50 Ini buatanmu sendiri? Kelihatannya enak.
+51 Jadi kamu memasak juga?
+52 Kelihatannya enak sekali, tapi berapa kalorinya, ya.
+53 Aku tak tahu banyak soal bertani, tapi itu cangkul, kan?
+54 Cangkul itu mau kamu apakan?
+55 Aku tak tahu banyak soal bertani, tapi itu sabit, kan?
+57 Di rumahku tak ada kebun, jadi kami tak perlu itu.
+58 Itu alat cukur dariku. Kamu suka?
+60 Oh, begitu....
+61 Alat cukur itu penuh kenangan...
+62 Yang seperti itu tak bisa dipakai berlatih.
+63 Aku tak tahu banyak soal alat seperti itu.
+64 Itu tumbuh di sepanjang jalur joging-ku...
+65 Oh! Kamu mau ikut lempar cakram?
+66 Tapi sepertinya agak terlalu ringan untuk dilempar.
+67 Itu semacam bumbu? Baik untuk badan tidak, ya.
+68 Itu medali yang dulu milikku. Jaga baik-baik.
+69 Medali itu hasil keringat dan air mataku. Jangan dijual, ya.
+70 Kalau melihat itu aku teringat masa lalu.
+72 Lembah Forget-Me-Not luas dan enak. Sempurna untuk lari. Tak perlu takut menabrak orang.|Aku pelatih maraton di perusahaan di kota, jadi sebenarnya lebih praktis kalau kami tinggal di sana.|Tapi aku ingin bisa lari di tempat seperti ini, jadi kami pindah ke sini.
+73 Dulu aku pernah agak terkenal, lho. Sebagai atlet profesional, tentu saja...|Tapi kakiku cedera waktu lomba dan.... Jadi sekarang aku pelatih, begitu.
+74 Bagaimana menurutmu soal Hugh? Larinya cukup cepat, kan? Aku tahu dia berbakat.|Akan kujadikan dia atlet kelas atas, apa pun yang terjadi.
+76 Kudengar $1 dari Mineral Town sudah berjalan satu juta langkah, tapi aku lari paling tidak sejauh itu.
+77 Pemberianmu itu enak sekali. Kapan-kapan aku mau lagi.
+78 $1 darimu enak. Pasti baik juga untuk badan. Sungguh.
+79 Susu darimu sepertinya bergizi sekali.
+80 Ikan tangkapanmu itu lumayan.
+81 Tanaman liar darimu itu rasanya lumayan.
+82 Makanan darimu itu… Yah, aku tak tahu harus bilang apa.
+83 Kamu kelihatan beda... Seperti petani sejati.
+84 Menanam itu sulit, tapi kamu bagus. Dan badanmu kelihatan bugar.
+85 Kamu suka lari?
+86 Sudah kuduga... Kamu kelihatan cepat.
+87 Mana mungkin, kan? Aku sering lihat kamu lari di sekitar sini.
+88 Kalau capek berlari, kamu harus istirahat sebentar. Dan jangan lupa makan yang benar.
+89 Tiap hari aku joging bersama anakku, jadi kalau mau ikut saja. Rasanya enak, lho!
+90 Lari itu baik untuk badan.
+91 Atlet sejati itu harus berkeringat.|Ha, ha, ha!
+92 Belakangan ini lariku makin lambat. Mungkin karena umur...
+93 Aneh... Belakangan ini rasanya beban di mesin latihan dan dumbelku menghilang.
+94 Mana ada orang yang mau mencuri beban dumbel, kan?
+95 Kalau barbelnya tak ada beban, percuma berlatih.
+96 Kadang aku suka datang ke sini.
+97 Mungkin kurang baik juga untuk badan, sih.
+98 Jangan sentuh mesin atau alat di sekitar sini.
+99 Kamu berkeringat, kawan?
+100 Penting untuk terus berlatih tiap hari.
+101 Musim ini sempurna untuk lari.
+102 Berkeringat saat olahraga itu baik untuk badan. Dan rasanya juga enak!
+103 Musim ini agak panas untuk lari.|Apalagi kalau lari jarak jauh, harus banyak minum air.
+104 Aku suka sekali lari di musim ini, dengan daun-daun musim gugur dan semuanya.
+105 Kalau sedingin ini, kamu harus lari supaya hangat.|Tapi jangan langsung lari begitu saja.|Harus peregangan dan pemanasan dulu|kalau tidak, bisa cedera.
+106 Di sini saljunya tidak menumpuk, jadi enak untuk lari.
+107 Aku sedang berlatih. Hah, hah... Bisa bicara nanti saja?
+108 Kalau bicara sambil lari, hah... Irama napasku jadi kacau, hah...
+109 Aku sedang berlatih... hah... Bisa...hah... bicara nanti saja?
+110 Kakek yang tinggal di sini mungkin keras kepala, tapi dia suami yang baik.
+111 Ruangan ini membuat kita santai, ya? Rasanya... Entahlah, pokoknya menenangkan.
+112 Mampir ke tempat seperti ini untuk bersantai itu bagian penting dari latihan.
+113 Bagi atlet papan atas, menjaga kesehatan hampir sepenting berlatih. Jadi kadang aku periksa seperti ini.
+114 Bagi atlet, punya dokter sedekat ini praktis sekali.
+115 Bukannya kamu juga harus periksa?
+116 $1, apa kabar?|Belakangan ini Hugh sepertinya tak mau mendengarkanku...|Mungkin dia sedang memberontak.
+117 Dulu Hugh selalu menurut kalau kusuruh, tapi belakangan ini dia bolos latihan.|Kenapa, ya...
+118 Anak-anak itu kadang sulit, ya?
+119 $1, ada sesuatu untukmu. Ini medali yang kudapat waktu menang lomba dulu.|Mungkin menurutmu aneh, tapi tolong terimalah. Aku ingin melupakan masa laluku. Tolong...
+120 Makasih. Tapi sekarang aku tidak dulu.
+121 Jangan bolos latihan cuma karena hujan.
+122 Di hari seperti ini, aku rindu jalan aspal.
+123 $1, kamu sudah beristirahat selamanya.|Serahkan $2 padaku. Aku mungkin tak bisa menggantikanmu, tapi akan kuusahakan jadi teladan yang baik.
+124 $1, bagaimana kalau satu lagu?
+125 Aku mulai mengantuk.
+126 Sudah waktunya aku tidur. Bisa tolong pulang sekarang?
+129 Sekarang aku harus keluar, jadi sampai nanti. Datanglah lagi menemui kami.
+130 Nah, sampai jumpa.
+131 Anak yang lucu. Persis Lumina. Kalau sudah besar, dengan senang hati kulatih dia.
+132 Alat olahraga harus dipakai dengan benar, kalau tidak bisa cedera.
+133 Kamu sudah minta Chris meramal nasibmu?
+134 Katanya ramalannya cukup tepat. Tapi aku tak percaya... Ini rahasia kita berdua, ya.
+135 Kalau begitu, coba saja!
+136 Impianku Hugh ikut lomba tingkat nasional.
+137 Belakangan ini Hugh jarang bicara. Dan sepertinya tidak semangat berlatih. Ada masalah apa, ya.
+138 Belakangan ini catatan waktu Hugh makin bagus.|Kalau begini terus, tinggal menunggu waktu sampai rekorku dia pecahkan.
+139 Kamu selalu kelihatan muda. Aku berusaha tetap muda, tapi sebenarnya aku tak bisa lari seperti dulu.|Sepertinya aku makin tua... Mungkin sebentar lagi aku pensiun dan Hugh yang menggantikan.

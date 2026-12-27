@@ -1,0 +1,39 @@
+1 Tomat
+2 Semangka
+3 Stroberi
+4-18 ==
+19 Langka 1
+20 Langka 2
+21 Langka 3
+22 Langka 4
+23 Langka 5
+24 Langka 11
+25 Langka 12
+26 Langka 13
+27 Langka 14
+28 Langka 19
+29 Langka 20
+30 Langka 21
+31 Langka 22
+32 Lobak
+33 Kentang
+34 Wortel
+35 Ubi
+36-49 ==
+50 Langka 6
+51 Langka 7
+52 Langka 8
+53 Langka 9
+54 Langka 15
+55 Langka 16
+56 Langka 17
+57 Langka 18
+58 Langka 23
+59 Langka 24
+60 Langka 25
+61 Persik
+62 Jeruk
+63 Anggur
+64 Pisang
+65 Apel
+66-75 ==

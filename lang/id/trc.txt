@@ -1,0 +1,26 @@
+16 Gagal memulihkan data di Memory Card Slot $1.
+20 Gagal memuat. Data Buku Harian rusak.
+23 Selesai disimpan ke Buku Harian $1 di Slot $2.
+30 Memuat{059}{059}{059}/Jangan cabut memory card (PS2) di slot MEMORY CARD 1 atau mematikan daya.
+33 Tidak ada Memory Card di Slot A atau Slot B. Kalau dimulai seperti ini, permainanmu tak bisa disimpan. Tidak apa-apa?
+47 Tidak ada berkas sistem "Harvest Moon: A Wonderful Life Special Edition" di Memory Card Slot $1.|=
+50 Berkas sistem "Harvest Moon: A Wonderful Life Special Edition" di Memory Card Slot $1 rusak.|=
+51 Kamu tidak akan menyimpan lagi?
+53 Data di Memory Card Slot $1 rusak. Mencoba memperbaiki.|=
+64 Tidak ada berkas sistem "Harvest Moon: A Wonderful Life Special Edition" di Memory Card Slot $1.
+72 Selesai menyimpan?
+77 Tidak ada memory card (PS2) di slot MEMORY CARD 1. Untuk menyimpan, perlu ruang kosong sedikitnya 572KB di memory card (PS2). Tetap mulai permainan?
+78 memory card (PS2) di slot MEMORY CARD 1 rusak. Untuk menyimpan, pasang memory card (PS2) dengan ruang kosong sedikitnya $1KB. Tetap mulai permainan?
+79 memory card (PS2) di slot MEMORY CARD 1 belum diformat. Untuk menyimpan, pasang memory card (PS2) dengan ruang kosong sedikitnya $1KB. Tetap mulai permainan?
+80 Ruang di memory card (PS2) di slot MEMORY CARD 1 tidak cukup. Untuk menyimpan, pasang memory card (PS2) dengan ruang kosong sedikitnya $1KB. Tetap mulai permainan?
+89 Tidak ada memory card (PS2) di slot MEMORY CARD 1. Untuk menyimpan, perlu ruang kosong sedikitnya 572KB di memory card (PS2). Batal menyimpan?
+90 memory card (PS2) di slot MEMORY CARD 1 rusak. Perlu memory card (PS2) dengan ruang kosong sedikitnya $1KB untuk menyimpan Buku Harian. Batal menyimpan?
+91 memory card (PS2) di slot MEMORY CARD 1 belum diformat. Format memory card (PS2) di slot MEMORY CARD 1?
+93 Ruang di memory card (PS2) di slot MEMORY CARD 1 tidak cukup. Perlu ruang kosong sedikitnya $1KB untuk menyimpan Buku Harian. Batal menyimpan?
+94 Berkas "Buku Harian $1" di memory card (PS2) di slot MEMORY CARD 1 rusak. Hapus "Buku Harian $1"?
+95 Ada Buku Harian yang rusak di memory card (PS2) di slot MEMORY CARD 1! Hapus data yang rusak?
+96 Gagal menghapus Buku Harian. Batal menyimpan?
+97 Buku Harian di memory card (PS2) di slot MEMORY CARD 1 rusak! Batal memuat?
+102 Menghapus Buku Harian yang rusak di memory card (PS2) di slot MEMORY CARD 1. Jangan cabut memory card (PS2) atau mematikan konsol.
+105 Gagal menyimpan. memory card (PS2) di slot MEMORY CARD 1 dicabut.
+107 Gagal menghapus. memory card (PS2) di slot MEMORY CARD 1 dicabut.

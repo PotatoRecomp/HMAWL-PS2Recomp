@@ -1,0 +1,250 @@
+0 ==
+1 Pupuk
+2 Pakan Unggas
+3 Pakan
+4 Pakan Bagus
+5 Obat Hewan
+6 Susu Induk
+7 Susu Normal
+11 Susu Marble
+15 Susu Star
+19 Susu Brown
+23 Susu Kambing
+24 Susu Kambing B
+25 Wol
+26 Wol Putih
+27 Wol Emas
+28 Telur
+29 Telur Emas
+30 Telur Tetas
+283 Benih $1
+1075 ==
+1076 Pakis Raja
+1077 Pakis
+1078-1080 ==
+1081 Jamur Beracun
+1082-1089 ==
+1090 Koin
+1091 Koin Perak
+1092 Koin Emas
+1093 Fosil Tengkorak
+1094 Fosil
+1095 Fosil Pinggul
+1096 Fosil Aneh
+1097 Fosil Punggung
+1098 Prasasti C
+1099 Prasasti D
+1100 Prasasti E
+1101 Prasasti F
+1102 Prasasti G
+1103 Patung Manusia
+1104 Patung Kuda
+1105 Bola Giok
+1106 Benda Aneh
+1107 Cakram Batu
+1108 Bijih Bulan
+1109 Bijih Gula
+1110 Bijih Hop
+1111 Bijih Kuil
+1112 Bijih Makmur
+1113 Bola
+1114 Balok
+1115 Balok 1
+1116 Balok 2
+1117 Balok 3
+1118 Tutup $1Buku $21
+1119 Buka $1Buku $21
+1120 Tutup $1Buku $22
+1121 Buka $1Buku $22
+1122 Tutup <Buku $13
+1123 Buka <Buku $13
+1124 Tutup [Buku $14
+1125 Buka [Buku $14
+1126 Buku Coretan
+1127 Buku Gambar
+1128 Mobil Mainan
+1129 Bumbu $1
+1130 ==
+1131 Medali Emas
+1132 Kalung
+1133 Partitur
+1134 Kembang Api
+1135 Nyamame Jumbo
+1136 Nyamame Besar
+1137 ==
+1138 Nyamame Kecil
+1139 Huchep Jumbo
+1140 Huchep Besar
+1141 ==
+1142 Huchep Kecil
+1143 Yamame Jumbo
+1144 Yamame Besar
+1145 ==
+1146 Yamame Kecil
+1147 Snelt Jumbo
+1148 Snelt Besar
+1149 ==
+1150 Snelt Kecil
+1151 Arna Jumbo
+1152 Arna Besar
+1153 ==
+1154 Arna Kecil
+1155 Rainbob Jumbo
+1156 Rainbob Besar
+1157 ==
+1158 Rainbob Kecil
+1159 Sharshark Jumbo
+1160 Sharshark Besar
+1161 ==
+1162 Sharshark Kecil
+1163 Colombo Jumbo
+1164 Colombo Besar
+1165 ==
+1166 Colombo Kecil
+1167 Masakan Gagal
+1168 Sesuatu yg Aneh
+1169 Salad Melon
+1170 Salad Telur
+1171 Salad Lembut
+1172 Acar Ringan
+1173 Acar 1
+1174 Sayur Merah
+1175 Marinasi
+1176 Kari
+1177 Kari Pedas
+1178 ==
+1179 Semur
+1180 Sup Bumi
+1181 Sup Kentang
+1182 Semur Ikan
+1183 Tumis Sayur
+1184 ==
+1185 Ubi Bakar
+1186 ==
+1187 Paket Meuniere
+1188 Paket Ikan
+1189 Mangkuk Gunung
+1190 ==
+1191 Sayur Campur
+1192 Sayur Lembut
+1193 Sup Enak
+1194 Pasta Sayur
+1195 Pasta Jamur
+1196 Omelet
+1197 Gratin
+1198 Burger Sayur
+1199 Tataro Goreng
+1200 Tataro Panggang
+1201 Pai Stroberi
+1202 Kue Sayur
+1203 ==
+1204 Kue Wortel
+1205 Tart Persik
+1206 Jus Sayur
+1207 Jus Buah
+1208 Jus Enak
+1209 Punch Buah
+1210 Es Krim
+1211 Selai Phurum
+1212 Koktail Cinta
+1214 Tempura Menari
+1215 Tumis Kilau
+1216 Salad Dewasa
+1217 Salad Potamelo
+1218 Salad Langka
+1219 Salad Tomamelo
+1220 Salad Tomacarro
+1221 Salad Dhibe
+1222 Salad Buah
+1223 Salad Merah
+1224 Salad Kilau
+1225 Acar 2
+1226 Acar Enak
+1227 Jamur Goreng
+1228 Kacang Goreng
+1229 Goreng Campur
+1230 Tempura Kilau
+1231 ==
+1232 Pai Anggur
+1233 Pai Melon
+1234 Pai Pedas
+1235 Kari Jamur
+1236 Mangkuk Kacang
+1237 Gratin Jamur
+1238 Semur Langka
+1239 Sup Tomatoma
+1240 Sup Super
+1241 Sup Sehat
+1242 Sup Ubi
+1243 Ubi Super
+1244 Ubi Manis
+1245 Bolu
+1246 Kue Dhibe
+1247 Tart Buah
+1248 Tart Mini
+1249 Jus Tempur
+1251 Jus DX
+1252 Jus Liburan
+1253 Jus Jeruk
+1254 Jus Kental
+1255 Kudapan Menari
+1256 Punch Tropis
+1257 Sorbet Kashry
+1258 Selai Magenge
+1259 Koktail
+1260 Koktail Manis
+1261 Koktail Asam
+1262 Cangkul Berat
+1263 Cangkul
+1264 Cangkul Ringan
+1265 Cangkul Aneh
+1266 Cangkul Ganjil
+1269 Sabit Berat
+1270 Sabit
+1271 Sabit Ringan
+1272 Sabit Aneh
+1273 Sabit Ganjil
+1276 Penyiram S
+1277 Penyiram
+1278 Penyiram L
+1279 Penyiram W
+1282 Pancingan
+1283 Joran
+1284 Umpan 1
+1285 Umpan 2
+1286 Pemerah Sapi
+1288 Pemerah Kambing
+1290 Gunting Wol
+1291 Pencukur Wol
+1292 Pencukur
+1294 Sikat
+1295 Sekop
+1296 Botol Susu
+1298 Kapak
+1299 Sampah
+1300 Mentega Murah
+1301 Mentega
+1302 Mentega Bagus
+1303 Mentega Induk
+1304 Mentega Kambing
+1305 Mentega Kambing B
+1306 Keju Murah
+1307 Keju
+1308 Keju Bagus
+1309 Keju Induk
+1310 Keju Kambing
+1311 Keju Kambing B
+1312-1325 ==
+1326 $1Rekaman 15
+1327 Bulu Biru
+1328-1331 ==
+1332 Kambing
+1333 Boneka Beruang
+1334 Pot Bunga
+1335 Punch Merah
+1336 Punch Biru
+1337 ==
+1338 Susu Moo-moo
+1339-1344 ==
+1345 Baju
+1346-1353 ==

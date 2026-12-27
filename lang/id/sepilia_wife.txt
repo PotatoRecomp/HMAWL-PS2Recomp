@@ -1,0 +1,293 @@
+0 Wah, halo $1.
+1 Kamu berjualan?
+2 Hei, tak ada barang yang kamu jual. Nanti apa kata pelanggan?
+3 Kamu harus lebih teliti.
+4 Hihi. Kamu ini pelupa sekali. Buka toko tapi tak ada barangnya...
+5 Sudah habis semua?|=
+6 Apa aku mengganggu jualanmu?|Aku cuma mau lihat-lihat sebentar.
+8 Pilihannya bagus. Bagaimana jualannya?|Lumayan laris./Sepi.
+9 Syukurlah. Kamu bekerja keras.
+10 Sungguh? Tapi pasti nanti ramai!|=
+11 Nah, aku pergi dulu, ya.
+13 Hari ini aku cuma sedang murung.
+14 Jangan khawatirkan aku, $1. Bekerjalah.
+15 Sepertinya aku cuma perlu istirahat sebentar.|Maaf sudah membuatmu khawatir.
+17 ..................Oh. Bukan apa-apa.
+18 Aku juga tidak ceria terus!
+19 Sungguh bukan apa-apa. Kalau dibesar-besarkan malah makin parah.
+20 Aku capek sekali...
+22 Hari ini kita manfaatkan sebaik-baiknya!
+23 Pagi hari itu menyenangkan sekali, ya?
+24 Nah, mulai dari mana, ya?
+25 Kerja bagus hari ini, $1!
+26 Kerja bagus hari ini, $1. Pekerjaanmu sudah selesai?
+27 Semangat bekerja, Sayang!
+28 Tidak bisa tidur? Aku juga.
+29 Sekali-sekali tidak apa-apa, ya.
+30 Di luar agak dingin. Sebaiknya kita pulang.
+33 Lihat $1 tidur. Lucu sekali, kan?
+34 Kerja bagus hari ini. Pekerjaanmu sudah selesai?
+35 Kalau di rumah, ayo kita santai sedikit.
+37 Sebentar lagi aku pulang.
+38 Aduh! Kalau $1 bangun dan kita tidak ada, bisa-bisa dia trauma!
+39 Wah, kebetulan sekali. Kamu ada urusan di sini juga, $1?
+40 Wah! Kelihatannya enak sekali!|Berikan padanya./Tidak diberikan./Jual padanya.
+41 =|Kamu manis sekali, $1.
+42 Apa, kamu ke sini cuma untuk menunjukkannya?|Kamu ini aneh...
+43 Apa? Jangan konyol! Kadang kamu aneh sekali.
+44 Kelihatannya enak sekali.
+45 Wah, bagusnya.|=
+46 Untukku?|Makasih. Kamu baik sekali.
+47 Makasih sudah menunjukkannya.
+48 Apa? Maaf, $1. Aku tak sanggup beli yang seperti itu.
+50 Apa itu? Itu untukmu sendiri, kan?
+51 Tidak dulu, deh...
+52 Apa itu? Ada alasannya kamu bawa itu?
+53 Makasih sudah memikirkanku, tapi bagaimana kalau itu dibawa ke tempat lain?
+54 Asyiknya, $1. Senang ya digendong Ayah.
+55 Jangan bikin dia terlalu bersemangat. Nanti $1 tidak tidur-tidur.
+56 Oh, $1. Kamu lapar?
+57 $1 lucu sekali, ya?
+58 Oh, $1. Bukannya tadi dia tidur?
+59 Mata $1 cantik sekali.
+60 Halo, ayam. Kamu putih dan bersih, ya?
+61 $1 sepertinya suka mengejar ayam, lho.
+62 Aku senang ada ayam. Bagaimanapun, telurnya enak sekali.
+63 Bukannya ayam bisa bertelur emas kalau dirawat baik-baik? Kita harus baik pada mereka.
+64 Periksa tiap hari supaya kamu tahu mereka sehat.
+65 Lucunya. Kepalanya kecil bulat.
+66 Semoga cepat besar. Kalau betina, nanti mulai bertelur.
+68 Oh, hihi. Apa kabar, Pak Bebek?
+69 Paruhnya besar sekali. Lucu banget.
+70 Anak bebek yang lucu. Cepat besar dan kuat, ya.
+72 Oh, kamu mau menanam benih? Pastikan musimnya tepat, ya.
+73 Kita harus merawatnya baik-baik supaya tumbuh sehat.
+74 Oh, sudah waktunya panen?
+75 Aku suka sekali kalau panennya banyak.
+76 Kalau dirawat baik-baik, nanti tumbuh besar, kuat, dan enak.
+77 Susu itu kelihatannya enak.
+78 Rasa susu sapi berbeda tergantung jenis sapi dan cara merawatnya.
+79 Kalau sapinya dirawat baik-baik, pasti susunya enak.
+80 Jangan sampai tumpah, ya.
+81 Wah, keju itu kelihatannya enak. Kamu yang buat, $1?
+82 Asyik sekali bisa membuat keju sendiri.
+83 Mungkin kubawakan sedikit untuk $1. Boleh, kan?
+84 Wah, mentega itu kelihatannya enak. Kamu yang buat, $1?
+85 Dulu aku membuat mentega sendiri, lho. Tapi pakai tangan itu berat sekali.
+86 Mentega bisa membuat masakan jauh lebih enak.
+87 Oh, telur. Baru saja keluar?
+88 Kita harus berterima kasih pada ayam-ayamnya.
+89 Kamu menangkap ikan? Hebat.
+90 Berarti malam ini kita makan ikan. Mau dimasak apa?
+91 Kelihatannya segar sekali.
+92 Tanaman liar itu kelihatannya enak. Kamu menemukannya di <$1]?
+93 <$1] penuh dengan yang seperti itu.
+94 Itu buatanmu sendiri? Sepertinya hasilnya bagus.|Cobalah./Ya, menurutku juga.
+95 Sungguh? Kalau begitu nanti kumakan.|=
+96 Ya, bagus sekali. Lain kali buatkan untukku, ya.
+97 Cangkul yang bagus. Pasti bekerja jadi menyenangkan.
+98 Mencangkul tanah itu langkah pertama menanam.
+99 Cangkul yang bagus sekali. Pasti pekerjaanmu jadi lebih ringan.
+100 Semoga itu membantumu menanam lebih banyak.
+101 Cangkul itu masih baru. Semoga kamu cepat terbiasa.
+102 Pakai sesering mungkin, ya.
+103 Cangkul itu sudah enak dipakai, ya. Kelihatan kamu sering memakainya.
+104 Menanam itu tidak mudah, tapi banyak juga serunya.
+105 Wah, cangkul itu sudah sering sekali kamu pakai.
+106 Biarpun kurang bagus dilihat, selama tidak rusak, alat lama itu yang terbaik.
+107 Kelihatannya tajam sekali.
+108 Jangan sampai terluka.
+110 Hati-hati jangan terluka.
+112 Semoga kamu cepat terbiasa memakainya.
+113 Sabit ini sudah enak dipakai, ya. Kelihatan kamu sering memakainya.
+114 Dulu aku sering memakai sabit waktu panen.
+115 Sabit ini sudah lama sekali kamu pakai.
+116 Selama masih tajam, sabit lama itu yang terbaik.
+117 Penyiram yang bagus. Mau menyiram tanaman?
+118 Jangan lupa menyiram tiap hari, ya.
+119 Kalau alatnya baru, bekerja jadi agak seru, ya?
+120 Semangat menyiramnya.
+121 Mau menyiram sekarang? Tanamannya pasti senang.
+122 Jangan sampai ada yang terlewat.
+123 Penyiram itu sudah cukup tua sekarang, ya?
+124 Selama tidak bocor, penyiram lama tidak masalah.
+125 Oh, kamu mau memerah sapi sekarang?
+126 Sapinya pasti senang diperah pakai pemerah baru seperti itu.
+128 Semoga dapat banyak susu yang bagus.
+129 Itu kamu pakai memerah sapi?
+130 Mungkin sebaiknya beli yang baru...
+131 Mau mencukur domba sekarang?
+132 Pasti lama sekali kalau pakai itu.
+133 Itu alat cukur baru, kan? Pasti mencukur domba jadi lebih mudah.
+134 Cukur mereka yang rapi kalau bulunya sudah tumbuh.
+136 Apa mereka sudah terbiasa dengan alat cukur itu?
+137 Alat cukur itu sudah sering sekali kamu pakai, ya?
+138 Selama masih berfungsi, mungkin paling baik memakai alat yang sudah biasa bagi dombanya.
+139 Kamu beli alat baru? Bagusnya.
+140 Semangat bekerja, ya.
+141 Alat itu sepertinya sudah hampir enak dipakai.
+143 Wah... Itu sudah cukup tua, ya?
+144 Mungkin itu yang paling cocok untukmu.
+145 Ooh, batu yang cantik. Kamu yang menemukannya?
+146 Cantik sekali.
+147 Melihatnya saja aku sudah senang.
+148 Bagus sekali.
+149 Kamu menemukannya di situs galian $1?
+150 Jadi kamu suka yang seperti itu?
+151 Wah, bagus sekali, ya? Pasti baik juga untuk badan.
+152 Pasti enak kalau dipakai memasak...
+153 Mau mendengarkan musik bersama?
+154 Lagu yang menenangkan, ya.
+155 Bumbu itu dari $1, kan? Mau memasak sekarang?
+156 Rasanya seperti apa, ya. Nanti aku cicipi, ya.
+157 Medali emas yang indah! Itu dulu milik $1, kan?
+158 Kalau aku jadi dia, pasti kusimpan.
+159 ........... Hiasannya bagus.
+161 Musik itu kelihatannya sulit sekali.
+162 Apa $1 sudah menyerah?
+163 $1 mengagumimu, $2. Kamu tahu?
+164 Harusnya sekarang dia sudah bisa memainkannya...
+165 Ah! Bikin kaget saja. Di dalamnya ada mesiu?
+166 Jangan dibawa jalan-jalan! Tolong tinggalkan di rumah.
+168 Oke, oke. Aku mengerti.
+170 Mungkin orang tuaku ingin aku makan yang baik untuk badanku.
+171 Tak ada yang setuju dengan keputusanku ikut $1 ke sini.
+173 Sebelum kita menikah, Vesta terus mendesakku untuk dijodohkan.|Orangnya baik, tapi... Oh, maksudku bukan begitu. Tapi dia kelihatan baik.
+174 Kalau menikah dengan pengusaha itu, hidupku seperti apa, ya?|Hmm? Tidak, aku cuma tak bisa membayangkan hidup selain ini. Lucu juga, ya.
+175 Masakanmu itu enak, $1. Sungguh. Aku sampai kaget.
+176 Masakanmu itu enak sekali, $1. Teruskan, ya.
+177 Hewan di Pertanian $1 semuanya sehat dan bagus. Kata semua orang begitu. | Asyik, ya?
+178 Menurutku saja kamu berbakat menanam. Aku kagum sekali.
+179 Aku tak bisa memasak sepandai kamu, $1. Belajar memasak seperti itu di mana?
+180 Kamu pandai sekali merawat hewan, ya, $1? Seperti orang yang lahir di pertanian.
+181 Kamu makin pandai menanam. Mungkin malah lebih pandai dariku.
+182 Kamu suka memasak, ya, $1? Makin sering memasak, makin pandai.
+183 Sayang... Mungkin kita harus memelihara lebih banyak jenis hewan.
+184 Kamu suka menanam, ya? Kalau dirawat, pasti tumbuh.
+185 Pernah terpikir belajar memasak sedikit lagi, $1?|Kalau aku sakit, nanti kamu repot.
+186 Aku berencana tinggal di <$1] seumur hidupku. Kamu juga, kan, $2?
+187 Semoga di sini tak pernah berubah...
+188 Untung dulu aku menolak perjodohan itu! Kalau tidak menikah denganmu, jadi apa aku, ya?
+189 $1 juga suka <$2]. Iya, kan?
+190 Waktu kecil aku agak sering sakit... Sekarang rasanya sulit dipercaya.
+191 Menurutku aku jadi lebih sehat karena Vesta tidak mengurungku di rumah terus.
+192 Udara di sini segar sekali, dan ke mana-mana harus jalan kaki.
+193 Padahal belum lama ini dingin sekali.
+194 Sepertinya semua makhluk senang kalau udara mulai hangat.
+195 Hoaam... Aku agak mengantuk. |Hihi.
+196 Hari ini panas lagi.
+197 Usahakan bekerja di tempat teduh, ya, $1.
+198 Kalau panas begini, kita harus makan yang benar.
+199 Menurutmu $1 cukup minum air tidak?
+200 Hari ini sejuk dan enak.
+201 Sulit dipercaya kemarin-kemarin panas sekali.
+202 Waktu rasanya berjalan pelan sekali. Aku jadi banyak membaca buku.
+203 $1 suka menunjukkan segala macam benda dari hutan padaku. Lucu, ya?
+204 Hari ini dingin lagi...
+205 Kamu tidak apa-apa, $1? Tidak masuk angin, kan?
+206 Pohon-pohon di <$1] semuanya sedang menunggu musim semi datang.
+208 Ada yang bisa kubantu?
+209 Aku tak mau menghalangimu. Akan kuusahakan tidak mengganggu.
+210 Kalau capek, istirahat ya.♪
+211 Masa semua pekerjaan kuserahkan padamu, $1.
+212 Senang kalau $1 juga tertarik pada pekerjaanmu.♪
+213 Apa $1 membantumu?|Kalau $1 tertarik, mungkin pekerjaanmu ada yang membantu.
+214 Kamu tidak makin muda, $1. Jangan bekerja terlalu keras.
+215 Oh, $1. Bagaimana badanmu?
+216 Belakangan ini hidupku terasa penuh arti. Berkat kamu.
+217 Anak kita sehat dan semuanya lancar. Aku bahagia sekali!♪
+219 Belakangan ini $1 menceritakan semua kejadian tiap hari padaku. Lucu sekali!♪
+222 Sekarang $1 sedang di masa sulit. Akan bagus kalau kamu bisa lebih mendukungnya.
+223 Makanmu benar, kan? Orang lebih mudah capek kalau lapar, jadi makanlah yang cukup.
+224 Ada yang pernah bilang, orang bisa mencintai kalau dirinya sendiri dicintai.|Menurutku itu benar. Rasanya cintamulah yang membuatku bisa mencintai dan merawat $1.
+225 Haaah... Hidup itu begini, ya?
+226 Aku paling santai kalau di rumah.
+227 Sekarang $1 makin besar, mungkin kita bisa libur dan bepergian sebentar berdua...
+228 Andai waktu berhenti saja. Sekarang aku bahagia sekali!♪
+229 $1... Jangan pernah meninggalkanku... Tetaplah bersamaku biarpun aku sudah nenek-nenek.
+230 Oh, $1, sedang istirahat?
+231 Aku mau minta Griffin memberi tahu resep camilannya yang enak.
+232 Kamu kira aku ke sini untuk minum?|Hihi. Pasti kamu kaget.
+233 Tempat ini menenangkan, ya?|Dan aku suka musiknya.♪
+234 Kata Marlin, koktail Griffin yang paling hebat.
+235 Aku tidak minum, tapi aku mau juga mencicipi koktail Griffin...
+236 Oh, $1, kamu ada urusan di sini juga?
+237 Aku mau minta Ruby membagi resep enaknya.
+238 Ruby memasak banyak sekali jenis makanan, dia guru yang hebat.
+239 Memasak itu menyenangkan.
+240 Luar biasa cepatnya Ruby di dapur.|Aku lambat sekali. Aku tak akan bisa secepat itu.
+242 Tanah di sini sama bagusnya dengan tanah di pertanian Vesta.
+243 Warna tanah makin gelap kalau makin dekat ke Hutan. Makin gelap tanahnya, makin subur.
+244 Kalau capek, istirahatlah. Staminamu bisa pulih sedikit cuma dengan berjalan, jangan berlari.
+245 Percuma memberi banyak [Pupuk] sekaligus.|Tanah perlu waktu menyerap pupuknya, jadi mungkin cukup dua kali sehari saja.
+246 Sayuran Vesta luar biasa enaknya.
+247 Melihat ladang ini membuatku tenang.
+248 Waktu membantu Vesta mengurus tanaman, tiap hari aku selalu berusaha mengajak bicara semuanya satu per satu.|Kupikir itu membuat mereka lebih sehat dan enak...
+249 Hewan dan tanaman sama-sama senang kalau diperlakukan baik, lho.
+250 Waktu antara menanam benih sampai tunasnya muncul selalu mengingatkanku waktu mengandung $1.
+251 Bagiku tanaman kita seperti anak kita.
+252 $1 dan tanaman kita rasanya tumbuh besar dalam semalam.|Mungkin artinya hidup kita menyenangkan. Waktu cepat berlalu.♪
+253 Kamu memakai alat yang ringan? Kalau pakai yang berat, lebih cepat capek.
+254 Jangan bekerja terlalu keras, ya. Pikirkan kesehatanmu.
+255 Kalau menanam terlalu banyak sekaligus, sulit merawatnya. Buatlah rencana.
+256 Oh, $1, ada apa?
+257 Oh, aku cuma mampir sebentar...
+259 Sebentar lagi aku pulang.
+260 Jangan khawatirkan aku, $1. Kembalilah bekerja.
+261 Berada di sini saja sudah membuatku lebih enak.
+262 Aku................. $1 memberiku kekuatan menjalani hari............
+264 .........Apa?.........
+265 Aku cuma ingin mencari udara segar...
+266 Jangan hiraukan aku.........
+267 Oh, sedang apa kamu di sini?
+268 Kamu juga berziarah ke makam Nina?|Benar./Kamu kelihatan kurang sehat.
+269 Begitu...............
+271 Aku agak iri pada Nina. Biarpun sudah meninggal, suaminya tetap setia padanya. Itu cinta tanpa syarat.
+272 Aku suka sekali mengobrol dengan para wanita!♪
+273 Banyak yang bisa dipelajari.
+274 Sepertinya semua orang punya rahasia...
+275 Kita harus akrab dengan tetangga.
+276 Mengobrol selalu membuatku lebih enak.♪
+277 Obrolan wanita bisa tak ada habisnya...
+278 Makasih, tapi sekarang aku agak sibuk. Maaf.
+279 Makasih sudah memikirkanku.
+280 ZZZ....................
+281 ................hmmm...............
+283 $1, kamu sudah bersih sekarang, ya!♪
+285 Hujan, ya? Jangan sampai basah dan masuk angin, $1.
+286 Tanaman suka kalau hujan, jadi aku juga suka.
+288 Pasti bagus untuk tanaman.
+289 Hujan, ya? Sampai kapan hujannya, ya...
+290 Jangan sampai basah dan masuk angin, $1.
+291 Suara hujan itu menenangkan sekali.
+292 Aku bukannya tidak suka hujan, tapi aku agak takut petir...
+293 Hujan membuat tanaman sehat dan segar!♪
+294 Hujan segini tidak apa-apa, tapi kalau terlalu deras aku khawatir benihnya hanyut.
+295 Hujan, ya?
+296 Bekerja sambil hujan-hujanan itu tidak baik. Hati-hati, $1.
+297 Pekerjaan rumah rasanya baru selesai setelah seharian.
+298 Aku berusaha sering istirahat.|Kalau tidak, aku tak akan kuat.
+299 Kulit jeruk atau kentang bisa dipakai membersihkan noda minyak.|Banyak yang dipelajari setelah menikah.
+300 $1 juga kusuruh membantu pekerjaan rumah.|Jangan sampai anak kita jadi manja.
+301 Belakangan ini kamu lihat buku-buku $1? Anak itu membaca segala macam. Coba kamu lihat.
+302 (Jangan keras-keras, ya, tapi sepertinya $1 menulis buku harian.)
+303 $1... Waktu masa memberontak, kamu seperti apa?|Aku nakal sekali./Aku tidak ingat./Masa memberontak?
+304 Mungkin itu wajar... Pasti $1 cuma sedang masanya, tapi...
+305 =|Pasti waktu itu pun kamu seperti malaikat kecil.
+306 Hihi. $1, kamu sama sepertiku. Kita tak pernah memberontak.♪ Kalau keluarga Chris bagaimana, ya?
+307 Haaah.... Apa semua orang tua yang anaknya seumur ini mengalami hal yang sama?
+308 Aku baru benar-benar menghargai orang tuaku setelah aku sendiri jadi orang tua.
+309 Aku tak pernah benar-benar memberontak. Jadi aku kurang paham.
+310 Mungkin orang memang harus melewati banyak masa sampai dewasa...|Aku tahu itu dari dulu, tapi waktu benar-benar terjadi, bingung harus bagaimana...
+311 Enak ada kamar tambahan, tapi membersihkannya repot sekali...
+312 Rumah ini rasanya langsung kotor begitu aku berpaling... Misterius...
+313 Bersih-bersih itu berat, tapi aku selalu senang kalau rumah bersih, jadi aku akan terus berusaha!♪
+314 Aku membaca buku supaya santai. Bisa santai sekaligus belajar. Seperti sekali tepuk dapat dua lalat.
+315 Kalau membaca lagi buku yang dulu pernah kubaca, aku menemukan hal yang berbeda. Apa karena aku sudah berubah?
+316 Belakangan ini sendiku sering sakit. Sepertinya aku makin tua...
+317 Bagaimana pekerjaanmu?
+318 Terlalu lama di rumah bisa bikin murung, jadi aku berusaha sering keluar.
+319 Tapi aku khawatir soal $1, jadi tidak lama-lama di luar.
+320 Kamar $1 bersih tidak?
+321 Kadang orang perlu istirahat.
+322 .....Um..... Jendela kamar tadi sudah kututup belum, ya?|Belakangan ini aku pelupa sekali, parah...

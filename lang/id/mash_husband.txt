@@ -1,0 +1,282 @@
+2 Yep. $1 kan lahir di pertanian. Anak itu pasti jadi petani hebat.
+15 $1, tunggu sebentar, ya?
+16 Bagus juga, $1. Mau kamu nyanyikan untuk Ibu?
+17 $1, $2 pandai sekali bernyanyi.|=|=
+18 Yep. Calon Elvis berikutnya ada di sini.
+19 =|=|Tapi kalau tanpa latihan saja nyanyinya sebagus itu, menurutku kita harus mendukungnya.
+24 =|=|Jangan-jangan $2 itu semacam jenius...?
+26 =|...Pasti kita saja yang tak bisa menghargainya.|=
+28 Rajin betul!
+31 =|Kita harus mengasah bakat ini.
+38 $1 suka sekali belajar, kelihatan. Mungkin anak kita bakal jadi profesor!|Menurutku juga./Kamu kan ayahnya...
+41 =|Bukannya aku mau ikut campur, tapi...|=|=
+47 Kalau pertanian ini gagal, nanti Vesta khawatir... Tolong berusaha lebih keras!
+51 ....Oke, baiklah. Lakukan saja semaumu.
+53 Itu $1?
+56 Aku yakin anak kita punya bakat jadi musisi hebat...
+62 Hei, bikin kaget saja...
+65 $1 sepertinya suka olahraga... ...Mungkin atlet profesional....|=
+66 =|Anak itu sepertinya suka olahraga. Mungkin di keluarga kita ada calon atlet.
+67 =|Sudah kuduga anakku pintar! $1 itu otaknya encer, aku yakin! Bagaimana menurutmu, $2?|=
+68 Sudah kuduga kamu sependapat! $1 bisa jadi jenius!|=
+76 Anak itu makin besar, dan aku ingin merombak rumah. Kita akan baik-baik saja, kan...?
+80 ....Baiklah. Lakukan sesukamu.
+82 Tapi aku cuma ingin kamu mendengarkan kata ibumu dan aku juga.
+83 Ya ampun... Ini bukan turunan keluargaku...
+84 Kamu sedang baca buku apa?
+85 Mau jalan-jalan atau bagaimana?
+87 ...Kenapa kamu serius sekali?
+88 Kalau begitu, tanya saja ibumu. Pasti ibu senang menunjukkannya.
+96 Menurutmu juga begitu? Tapi kalau ada hal lain yang $1 suka, tidak apa-apa juga.|Bagaimanapun itu hidupnya $1.
+108 Ya, tolong... Aku ikut mencari.
+113 Tunggu sebentar...
+121 ...Apa tadi?
+125 Apa anak kita ingin jadi seniman, ya... Menurutku $1 cukup berbakat...
+136 =|Aku ikut mencari.
+137 =|=|...Apa anak kita berpikir mau jadi cendekiawan, ya...
+156 Wah... Hari ini kamu baik sekali...
+161 Tidak....!!
+162 Kerja keras, ya?
+163 Bagaimana jualannya?
+165 Kalau sudah habis, bagaimana kalau pulang saja?
+167 Van kadang buka toko di sini, tapi menurutmu untungnya banyak tidak?
+168 Kalau kamu punya susu, Vesta mungkin mau beli.... Dan Celia suka sekali bunga.
+169 Percuma aku beli darimu. Tidak dulu.
+171 .....Tidak apa-apa. Biarkan aku.
+172 ......Mau apa?!
+175 ....Itu untukku?
+176 Makasih. ...Kalau begitu kuterima.
+177 ...Oh, begitu.|...Tidak, tidak apa-apa.
+178 Aku mau sekali, tapi hari ini tidak dulu.
+179 ...Kubilang tidak...
+180 Untukmu saja, $1.
+181 ....Itu untukku?
+182 Wah, baik sekali kamu. ...Oke, kuterima. Makasih.
+183 ....Oh, begitu.|=
+186 Aku disuruh makan itu?! ...Yang benar saja.
+187 ...Kalau cuma melihat sih tidak apa-apa, tapi...
+188 Untukmu saja...
+189 ....Apa itu?
+191 Mungkin $1 tertarik pada itu, lho...
+192 Hei $1, apa kabar?
+193 ...Menurutmu anak ini mirip aku?|=|=|=|Atau lebih mirip kamu, ya?
+194 Ternyata anak-anak tidak seburuk itu, ya?
+195 ...Kelihatannya senang.
+196 Aku kurang suka hewan, tapi $1 lucu.
+197 Sepertinya dia cukup suka padamu. Kalau padaku bagaimana, ya...?
+198 $1 bisa trik apa? Salaman, atau minta-minta...
+199 Aku kurang suka hewan. ...Tapi kucing itu lucu.
+200 ....Kucing yang tenang.
+201 Jangan terlalu dekatkan itu padaku.
+202 Sudah kubilang aku kurang suka hewan. Terutama ayam, aku tak tahan.
+203 Paruhnya kecil mungil...
+204 Lucu, sih, tapi... Tetap saja ayam.
+205 Kamu tidak masalah dengan ayam, ya?
+206 Tahu tidak, aku agak suka bebek...
+207 Bebek itu agak kikuk, ya? Itu yang kusuka dari mereka.
+208 Apa bebek laku lebih mahal dari ayam, ya...
+209 Kamu pasti tahu, tapi waktu menanam benih penting memeriksa mutu tanahnya.|Ada benih yang tidak tumbuh di tanah jelek.
+210 Sepertinya semua benih yang dijual Vesta bisa tumbuh di ladang apa pun.
+211 ...Semoga tanamanmu lancar.
+212 Benih itu pasti tumbuh bagus.
+213 ...Itu hasil panen kita, ya? Boleh kumakan?
+214 Oke, nanti kucoba.
+215 Yeah, pasti mau kamu jual, ya?
+216 ...Boleh kumakan?
+217 Serahkan urusan mencicipi hasil panen padaku. ...Aku kan dulu bekerja di pertanian.
+218 Rasa hasil panen lebih penting dari tampangnya. Kamu harus mencicipinya.
+219 Itu susu dari pertanian kita. Aku tak tahu banyak soal susu, tapi boleh kuminum?
+220 ...Boleh kuminum?
+221 Memerah sapi pasti berat.
+222 Cuma di pertanian kita bisa dapat susu segar begitu.
+223 Aku tahu kita membuatnya, jadi mungkin aneh kedengarannya, tapi... Aku kurang suka keju.
+224 Aku tak tahan bau keju.
+225 Tak akan kumakan. Maaf.
+226 Tolong, jangan mentega.
+227 ...Aku tak tahan.
+228 Telur itu dari ayam kita? Jangan sampai jatuh.
+229 Mau kamu buatkan telur orak-arik untukku?
+230 Itu tangkapanmu, $1? ...Kerja bagus.
+231 Aku tidak memancing, tapi mungkin kapan-kapan $1 mau...
+232 Mungkin $1 ingin melihatnya...
+233 Oh, tanaman liar.... Itu tumbuh di mana-mana di sini.
+234 Kalau dimasak dengan benar, lumayan enak juga.
+235 Dari semua tanaman liar, aku paling suka jamur.
+236 Hei, kelihatannya enak... Boleh kumakan?
+237 Baiklah. Makasih.
+238 Aku cuma disuruh lihat?
+241 ...Cangkul yang aneh. Aku belum pernah lihat yang begitu. Tapi kelihatannya berat sekali.
+242 Dulu aku pernah dengar ada cangkul yang bisa mencangkul banyak tanah sekaligus...
+243 ...Aku tak pernah lihat cangkul seperti itu di pertanian Vesta...
+244 ...Itu sudah sering dipakai. Dan kelihatannya mudah digunakan....|=|Hei, bukannya itu dulu ada di rumah Vesta?
+245 ...Aku tak pernah memakai cangkul itu, tapi rasanya Vesta cukup suka...
+246 ...Cangkul itu masih baru. Kamu harus membiasakannya dulu...
+247 Dari dulu aku kurang pandai bekerja di ladang, jadi aku kurang bisa memakai cangkul...
+248 Cangkul itu sudah cukup sering kamu pakai... Rasanya sudah enak?
+249 Memakai cangkul itu melelahkan, ya?
+250 ...Cangkul itu sudah sering sekali dipakai. Kamu benar-benar bekerja keras...
+251 Cangkul Vesta juga kira-kira begitu. Sepertinya kamu juga sudah terbiasa di ladang...
+252 ...Sabit yang aneh... Kelihatannya cukup tua. Masih bisa dipakai?
+253 ...Aku belum pernah lihat sabit seperti itu.
+254 ...Sabit yang aneh, tapi kelihatannya cukup tajam.
+255 ...Sabit yang aneh.
+256 ...Sabitmu baru, ya? Harus lebih sering dipakai...
+257 ...Benda begitu jangan diayun-ayunkan...
+259 Aku kurang tertarik pada sabit.
+261 Sabit itu untuk memotong rumput, kan? ...Kelihatannya repot sekali.
+262 Itu penyiram? ...Bentuknya aneh.
+263 Pokoknya ada yang aneh dengan itu.
+264 Apa penyiram itu bisa menyiram banyak tanaman sekaligus...?
+265 Mau menyiram tanaman? Sekali atau dua kali sehari cukup.
+266 Makin besar penyiramnya, makin bagus. Memang berat, tapi paling tidak kamu jarang bolak-balik mengambil air.
+267 Itu untuk memerah sapi, ya?
+268 Kamu mau aku memerah sapi? ...Maaf, apa saja asal jangan itu. ...Aku tak tahan hewan.
+269 ...Mesin yang aneh.
+270 Itu untuk mencukur domba?
+271 Kamu mau aku mencukur domba? ...Maaf, apa saja asal jangan itu. ...Aku tak tahan hewan.
+272 Kalau aku yang mencukur, mungkin dombanya luka semua.
+273 Alat cukur itu kelihatannya tua sekali. Masih bisa memotong?
+274 Apa? ...Ada alasannya kamu bawa itu?
+275 Aku kurang pandai memakai yang seperti itu.
+276 Batu yang cantik... Aku baru tahu yang begitu ada tergeletak di sekitar sini...
+277 Pasti Vesta ingin melihat batu itu.
+278 Kalau itu batu langka, mungkin mahal tidak, ya...?
+279 Aneh juga. Kamu mengumpulkan itu?
+280 Maaf. Aku tidak tertarik pada yang begitu.
+281 Vesta dan Celia suka bunga seperti itu.
+282 Jenis tanaman liar berbeda tiap musim, jadi kumpulkan selagi bisa.
+283 Kudengar ada tanaman liar yang bisa memengaruhi hasil panen.
+284 ...Hei, rekaman. Kalau ada yang baru, perdengarkan padaku.
+285 Enak bisa bekerja di luar sambil mendengarkan musik.
+286 Pertanian kita hebat, ya? Bisa mendengarkan rekaman segala.
+287 Kalau ada yang baru, perdengarkan padaku.
+288 Itu semacam bumbu? ...Wow, baunya kuat sekali. Pedas, persis kesukaanku.
+289 Pasti enak kalau dipakai memasak...
+290 ...Bunyinya bagus.|...Bagaimana caranya bisa bunyi begitu?
+291 ...Gendang yang tidak biasa.
+292 Apa itu? Berkilau dan norak. Kurang cocok dengan seleraku...
+294 Itu punyamu? Aku tak pernah lihat kamu memakainya...
+295 Barangmu berbahaya juga. ...Kembang api, ya? Besar juga.
+296 Sebaiknya simpan saja. Berbahaya.
+297 ...Hei, aku adiknya Vesta. Aku membantu di pertanian... Sudah pernah kubilang, ya?
+298 Dulu aku pengusaha papan atas di kota.|...Percuma dipikirkan, tapi kalau tidak jatuh sakit, mungkin sekarang aku sudah jadi presiden direktur.|...Tapi aku senang datang ke sini.
+299 ...Aku kurang pandai bergaul, jadi mungkin menurutmu aku tidak ramah, tapi aku cuma... Oh, susah mengatakannya...
+300 Oh ya, pemberianmu itu enak sekali. .....Mengesankan juga.|=
+301 ........Soal pemberianmu itu... Terus terang, aku tak tahan.
+302 Omong-omong, $1 itu harusnya bisa lebih manis. Pupuknya cukup tidak?
+303 Oh, omong-omong... $1 yang kucicipi itu enak juga. Yep, lezat.
+304 Oh ya... $1 itu hebat sekali. Aku belum pernah makan yang seperti itu. ...Kamu jago. Aku kaget.
+305 ...$1 yang kumakan waktu itu jenis yang kusuka. Yep, lumayan enak.
+306 ...Susu darimu itu enak.
+307 ...Omong-omong, susu yang kuminum itu lumayan enak.
+308 ...Oh, benar juga. Susu yang kuminum itu luar biasa. Harusnya bisa laku mahal.
+309 Oh, hampir lupa. Susu yang kuminum waktu itu hebat sekali. Aku saja tahu.
+310 ...Susu darimu itu agak bau. ...Oh, susu kambing?
+311 ...Susu darimu itu agak bau, tapi rasanya lumayan enak.
+312 Soal $1 darimu itu, kamu sendiri yang membumbuinya?|Persis seleraku. Enak sekali.
+313 ...Masakan darimu itu lumayan enak. Buatkan lagi, ya?
+314 Mungkin aneh kalau aku yang bilang, tapi belakangan ini kamu lebih mirip petani sungguhan.
+315 Tahu tidak, kemarin Vesta bilang kerjamu cepat. ...Menurutku juga begitu.
+316 Belakangan ini kupikir kamu sudah seperti koki berpengalaman.|...Resep yang kamu tahu banyak sekali...
+317 .........Kamu bekerja keras, kelihatan. Dan itu membantu pertanian.|...Belakangan kerjamu makin cepat, kan? ...Sepertinya begitu.
+318 ......Bekerja keras menanam, ya? Itu bisa sulit.
+319 Kamu rajin memasak, ya. ....Belakangan masakan yang bisa kamu buat bertambah, kan?
+320 Aku tak bisa banyak membantu soal hewan, tapi aku punya ide sendiri soal menanam. Mungkin aku bisa membantu.
+321 Kamu suka hidup kita yang sekarang, $1?|Tentu saja./...Lumayan./Tidak juga.
+322 Oh, syukurlah. ...Aku juga suka.
+323 ...Begitu. Yah, memang begitulah. Masa depan kita juga masih panjang.
+324 Sakit hatiku mendengarnya. Tapi nanti pasti membaik.|Aku tak sabar melihat $1 tumbuh besar...
+325 Mengurus hewan sepertinya berat. Paling tidak aku bisa membantu membersihkan kandang.
+326 Apa pendapat Takakura tentangku, ya...? Menurutku aku orang baik, tapi...
+327 Belakangan ini $1 sering membantah. ...Mungkin anak itu mirip aku...
+328 Takakura belakangan ini kelihatan jauh lebih tua, ya? ...Semoga dia baik-baik saja...
+329 Pekerjaanmu lancar?|Tentu saja./Lumayan./Parah.
+330 Itu baru $1-ku. Kerja bagus.
+331 Tapi...kita untung, kan? ...Tidak?
+332 ...Tapi keadaan kita tidak seburuk itu, kan? Selama bisa makan, kita akan baik-baik saja.
+333 Boleh tanya sesuatu? ...Aku ini sudah tua, ya?|Sama sekali tidak./Halo, Kek./Hampir...
+334 Menurutmu begitu? ...Syukurlah. Aku masih oke...
+335 Ugh... Sudah kuduga... Oh, omong-omong... Halo, Nek...
+336 Begitu... Mungkin kamu benar... Kita berdua sudah hampir...
+337 Kita sudah lama tinggal di sini, tapi belakangan badanku enak sekali. Sepertinya aku cocok hidup di pertanian.
+338 Kalau sedang ingin, alat-alatmu pun kurawat.
+339 Hebat kita bisa menanam pohon di sini. Buah silang laku mahal. Vesta tidak menjual itu, lho.
+340 Hei, kenapa tempat ini kamu namai Pertanian $1? ...Cuma penasaran.
+341 Hei, ada apa? Pekerjaanmu sudah selesai?
+342 Minum setelah bekerja itu segar, ya? ...Tanpa bekerja pun lumayan enak.
+343 Habis minum ini aku langsung pulang.
+344 Enak juga minum begini, cuma kita berdua...
+345 Pekerjaan pertanian itu tidak mudah. Kamu luar biasa, tahu tidak?
+346 Belakangan ini $1 tertarik pada apa, ya...|Pasti kalau anak itu diperlihatkan berbagai hal, $1 bisa jadi tertarik.
+347 $1, belakangan ini kamu mengobrol dengan $2 tidak?
+348 Yah, syukurlah. Tapi sepertinya anak itu sedang memberontak...
+349 Mungkin sebaiknya dibiarkan saja. ...Cuma sementara, kok.
+350 Mungkin aneh baru kubilang sekarang, tapi aku jarang membantu, ya? Bagaimana menurutmu?|Jangan khawatir./Dasar tua malas./Aku sudah menyerah.
+351 Sungguh? Aku jadi lega. Itu mengganjal di pikiranku, tapi aku memang tidak cocok dengan pekerjaan begini.
+352 ...Mungkin kamu benar. $1 mungkin berpikir begitu juga. Tapi aku harus jadi diriku sendiri...
+353 Ugh... Begitu... Agak kejam, ya. ...Tapi mau bagaimana lagi.
+354 Apa aku jadi lebih lembut sejak kita menikah? Kata Celia begitu. Katanya bicaraku sekarang lebih halus...
+355 Sekali-sekali aku ingin membantu pekerjaan pertanian. Mungkin tak banyak yang bisa kulakukan, tapi...
+356 Semoga $1 tumbuh sehat dan bahagia. Yah, anakmu pasti baik-baik saja...
+357 Kalau anak kita besar, waktu untuk kita berdua jadi lebih banyak, tapi.. Agak kesepian juga.
+358 ...Oh, halo. Kamu juga sering ke sini?
+359 ...Aku cuma mampir sebentar. Sebentar lagi pulang.
+360 Orang sepertiku pun kadang suka berhenti dan mengobrol. Tentu saja aku lebih banyak mendengarkan...
+361 Di hari seperti ini, aku ingin sebanyak mungkin di luar. ...Enak rasanya dan baik untuk badan.
+362 Di musim ini Vesta menanam Tomat, Semangka, dan Kentang.
+363 Cuacanya bagus sekali, jadi aku istirahat sebentar.
+364 ...Kamu jalan-jalan juga?
+365 Agak panas, tapi enak sekali di bawah pohon.
+366 Dulu aku sering sekali berenang di laut... Tapi di sini tak ada yang berenang.
+367 Di musim ini Vesta menanam Melon, Semangka, dan Lobak.
+368 Di musim ini Vesta menanam Melon, Ubi, dan Lobak.
+369 Agak dingin... ...Mau ke mana?
+370 Kalau berjalan, biasanya aku sambil memikirkan sesuatu. Soal apa? ....Oh, macam-macam.
+371 Ini musim yang berat untuk tanaman.
+372 Di musim ini Vesta menanam Stroberi, Kentang, dan Wortel.
+373 Aku kurang bisa memasak. Bisa buatkan sesuatu untukku?
+374 Dulu Celia sering gagal waktu memasak. Kamu begitu juga?|Serahkan masakan padaku!/...Mungkin tidak./Kalau tidak suka, ya sudah!
+376 Yah, apa pun yang kamu masak pasti kumakan.
+377 ...M-maaf. Aku tidak bermaksud apa-apa...
+378 Kadang aku ingin mencoba memasak...|...Tapi jangan khawatir. Masakanku akan kumakan sendiri.
+379 Vesta lebih suka membuat roti dan kue daripada memasak. Kamu begitu juga?
+380 Begitu... Tapi aku kurang suka yang manis-manis...
+381 ...Bagus. Aku kurang suka yang manis-manis.
+382 Belakangan ini aku belajar memasak sedikit. Tentu saja tidak sejago kamu.
+383 Kalau kamu tidak ada, aku makan yang ada di kulkas, jadi usahakan selalu terisi, oke?
+384 $1 suka masakan apa, ya...
+385 Belakangan ini makan $1 banyak sekali. Namanya juga sedang tumbuh.
+386 Semua masakan kita pasti enak. Bahannya kan yang terbaik.
+388 $1 sepertinya menulis buku harian. Kamu sudah lihat? Harusnya tidak boleh dibaca, sih, tapi...
+389 Mungkin sebaiknya sementara ini kamu jangan masuk kamar $1. Anak yang lebih besar perlu privasi...
+390 Melihat kamar $1, aku jadi ingat waktu anak itu masih bayi.
+391 Kalau melihat kotak mainan dan rak buku $1, sepertinya kita bisa tahu anak itu tertarik pada apa.
+392 Mungkin orang dewasa tak bisa menghargai apa yang benar-benar berharga bagi anak-anak...
+393 Belakangan ini $1 sepertinya membaca banyak buku yang cukup sulit.
+394 Sepertinya sekarang kita tak bisa masuk kamar $1 tanpa mengetuk dulu.
+395 Bagiku kamar anak kita selamanya kamar anak... ...Yah, mungkin itu wajar...
+396 Sesekali aku suka ke sini melihat ladang. Mungkin ada yang bisa kupelajari untuk pertanian kita...
+397 Kamu mau beli benih? ...Kalau begitu tanya Vesta atau Celia saja.
+398 Di sini kami menanam jenis tanaman tetap untuk dikirim ke kota.
+399 Orang-orangan sawah di sana itu buatanku. ...Tapi sebenarnya tidak terlalu perlu.
+400 ...Zzzzzzz.......
+401 ...Zzzzzz...Zzzz....
+402 Kamar ini terasa kosong tanpa tempat tidur...
+403 Kamu sering menonton TV?|Terus-terusan./Kadang-kadang./Tidak pernah.
+404 ...Jadi kamu suka rebahan depan TV, ya? Aku sendiri jarang nonton. ...Memang sebagus itu?
+405 Mungkin ada beberapa acara soal pertanian... Bagus tidak, ya...
+406 ...Lalu untuk apa kita punya TV?|...Bukan cuma pajangan, kan?
+407 Tahu tidak, rumah kita cukup besar untuk tiga orang saja...
+408 Mutu tanah berbeda-beda di tiap ladang.
+412 Aku ingin membantumu dengan menemukan jenis tanaman baru yang bagus.
+413 Tempat ini bagus untuk padang rumput. Banyak kena matahari dan angin. Yep, hampir sempurna...
+414 Aku suka sekali melihat rumput bergoyang ditiup angin.
+415 .........Sepertinya sekarang tidak dulu.
+416 Mau ke mana hujan-hujan begini? Tidak baik untuk badan.
+417 Hari begini aku malas keluar... Tapi terkurung di rumah seharian juga membosankan...
+418 Aku bisa merawat alat dan lemari pendingin, lho... ...Aku mau saja membantu Takakura.
+419 ...Kupikir aku mau bersih-bersih sedikit...
+420 Aku tak bisa mengurus hewan, tapi paling tidak bisa membersihkan bekasnya.
+421 Kalau kandang tidak dijaga bersih, hewannya bisa sakit...
+422 ...Ada apa? Aku cuma mau mengobrol dengan Takakura...
+423 Aku mau minta Takakura mengajariku soal pertanian...

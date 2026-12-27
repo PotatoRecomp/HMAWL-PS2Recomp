@@ -1,0 +1,172 @@
+0 Wah, kamu jarang ke sini, ya.|Kamu juga merasa begitu?|Aku kesepian sekali sejak dia pergi.
+1 Menurutmu juga begitu, kan?|=
+2 D-di mana?!
+3 Ha, ha, ha! Dia kembali!
+4 Ha, ha, ha! Aku harus memberi tahu kakakku!
+5 Kasihan, si pekerja keras yang bodoh. Kenapa dia pergi mendahuluiku?
+6 $1, mau menyanyikan lagu untuknya?
+7 Maaf, sebentar lagi aku mau tidur.
+8 Sudah waktunya aku tidur. Bisa tolong pulang?
+9 Nah, selamat tidur.
+10 Maaf, sebentar lagi aku mau keluar.
+11 Aku harus pergi sekarang, jadi permisi dulu, ya?
+14 Dengar, Nak. Ada waktu?
+15 Lho, tak ada apa-apa sama sekali. Sudah habis terjual?
+16 Ya sudah. Tak ada gunanya kesal. Lain kali aku coba lagi.
+17 Aku cuma lihat-lihat, Nak. Jangan hiraukan aku.
+19 Aku suka $1 itu, tapi berapa harganya, Nak?|=
+20 Astaga! Murah sekali!
+21 Kalau begitu kuambil.
+24 Tidak jadi. Maaf.
+25 Namaku Patrick. Perancang kembang api terbaik kedua di dunia.|Omong-omong, yang terbaik itu kakak kembarku, Kassey.
+27 ............ Maaf, bisa tinggalkan aku sendiri...?
+28 Mau apa, Nak?
+34 Halo, Nak. Sedang apa malam-malam begini?
+36 Malam, Nak. Sudah larut, ya?
+37 Oh, kamu, Nak. Ada perlu apa?
+38 =|Ooh! Itu salah satu kesukaanku!
+39 Wah, terima kasih banyak! Kamu baik juga, Nak. Tak sabar aku memakannya...
+40 Oh, begitu... ...Yah, kalau begitu tidak jadi...
+41 Kelihatannya enak. Melihatnya saja sudah bikin ngiler.
+42 Barangmu bagus juga, Nak.|=
+43 Aku lemah terhadap yang begitu. Aku menyukainya hampir seperti kembang api.
+44 Maaf, tapi... Lebih baik aku tidak melihatnya.
+45 Maaf, melihatnya saja aku sudah mual. Ugh...!
+46 Apa itu? Maaf, aku tidak tertarik.
+47 Maaf, Nak. Bisa yang lain saja? Misalnya ensiklopedia kembang api.
+48 Wah, wah, wah. Bagus sekali. Belum pernah kulihat anak selucu ini. Ya, anakmu yang terbaik!
+49 Sepertinya mirip istrimu. Ya, memang anak yang lucu.
+50 Hei, Nak. Hewan itu lucu, ya? Mungkin aku juga harus memelihara...
+51 Sebaiknya aku pelihara apa, ya? Mungkin rakun?
+53 Semoga tanamanmu tumbuh baik.
+54 Pasti itu hasil tanammu sendiri. Kelihatannya enak.
+55 Kelihatannya enak sekali. Cobalah tanam yang lain juga.
+56 Itu dari pertanianmu? Kelihatannya segar dan enak.
+57 Ya. Kelihatannya menyehatkan, enak pula.
+58 Itu ikan tangkapanmu? Kamu serbabisa juga ya, Nak?
+59 Memancing kelihatannya seru. Kalau aku lebih suka main permainanku.
+60 Itu kamu petik sendiri? Kudengar enak untuk masakan.
+61 Mengumpulkan tanaman liar kelihatannya seru. Kalau aku lebih suka main permainanku.
+62 Wah, masakan itu kelihatannya enak sekali!|=
+63 Ya, memang kelihatannya enak. Aku suka sekali yang begitu.
+64 Itu cangkul bagus? Maaf, aku cuma tertarik pada kembang api dan permainanku.
+65 Cangkul kan untuk mengolah ladang, Nak? Kenapa dibawa ke sini?
+66 Betul, makin sering dipakai, alat makin mudah digunakan.
+67 Itu sabit bagus? Maaf, aku cuma tertarik pada kembang api dan permainanku.
+68 Sabit kan untuk memotong rumput, Nak? Kenapa dibawa ke sini?
+69 Wah, itu penyiram. Untuk menyiram tanaman atau bonsai, kan?
+70 Tak ada hubungannya dengan membuat kembang api, ya?
+71 Astaga, apa itu?
+72 Oh, alat untuk memerah sapi? Kedengarannya praktis sekali.
+73 Alat cukur, ya? Kurang berguna untuk membuat kembang api.
+74 Itu bisa berbahaya. Hati-hati memakainya.
+75 Kalau alatmu dipakai dengan baik, pekerjaan jadi jauh lebih mudah, Nak.
+76 Ooh! Coba lihat! Itu untukku?
+77 Aku tak tahu itu apa, tapi aku suka!
+78 Bukannya tanaman itu tumbuh di mana-mana di sini?
+79 Aku kurang tahu soal tanaman, Nak.
+80 Apa itu, Nak? Semacam cakram anjing?
+81 Aku tahu! Papan panah, kan? Tapi agak polos dan tak ada angkanya.
+82 Apa itu, Nak? Ada hubungannya denganku?
+83 Itu barang langka, ya?
+84 Bunyinya menarik.
+86 Itu petasan buatanku. Kapan mau dinyalakan? Itu salah satu yang terbaik.
+87 Kalau si kecil itu dinyalakan, muncul bunga, bintang, dan hati berwarna pelangi. Pasti bagus sekali.
+88 =|Oh, bukan?
+90 Kami tinggal di rumah panggung, aku dan saudara kembarku. Kami pembuat kembang api. Namaku Patrick.
+91 Kalau soal kembang api, Kassey sedikit lebih jago dariku.|Tapi kalau soal permainan kami, aku sedikit lebih jago darinya.
+92 Aku jarang keluar, tapi kadang diam-diam ke bar untuk minum.
+93 Pemberianmu itu enak sekali, Nak. Terima kasih banyak.
+94 Terus terang, pemberianmu itu salah satu makanan yang paling tidak kusuka. Maaf, Nak.
+95 $1 darimu biasa-biasa saja. Maaf, Nak.
+96 $1 darimu enak sekali, Nak. Terima kasih banyak.
+97 $1 darimu lezat sekali. Benar-benar nikmat! Terima kasih. Terima kasih.
+98 $1 darimu rasanya persis kesukaanku. Terima kasih banyak.
+99 Susu darimu waktu itu rasanya agak aneh. Tapi terima kasih, ya.
+100 Susu darimu waktu itu lumayan. Terima kasih banyak.
+101 Susu darimu waktu itu enak sekali, Nak. Terima kasih banyak.
+102 Susu darimu waktu itu lezat sekali. Terima kasih. Terima kasih.
+103 Susu darimu waktu itu agak terlalu bau buatku, Nak.
+104 Susu darimu waktu itu enak sekali, cuma agak bau sedikit.
+105 Keju darimu waktu itu enak sekali, Nak. Terima kasih banyak.
+106 Keju darimu waktu itu buatanmu sendiri, kan?
+107 Mentega darimu waktu itu enak sekali, cuma agak bau sedikit.
+108 Mentega darimu waktu itu buatanmu sendiri, kan?
+109 Masakan darimu waktu itu enak sekali, Nak. Terima kasih banyak.
+110 Ikan darimu waktu itu enak sekali, Nak. Terima kasih banyak.
+111 Tanaman liar darimu waktu itu enak sekali, Nak. Terima kasih banyak.
+112 Makanan darimu waktu itu enak sekali, Nak. Terima kasih banyak.
+113 Kamu bekerja keras tiap hari. Kembang api atau bertani, menjadi mahir itu tidak pernah mudah.|Tapi sekarang kamu petani sejati. Bagus.
+114 Kudengar kamu mahir bertanam. Kembang api atau bertani, menjadi mahir itu tidak pernah mudah.|Teruskan, dan hasilkan banyak sayuran enak.
+115 Kudengar kamu jago masak. Kembang api atau memasak, menjadi mahir itu tidak pernah mudah.|Teruskan.
+116 Bekerja keras tiap hari, ya? Kerja keras itu kunci sukses.|Mungkin berat, tapi lihat saja betapa majunya pertanianmu sekarang.
+117 Rajin mengurus tanaman, ya? Kerja keras itu kunci sukses.|Bertani itu pekerjaan mulia. Teruskan.
+118 Kudengar kamu sering masak di rumah. Kata orang kamu cukup mahir.|Kerja keras itu kunci sukses. Pasti ada hasilnya.
+119 Sudah terbiasa dengan pekerjaan pertanian? ...Nah, sekarang pekerjaan yang sebenarnya dimulai. Tapi kamu masih muda. Kamu pasti bisa!
+120 Sudah terbiasa bertanam? Kamu masih muda. Lakukan apa yang menurutmu cocok untukmu.
+121 Sudah terbiasa memasak? Kamu masih muda. Lakukan apa yang menurutmu cocok untukmu.
+122 Kamu suka kembang api?|Tentu./Tidak begitu./Belum pernah lihat.
+123 Wah, wah, bagus. Kapan-kapan akan kutunjukkan punyaku...|Tapi tidak sekarang.|Aku sedang meneliti petasan baru. Sebelum itu selesai, yang lain tidak akan kunyalakan.
+124 Sungguh, kamu tidak suka kembang api? Jarang ada yang begitu. Yah, tidak apa-apa.
+125 Sungguh? Belum pernah lihat kembang api? Kasihan. Padahal indah sekali. Kapan-kapan akan kutunjukkan punyaku.|Tapi aku sedang meneliti petasan baru. Sebelum itu selesai, yang lain tidak akan kunyalakan.
+126 Jangan ajak aku bicara waktu membuat kembang api. Salah sedikit saja, DAR DER DOR!
+127 Jangan sentuh apa pun di sana. Salah gerak sedikit, DAR DER DOR!!
+128 Kalau kamu mengalahkan kami main, hati-hatilah. Salah gerak sedikit, DAR DER DOR!!
+129 Kalau suasana hati Kassey sedang buruk, hati-hatilah. Salah gerak sedikit, DAR DER DOR!!
+130 Kalau suasana hati istrimu sedang buruk, hati-hatilah. Salah gerak sedikit, DAR DER DOR!!
+131 Meja bar di sini agak terlalu tinggi untuk aku dan kakakku. Yah,|sebagian salah kami juga karena pendek.|Harus protes ke siapa? 
+132 Minuman kesukaanku [Susu Moo-moo].|Kamu pasti paham kenapa.
+133 Griffin biasanya pendiam dan kalem, tapi kalau sudah memegang gitar, dia menggila!
+134 Rumah yang tidak biasa, ya? Jangan terlalu banyak jalan-jalan di dalam.
+135 Jangan sentuh apa pun di sana. Bahaya.
+136 Santai sekali di sini. Menurutmu juga begitu, kan?
+137 Jadi kamu suka di sini juga, Nak? Begitu, begitu.
+138 Musim ini rasanya segar sekali. Jadi ingin memulai sesuatu yang baru. Kamu juga merasa begitu?
+139 Ya. Musim ini cocok sekali untuk menikmati alam dan berkumpul dengan teman baik.
+140 Salah satu kelebihan permainanku, bisa dinikmati sepanjang tahun, apa pun cuacanya.
+141 Petasan apa yang kubuat berikutnya, ya? Merancang itu bagian paling seru dari pekerjaanku, tapi juga paling sulit.
+142 Agak panas, ya?
+143 Tentu saja, harusnya kubilang musim ini yang terbaik untuk menyalakan kembang api, tapi... Panas sekali...
+144 Tidak terlalu panas, tidak terlalu dingin. Ini musim terbaik, kan?
+145 Musim ini sejuk dan enak. Mungkin aku buat petasan yang artistik, ah...
+146 Agak dingin di luar ya, Nak?
+147 Musim begini aku ingin berendam di pemandian air panas, tapi di sini agak sulit.
+148 Selamat datang. Hm? Bukan, aku Patrick, adiknya Kassey. Kamu jarang ke sini, ya.
+149 Aku mungkin tidak sehebat kakakku Kassey soal kembang api, tapi|rambutku lebih banyak satu helai darinya! Ha, ha, ha!
+150 Hari ini aku punya hadiah istimewa untukmu.|Petasan yang kubuat dulu sekali. Tolong nyalakan untukku. Tidak, tak usah berterima kasih.|Kamu kan sudah banyak membantuku. Hati-hati saja memakainya.
+151 Petasannya hebat, kan? Meledak jadi bentuk-bentuk berwarna pelangi.
+152 Jadi, kamu ke sini mau main permainanku?
+153 Nah, ini yang kutunggu. Ayo.
+154 Tidak mau main? Padahal seru sekali!
+155 Maaf, bisa lain kali? Sekarang aku sedang agak sibuk.
+156 Di hari seperti ini harus hati-hati supaya kembang apinya tidak basah.
+157 Aku benci hujan. Sumbunya tak bisa dinyalakan.
+162 Maaf, waktumu habis.|Kali ini aku menang.|=
+163 Sayang sekali.|Kali ini aku menang. Hmm. Mungkin aku terlalu bersungguh-sungguh?|=
+165 =|Ho ho ho. Kamu hebat juga.
+166 Sial! Kali ini aku kalah. Lumayan juga kamu, Nak.
+167 =|Lumayan juga kamu, Nak. Kapan-kapan main lagi.
+169 Aku senang kalau kapan-kapan bisa main lagi, Nak.
+170 Lain kali hasilnya beda. Nanti aku mau tanding ulang, jadi bersiaplah.
+171 Ya, anakmu memang hebat.
+172 Kadang aku berharap punya cucu selucu itu.|Kamu ini kaya dalam banyak hal.
+173 Apa? Tokonya tutup hari ini?
+174 Kalau ada ikan atau telur bagus dengan harga bagus, aku tertarik.
+175 Oh, kamu. Selalu kecewa kalau hujan di hari liburku.
+176 Hari ini aku tidak lama di sini.
+177 Sedang minum?
+178 Hari ini lumayan enak untuk minum.
+179 Fiuh!
+180 Taman di sini terawat baik sekali.
+181 Kadang aku suka ke sini mendengarkan Lumina main piano.
+182 Menurutku Lumina punya bakat besar. Menurutmu juga begitu, kan?
+183 Tiap kali ke sini, tamannya selalu terawat baik.
+184 Ada kebiasaan melempar koin ke air mancur di sini. Entah kenapa.
+185 Belakangan ini Lumina cantik sekali. Kan sudah kubilang dia berbakat!♪
+186 Menurutmu enak tidak kalau ada bangku di taman ini?|Kalau ada, aku bisa seharian bersantai di sini.
+187 Kembang api kakakku itu heboh sekali.
+188 Kembang apiku awalnya memang kurang mengesankan, tapi bertahan lama di langit.
+190 Sudah lama Lumina tidak datang bermain denganku... Kesepian sekali...
+191 Sekarang aku ingin sekali makan keju enak... Oh, cuma bicara sendiri.
+192 Sekarang aku ingin sekali makan ikan enak... Oh, cuma bicara sendiri.
+193 Aku suka bunga. Andai banyak bunga tumbuh di sekitar rumah kami, tapi...

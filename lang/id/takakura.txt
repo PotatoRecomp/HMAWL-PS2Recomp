@@ -1,0 +1,341 @@
+0 Kalau perempuan tak punya laki-laki yang melindunginya, dia jadi makin kuat. Laki-laki tanpa perempuan yang menopangnya jadi makin lemah.
+1 Kita sedang bicara soal manusia.
+2 Hei!|<$1] sudah selesai!
+6 =|Silakan lihat-lihat sendiri.
+7 Ini yang akan memerah susu untukmu.
+8 Susu yang diperah bisa kamu ambil...
+9 ...dari sini.|Kalau mau mengambilnya, berdiri saja di depannya lalu tekan tombol <×].
+10 =|Gunakan baik-baik.
+11 =|<$1] ini mengubah sampah yang kamu buang di kandang jadi [Pupuk]. Mesin yang cukup berguna.|Maksudku sampah seperti makanan atau bunga yang mekar di sekitar sini. 2 sampah jadi 1 [Pupuk].|Untuk mengambil [Pupuk], berdiri di depan <$1] lalu tekan tombol <X].
+13 <$1] sebentar lagi selesai.|Sudah tak sabar?
+14 <$1] sebentar lagi selesai.|=
+16 =|<$1] sudah datang!
+17 Pesan Penjelasan <$1]|Pesan Penjelasan Halaman 2|Halaman 3
+18 Kemarin aku lihat benda bernama "Mesin Benih" dijual di kota.|Katanya bisa membuat benih dari hasil panen. Kalau kamu pesan, bisa kubelikan.
+20 =|Sudah waktunya Ramuan Ajaib.
+21 =|Kita akan mulai Ramuan Ajaibnya, jadi datanglah ke <$1].
+22 Bisa tunggu di luar selagi kuberi dia Ramuan Ajaib? Aku tak mau dia gugup.
+23 Jangan khawatir...|Tidak apa-apa...|=|Nah.|Sudah selesai.
+25 =|Tidak apa-apa.|=|=|=
+26 =|Hmmm... Tidak apa-apa...|=|Bagus! Berhasil!|=|=|=
+27 Beberapa hari lagi dia mestinya bunting. Awasi dia baik-baik.|Nah, kalau begitu...|Kedua sapi ini kukembalikan ke tempatnya supaya kamu bisa lanjut bekerja.
+28 =|Ada waktu sebentar?
+29 =|Datanglah ke <$1].
+30 Kalau dia sudah hampir melahirkan, kamu harus mengisolasinya.|Untuk itu kamu perlu "Pagar Isolasi."|Ada di <$1].
+31 Kali ini aku yang mengisolasinya, tapi seterusnya kamu yang harus melakukannya.|Ajak bicara sapimu, dan kalau menurutmu dia perlu diisolasi, ambil pagarnya dari <$1].
+32 Hei! Aku bawa hewan baru!
+33 Kuda pesananku sudah datang. Tidak, jangan khawatir. Aku memesannya sendiri. Anggap saja hadiah.|Beri dia nama.|Lalu tentukan di mana tempat pakannya.
+34 $1... Nama yang bagus.
+35 Rawat dia baik-baik.
+36 Ini hewan barunya. Beri dia nama.
+37 Permisi, tapi...
+38 $1, ini pertama kalinya kamu keluar rumah, kan?
+40 Nona muda itu...
+41 Kalau begitu, aku...
+42 $1, aku mau bicara soal pengiriman barang...
+44 Oh, omong-omong, $1 sebaiknya memanggilmu apa, $2?
+47 ........Hei, dia memakannya.
+48 Waktu pulang dari kota, aku menemukan kantong berisi benih di sakuku...|Ada surat bertulisan, "Tolong rawat Tartan untuk kami."|Kucoba menanamnya, lalu... makhluk ini muncul.
+49 Hei, kok kamu tahu namaku?
+50 Dia lumayan besar, tapi kelihatannya tidak berbahaya...|Kita pelihara di sini?
+51 Memindahkan sesuatu sebesar ini repot. Tunggu dulu sebentar.
+52 Hei, tadi kulihat ada [Bulu Biru] di <$1].
+53 Hei, bukankah itu [Bulu Biru]?
+54 Itu cukup langka. Kamu beli di mana?
+55 Ini adat lama di sini. Kalau laki-laki memberi [Bulu Biru] ke seorang gadis, artinya dia mau menikahinya.|Kalau gadis itu menerimanya dan mereka menikah, mereka hidup bahagia selamanya.|Kadang kulihat dijual sangat mahal di kota, tapi di sini? Tidak. Kamu beruntung sekali menemukannya.
+56 Masih pagi sekali...
+57 Aku pergi dulu...
+58 Mau menjual $1, ya?
+59 Ramuan Ajaib untuk $1 kulakukan sepulangku nanti, jadi tunggu sebentar.
+60 =|Ramuan Ajaib untuk $2 kulakukan sepulangku nanti, jadi tunggu sebentar.
+61 Oh, Ramuan Ajaib, ya? Itu harus menunggu sampai aku pulang.
+62 Mau menjual $1, ya? Ramuan Ajaibnya setelah aku kembali.
+63 Oke $1, ayo berangkat.
+65 Yang ini dijual, ya?.
+66 Hmm... Yang ini sakit. Tak bisa kubawa...
+67 Hmm? $1... Sepertinya dia bunting... Tak bisa dijual kalau begini...
+68 Hmm... Yang ini sakit. Kalau begitu Ramuan Ajaibnya tak bisa.
+69 Hmm? $1... Sepertinya dia bunting. Berarti tak perlu Ramuan Ajaib.
+70 Hmm... Yang ini sakit. Kita harus menunggu sampai dia sembuh.
+71 Hmm... Yang ini sakit. Kalau begitu Ramuan Ajaibnya tak bisa...|Kita harus menunggu sampai dia sembuh.
+72 Hmm... Yang ini sakit. Tak bisa dijual kalau begini...
+74 Hari ini tidak ada...
+77 Hmm? $1 kurang sehat. Tak bisa kubawa kalau begini.
+78 Hmm? $1 kurang sehat. Tak bisa kubawa kalau begini.|Kita harus menyembuhkannya dulu.
+79 Halo...
+80 Fiuh...
+81 Uangnya kutaruh di sini, jadi ambil nanti, ya.
+82 Barang yang tidak muat di <$1] kutaruh di sini, jadi ambil, ya.
+83 Pokoknya...
+84 Hmmm, tidak muat... Ya sudahlah...
+85 Hei! Aku pulang!
+86 Hei... Uangnya kumasukkan ke kaleng ini, jadi ambil nanti, ya.
+87 Nah...
+88 Barang yang tidak muat di <$1] ada di bungkusan itu, jadi ambil, ya.|=
+89 Kalau kamu tak suka bertani, tak ada gunanya tinggal di sini.|Kenapa tidak cari pekerjaan yang lebih cocok untukmu?
+90 Padang rumputnya kelihatannya bagus...
+91 Pas sekali kamu datang. Aku baru saja bercerita ke anakmu soal padang rumput.
+92 Jadi begitulah ceritanya. Boleh kami lanjut mengobrol?|Oh, silakan saja./Maaf, tidak.
+93 Bagaimana kalau kita mengobrol sambil jalan-jalan ke sana?
+94 Anakmu sepertinya suka beternak.
+95 Begitu ya...
+96 Sepertinya ayahmu ada urusan. Nanti kita lanjutkan lagi.
+97 Anakmu sepertinya suka beternak. Kamu mendidiknya dengan baik.
+98 Aku belum pernah lihat tanaman seperti itu, tapi...|Coba nanti kutunjukkan ke orang-orang.
+99 Hei, ada yang ingin sekali membeli tanaman aneh itu.|Katanya mereka juga mau membeli benihnya. Kalau kamu menanamnya lagi, masukkan ke peti ini. Nanti kujualkan.
+100 Tak kusangka ada gadis muda yang mau datang ke Lembah Forget-Me-Not...|Kamu ini aneh, sama seperti ayahmu.
+101 =|Coba saja tinggal di sini,|nanti kamu tahu cocok atau tidak.
+102 Kita sampai...
+103 Memang agak tua, tapi bangunannya masih bisa dipakai, dan ada ladangnya.|Kalau padang rumput ini ditaburi sedikit pupuk, bisa dipakai untuk melepas hewan...
+104 Asal kamu tahu... di sini tak ada kemudahan seperti di kota.|Tapi,|lama-lama kamu akan suka.|Banyak hal di sini yang tak akan pernah kamu lihat di kota.|Terserah kamu.
+105 Baiklah, ayo lihat ke dalam.
+106 Ini <$1].|Kamu bisa memelihara sapi,|kuda,|dan domba di sini. Nanti kutunjukkan dalamnya.
+107 Di sebelahnya ada <$1].
+108 Di sini ada rak untuk alat dan barang lain. Pakai saja alat-alat di sini.|Alat yang langsung kamu perlukan ada di|<$1], dan benihnya juga ada di|<$2]. Jangan lupa diambil.
+109 Ini <$1]. Masukkan susu dan barang lain yang mau kamu jual di sini. Besoknya kubawa ke kota.
+110 Kalau ada yang mau kamu titip beli, di sini ada <Formulir Pesanan], jadi tulis saja.
+111 Ini <$1]. Kamu bisa memelihara ayam di sini.
+112 Sepertinya ada anjing liar di sini. Mereka tampaknya suka kamu.|=|=|=|=|Oh, baiklah. Tapi aku kurang suka anjing, jadi satu saja, oke?
+113 Mana yang mau kamu pelihara?|Yang telinganya runcing./Yang telinganya jatuh.
+114 Oke, coba pilihkan nama untuknya.
+115 Baiklah. Yang satunya akan kucarikan pemilik di kota.
+116 Nanti kubuatkan juga rumah anjing untuknya.
+117 Dan ini rumahmu.
+118 Sudah kubereskan sedikit, jadi bisa langsung kamu tempati.
+119 Oh...|Rumahku?|Rumahku ada di...
+120 Bangunan di seberang <$1] itu tempat tinggalku.
+121 Yah, untuk sekarang itu saja. Kalau sudah terbiasa, mungkin kamu mau menambah bangunan.|Oh, iya,|coba ke sini sebentar.
+122 Aku membelikanmu seekor sapi. Ini tempat pakannya. Tolong beri dia nama.
+123 $1? Nama yang bagus. Sapi pertama kita. Ini patut dirayakan. Rawat dia baik-baik, ya.|Omong-omong, sapi ini melahirkan sekitar 10 hari lalu, jadi kamu bisa memerahnya beberapa kali sehari.
+124 Sepertinya sudah semua.|Hampir lupa! Kamu harus memikirkan nama untuk pertanian ini. Ada ide bagus?
+125 Pertanian $1, ya? Baiklah.|Sekalian saja, kukenalkan kamu ke orang-orang di sini.|Aku memang kurang pandai bergaul, tapi kamu masih muda, jadi pasti perlu teman. Ayo.
+126 Ini Tim dan istrinya, Ruby. Mereka mengelola <$1].|Lalu ini anak mereka, Rock. Kukenalkan kamu sebagai siapa?
+127 $1? Oh, begitu.
+128 =|Lalu ada gadis bernama Nami yang menginap di lantai dua.
+129 Ini Galen dan istrinya, Nina.
+130 Ini Chris.
+131 Ini suaminya, Wally, dan anak mereka, Hugh.
+132 Griffin itu bartender <$1], dan Muffy bekerja paruh waktu di sana.
+133 Romana tinggal di <$1] bersama cucunya, Lumina. Dan itu pelayan mereka, Sebastian.
+134 Vesta juga bertani di sini.
+135 Di sebelah sana adik Vesta, Marlin,|dan itu Celia, yang membantu pekerjaan mereka.|Mereka menjual benih untuk ladangmu.
+136 Di sebelah sana juga ada yang tinggal.|Ada dua bersaudara pembuat kembang api, seorang seniman, orang yang sibuk dengan percobaan,|orang yang selalu bermain gitar...|Oh, dan...
+137 Ada profesor dan asistennya yang tinggal di tenda dekat air terjun. Mereka sedang menggali sesuatu.|Yah,|kurasa itu saja.
+138 Kamu pasti lelah dengan semua kehebohan ini. Bersantailah dulu sebentar.|Kalau ada pertanyaan, tanya saja kapan pun. Nah,|selamat beristirahat.
+139 Oh, orang yang bermain gitar di sana itu namanya Gustafa. Dia selalu bermain gitar.
+140 Kamu memang putri ayahmu.
+141 Sayang sekali soal ayahmu.|Takdir memang penuh misteri.|Tapi aku yakin dia sudah di tempat yang lebih baik.|Ayo...|Pertaniannya ke arah sini.
+143 Sepertinya aku mau segera tidur.
+144 Sudah waktunya aku tidur. Mungkin kamu sebaiknya pulang?
+145 Aku mau tidur sekarang.
+146 Aku harus segera pergi.
+147 Aku baru mau keluar.
+148 Nah, aku pergi dulu.
+150 Rajin bekerja?
+151 Hei, kamu tak punya barang untuk dijual.
+152 Tak ada gunanya buka toko kalau tak ada yang dijual.
+153 Kalau ada yang mau kamu jual, pegang barangnya lalu ajak orang bicara. Tapi belum tentu mereka membeli...
+154 Coba ajak bicara pelangganmu.
+155 Kalau berjualan, kamu harus gigih. Walau ditolak, kadang orang akan membeli kalau terus ditawari.
+156 Kalau tak ada yang mau membeli apa pun, mungkin sebaiknya tutup tokomu.
+157 Kalau ada pertanyaan, tanya aku. Tapi kurasa kamu paling cepat belajar kalau banyak mencoba sendiri.|Kalau kesulitan, sudah kutulis beberapa saran di catatan yang ada di rak. Dan ini mungkin bukan urusanku, tapi|kamu sebaiknya segera mencari istri. Impian ayahmu dari dulu adalah kamu mengelola pertanian ini bersama keluargamu.|Omong-omong, kalau kamu menunjukkan banyak barang ke orang-orang, mereka mungkin bercerita hal menarik. Ingat itu.
+158 Kamu tidak banyak bicara, jadi aku agak khawatir.|Jangan ragu bertanya kalau ada yang tidak kamu mengerti. Tapi kurasa kamu paling cepat belajar kalau banyak mencoba sendiri.|Oh, dan ingat, aku sudah menulis saran soal mengelola pertanian di catatan di rak buku, jadi bacalah.
+159 Kamu mau bertanya sesuatu?|Soal hewan./Soal tanaman./Nanti saja.
+160 Hewan seperti sapi dan domba dipelihara di kandang. Kalau dapat hewan baru, kamu yang menentukan letak tempat pakannya.|Kalau tempat pakannya kosong, isi saja dengan pakan. Mungkin sekali atau dua kali sehari...|Pakan bisa dibuat dengan memotong rumput di padang. Kalau ada pertanyaan lain soal hewan, lihat catatanku.
+161 Untuk bertanam, gemburkan dulu tanahnya dengan cangkul. Lalu tanam benih dan siram. Siram lagi kalau tanahnya kering.|Nanti bunganya mekar, dan beberapa waktu kemudian siap dipanen. Pupuk bisa membuat hasilnya lebih bagus.|Ingat juga, tanaman di sebelah pohon tidak akan tumbuh. Kalau ada pertanyaan lain, lihat catatanku.
+162 Begitu ya.
+163 =|Soal pengiriman./Soal pesanan./Nanti saja.
+164 Yang bisa kujual di kota hanya $1hasil ternak] dan $1hasil panen]. Masukkan barang yang mau kamu jual ke <Peti Kirim].|Kalau Peti Kirim dibuka, kamu bisa memindahkan barang dari ransel ke dalamnya.|Kalau mau menjual ke warga <Lembah Forget-Me-Not], coba buka toko di sebelah <Inner Inn].|Keterangan lainnya ada di catatan di rak buku, jadi bacalah.
+165 Kalau mau menitip beli sesuatu, pakai formulir pesanan di <Gudang Makanan].|Kalau ada pertanyaan, lihat catatanku.
+166 Kunci merawat hewan dan tanaman adalah jeli memperhatikan.
+167 Aku sih tidak tahu, tapi membesarkan anak pasti sulit...
+168 Kalau melihat anakmu, aku teringat waktu pertama kali bertemu kamu dulu.
+169 Kalau ada pertanyaan, lihat catatanku di rak buku.
+170 Punya keluarga... Menyenangkan, bukan?
+172 Apa kabar?
+173 Malam-malam begini masih di luar?
+174 Oh, kelihatannya enak. Untukku?
+175 Baiklah, kuterima.|Terima kasih.
+177 Kelihatannya enak.
+178 Kelihatannya enak sekali.
+179 Hati-hati.
+180 Aku kurang suka itu.
+181 Yang benar saja.
+182 Kamu mau aku apakan benda itu?
+183 Aku tak mau berurusan dengan itu.
+184 Lucu juga... Mirip kamu...
+185 Ada miripnya juga dengan istrimu.
+186 Lucunya... Mirip sekali dengan Muffy...
+187 Lucunya... Mirip sekali dengan Nami...
+188 Bukankah sudah kubilang aku tak suka anjing...?
+190 Halo pus, siapa kucing pintar?
+192 Kalau mau menjual itu, tulis namanya di catatan di <Gudang Makanan]. Lihat bagian yang bertulisan $1JUAL].
+194 Yang itu belum bisa kita jual.
+195 Katanya kalau ayammu dirawat baik-baik, mereka bisa bertelur emas.
+196 Bebek tidak bisa mengerami telurnya sendiri.
+197 Oh, itu anak bebek?
+198 Bebek bertelur seperti ayam, tapi telurnya tak bisa dibedakan dari telur ayam.
+199 Benih biasa bisa kamu beli di kebun seberang sungai.
+200 Kalau benih itu kamu tanam dan siram, nanti bertunas.|Benih juga bisa dijual. Masukkan saja ke peti kirim.
+201 Oh, itu hasil tanammu? Aku tak begitu paham soal menanam yang baik, tapi Vesta mungkin bisa membantumu.
+202 Kalau kamu punya "Mesin Benih", kamu bisa mendapat benih dari itu.
+203 Dengan pupuk, hasil panen jadi lebih lezat, tapi dari luar tak begitu kelihatan bedanya.
+204 Itu susu dari pertanian kita? Boleh kucicipi?
+206 Boleh? Susu yang bagus harganya mahal, jadi kita harus tahu rasanya.
+207 Rasa susu berbeda-beda tergantung jenis sapi dan seberapa bahagia mereka.
+208 Itu keju dari pertanian kita? Boleh kucicipi?
+209 Boleh? Keju yang bagus harganya mahal, jadi kita harus tahu rasanya.
+210 Rasa keju tergantung susu yang dipakai membuatnya.
+211 Itu mentega dari pertanian kita? Boleh kucicipi?
+212 Boleh? Mentega yang bagus harganya mahal, jadi kita harus tahu rasanya.
+213 Rasa mentega tergantung susu yang dipakai membuatnya.
+214 Kalau itu [Telur Tetas], taruh saja di <Inkubator] dan nanti menetas jadi anak ayam...
+215 Mutu telur ayammu berubah tergantung bagaimana kamu memperlakukan mereka.
+216 Ikan itu tangkapanmu?|Bagus.
+217 Ikan tak bisa dikirim, jadi kamu harus menjualnya sendiri.
+218 Itu tanaman liar dari sekitar sini? Rasanya bisa lezat kalau dimasak.
+219 Tanaman liar tak bisa dikirim, jadi kamu harus menjualnya sendiri.
+220 Alatmu itu hebat juga.
+222 Batu itu cukup unik... Mungkin bisa dijual lumayan mahal...
+223 Van si pedagang keliling mungkin mau membelinya.
+224 Apa itu? Kamu gali dari mana?
+225 Bentuknya agak aneh.
+226 Tanaman liar yang tumbuh berbeda-beda tergantung musimnya.
+227 Benda apa itu?
+228 Itu dilempar, ya? Cakram anjing, eh... apa itu namanya...?
+229 Aku kurang tertarik.
+230 Itu semacam bumbu? Dari $1, kan?
+231 Pasti bisa jadi masakan enak kalau kamu pakai itu.
+235 Bukankah itu medali emas milik Wally?
+236 Yah, pasti tidak terlalu berharga.
+237 Kalung yang unik... Pasti ada ceritanya....|Mungkin terkutuk atau semacamnya...
+238 Hmm... Kalung terkutuk...
+239 Bukankah itu kembang api buatan kakek itu?
+240 Itu bukan bom, kan?
+241 Coba tunjukkan itu ke orang lain. Mungkin mereka akan bilang sesuatu.
+242 Tak ada gunanya menunjukkan itu padaku.
+243 Dari dulu aku bermimpi mengelola pertanian ini bersama ayahmu.
+244 Waktu masih muda, aku pergi ke banyak tempat dan mengalami banyak hal. Banyak hal...|Tapi berkat itu, aku bisa bertemu ayahmu.
+245 Aku tak tahu sampai kapan bisa bekerja di sini bersamamu, tapi... aku ingin dimakamkan di sini.
+246 Makanan darimu waktu itu enak sekali.|Itu salah satu kesukaanku.
+247 Makanan darimu waktu itu parah sekali.|Aku tak mau lagi.
+248 Susu darimu waktu itu terasa sangat bergizi. Ya, itu pasti susu induk.
+249 Susu darimu waktu itu rasanya agak aneh.
+250 Susu darimu waktu itu lumayan.
+251 Susu darimu waktu itu cukup enak, tapi masih bisa lebih baik.
+252 Susu darimu waktu itu yang terbaik yang bisa dihasilkan sapi normal.
+253 Susu darimu waktu itu rasanya kurang, tapi kurasa bagus kalau dijadikan keju.
+254 Susu darimu waktu itu lumayan. Kurasa kalau diolah, rasanya lebih enak.
+255 Susu darimu waktu itu cukup enak, tapi pasti lebih enak lagi jadi keju.
+256 Susu darimu waktu itu luar biasa enak. Kamu harus mencoba menjadikannya keju.
+257 Susu darimu waktu itu memang terasa mahal, tapi masih agak hambar.
+258 Susu darimu waktu itu enak, tapi bisa lebih baik.
+259 Susu darimu waktu itu kental dan lezat.
+260 Susu itu pasti yang terbaik di dunia.|Kerja bagus.
+261 Susu darimu waktu itu tidak jelek, tapi mungkin paling cocok jadi mentega.
+262 Susu darimu waktu itu lumayan. Kurasa kalau diolah, rasanya mungkin lebih enak.
+263 Susu darimu waktu itu cukup enak. Tapi pasti lebih enak lagi jadi mentega.
+264 Susu darimu waktu itu luar biasa enak. Tapi mungkin agak terlalu kuat.
+265 Keju darimu waktu itu enak sekali.|=
+266 Keju darimu kemarin baunya agak aneh. Itu keju kambing?
+267 Keju darimu kemarin dari susu induk, kan? Enak.
+268 Keju darimu lumayan.
+269 Mentega darimu waktu itu gurih dan lezat.|Kerjamu bagus...
+270 Mentega darimu waktu itu baunya agak aneh. Itu mentega kambing?
+271 Mentega darimu waktu itu dari susu induk, kan? Enak.
+272 Mentega darimu lumayan.
+273 Kerjamu sekarang jauh lebih baik, ya? Kamu sudah jadi petani berpengalaman.
+274 Kamu cukup pandai bertanam, ya? Mungkin sebaiknya kamu fokus ke situ.
+275 Kamu jago masak juga, ya. Sekali-sekali masakkan sesuatu untukku...
+276 Kamu benar-benar rajin bekerja di pertanian. Kamu tampak lebih dewasa.
+277 Bertanam itu berat, tapi kerjamu bagus. Kelihatan dari tanganmu, itu tangan petani.
+278 Kamu sering masak di rumah? Kudengar kamu pencinta makanan enak.
+279 Sepertinya kamu mulai terbiasa dengan pertanian ini.
+280 Kamu mulai terbiasa bertanam, ya?
+281 Kamu mulai terbiasa memasak, ya?
+282 Kuberi tahu sesuatu. Ini salah satu resep kesukaanku:|Coba buat sup dengan Lobak, Wortel, dan Ikan. Pasti enak.
+283 Kuberi tahu sesuatu. Ini salah satu resep kesukaanku: Bukan, kali ini yang lain.|Coba buat hidangan penutup dengan Ubi. Pasti enak. Yah, mirip ubi bakar.
+284 Kuberi tahu sesuatu. Ini salah satu resep kesukaanku: Ya, resep kesukaan yang baru.|Coba buat menu utama dengan Keju, Mentega, dan Susu. Pasti enak.
+285 Kalau memasak, pikirkan resepnya.|Kalau resepnya tidak bagus, bahan terbaik pun terbuang percuma.
+286 Aku cukup sering masak sendiri. Aku sudah lama hidup sendirian.
+287 Makin sering memasak, makin banyak masakan yang bisa kamu buat.
+288 Kapan-kapan kita minum bersama, ya.
+289 Hik....
+290 Rumahnya lumayan, kan? Aku cukup suka.
+291 Kurasa hidup seperti ini paling cocok untukku. Aku kurang pandai bergaul.
+292 Hidup bertani itu berat? ...Jangan terlalu dipikirkan. Jalani saja sehari demi sehari.
+293 Kalau lelah bekerja, istirahat sebentar itu baik. Tapi jangan terlalu banyak membuang waktu.
+294 Sapi tidak selalu menghasilkan susu. Kalau sakit atau hampir melahirkan, susunya tidak keluar.|Dan sekitar 40 hari setelah melahirkan, susunya juga berhenti. Perhitungkan itu dalam rencanamu.
+295 Ini musim yang pas untuk memakai Ramuan Ajaib.
+296 Di musim ini susu sapi berkurang. Pasti karena panas.
+297 Sapi kurang suka cuaca panas.
+298 Menjual susu untungnya besar, tapi lebih besar lagi kalau dijadikan mentega atau keju.
+299 Mentega dan keju dari susu yang bagus laku mahal di kota.
+300 Jangan cuma lari ke sana kemari. Luangkan waktu menikmati bunga. Santai saja...
+301 Beberapa waktu setelah melahirkan, sapi menghasilkan susu induk. Berikan ke anaknya supaya cepat besar.
+302 Di musim ini susu sapi paling banyak.
+303 Ayammu sudah cukup banyak sekarang. Kalau mau membuatkan halaman untuk mereka, pesan bahannya. Biar aku yang urus.
+305 Aku berpikir untuk menebang pohon di lahan belakang dan membuat ladang baru. Kalau mau, pesan bahannya.
+306 Tanah di hutan belakang itu cukup subur. Pasti jadi ladang yang bagus.
+308 Kalau rumput sudah sekali diberi pupuk, seterusnya akan tumbuh terus.
+309 Kamu bisa memandikan sapimu dengan sikat di dekat bak air di padang rumput.
+310 Kalau rumput dipotong dengan sabit, jadilah pakan yang bisa kamu masukkan ke tempat pakan hewanmu.
+311 Kalau mau memindahkan hewan keluar atau masuk kandang, pakai saja tombol di dinding.
+312 Di sini paling banyak bisa 8 ekor unggas. Lebih dari itu mereka akan stres karena berdesakan.
+313 Tiap kali ayam melihat benda putih bulat di tanah, mereka mengeraminya. Pasti sudah naluri.
+314 Kalau ada ayam jantan di antara ayammu, sebagian telurnya bisa dibuahi. Taruh di inkubator supaya menetas.
+315 Apa kabar?
+316 Kalau ada yang kamu mau, tulis saja di catatan di meja itu.
+317 Ingat: hasil panen dan hasil ternak masuk ke peti kirim yang berbeda.
+318 Kalau ada yang perlu kusampaikan soal penjualan atau pesanan, akan kutulis pesan.
+319 Tiap kali di sini aku merasa lebih tenang. Seolah hatiku damai.
+320 Waktu pertama kali ke sini, aku melihat kadal raksasa. Kakinya terluka, jadi kutolong...|Katanya kadang dia masih terlihat berkeliaran di sekitar sini.
+321 Katanya Kurcaci Panen tinggal di hutan ini... Kamu percaya? Aku percaya. Kaget?
+332 Oh, begitu ya... Tidak, jangan sekarang.
+333 Kalau hewanmu ada di luar, masukkan ke kandang saat hujan.
+334 Kudengar petani di Mineral Town menang festival sapi sepuluh kali... Luar biasa...
+335 Kalau ada hal lain yang lebih ingin kamu lakukan, tak ada gunanya tinggal di sini.|Hidupmu milikmu sendiri. Semoga kamu menemukan hal yang ingin kamu lakukan. Semoga berhasil...|Kudoakan yang terbaik untukmu.
+336 <$1] sebentar lagi selesai.|=
+338 Ladang barunya sebentar lagi selesai.|=
+339 =|Ladang barunya sudah selesai!
+340 Ini adat lama di sini. Kalau kamu memberi [Bulu Biru] ke seseorang, artinya kamu mau menikahinya.|Kalau dia menerimanya dan kalian menikah, kalian akan hidup bahagia selamanya.|=
+341 $1 dan $2 belum pulang?|Sudah malam begini... Mereka ke mana, ya?|Aku akan mencari mereka./Tidak apa-apa. Mereka bersama.
+342 Yah, benar juga... Tapi kamu tidak khawatir? Bukankah sebaiknya dicari?|Aku akan mencari mereka./Nanti juga mereka pulang.
+343 Baiklah, aku juga ikut mencari.
+344 Hmm... Kalau kamu bilang begitu...
+345 Oh, mereka sudah kembali...
+346 Syukurlah... Kalau begitu aku juga pulang...
+347 Di kiri ada mesin keju, di kanan ada mesin mentega.|Kalau susu dimasukkan ke mesin keju, jadilah keju.|Masukkan susu ke mesin mentega untuk membuat mentega.|Mudah, kan? Nah, itu saja. Gunakan baik-baik.
+348 Kalau ayammu ditaruh di sini, mereka bisa cari makan sendiri.|Dan jangan khawatir -- mereka tak bisa kabur.|Nah, itu saja. Gunakan baik-baik.
+349 Tanah ladang ini lebih kaya zat hara daripada yang lain. Hasil tanammu di sini pasti bagus.|=
+350 Ah... Cuaca hari ini bagus sekali.
+351 Kita mau ke mana?|Yah...|Anggap saja ke tempat yang pernah kujanjikan pada ayahmu untuk kutunjukkan padamu.
+352 Tempat ini?|Ayahmu dan aku menemukannya tanpa sengaja dulu sekali, waktu kami masih muda.
+353 Orang-orang yang tinggal di sini menyebutnya "Lembah Forget-Me-Not."
+354 Nah, kita sampai. Ini dia.
+355 Inilah tanah yang kutemukan bersama ayahmu. Bangunannya sudah tua, tapi masih bisa dipakai. Ladangnya juga ada.
+356 Nah, bagaimana menurutmu? Mau mencoba bertani?
+357 Sudah kuduga reaksimu begitu. Kaget, ya?
+358 Kamu tahu, ini impian ayahmu, kita mengolah tanah ini. Aku ingin melihat impian itu terwujud.|Aku yakin dia akan lebih bahagia lagi kalau kamu mau melakukannya bersamaku.
+359 Jadi, bagaimana? Mau mencobanya?|Ya./Tidak
+360 Nah, begitu dong! Ayahmu pasti bangga.|Kalau begitu, kutunjukkan tempat-tempatnya.
+361 Begitu ya... Yah, apa boleh buat.
+362 Ayo, kita jalan.
+363 Hmm? Ada apa?|Tidak apa-apa./Aku tak perlu diajak keliling.
+364 Oh? Sungguh? Kalau begitu ayo.
+365 Oh, sungguh? Kamu sudah melihat semuanya? Cepat sekali.
+367 Omong-omong, aku harus memanggilmu apa?
+368 $1? Baiklah kalau begitu.
+370 Halo... Kamu juga datang berziarah ke makam Nina?|Benar./Bukan.
+371 =|Hatimu baik.
+374 Makam itu tempat yang misterius. Kalau ke sini, rasanya aku juga bisa bicara dengan ayahmu...
+375 Nina dan ayahmu tak pernah bertemu semasa hidup, tapi mungkin sekarang mereka sama-sama melihat kita dari atas sana...
+376 Kebun ini hebat juga.
+377 Melihat kebun ini, kelihatan betapa kuatnya Vesta.
+378 Vesta pasti bisa mengajarimu banyak hal.
+379 Ada perlu apa ke sini? Mau membeli benih?
+380 Aku? Aku cuma jalan-jalan sebentar.
+381 Vesta bisa mengajarimu banyak hal.
+382 Vesta itu perempuan yang hebat...
+383 Jangan salah paham. Aku ke sini cuma mau mengobrol.
+384 Tak ada yang mengalahkan perempuan kuat...

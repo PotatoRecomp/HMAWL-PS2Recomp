@@ -40,6 +40,10 @@ Touch controls made for this game, with buttons that say what they do and menus 
 - **FPS Overlay** - `Off`, `Minimum` (frame rate and speed), or `Full`, on the Display page.
 - **More Settings** - Opens the SDK's overlay for the rest: keyboard setup, patches, textures, memory card import and export, and the debug overlay. The same overlay opens during movies.
 
+### Language
+- **English or Indonesian** - `Language` on the Display page of the menu, or `Settings > Gameplay` on a phone. It changes the game's own text: conversations, items, menus, diaries, and TV. Text already on screen changes the next time it is opened.
+- Words that are pictures ("Check", "Help", "ALL"), the names of people, and this port's own settings stay in English.
+
 ### Cheats
 All off by default, on the Cheats page of the menu. They are also under `Settings > Gameplay` on a phone and under `More Settings` on PC; `Time` is called `Stop or slow time` there.
 - **Infinite Gold** - Nothing you pay for takes gold. You still need enough to buy it.
@@ -149,11 +153,13 @@ With `ORG_GRADLE_PROJECT_testBuild=1` set, `build_android.bat` makes an APK for 
 | `src/game/widescreen.cpp` | Widescreen: the camera, what it culls, and the 2D sky effects |
 | `src/game/settings_menu.cpp` | The in-game settings menu |
 | `src/game/smooth.cpp` | 60 FPS |
+| `src/game/language.cpp` | The game's text in another language |
+| `lang/id/` | The Indonesian text, a file for each of the game's. After a change, run `python tools/lang.py pack`; its notes say how the lines are written |
 | `src/game/cheats.cpp` | The cheats |
 | `src/game/camera.cpp` | The outdoor camera: up and down, and by a finger |
 | `src/game/walking.cpp` | Running in every direction with a round stick, and the run speed cheat |
 | `android/` | The Android app around the SDK's |
-| `tools/` | Disc extractor, symbol finder, and smoke test |
+| `tools/` | Disc extractor, symbol finder, smoke test, and text packer |
 
 ## Community & Support
 

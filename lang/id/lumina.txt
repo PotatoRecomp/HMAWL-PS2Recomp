@@ -1,0 +1,555 @@
+0 Permisi.
+1 Maaf.
+2 Oh, tak ada apa-apa, ya? Kalau begitu tidak jadi.
+3 Kalau tak ada yang dijual, nanti aku kembali lagi.
+5 Sepertinya tak ada yang kumau di sini.
+6 Aku mau $1 itu, tapi berapa harganya..?|=
+7 Wah, murah sekali. Terima kasih.
+9 Oh. Kalau begitu tidak jadi.
+10 Halo, $1. Apa kabar?
+11 Hari ini aku bosan.
+12 Bosan. Bosan. Bosan sekali.
+14 Oh, halo, $1.
+15 Oh, halo $1. Sedang apa di luar jam segini?
+17 Terima kasih sudah datang.
+18 Oh, aku suka sekali yang seperti itu. Boleh untukku?
+19 Asyik! Terima kasih!
+20 Oh. Membosankan.
+21 Ooh, bagus. Boleh untukku?
+22 Aku suka sekali yang seperti itu.
+23 Ih, kelihatannya menjijikkan.
+24 Aku benci yang seperti itu. Kamu mau menggodaku, ya?
+25 Ih! Apa itu?
+28 Iya, kamu lucu!
+30 Bibi suka kucing, tapi aku sendiri lebih suka anjing.
+31 Anjing kecil yang lucu.
+32 Kucing jangan digendong ke mana-mana begitu.
+33 Kucing itu penuh misteri, ya. Kucing di rumah kami lucu dan menggemaskan, kan?
+35 Aku tidak suka ayam, tapi kalau anak ayam tidak masalah.
+36 Kan sudah kubilang aku tidak suka!
+37 Wah, kamu punya bebek juga?
+38 Bebek juga bertelur?
+41 Itu hasil pertanianmu? Pasti seru ya, menanam sesuatu.
+42 Tanaman itu banyak macamnya, ya?
+43 Aku kurang suka susu.
+44 Sebastian selalu bilang susu itu bagus untukku dan menyuruhku minum. Tapi sesudahnya perutku sakit.
+48 Keju itu bagus untuk badan, kan?
+49 Mentega itu buatan pertanianmu?
+50 Sebastian pasti mau itu.
+51 Mentega. Mentega. Mentega? Kalau diucapkan terus, katanya jadi aneh.
+52 Oh, telur. Untukku?
+53 Kalau telur itu dihangatkan, menurutmu menetas tidak?
+54 Ada yang istimewa dari telur itu?
+55 Kamu selalu jalan-jalan membawa barang seperti itu?
+56 Ikan mentah itu berlendir dan menjijikkan. Tapi lendirnya baik untuk ikannya.
+58 Itu tanaman liar dari sekitar sini. Sepertinya Sebastian kadang memakainya untuk memasak.
+59 Kamu suka itu, $1? Aku kurang suka.
+60 Itu tanaman liar dari sekitar sini.
+61 Itu buatanmu, $1?|Wah, kelihatannya enak.
+62 Jadi kamu suka memasak, ya?
+63 Cangkul yang aneh.
+65 Cangkul itu sudah sering dipakai, ya.
+66 Itu cangkul, kan?
+67 Sabit yang aneh.
+68 Jangan diayun-ayunkan begitu.
+69 Itu sabit, kan?
+70 Ada yang istimewa dari sabit itu?
+71 Eh, itu bukannya penyiram yang dulu ada di rumah kami?
+72 Itu pemberian Bibi?
+73 Penyiram yang aneh.
+74 Itu penyiram, kan? Waktu kecil, aku menyiram pohon-pohon di taman pakai itu.
+75 Kalau diisi air lalu kita berputar-putar, seru juga, lho. Hi hi!
+76 Kamu suka penyiram, ya?
+77 Mesin yang aneh.
+78 Itu untuk apa, ya?
+80 Bunga itu tumbuh di mana-mana di sini.
+82 Itu apa, sih? Bumbu? Rasanya seperti apa?
+83 Kalau itu bumbu, Sebastian pasti tahu.
+84 Bumbu apa itu, ya?
+85 Bunyinya tidak biasa. Tapi aku suka.
+86 Itu medali apa? Lomba lari?
+87 Kalungnya tidak biasa. Tapi cantik sekali.
+88 Oh, not musik. Tapi sepertinya bukan untuk piano.
+89 Itu lagu apa, ya?
+90 Aku cuma paham musik piano, jadi kurang tahu soal itu.
+91 Jangan-jangan itu... petasan? Keren.
+92 Itu buatan Kassey? Atau Patrick?
+93 Pasti cantik kalau dinyalakan.
+94 Petasannya besar sekali.
+96 Bibi Romana sebenarnya nenekku. Tapi di sini dia lebih suka kupanggil "Bibi".
+97 Di rumah aku sering berlatih piano. Sepertinya terdengar sampai ke luar.
+98 Ayah dan ibuku meninggal dalam kecelakaan waktu aku masih kecil sekali.|Maaf tiba-tiba bicara soal ini.|Tapi aku ingin kamu tahu.
+100 Kudengar pemilik pertanian di Mineral Town kaya sekali.
+101 Kudengar pemilik pertanian di Mineral Town terkenal sekali.
+102 Kudengar ada yang sudah menanam semua jenis tanaman. Di Mineral Town, kalau tidak salah.
+103 Kamu pernah ke Mineral Town? Kudengar pemilik pertanian di sana baik sekali pada hewannya.
+104 Kudengar pemilik pertanian di Mineral Town suka sekali menggali lubang.
+105 Kudengar ada orang di Mineral Town yang sudah menangkap semua jenis ikan. Ikan di sini juga tidak, ya.
+106 Berjalan satu juta langkah itu hebat.|Tapi memangnya ada gunanya?
+107 Kudengar pertanian di Mineral Town sudah berjalan 50 tahun.
+108 Kudengar di Mineral Town ada yang jago memancing.
+109 Kudengar selera pemilik pertanian di Mineral Town jelek sekali.
+110 Kudengar ada orang di Mineral Town yang punya tiga pondok.
+111 Tahu tidak, kudengar di Mineral Town ada yang namanya "Alat Mitos".
+112 Pemberianmu waktu itu enak sekali. Aku mau lagi.
+113 $1 darimu rasanya lumayan.
+115 =|Sungguh!
+116 Susu darimu terasa bergizi sekali.
+117 Susu darimu rasanya agak encer.
+118 Susu darimu enak. Tapi perutku tetap sakit. Apa aku memang tidak cocok minum susu, ya?
+119 Susu darimu enak sekali. Tapi perutku tetap sakit. Apa aku memang tidak cocok minum susu, ya?
+120 Susu darimu enak, tapi agak encer sedikit. Perutku tidak apa-apa.
+121 Susu darimu paling enak yang pernah kuminum. Tapi perutku tetap tidak suka.
+122 Susu darimu enak, tapi... Rasanya agak terlalu tajam.
+123 Susu darimu enak sekali. Tapi mungkin agak tajam buatku.
+124 Keju darimu enak sekali. Aku mau lagi.
+125 Keju darimu rasanya tajam sekali.
+126 Keju buatanmu enak.
+127 Mentega darimu enak sekali di roti. Aku mau lagi.
+128 Mentega darimu rasanya tajaaam sekali.
+130 $1 buatanmu enaaak sekali. Buat lagi, ya.
+131 Menurutku makanan darimu enak.
+132 Tanaman liar darimu itu salah satu kesukaanku. Enak sekali.
+133 Menurutku tanaman liar darimu enak, $1.
+134 Pemberianmu sudah kumakan, tapi aku lupa rasanya seperti apa.
+135 Kudengar kamu bekerja keras di pertanianmu.|Kata semua orang sekarang kamu petani sungguhan.
+136 Kudengar kamu pandai bertanam. Bibi kelihatannya kagum sekali.
+137 Kata semua orang masakanmu yang terbaik.|Tapi apa kamu lebih jago daripada Sebastian, ya.
+138 Kudengar kamu bekerja keras sekali di pertanianmu. Semua orang kagum.
+139 Kudengar kamu cukup pandai bertanam.
+140 Semua orang bilang masakanmu hebat.
+141 $1, kata semua orang akhirnya kamu terbiasa dengan hidup di pertanian.
+142 Kudengar kamu berusaha keras merawat tanamanmu.
+143 Kudengar kamu sering memasak. Pasti susah ya, bertani sambil memasak.
+144 Bibi sudah cerita soal ini?|Dia merawatku sejak aku kecil.|Orang tuaku meninggal, dan...|Lalu aku tinggal bersama Bibi Romana.
+145 Katanya Kate sedang menulis buku tentang Bibi Romana.
+146 Hidup Bibi Romana menarik sekali, jadi pasti cocok dijadikan buku.
+147 Kira-kira Kate akan menggambarkan Bibi Romana seperti apa, ya?
+148 Kate itu penulis berbakat.
+149 Bibi Romana orang yang sangat baik. Kadang agak tegas, tapi juga ceria dan menyenangkan.
+150 Aku suka sekali tinggal di sini. Bibi Romana dan Sebastian baik sekali. Tapi kadang aku kesepian.|Aku kan tidak punya teman, dan ayah ibuku juga... Yah, tak ada gunanya dipikirkan.
+151 Jangan bilang Bibi Romana kalau aku kesepian, ya?
+152 Ayahku itu orangnya seperti apa, ya?
+153 Sekali-sekali ke tempat seperti ini menyenangkan juga.
+154 Kata Bibi aku tidak boleh ke sini. Tapi itu tidak benar, kan?
+155 Aku suka di sini.
+156 Lembah Forget-Me-Not enak untuk ditinggali. Orang-orangnya menarik sekali.
+157 Bibi Romana marah kalau kupanggil "nenek".|Tapi jangan bilang siapa-siapa.
+158 Di kamarku tak ada yang menarik, ya?
+159 Di musim ini, rasanya ingin keluar rumah.
+160 Bekerja di pertanian itu seru? Kelihatannya menarik.
+161 Kadang waktu bersantai di sini, aku bertemu hewan-hewan yang menarik sekali.
+162 Kadang di dekat hutan muncul kadal besar, tapi salah satu kaki depannya diperban. Siapa yang melakukannya, ya?
+163 Kalau melihat pemandangan indah, aku jadi ingin melukisnya.
+164 Kadang di dekat rawa muncul kura-kura besar, tapi dia memakai syal merah. Siapa yang melakukannya, ya?
+165 Udaranya enak dan segar, ya?
+166 Kalau saljunya menumpuk, jadinya seperti apa, ya?
+169 ==
+170 ..............Ups!...
+171 ==
+172 ==
+174 Mungkin temponya kupercepat sedikit...
+175 Pedal peredam ini kurang enak.
+176 Apa bagian ini harusnya ritardando, ya?
+177 Oh, halo. Kamu datang mendengarkan aku main piano?
+178 Maaf. Sekarang aku sedang tidak ingin main.
+179 Oh, syukurlah. Soalnya...|Sekarang aku sedang tidak ingin main.
+180 Kalau main waktu sedang tidak ingin, hasilnya juga tidak bagus.
+181 Nanti datang dan dengarkan aku main, ya.♪
+182 Aku suka main piano, tapi lagu latihannya kurang menarik. Aku tidak suka.|Tapi kalau tidak berlatih, aku takkan pernah bisa memainkan lagu yang benar-benar kusuka.
+183 Oh, halo. Selamat datang!♪|Tidak main piano?/Halo.
+184 Sekarang tidak. Aku sedang memikirkan sebuah nada.
+185 Anggap saja rumah sendiri.|Sekarang aku sedang memikirkan cara mengaransemen lagu yang selalu kumainkan.
+186 Memainkan musik persis seperti di not memang menyenangkan, tapi belakangan ini aku tahu berimprovisasi itu seru sekali.♪|Tapi aku agak malu, jadi cuma kulakukan kalau tak ada yang mendengar.
+187 Untuk penduduk sesedikit ini, di <Lembah Forget-Me-Not] banyak sekali yang bisa main musik.|Main alat musik itu menyenangkan sekali.
+188 Bagaimana kalau kamu belajar alat musik? Bisa bikin santai.
+189 Oh, halo.♪
+190 Taman kami selalu cantik, kan?|Itu karena Sebastian merawatnya dengan baik.♪
+191 Menurutmu di sini santai sekali, kan?|Mungkin juga.../Ya, benar.
+192 Kamu tidak bisa santai di sini?|=
+194 Toko Van buka hari ini, kan?|Kamu sudah selesai berbelanja hari ini?|Sudah./Belum./Hari ini tak perlu belanja.
+195 Syukurlah.♪ Meski tak ada yang mau kubeli, aku selalu senang kalau Van datang.♪
+196 Oh... Kalau begitu kamu tak bisa lama-lama mengobrol denganku...
+197 Sungguh? Jangan-jangan semua dagangan Van sudah kamu beli?|Enak sekali...
+198 Bibi Romana selalu menantikan hari Van membuka tokonya.
+199 Kalau sedang senggang, aku suka bersantai di taman ini.
+200 Di hari libur kamu harus benar-benar istirahat.|=|Di pertanian memang tak ada hari libur, ya?
+201 Menurutku Bibi Romana menantikan Van bukan cuma karena suka belanja...|Sepertinya dia lebih suka menggoda Van daripada belanja.|Menurutmu Bibi Romana itu jahil?
+202 Bibi Romana terus mengajari Van diet yang dia karang sendiri. Keterlaluan, kan?
+203 Rasanya di <Lembah Forget-Me-Not] setiap hari sama saja|Tapi kalau kutentukan satu hari sebagai hari liburku, aku jadi bisa benar-benar santai. Apa hidupku terlalu monoton, ya?
+204 Oh, halo. Sedang apa malam-malam begini?
+205 Kalau sedang ada masalah, aku selalu ingin main piano.
+208 Maaf. Sekarang aku perlu berpikir sendirian.
+209 Oh, halo. Kamu juga ada perlu di sini?
+210 Aku berteman dengan Patrick.♪
+211 Aku juga berteman dengan Kassey, tapi dengan Patrick lebih banyak yang dibicarakan.
+212 Kapan ya mereka menyalakan kembang api? Aku ingin melihatnya.
+213 (Rambut Patrick satu helai lebih banyak daripada Kassey.)|(Patrick kelihatannya bangga sekali, tapi|jangan bilang-bilang Kassey.)
+214 Kata Kassey, dia suka wanita pirang seperti Muffy.|Kata Patrick, aku terlalu muda untuk menarik perhatian Kassey. Keterlaluan, kan?
+215 Oh, halo. Kebetulan sekali...♪
+217 Mengobrol dengan Kate itu seru.
+218 Samantha juga selalu baik padaku.|Aku iri pada Kate, punya ibu sebaik itu.
+219 Kate itu pintar sekali, lho. Kadang kupikir dia lebih dewasa daripada aku.
+221 Grant sepertinya suka musik, jadi harusnya kami cocok, tapi dia jarang bicara denganku...
+222 Pernah baca novel karya Kate?|Tulisannya hebat!
+223 Mungkin tidak kelihatan, tapi Kate itu sebenarnya peka sekali. Itu terlihat dalam tulisannya.
+224 Kate membuatku ingin main piano lebih baik lagi!
+225 Kamu tidak membuka tokomu?
+226 Padahal ada yang mau kubeli...
+227 Di sini tak ada toko sungguhan, jadi selalu seru kalau Van datang.
+228 Kalau kamu membuka toko sendiri, semua orang pasti senang datang membeli.
+230 Pekerjaanmu sudah selesai?|Sudah semua!/Belum...
+233 Sebastian terus bilang belakangan ini aku makin cantik.|Tapi waktu kulihat di cermin, tak ada yang berubah.|Aneh, kan?
+234 <Lembah Forget-Me-Not] memang selalu cantik dan udaranya bersih, tapi belakangan ini rasanya makin indah.♪
+235 Belakangan ini aku membaca buku puisi yang kubeli dari Van.|Padahal puisinya tidak sedih, tapi aku menangis.|Puisinya pendek, tapi belum pernah ada bacaan yang menyentuhku sedalam itu.|Aku kaget sendiri.
+236 Oh, halo. Kamu datang menemuiku?♪
+237 Pas sekali kamu datang. Aku tak punya teman mengobrol.
+238 Aku mau bertanya, ya?|Kutemukan di buku ramalan.|Jawab yang pertama terlintas. Siapa yang kamu bayangkan dari warna putih?|Ibuku./Lumina./Tak ada.
+239 Oh, begitu?|.Yah, mungkin juga.|Menurut buku ramalan, orang yang kamu pilih itu orang yang ingin kamu nikahi.|Berarti kamu ingin menikah dengan orang seperti ibumu?
+240 A-aku?!|Aduh. Menurut buku ramalan, orang yang kamu bayangkan dari warna putih itu...|orang yang ingin kamu nikahi. Setidaknya begitu tulisannya.|Aku? Istrimu?|Mungkin buku itu jangan dipercaya...
+241 Hei, itu bukan jawaban!|Oh, begitu.|Mungkin artinya sekarang kamu belum ingin menikah dengan siapa pun.|Menurut buku itu,|orang yang kamu bayangkan dari warna putih adalah orang yang ingin kamu nikahi. Setidaknya begitu tulisannya.
+242 Di buku itu banyak pertanyaan menarik seperti tadi, tapi tak ada yang bisa kutanyai.|Aku sudah bosan bertanya pada Sebastian, dan Bibi Romana tak mau menjawab dengan serius.
+243 Mengobrol denganmu seru sekali sampai aku lupa waktu.♪
+244 Datanglah menemuiku kapan saja kamu senggang.♪ Kutunggu!♪
+245 Terima kasih. Tapi sekarang sebaiknya tidak dulu.
+246 Kamu sibuk tiap hari, apa pun cuacanya.
+247 Suara rintik hujan itu menenangkan, ya?
+248 Belakangan ini aku tidak menikmati main piano. Bibi Romana itu...|Aku tak mengerti apa artinya "main lebih bebas".|Berusaha lebih keras./Nikmati saja.
+249 Aku tak tahu harus berusaha sekeras apa lagi! Tidak mungkin!
+250 Supaya bisa dimainkan, dan bernyanyi bersama...|Itulah sebabnya.
+251 Benar juga!|Rasanya aku baru teringat sesuatu yang sangat penting.
+253 Boleh bicara sebentar?
+254 Aku mulai main piano umur tiga tahun. Bibi Romana yang mengajariku.|Tiap kali aku main tanpa salah, dia memujiku.
+255 Tapi lama-lama itu jadi beban. Makin banyak yang diharapkan dariku...|Dan tiap kali orang bilang ibuku pemain hebat... aku makin sedih.
+256 Lama-lama aku takut sekali berbuat salah...|Aku takut mengecewakan Bibi Romana.
+257 Mungkin aku berusaha menyamai kenangan tentang ibuku.
+258 Tapi Bibi Romana tak pernah menginginkan itu.|Makanya dia menyuruhku main lebih bebas.
+259 Sekarang aku lega sekali. Sepertinya aku bisa menikmati main piano lagi.|Terima kasih, $1.
+260 Bibi Romana! Aku dengar, lho! Bibi kan tahu betul itu lukisanku! Apa maksudnya murid Ronet tadi?
+261 Bibi bilang "dulu dia suka Ronet." Sekarang juga masih suka. Aku kan masih hidup!
+262 Kasihan Van.
+263 $1, kamu lihat tadi? Keterlaluan, kan?|=|Jangan-jangan aku memang berbakat melukis, ya?!
+264 $1, aku menganggapmu seperti kakak sendiri...|Aku tahu tak boleh menangis terus.|Aku akan terus main piano. Semoga kamu melihatku dari sana.
+265 $1, bisa nyanyikan lagu untuk teman kita, $2?
+266 Sebentar lagi aku harus tidur...
+267 Sudah waktunya aku tidur. Bisa datang lagi besok?
+270 Aku harus pergi sekarang. Permisi, ya.
+271 Selamat tinggal.
+272 Umm...
+273 Ada yang mau kutanyakan.
+274 =|$1, dari tadi kamu di situ?
+276 =|kamu suka seni?
+278 Hi hi.|Nah, aku harus pergi. Anggap saja rumah sendiri, ya.
+279 Sebastian pergi ke mana ya mencari kuas yang lain...
+280 Oh!|Sebastian.
+281 Boleh?
+282 Baiklah kalau begitu, $1. Sampai nanti!♪
+283 Halo, Rock.
+285 Rambut palsu! Tak bisa dipercaya!
+286 Bohong, kan!|Tidak botak, kan! Jangan-jangan kamu, Rock!
+288 =|Sebastian tidak pakai rambut palsu, kan?
+289 Bukan!
+290 Ini tak ada hubungannya denganmu, Rock!
+291 Bukan!!|Aku sedang memikirkan orang tuaku.
+292 Aku sama sekali tak ingat orang tuaku. Mereka orangnya seperti apa, ya.
+293 Tapi meski kutanya, Bibi Romana|tak pernah menjawab dengan jelas.
+294 Mungkin Bibi Romana melarang Sebastian bicara?
+295 Dia tak mau memberitahuku apa-apa...
+296 Kalau bisa begitu, tak akan ada masalah!
+298 Rock...
+299 Sekarang? Aku baru mau ke hutan.|Mau ikut denganku, Rock?
+300 Tapi hari ini aku maunya ke hutan...
+301 Rock, kamu sama sekali tidak mendengarkanku!
+302 Jadi kenapa hari ini kita ke laut?
+303 =|Aku tidak dengar apa-apa.
+305 Rock, kamu ini seperti anak kecil.
+306 =|Kamu dan aku sama-sama agak egois, ya.
+307 Belum pernah ada yang bilang begitu padaku.|Terima kasih, Rock.
+308 Sebastian...
+309 Tidak apa-apa.
+310 Oh, kamu!
+311 Kamu datang menemuiku?
+312 Aku baru melihat-lihat buku lukisan pemberian Bibi Romana.
+313 Mau mengobrol sebentar?|Dengan senang hati./Sibuk. Lain kali saja.
+314 Hi hi. Terima kasih.
+315 Buku yang kulihat tadi berisi lukisan karya teman Bibi Romana.|Dari kecil aku selalu suka lukisannya.
+316 Lukisannya terasa hangat, tahu kan?|Lukisan seperti apa?/Lukisan api, ya?
+317 Di lukisannya selalu ada dua orang atau lebih.|Ibu yang menyuapi bayinya, kakek yang memberi cincin pada nenek...|Bahkan ada dua anak lelaki yang berebut sepotong kain!|Rasanya aku bisa memahami perasaan pelukisnya, juga perasaan orang-orang di lukisannya.
+318 Di lukisan yang paling kusuka,|ada gadis seumuranku dan gadis yang sedikit lebih tua, asyik main piano bersama.
+319 Aku iri sekali pada gadis itu...|Kamu ingin punya kakak?/Kamu ingin teman main?
+320 Iya....
+321 Tapi tahu tidak?|Sejak kamu sering datang menemuiku,|rasanya aku seperti punya kakak laki-laki. Senang sekali!
+322 Kalau kamu mau main piano bersamaku, pasti lebih senang lagi, tapi...
+323 Aku tak bisa minta semuanya. Kamu kan punya pekerjaan sendiri.
+324 Aku tak boleh mengganggu pekerjaanmu, kan?|Terima kasih sudah mendengarkanku. Kuantar sampai depan, ya.
+325 Hi hi. Kamu lucu juga. Bukan...
+326 Apa? Membosankan!
+327 Tapi apa boleh buat. Kamu kan punya pekerjaan.|Kuantar sampai depan, ya.
+328 Semangat bekerjanya!
+329 Mungkin aku main dengan Liz dan Tanya saja.|Dah. Datang lagi, ya.
+331 Bibi Romana. Jangan tertawa. Memangnya aku selucu itu?
+332 Indah? Kenapa? Padahal aku sesakit ini...
+333 Tunggu!
+334 Um... Mau pergi ke laut?|Tentu./Maaf, aku sibuk...
+335 Sungguh? Kalau begitu ayo.
+336 Kamu benar-benar sudah jadi bagian dari Lembah Forget-Me-Not.
+337 Dulu aku tak pernah ke pantai. Aku takut kulitku terbakar.
+338 Cantik, ya? Lautnya?
+339 Um...
+340 Kamu ingat siapa cinta pertamamu?|Belum pernah jatuh cinta./Aku lupa./Kalau kamu?
+342 Kalau begitu, mungkin kamu tak akan mengerti...
+343 Kata Bibi Romana aku sedang jatuh cinta... Tapi aku...|Aku kurang paham apa artinya.
+345 Yang kutahu, aku bahagia sekali memandang laut bersamamu. Rasanya ingin begini selamanya...
+346 Sebastian mencariku... Ada apa, ya?
+347 Maaf. Aku harus pergi. Sayang sekali.
+349 Aku... Aku...
+350 Aku kurang mengerti juga, tapi...|Begini... Kata Bibi Romana aku sedang jatuh cinta...
+351 Aku suka semua orang di Lembah Forget-Me-Not.|Mereka semua menarik sekali. Tentu saja kamu juga.
+352 Tapi kamu...
+353 Belakangan ini, kalau sendirian di kamar dan memikirkanmu...|dadaku terasa sesak...
+354 =|Tapi cuma kamu yang membuatku merasa begitu...
+355 Kalau aku benar-benar punya kakak laki-laki, apa rasanya juga begitu?|Tentu saja./Kurasa tidak.
+356 Kalau kamu bilang begitu, pasti benar.
+357 Kalau begitu artinya aku... Artinya kamu...
+358 Oh, Sebastian mencariku. Aku harus pergi....
+359 Um... Pasti kamu heran anak kecil ini mengoceh soal apa, kan?|Tak usah dipikirkan. Tapi, uh... Datanglah lagi menemuiku di Vila, ya.
+360 Oh, iya... Maaf...|=
+361 Semangat bekerjanya...
+362 B-Bibi Romana...
+363 Bibi Romana... Aku...
+364 ...........Bibi........
+365 Aku... bahagia sekali...
+366 Iya. Bibi Romana. Sebastian.
+367 Aku akan belajar sungguh-sungguh supaya bisa jadi istri yang baik untukmu.
+368 Pekerjaanmu sudah selesai?
+370 Aku akan berusaha jadi istri yang baik.
+371 Hm? Kenapa tiba-tiba?
+372 Bicara apa kamu? Tak boleh begitu pada Bibi Romana dan Sebastian!
+373 Cukup! Sebastian bukan pelayanmu, $1!
+374 $1, anak itu....
+375 Hm? Cuma masa pemberontakan, katamu?
+376 Mungkin juga. Harusnya aku tahu.|Lain kali aku akan lebih hati-hati. Terima kasih, $1.
+378 Hm? Ya?
+380 Ya? Sungguh? Jadi itu sebabnya belakangan ini...
+381 Belakangan ini kamu sering melamun. Aku pernah mengalaminya, jadi tak mungkin aku tidak sadar.|Tapi kupikir aku tak boleh bertanya, jadi kutunggu sampai kamu bicara.
+382 Ya. Awalnya aku bahkan tak tahu kalau aku jatuh cinta.|Bibi Romana yang memberitahuku, baru aku sadar.
+383 Yah... Itu...
+384 Halo. Boleh masuk?
+385 Sebenarnya... Ada yang mau kubicarakan denganmu.
+386 Sudah setahun sejak kamu datang ke sini.
+387 Dan aku... Aku merasa mungkin sebentar lagi kamu akan pergi dari sini...|Entah kenapa, tapi aku punya firasat begitu, jadi kuputuskan datang. Jadi akhirnya akan kukatakan...
+388 Begini... Aku jatuh cinta padamu.|Aku tahu kamu cuma menganggapku adik.|Tapi kupikir aku harus mengatakan perasaanku. Jadi... Aku...|Melamarnya./Maafkan aku.
+389 Tak kusangka kamu punya perasaan yang sama, bahkan memikirkan pernikahan.|Rasanya seperti mimpi. Aku...
+390 ..................... Kutunggu kamu menjemputku. Kutunggu di Vila.
+391 Ya, begitu.
+392 Maaf. Aku pulang sekarang. Maaf sudah mengganggumu.
+393 Maaf datang mendadak begini. Tapi ada yang mau kukatakan padamu.
+395 Belakangan ini aku banyak berpikir. Bagaimana kalau kamu pergi dari sini, atau m-menikah dengan orang lain...|Awalnya aku tak tahu, aku menyukaimu sebagai kakak, atau sebagai er, se... seorang pria...|Tapi sekarang aku akhirnya paham perasaanku sendiri.
+396 Oh, maaf. Pasti kamu tak mengerti aku bicara apa...
+397 =|=|mencintaimu. Aku harus mengatakan perasaanku...|Tapi jujur saja, aku tak tahu harus bagaimana.|Yang kutahu cuma aku ingin terus bersamamu...|Melamarnya./Maaf.
+398 Kalau begitu kita bisa bersama selamanya, kan? Oh, aku senang sekali sampai tak bisa berpikir.|Ini sungguhan? Tak kusangka perasaan kita sama... Bahwa kamu benar-benar....
+399 .......................... A-aku mau memberi tahu Bibi Romana.|.......................... Kutunggu di Vila. Sampai nanti.
+400 Begitu... ................. Ya, tentu saja.
+401 Maaf. Harusnya aku tidak mengganggumu dengan ini. Selamat tinggal.
+403 Hi hi. $1, senang ya diajak main Ayah?
+404 =|Kupikir bagus kalau nanti $2 meneruskan Pertanian $3. Bagaimana menurutmu?|Tentu saja./Itu terserah $2.
+405 Benar!♪ $1 kan lahir di pertanian! Anak kita pasti jadi petani hebat!
+406 Mungkin kamu benar. Agak terlalu dini memutuskannya. Aku cuma ingin $1 sehat.
+407 $1, waktunya bobo.
+408 Oh, benar juga.
+409 $1... Isi kulkas tinggal sedikit. Bisa tolong ditambah?|=
+410 Hoaaam...
+411 Selamat pagi, $1.
+412 Selamat pagi, $1. ♪ Kamu bangun pagi sekali.
+413 $1, ayo bangun!
+414 $1... Sudah malam, jadi aku tidur dulu. Selamat tidur.
+415 $1, sudah lewat jam tidurmu!
+416 Ayo, ayo. Kalau tidak cepat tidur, nanti tidak bisa besar seperti Ayah!
+417 Betul.♪ Bilang "selamat tidur" ke Ayah.
+418 $1, waktunya bobo!
+419 Hmm? Ke mana anak itu? Sudah waktunya tidur.
+420 $1! Aku mau mencari $2 dulu!
+421 Di mana $1, ya? Sudah waktunya tidur.
+422 Aku mau cari sebentar!
+423 Oh, syukurlah! Aku khawatir sekali, $1!
+424 Anak ini memang merepotkan! Aku mau menidurkan $1!
+425 Betul. Waktunya tidur.
+426 Ayo tidur. Sudah malam.
+427 Sudah hampir waktunya $1 tidur. Apa anak itu sudah tidur, ya?
+428 Selamat datang.
+429 $1 baru saja tidur.
+430 Omong-omong, belakangan ini $1 sering menonton TV.
+431 Hei, menurutmu $1 tertarik pada pertanian tidak?|Anak itu kelihatan tertarik sekali pada berita pertanian! Bagaimana menurutmu, $2?|Pasti benar!/Masih terlalu dini.
+432 Ya. Pasti sebentar lagi $1 sudah membantu pekerjaanmu.|Senang, kan?
+433 Benar juga. Tapi kalau kamu memberi contoh yang baik, $1 pasti suka bertani.
+434 ♪Kalung dari♪|♪bunga putih...♪|♪Lalalaaaa♪ Lalalalaaa♪ Lalala...
+435 ♪Kalung pemberian♪ ♪darimu...♪
+436 Anak baik, $1. Tunggu sebentar lagi, ya.
+437 $1! Pintal cekali nyanyinya! Ayo nyanyikan untuk Ayah!★
+438 =|$2 pintar sekali bernyanyi!|Lagu itu langsung dihafalnya! Anak kita pasti berbakat musik!|Pasti benar!/Apa tidak terlalu dini?
+439 Sudah kuduga! Jenius musik!!
+440 Mungkin juga...|Sepertinya aku agak berlebihan...|Tapi kalau anak kita seberbakat ini, kita harus mendukungnya! $1 pasti makin pintar.
+441 Lagi gambal apa itu?
+442 Ayah???|Bagus cekali...
+443 $1 menggambar ini. Menurutmu gambar apa?|Bunga./Aku, tentu saja./Tidak tahu.
+444 Ya. Bunga... Menurutku bagus.|Sepertinya anak kita berbakat.
+445 ... Menurutmu begitu? Kalau kamu bilang begitu, $1...|=|Jangan-jangan $2 itu jenius seni?!
+446 Ya... Menurutku kelihatannya bunga, tapi... Kata $1 itu "Ayah".
+447 Tapi kalau dipikir-pikir, mungkin $1 punya bakat seni yang besar.|Mungkin kita saja yang tidak paham...|Jangan-jangan anak kita jenius.
+448 Sedang apa itu?
+449 Rajin cekali, ya...
+450 $1... Menurutmu $2 itu lincah seperti atlet, kan?|Entahlah.../Tentu saja.
+451 Aku yakin. $1 suka sekali melompat-lompat. Anak kita calon bintang olahraga!
+452 $1 kan anakmu.|Kita harus mengasah bakat ini!
+453 $1... $2 suka sekali buku.|Anak kita serius sekali membaca. Malah waktu itu...
+454 $1, sedang membaca buku?|Buku apa itu?
+455 Ayo dong, buku apa itu?
+456 Nah, aku harus membuat makan malam.
+457 Wah, $1. Membaca lagi?
+458 Pintal cekali, ya!
+459 $1 suka belajar, kelihatan sekali. Mungkin anak kita jadi cendekiawan!|Menurutku juga begitu./Kamu kan ibunya.
+460 Ya. Cendekiawan terkenal.
+461 Hahaha. Mungkin aku agak berat sebelah. Pokoknya kita harus membantu $1 membiasakan diri belajar.
+462 $1, ada yang mau kutanyakan. Bukannya mau ikut campur, tapi...|Pertaniannya berjalan baik? $2 khawatir karena belakangan ini kirimanmu sedikit.|Maaf. Aku akan berusaha./Peduli amat pertanian bodoh ini!
+463 Kamu sungguh-sungguh?|Tidak, aku akan berusaha./Sungguh!
+464 Kamu bercanda, kan?|Bercanda./Aku serius!
+465 Serius?! Kamu tak peduli apa yang terjadi pada pertanian ini?!|Tentu peduli. Aku akan berusaha./Tidak juga...
+466 Aku senang kamu bilang begitu. Aku agak lega.
+467 Kamu membuatku takut. Tapi sekarang sudah tidak apa-apa.
+468 Kalau pertanian ini gagal, Bibi Romana akan khawatir. Berusahalah lebih keras, ya!
+470 T-tapi...
+472 Aku mengerti. Lakukan sesukamu.
+473 Barusan aku mendengar suara nyanyian yang merdu... Itu $1, ya?
+474 Jangan-jangan itu $1?!
+475 =|Jangan-jangan $2 berbakat musik... Kata $3 begitu.|Menurutku anak kita juga suka sekali musik. Bagaimana menurutmu, $1?|Menurutku juga begitu./Kurasa tidak.
+476 Sudah kuduga kamu bilang begitu. Semoga impian $1 terwujud.
+477 Aku yakin anak kita bisa jadi musisi hebat.
+478 Sungguh? Mungkin aku berat sebelah.|Tapi suara anak kita memang merdu. Menurutku kita harus mendukungnya.
+479 $1 bisa jadi musisi hebat!
+480 Apa $1 punya jiwa seni, ya? Jangan-jangan anak kita jadi seniman?|Bagaimana menurutmu, $2?|Tentu./Masih terlalu dini.
+481 Kalau $1 bilang begitu, pasti benar! Seniman apa, ya.|Mungkin pematung logam seperti Cody?
+482 Yah, benar juga. Masih terlalu dini.|Tapi kalau anak kita punya jiwa seni seperti kata $1, menurutku kita harus mendukungnya.
+483 Oh, bikin kaget saja.
+484 Tentu saja kamu tak bisa mengalahkan $1, dia jauh lebih tua darimu.
+485 Lari $1 cepat sekali.|Kata $2 begitu. Jangan-jangan anak kita jadi atlet?|Mungkin juga./Jangan konyol.
+486 $1 sepertinya suka olahraga. Mungkin atlet profesional.|$2 juga cocok jadi teman latihannya.
+487 Mungkin. Tapi belum pernah kulihat anak seumur $1 lari seperti itu.|Anak itu sepertinya suka olahraga. Mungkin keluarga kita punya calon atlet.
+488 Kata profesor itu, dia ingin $1 jadi asistennya.|Sudah kuduga anakku pintar! $1 pasti cendekiawan! Bagaimana menurutmu, $2?|Aku setuju./Cuma penasaran saja.
+489 Sudah kuduga kamu sependapat! Cendekiawan!|Kita harus membantu sebisa mungkin!
+490 Benar juga. $1 masih anak-anak.|Tapi kalau $1 tertarik pada sesuatu, sudah kewajiban kita sebagai orang tua untuk mendukung.
+491 $1, aku agak khawatir. Pertaniannya baik-baik saja?|Bukannya mau mengatur, tapi sebenarnya bagaimana keadaannya?|Maaf. Aku akan berusaha./Aku tak mau bertani.
+492 Tak mungkin kamu sungguh-sungguh.|Tentu tidak. Aku akan berusaha./Aku serius!
+493 Kamu benar-benar sungguh-sungguh?|Tidak. Aku akan berusaha./Tentu saja!
+494 Jadi kamu benar-benar serius?! Kamu tak peduli apa yang terjadi pada pertanian ini?!|Maaf. Aku akan berusaha./Tidak juga.
+495 Aku lega sekarang kamu bilang begitu.
+496 Wah, kamu membuatku takut... Tapi sekarang aku lega.
+497 Anak kita makin besar dan aku ingin memperbaiki rumah. Kita akan baik-baik saja, kan?
+501 ...Aku mengerti. Lakukan sesukamu...
+502 Aku tahu maksudmu...
+503 Tapi aku ingin kamu dengar juga saran Ayah dan Ibu.
+505 Sedang membaca buku apa?
+506 Mau camilan atau apa?
+508 Kamu kelihatan serius. Ada apa?
+509 Kalau begitu tanya saja pada Ayah. Pasti dia senang mengajarimu.
+510 Ya, benar juga.|Aku tahu!|Nanti Ibu yang bicara padanya. Lalu kalau ada kesempatan kamu minta sendiri, ya?
+511 $1... Ini soal $2...
+512 $1 kelihatannya tertarik sekali pada pekerjaanmu.|Jadi kalau $1 bertanya, tolong luangkan waktu untuk anakmu.|Tentu saja./Aku terlalu sibuk.
+513 Sudah kuduga kamu mau.|Kamulah guru terbaik untuk anak kita. Aku yakin.
+514 Makanya $1 tidak mau bertanya padamu!|=|Kalau memang sesibuk itu, kenapa tidak minta $1 membantumu?|Bisa, kan?
+516 Aku khawatir $1 kurang tertarik pada pertanian. Bagaimana menurutmu?|Mungkin tidak./Tentu anakku tertarik!
+517 Menurutmu juga begitu?|Tapi kalau ada hal lain yang disukai $1, itu juga tidak apa-apa. Itu kan hidupnya $1.
+518 Menurutmu begitu? Kalau kamu bilang begitu, mungkin benar, tapi...|=
+519 Bagaimana keadaannya belakangan ini? Maksudku pertaniannya.|Berjalan baik./Kurang bagus...
+520 =|Yah, syukurlah.|Soalnya $1 makin besar...
+521 Hmm... Kita harus bagaimana?|$1 juga makin hari makin besar...
+522 Musik memang bagus, tapi sekali-sekali bantu Ayah juga.
+523 Seni memang bagus, tapi sekali-sekali bantu Ayah juga.
+524 Olahraga memang bagus, tapi sekali-sekali bantu Ayah juga.
+525 Belajar memang bagus, tapi sekali-sekali bantu Ayah juga.
+526 Ibu tahu kamu suka pertanian, tapi kamu masih muda. Cobalah banyak hal selagi bisa.
+527 Oh $1...|$2 belum pulang juga.|Padahal sudah malam sekali...|Di mana anak itu, ya?|Aku akan mencarinya./$2 sudah dewasa.
+528 Yah, benar juga. Tapi sudah malam sekali. Bisa tolong keluar dan cari?|Tentu, aku pergi./$1 pasti segera pulang.
+529 Ya, tolong, ya...
+530 Hmm. Mendengarkan gitar $1? Tak ada salahnya dengan musik, tapi seorang ibu khawatir kalau anaknya keluar semalam ini.|Anak itu memang suka musik. Apa kita punya calon musisi, ya?
+531 Hmm. Kalau kamu bilang begitu...
+532 Oh! $1 pulang!
+533 Dari mana saja?
+536 Boleh aku tanya hal aneh?|Tidak./Tentu.
+537 Kenapa dingin sekali?! Aku cuma mau bertanya!
+538 Begini... Apa benda bulat pernah terlihat persegi?|????/Tentu saja tidak.
+539 Kamu juga tidak mengerti, kan?
+540 Ya, sudah kuduga.
+541 Sebenarnya, tiba-tiba saja $1 menanyakan itu padaku...
+543 Apa maksudmu?
+544 Hmmm. Apa benar, ya...
+545 Jadi itu yang terjadi.
+546 Apa anak kita ingin jadi seniman, ya? Menurutku $1 cukup berbakat.
+548 Oke... Aku harus bagaimana?
+550 Oke. Siap?
+551 Siap... Sedia... Mulai!!
+552 Ayo $1!!
+553 Selesai!
+554 Lari $1 cepat juga, ya?
+555 =|$2 belum pulang juga.|Sudah malam sekali. Di mana anak itu!|Aku akan mencarinya./$2 sudah dewasa.
+556 Yah, benar juga. Tapi aku tetap khawatir. Bisa tolong cari?|Baiklah, aku pergi./$1 pasti segera pulang.
+557 Tolong, ya...
+558 $1 sepertinya suka $2...|Tertarik pada penelitian $1 tidak masalah, tapi keluar sampai selarut ini...|Apa anak kita berpikir mau jadi cendekiawan, ya.
+559 Hmm. Kalau kamu bilang begitu.
+564 Sedang apa sendirian di situ?
+565 Kenapa?|Ibu tak tahu pastinya, tapi itu sebelum kamu lahir...|Kalau tidak salah di musim semi. $1 dan Ayah datang ke sini.|Tapi sebelumnya $1 pernah ke sini, bersama orang lain...
+566 Ibu cuma sekali bertanya pada $1 soal itu.|Tapi orang itu ayahnya Ayah. Jadi dia kakekmu.
+567 Ibu kurang tahu.|Ibu tak pernah bertemu lagi dengannya, dan $1 tak mau bercerita lebih banyak.
+568 Sepertinya dia tak mau membicarakannya. Dia cuma bilang bekerja di pertanian ini untuk mengenang kakekmu.
+569 Sungguh? Ayah pasti senang!
+570 Iik!!
+571 Kamu membuatku kaget. Oh, ternyata kamu, $1.
+572 Halo. Semua di pertanian baik-baik saja?
+573 Di mana ya kutaruh saputangan itu...♪
+574 Hm?|Wah, jarang sekali.|Kalian berdua di sini...
+575 Ada masalah?|Bukan apa-apa./Masalah cinta.
+576 Wah!|Rahasia, ya?|Tapi,|sepertinya ini yang namanya obrolan sesama lelaki, ya...|=|Tapi rasanya aku agak tersisih juga.
+577 Nah, mana saputangan itu?
+578 =|Jangan-jangan kalian membicarakan Kate?|Hi hi.|Tanpa bertanya pun aku tahu.♪|Tapi ini bisa jadi masalah...
+579 =|Kok teriak-teriak?
+580 =|=|Jadi dia suka Kate, ya?
+581 Menemukan orang yang istimewa itu indah. Waktu yang dia habiskan memikirkannya pasti tidak sia-sia.|Meski nanti tidak berhasil...
+582 Dia akan baik-baik saja.|Iya, kan?|Aku jadi teringat kita dulu. Sebelum menikah.|Hi hi.
+583 Um...|=|Tadi aku sedang apa, ya?
+584 Sedang melihat apa, sayang?
+585 Sedang memikirkan sesuatu...?
+586 Sudah lama sekali, ya?
+587 $1 sudah dewasa, dan kita berdua sudah tua.
+588 Rambutmu sudah putih semua dan kamu penuh keriput! Hi hi.
+589 =|Kamu juga keriput./Kamu tetap cantik.
+590 Tidak sopan.|Sepertinya kita memang tak muda lagi.
+591 Wah... Hari ini kamu baik sekali...
+592 Tapi pekerjaan kita masih banyak. $1 saja masih bekerja keras tiap hari.
+593 Sayang... sayang... Kenapa? !? Sayang! $1!!|$2! Cepat panggil $3 ke sini!!!
+594 Bertahanlah...
+595 Bagaimana keadaannya?
+596 Tidak... Jangan KUMOHON! TIDAK!
+597 Wah, [Bulu Biru]. Itu bukan untukku, kan?|Berikan padanya./Jangan berikan.
+598 Ih, kamu...! Kamu cuma menggodaku, kan?|Padahal aku sempat berharap...
+599 Tidak, sudah kuduga bukan. ....Tapi..........|Padahal aku sempat berharap...
+600 Kamu jahat. Aku belum bisa menerima yang seperti itu.
+601 Oh, kamu belum melamarnya?|Semoga berhasil. Aku mendukungmu.
+603 Dasar konyol. Itu kan harus diberikan pada orang yang ingin kamu nikahi!
+604 Itu [Bulu Biru], kan?|Kira-kira siapa yang mau kamu lamar, ya...|Semoga berhasil.
+606 Sungguh? Tapi... Aku harus bicara dengan Bibi Romana.
+607 Ya.|Aku kan masih cukup muda. Semoga orang yang kamu lamar menerimamu.
+608 Semoga... Semoga orang yang kamu lamar menerimamu...
+609 Oh, benar juga. Bagaimana, ya? Aku harus memanggilmu apa, $1?
+611 $1, sekarang sudah bersih♪
+612 $1, bagaimana kalau kamu mandikan $2 yang malang ini?
+613 Oh, kukira kamu tidak di sini. Ternyata ada.
+615 Aku tidur dulu.
+616 (Ini semacam keakraban sesama lelaki, lho.)
+617 Bibi Romana, Sebastian, terima kasih banyak untuk semuanya.
+618 Aku akan berusaha. Aku akan bekerja keras jadi istri yang baik untuk $1.
+620 $1, ada bebek di kolam kita...
+621 Datang dari mana, ya?
+622 Bagaimana kalau kita pelihara?|=
+623 Bagus! Kalau begitu harus diberi nama. Yang jantan kita namai apa?
+624 Oh, sayang sekali. Kalau begitu kita lepas saja...
+625 =|Kalau yang betina?
+626 =|Ayo kita tunjukkan <$2] pada mereka.

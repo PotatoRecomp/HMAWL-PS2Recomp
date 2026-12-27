@@ -1,0 +1,328 @@
+0 Apa orang lebih suka padaku kalau aku lebih ceria?
+1 Kata orang "jadilah dirimu sendiri", tapi aku kurang paham maksudnya...
+2 Apa aku berubah sejak kecil?
+6 Waktu kecil dulu, tidur dan bangunnya cepat tidak?|Tentu saja!/Susah lepas dari kasur!
+7 Sudah kuduga! Aku juga mau tidur dan bangun cepat, supaya cepat besar!
+8 Oh ya? Nakal, ya!|Aku mau tidur dan bangun cepat, seperti orang dewasa yang bertanggung jawab!
+9 Aku anak baik, kan?
+10 Kalau besar nanti aku mau jadi orang dewasa yang baik.
+11 Aku harus mencoba jadi seperti $1!
+12 Ini hidupku, aku yang memutuskan sendiri.
+13 Kenapa sih aturannya banyak sekali...?
+14 Aku tak mau jadi dewasa.
+15 Ternyata aturan memang perlu. Akhirnya aku mulai paham.
+16 Mengulang kegiatan yang sama tiap hari...|Itu cukup penting.
+17 Semua orang harus sekali-sekali keluar rumah dan melihat dunia luar.|Pernah lihat dunia di luar Lembah Forget-Me-Not, kan?|Bagiku, cuma ini dunia yang kukenal...
+18 Hai! Semoga istirahatnya cukup.|Mungkin aku kurang tidur./Tentu saja cukup!
+19 Kalau begitu usahakan istirahat, ya.|Kan sudah tidak semuda dulu.
+20 =|Tolong jangan bekerja berlebihan.|=
+21 Waktu adalah uang, kata orang.
+22 Belakangan ini aku sering berpikir, aku harus jadi apa.
+23 Aku mulai serius memikirkan hidup seperti apa yang kuinginkan...
+24 Pekerjaannya berat, ya?|Ya, berat./Tidak juga.
+25 =|Pasti susah jadi orang dewasa.
+26 ...Sungguh?|Kukira bekerja itu harusnya berat.|...Jangan-jangan malas-malasan?
+27 Bekerja itu harusnya berat, kan?
+28 Semoga pekerjaannya lancar.
+29 ...Aku cuma ingin berguna bagi seseorang.
+30 Masyarakat perlu aturan supaya bisa berjalan.
+31 Tepat waktu itu penting.
+32 Um... Apa rencana untuk masa depan?|Memperbesar pertanian./Ini sudah masa depanku.../Tinggal di pulau tropis yang sepi...
+33 Ya, punya tujuan itu bagus.
+34 Ayolah, kan belum setua itu.|Jadi apa kita tanpa mimpi?
+35 Oh Ibu... Ibu tak akan pernah berubah, ya?|...Ibu cuma malu bilang padaku karena aku anak Ibu.
+36 Jaga diri, ya?
+37 Makan yang benar, ya?
+38 Tidur yang cukup, ya.
+39 Aku agak bosan...
+40 Tanganku tergores lagi!
+41 Aku lihat kamu, bajak laut jahat! Hartaku tak akan kuberikan!
+42 Pergi sana!?
+43 Orang dewasa tak akan pernah paham perasaanku.
+44 Aku ini hampir dewasa!
+45 Andai aku bisa kembali jadi anak kecil...
+47 Aku tak sabar menunggu sesuatu terjadi!
+48 Ibu memarahiku lagi.|Ibu pergi saja sana!|Berani sekali kamu bilang begitu!?/Salahmu sendiri nakal./Ibu memang agak galak, ya?
+49 Ah, sekarang aku dimarahi juga?|Pergi juga sana!
+50 Benar! Kalau membentakku, Ibu seperti monster sungguhan!|Lagian kenapa Ayah menikahi Ibu? Kenapa!?
+51 Lihat, aku punya sayap!
+52 Aku bisa memanggil angin! Benar! Sungguh!
+53 Siapa peduli soal aturan?
+54 Apa salahnya mementingkan diri sendiri?|Siapa peduli pikiran orang lain!
+56 Aku benci harus memikirkan waktu terus.
+57 Melakukan apa yang kita mau, kapan saja.|Itu yang terbaik.
+58 Coba ikuti arus saja.|Jangan bekerja terlalu keras.
+59 Kalau di rumah tak ada orang, aku mau begadang dan keluar malam-malam.
+60 Hidup tanpa jam itu seperti apa, ya?|Mungkin seru...
+61 Aku tak sabar jadi mandiri.
+62 Semua orang harus hidup sesuai keinginannya.
+63 Cuma orang berpikiran sempit yang peduli soal waktu.
+64 Aku sulit akrab dengan orang...
+65 Lagian siapa yang peduli padaku?
+66 ...Apa aku kelihatan cengeng?|Kata $1 begitu...
+67 ...Tadi menertawakanku, kan?
+68 Andai aku tak pernah lahir... Ah, siapa yang peduli...
+69 Orang sepertiku lebih cocok di belakang layar.
+70 Tak akan ada yang suka padaku... Aku tahu itu...
+71 Apa kelakuanku baik?|Tentu saja./Kamu anak nakal./Menurutmu sendiri?
+72 Ya, menurutku juga!
+73 Lucu sekali. Jadi aku harus lebih baik?
+74 Hmmm... Entahlah. Mungkin baik, mungkin tidak.|Dua-duanya tidak masalah bagiku!
+75 Waktu anak-anak tak harus bersikap baik,|tapi kalau sudah dewasa harus.
+76 Mungkin lebih baik bersikap baik.
+77 Anak yang baik tidak kena masalah.
+78 Jangan ganggu aku, bisa?
+79 Aku bukan anak kecil lagi, tahu?
+80 Ada hal yang cuma aku yang paham! Jangan ganggu aku!
+81 Sebenarnya apa ya artinya bebas?
+82 Semua hidup dalam suatu batasan.|Manusia dan hewan sama saja.
+83 Aku mulai merasa hidup lebih mudah kalau ada kebiasaan harian.
+84 Aku tak akan pernah bisa bersikap seperti yang diinginkan semua orang...
+85 Kadang kupikir orang tidak terlalu suka padaku...
+86 Cepat atau lambat aku bakal menyerah...
+87 "Bersikaplah sesuai umurmu! Yang dewasa!" Maksudnya apa, sih?
+88 ...Sepertinya sekarang aku tahu apa artinya jadi dewasa.
+89 Akrab dengan orang lain itu penting.
+90 Sekarang main apa, ya?
+91 Ada harta tersembunyi di kamarku!
+92 Aku bakal membusuk kalau terus tinggal di desa begini!
+94 Aku agak iri pada diriku yang dulu, waktu masih kecil...
+95 Kadang aku ingin berteriak sekeras-kerasnya, seperti anak kecil.
+96 $1 juga bisa sakit gigi!
+97 Burung hantu cuma bergerak di malam hari, makanya cuma terdengar malam-malam!
+98 Anjing juga punya perasaan.
+99 Aku lihat kura-kura besar sekali di dekat laut.
+100 Sepertinya harus belajar lebih banyak soal hewan, deh.
+101 Lebih dalam di hutan pasti ada segala macam hewan liar.
+102 Aku sedang meneliti cara membuat susu yang bagus.
+103 Banyak yang harus dipikirkan kalau mau memajukan pertanian ini.
+104 Apa lebih hemat tenaga kalau $1 dibuat otomatis, ya...?
+105 Pertanian di dekat kota mendaur ulang kotoran hewan. Itu praktis.
+106 Aku cukup yakin bisa membuat pertanian ini lebih baik lagi!
+107 Beberapa pertanian di dekat kota otomatis sepenuhnya. Kata $1 begitu.
+108 Mulailah memikirkan hidup yang bahagia!|...Yah, mungkin.
+109 Aku mau mencoba membuat pertanian ini jauh lebih modern.|Kata $1 pertanian ini juga harus dibuat otomatis.
+110 Malam-malam ada burung hantu di hutan! Mereka bertengger di pohon besar!
+111 Kucing di $1 menjawab kalau kusapa!
+112 Sekarang aku paham tingkah laku kura-kura. Mungkin...
+113 Sepertinya $1 mengejekku...
+114 ...Sepertinya aku yang lebih paham perasaan hewan.
+115 Sepertinya di keluarga ini aku yang paling suka hewan.
+116 Kalau kita benar-benar sayang pada hewan, mereka juga mulai sayang pada kita!
+117 Hei, pasti aku sudah cukup pandai untuk menggantikan kalau mau pensiun sekarang.|Tapi aku belum punya pengalaman nyata.
+118 Aku benar-benar paham perasaan hewan.|...Aku tidak bercanda.
+119 Langkah pertama itu menyadari bahwa kita sendiri juga hewan.
+120 Masih banyak sekali yang harus dipelajari soal pertanian, dan soal hewan.
+121 Mungkin aku harus minta Kakek $1 mengajakku ke pasar kota.|Makin banyak yang dilihat, makin bagus, kan?
+122 Soal pekerjaan pertanian, pengalaman sering mengalahkan pengetahuan.
+123 Aku harus belajar lebih giat, kalau tidak| nanti ada yang tak bisa pensiun.
+124 Rumput di sini bagus sekali!
+125 Tanah di ladang belakang gelap! Pasti tanahnya bagus!
+126 Tanah yang lebih gelap isinya lebih bagus, kan?
+127 Sinar matahari itu penting, kan? Bagi manusia dan juga tanaman.
+128 Tanaman yang terlalu diperhatikan malah bisa rusak, lho.
+129 Pasti tanaman yang tumbuh di luar lebih enak dari yang di rumah kaca.
+130 Aku sedang memikirkan cara menanam yang lebih hemat tenaga.
+131 Di kota ada yang namanya tanaman "rekayasa genetika".|Itu juga yang ingin kupelajari.
+132 Aku ingin memakai mesin pembajak itu.
+133 =|Itu juga yang ingin kupelajari.
+134 Aku sedang memikirkan cara menanam yang lebih baik.|Aku ingin melihat pertanian hayati.|Mungkin $1 tahu soal itu.|Aku harus coba bertanya.
+135 Aku harus minta $1 mengajariku lebih banyak soal tiap tanaman...
+136 Bukannya bagus kalau kotoran hewan didaur ulang?|$1 tahu banyak soal daur ulang.|Aku harus menemuinya.
+137 Mungkin kita bisa membuat pupuk yang lebih bagus sendiri. Tapi harus kuselidiki lagi.
+138 Aku bisa tahu tanah yang bagus dari baunya!
+139 Sekarang aku tahu di mana tanaman liar tumbuh!
+140 Sekarang aku agak tahu bunga apa yang mekar di musim apa.
+141 Sepertinya aku pandai menanam.
+142 Memangnya kenapa kalau aku makin pandai menanam? Cuma bikin aku kelihatan culun.
+143 Aku benci kalau orang bilang aku bau tanah.
+144 Aku sayang pada alat-alat pertanian ini.
+145 Menanam itu perlu banyak kesabaran.
+146 Senangnya memanen mengalahkan repotnya menunggu.
+147 Tak ada yang mengalahkan menunggu lama demi sesuatu yang enak.
+148 G. McCoy itu komponis hebat! Kenal dia?|...McCoy siapa?/Tentu saja kenal!/Aku lebih hebat!
+149 Tidak kenal?|Aku pernah baca katanya dia terkenal sekali!|Harus lebih banyak belajar, tuh!
+150 Wow! Berarti dia memang terkenal! Andai aku bisa main alat musik seperti McCoy dulu.
+151 Mana mungkin! Bisanya kan cuma bersiul! McCoy memainkan segala macam alat musik!
+152 Andai aku bisa menirukan suara burung hantu!
+153 Suara air terjun itu berubah-ubah!
+154 G. McCoy jago sekali memainkan alat musik legendaris bernama "Ogritch"!
+155 Kalau jadi alat musik, menurutku cocoknya lonceng.
+156 ...Andai suaraku mencapai 7 oktaf.
+157 Entah kenapa suara itu menggangguku...
+158 Gitar $1 kadang sumbang. Tahu tidak?
+159 Piano di vila itu tidak setua itu.
+160 Musik itu seperti teka-teki.
+161 Ada lagu yang perlu dinyanyikan dengan dua suara.|Bernyanyi begitu tidak baik untuk kesehatan.
+162 Aku baru dapat melodi kecil yang bagus,|tapi sudah lupa lagi|=
+163 Kalau di $1, aku hampir saja bersenandung, tapi tiap kali kutahan.
+164 Menurutku ada yang istimewa pada musik sampai bisa menyembuhkan orang... Mungkin $1 tahu kenapa.
+165 Pasti ada rahasia di balik daya penyembuh musik... Kapan-kapan aku harus tanya $1.
+166 Mungkin seru main bersama orang yang gaya musiknya beda.
+167 Bernyanyi keras-keras itu enak rasanya!
+168 Aku tak tahan untuk tidak bergerak kalau mendengar musik bagus!
+169 Mendengarkan bunyi berirama membuatku mengantuk.
+170 Mau tak mau aku terhanyut iramanya.
+171 Aku ingin mendengarkan rekaman yang lain.
+172 Ah...Ah...Eh...|Makin sulit menyanyikan nada tinggi.
+173 Andai aku bisa mengungkapkan diri dengan alat musik, bukan kata-kata.
+174 Suaraku berubah waktu bernyanyi.|Aku tak bisa benar-benar mendengar suaraku sendiri, tapi waktu bernyanyi, suaraku bergema di seluruh kepala.
+175 Lagu yang sama bisa terdengar beda sekali tergantung siapa yang memainkannya.
+176 Ada yang bilang orang yang memainkan musik buatan orang lain itu tidak kreatif,|tapi menurutku tidak begitu.
+177 Sekarang aku tahu banyak warna! "Nila", "Sienna"...|"Nila" itu seperti apa?/"Sienna" itu seperti apa?/Kalau "Lavender"?
+178 Kebiruan dan keunguan, malah agak abu-abu juga!
+179 Kemerahan dan kecokelatan, dan agak samar!
+180 Keunguan dan indah! Tahu banyak, ya!
+181 Benda kelihatan cantik kalau simetris!
+182 Kalau cahaya banyak warna dicampur, jadinya keputihan! Kenapa, ya!
+183 Katanya "Sang Pemikir" sedang memandang neraka.|Agak seram.
+184 Hewan itu sulit digambar.
+185 Apa ya benda terindah di dunia ini...
+186 Kenapa ya $1 membuat karyanya dari logam?
+187 Selera keindahan beda-beda, tapi rasanya ada polanya.
+188 Tubuh wanita itu indah sekali.|...H-hei! Aku tidak berpikir jorok! Maksudku lekuknya!
+189 Riasan wanita itu seni tersendiri.
+190 Menurutku seni bukan cuma soal memperlihatkan sesuatu pada orang lain. Paham, kan?
+191 Aku ingin keliling dunia dan melihat banyak hal sendiri.
+192 Apa yang terjadi di otak waktu kita menganggap sesuatu indah?|Mungkin $1 bisa memberitahuku...
+193 Apa yang terjadi di kepala waktu kita mengenali bentuk yang berbeda?|Mungkin aku harus tanya $1.
+194 Aku ingin punya waktu berpikir jauh dari semua orang...
+195 Aku pandai sekali menggambar, lho?|Aku tidak bohong! |Benar! Sungguh!|Tapi aku harus berlatih dulu sebelum kutunjukkan!
+196 Kemarin aku menggambar Ibu. Ibu senang sekali waktu kutunjukkan!|Mungkin gambarku agak terlalu cantik.
+197 Kemarin aku menggambar Ibu. Ibu senang sekali waktu kutunjukkan!|Mungkin karena lebih cantik dari aslinya.
+198 Aku suka mewarnai gambar buatanku.
+199 Sekarang aku warna apa, ya?
+200 Menurutku warna ungu itu cantik. Apa aku sedang frustrasi atau apa?
+201 Menciptakan sesuatu di hati orang juga salah satu bentuk seni, menurutku.
+202 Ada karya seni yang baru lengkap dengan kehadiran orang lain.
+203 Seni itu dalam sekali.
+204 Rasanya cuma menggambar tidak membuat orang jadi seniman...
+205 Andai aku kidal! Katanya itu lebih bagus dalam banyak hal.
+206 Kita bisa lari lebih cepat dengan mengayunkan tangan!
+207 Latihan tanpa berpikir tak banyak gunanya.
+208 Coba tebak? Sepertinya aku cukup pandai olahraga.
+209 Aku benci berkeringat dan semacamnya...
+210 ...Aku tak mau cuma punya otot tapi tak punya otak.
+211 Latihan lebih manjur kalau kita memikirkan otot mana yang dilatih.
+212 Kadang aku ragu apa latihan $1 benar-benar manjur.
+213 Semangat saja tak akan meningkatkan kemampuan.|Perlu latihan terencana yang berdasar teori jelas.
+214 Menurutku penting mempelajari cara kerja badan dan pikiran waktu berlatih atau meningkatkan kemampuan.|Aku bisa minta $1 mengajariku lebih banyak.
+215 Jenis olahraga banyak sekali. Aku menemukan beberapa yang mungkin aku pandai.
+216 Aku ingin menekuni olahraga untuk pemikir, istilahnya.|Sepertinya aku lebih cocok di situ.
+217 Rasanya aku lebih cocok dengan olahraga yang memakai otak.|Aku mau tanya $1 soal ini.
+218 Aku kurang tertarik pada olahraga yang cuma mengandalkan tenaga.
+219 Aku mau melompat lebih tinggi lagi!
+220 Aku bisa lari lebih cepat dari $1!
+221 Sekarang aku bisa lari menanjak di jalan depan $1!
+222 Aku pandai lari. Sungguh. Aku tidak bohong.
+223 Katanya atlet itu cukup populer...|Tapi mungkin tidak di desa sini.
+224 Aku mau mencoba olahraga yang populer di kota.
+225 Perutku ini yang disebut "kotak-kotak".
+226 Beberapa hari saja tidak latihan, badan sudah jadi lamban.
+227 $1 sepertinya paling mementingkan "semangat" di atas segalanya.
+228 Perlu latihan seberapa banyak ya untuk jadi atlet profesional.
+229 Umm... Senang tidak bekerja dengan hewan?|Terus terang, tidak./Ya, aku senang./Kenapa tanya?
+230 Tidak?| Hmmm... Berarti tak cukup cuma suka hewan, ya?|Pasti bekerja itu susah!
+231 Sudah kuduga! Hewannya lucu-lucu! Kalau besar nanti aku mau bekerja di pertanian!
+232 Aku suka hewan, jadi mungkin bekerja di pertanian seru bagiku!
+233 Harus benar-benar suka hewan untuk bekerja di pertanian!
+234 Begitu..... Berarti tak cukup|cuma suka hewan, ya?|Hmmm... ... ...
+235 Sudah kuduga. Kalau besar nanti aku juga ingin bekerja di pertanian.
+236 Aku agak suka hewan, jadi kupikir kalau besar nanti mungkin aku juga bekerja di pertanian.
+237 Hewan itu lucu sekali.
+238 Aku suka hewan, tapi pasti berat kalau pekerjaannya merawat mereka.
+239 Aku tertarik pada pekerjaan pertanian, tapi...
+240 Coba ceritakan,|apa serunya mengurus pertanian?|Berteman dengan hewan./Uangnya, tentu saja!/Bisa makan segala yang enak.
+241 Itu benar, tak ada yang mengalahkan menatap mata mereka|dan melihat mereka mengharapkan bantuan kita.
+242 Sungguh? Aku kaget...|Apa bertani untungnya sebanyak itu...?
+243 Ya, benar. Kita bisa makan duluan sebelum orang lain, sesegar mungkin.
+244 Aku lahir dan besar di pertanian. Wajar kalau aku tertarik pada pekerjaan pertanian.
+245 Apa aku diharapkan|meneruskan pertanian ini nanti?|Tentu saja./Tidak juga./Terserah kamu mau apa.
+246 Masuk akal, sih... Akan kupikirkan. Aku memang tertarik.
+247 Oh. Kukira...|...Ternyata aku khawatir percuma.|=
+248 Makasih sudah bilang begitu, tapi aku juga serius memikirkan jadi petani.
+249 Pekerjaan pertanian memang menarik bagiku.
+250 Tahu tidak, ada pohon yang menutup daunnya kalau gelap! Andai aku bisa melihatnya!
+251 Tanaman itu keren.
+252 Menurutmu di ladang $1 ada orong-orong tidak?
+253 Aku suka tanaman. Mereka tak pernah mengkhianati orang.
+254 Lebih mudah mana ya, menanam atau memelihara hewan...
+255 Aku ingin mengembangkan tanaman unik sendiri.
+256 Aku kurang yakin bunga kering itu cantik atau tidak.
+257 Pernah dengar $1 main gitar?|Tentu saja pernah./Belum.
+258 Wow! Irinya! Aku juga ingin cepat dewasa.
+259 Belum?|Katanya $1 hebat sekali main gitar! Dulu dia bekerja jadi gitaris!
+260 Main alat musik itu keren.
+261 Irinya. Aku juga ingin cepat dewasa.
+262 Belum? Katanya gitar $1 seperti menangis. Andai aku bisa mendengarnya main...
+263 Aku ingin mendengarkan musik yang dalam dan membangkitkan semangat.
+264 Hidup tanpa suara itu seperti apa, ya...?
+265 Musik yang dimainkan $1 benar-benar menyentuh jiwa. Hebat sekali.
+266 Andai $1 memainkan beberapa lagu lagi untuk kita.
+267 Hei, benda besar aneh di sekitar rumah $1 itu apa?|Cuma gumpalan besi besar./Karya seni./Bukannya kamu sudah pernah tanya?
+268 =|Tapi aku tak bisa berhenti memandanginya.|Rasanya itu lebih dari sekadar...
+269 Begitu! $1menuangkan jiwanya ke benda seperti itu.
+270 Ups? Sudah, ya?| Kalau melihatnya, aku jadi memikirkan segala macam hal.
+271 $1 hebat sekali. Dia membuat semua itu dengan tangan kosong!
+272 Gambar indah memang bagus, tapi aku suka gambar abstrak juga.
+273 Apa melukis sesuatu bisa menghilangkan rasa frustrasiku ini, ya...
+274 Seniman sepertinya selalu memikirkan segala macam gagasan sulit...
+275 Waktu seniman berkarya, mungkin mereka mulai dengan melihat ke dalam hatinya sendiri.
+276 Hei, apa lari $1 lebih cepat?|Tentu saja./Aku lebih cepat!
+277 Begitu. Berarti $1 memang hebat.
+278 Sungguh? Kalau begitu balapan, dong. Biar kuhitung waktunya.
+279 Orang yang larinya cepat itu keren sekali.
+280 ...Mungkin aku juga harus latihan sedikit.
+281 Andai tanganku lebih kuat...
+282 Sepatu yang dipakai $1 pasti buatan khusus, kan?|Sepatu itu penting untuk lari lebih cepat.
+283 Olahraga itu enak rasanya. Cukup bergerak itu penting.
+284 Bisa menjumlah berapa angka di luar kepala?|Aku payah berhitung./3 angka, mungkin?/Sebanyak yang perlu!
+285 Ya ampun, kadang bikin khawatir saja. Orang dewasa harusnya bisa paling tidak 3 angka di luar kepala.
+286 Wow, orang dewasa hebat. Aku? Menjumlah satu angka saja susah.
+287 Wow! Hebat! Kalau begitu, coba... 2654 ditambah 398 berapa?|=|.................................... Kenapa? Tidak enak badan?
+288 Andai aku lebih pintar.
+289 Aku tertarik pada percobaan $1.
+290 IQ-ku berapa, ya.
+291 Andai aku bisa mengintip isi pikiran $1.
+292 $1 itu hampir bisa dibilang aneh.|Menurutku beda tipis, sih.
+293 Aku pasti menikmati satu hal yang cuma bisa dilakukan wanita.|Tidak paham? Punya anak, tentu saja.
+294 Di <Lembah Forget-Me-Not] anak seumurku kurang banyak. Andai lebih banyak anak pindah ke sini...
+295 Di sini tak banyak cowok muda, jadi percuma berdandan rapi.
+296 Bukannya aku benci tinggal di sini, tapi aku terus memimpikan hidup di antara lampu kota...
+297 Andai kulitku selembut waktu kecil.
+298 Ibunya $1 menegurku. Katanya anak perempuan harus bersikap seperti wanita anggun.|Kenapa dia mengurusi aku, sih?|Dia benar, lho./Aku setuju dengannya./Benar, itu bukan urusannya.
+299 Ah! Sekarang aku ditegur juga...!?|Aku benci juga, jadinya!
+300 Benar! Dia ya dia, aku ya aku!|Tapi apa $1 selalu ditegur seperti itu, ya?|Kasihan juga dia...
+301 Kalau terlalu memikirkan aturan, akhirnya tak melakukan apa-apa!
+302 Menurutku egois itu tak selalu jelek. Jadi diri sendiri itu dasar segalanya.
+303 Menurutku aku sudah cukup umur untuk keluar sampai malam.
+304 Apa aku terlalu penurut, ya?|Kata $1 begitu.
+305 Aku ini payah, ya? Pasti semua orang berpikir begitu juga.
+306 Pasti tak akan ada cowok yang suka padaku...
+307 Aku senang selama semua orang bersenang-senang.
+308 Aku tak akan pernah bisa bersikap seperti wanita anggun!
+309 ~Haaah~ Andai aku laki-laki...
+310 Katanya aku kurang feminin... Tega sekali bilang begitu?|...Mau tahu siapa yang bilang?|Tak bisa kuberi tahu, rahasia!
+311 ...Nanti aku menikah dengan siapa ya di <Lembah Forget-Me-Not] ini?|Atau aku melajang selamanya...?
+312 Aku kurang paham apa artinya "bersikap seperti anak-anak" atau "bersikap seperti wanita anggun".
+313 Semoga aku tak pernah jadi dewasa...
+314 Bisa tidak ya aku pergi ke kota dan jadi pemain drama? Kalau berusaha, rasanya aku bisa...!
+315 Hei, jangan pakai kamar mandi sebelum aku.|Aku mau memakainya.
+316 =|Dulu tak ada yang peduli sebanyak apa ulahku, karena aku masih kecil. Bayangkan apa kata mereka kalau kulakukan sekarang!
+318 Rasanya aku sudah cukup tahu untuk meneruskan pertanian ini.|Mungkin belum sehebat yang sekarang, tapi sepertinya aku sanggup.
+319 Mungkin karena aku lahir di pertanian, aku gampang akrab dengan hewan! Mungkin malah akulah yang paling pandai!
+320 Hei, pasti aku sudah cukup pandai untuk menggantikan biarpun mau pensiun sekarang.|Tapi aku belum punya pengalaman nyata.
+321 Belakangan ini aku benar-benar paham perasaan hewan.|Serius.
+322 Aku sayang pada alat-alat pertanian tua ini.
+323 =|...Andai aku bisa bilang begitu soal punyaku.
+324 Gadis yang pandai menanam harusnya punya naluri ibu yang kuat, ya.
+325 Aku ingin lebih pandai menanam,|tapi aku benci kalau orang bilang aku bau tanah...
+326 Entah kenapa suara Ibu menggangguku...
+327 Waktu aku bernyanyi, suaraku berubah, lho.
+328 Bisa melompat tinggi itu keren!
+329 Sepertinya aku bisa lari lebih cepat dari $1!
+330 Harus bagaimana, ya...? Sepertinya aku mulai agak terlalu "berotot"...
+331 Sepertinya badanku yang paling lentur di <Lembah Forget-Me-Not]!
+333 Itu benar, mereka semua lucu sekali kalau ditatap matanya!|Aku tak tahan untuk tidak memeluk mereka!
+334 =|Apa bertani untungnya sebanyak itu?
+335 Pergelangan kaki ramping bikin kelihatan lebih cantik, kan? Mungkin juga bikin lari lebih cepat.

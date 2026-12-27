@@ -1,0 +1,330 @@
+0 O-oh! I-itu, itu cuma!
+1 Aduh. Saya kira kalau saya tutupi dengan foto lain, tak akan ada yang menemukannya.
+2 S-saya mohon, sudikah Tuan merahasiakan ini? Saya akan sangat berterima kasih.
+3 Ahhhhh!! Tuan $1! Sejak kapan Tuan di situ?!
+4 M-maaf. Tadi saya cuma melamun.
+5 Belakangan ini saya berpikir. Saya sudah bertahun-tahun melayani Nyonya Romana.|Berapa tahun lagi saya masih sanggup, ya.
+6 Kalau terjadi sesuatu pada saya, siapa yang akan mengurus Nyonya Romana dan Nona Lumina?
+7 Terima kasih! Terima kasih, Tuan $1! Tuan sudah membuat pelayan tua ini sangat bahagia!
+8 Y-ya, sepertinya begitu. Persis seperti kata Tuan $1.|Bodoh sekali saya. Saya malu pada diri sendiri.|Tolong jangan ceritakan ini pada Nyonya Romana. Terima kasih.
+9 Aduh. Saya pasti salah memasukkan dua foto...
+10 Oh, bukan. Tapi wajar kalau Tuan mengira begitu. Sebenarnya itu Nyonya Romana.
+11 T-Tuan jeli sekali. Itu memang foto Nyonya Romana.
+12 =|Uh..............|!!! Ya! Ya, tepat sekali, Tuan! Foto ibu saya.|Yang pasti itu bukan foto Nyonya Romana!
+13 Ap-? |Oh... T-terima kasih banyak, Tuan...|Saya, uh... Saya kira Tuan penasaran dengan foto di dalamnya...
+14 Foto ini diambil waktu Nyonya Romana seumur Nona Lumina, dan Tuan lihat sendiri, mereka mirip sekali.|Waktu itu foto masih langka, jadi inilah satu-satunya foto Nyonya Romana waktu muda.|Fotonya diambil iseng saja, lalu entah bagaimana sampai ke tangan saya. Kalau Nyonya Romana tahu, pasti beliau tertawa.
+15 S-saya mohon. Sudikah Tuan tidak menceritakan ini pada Nyonya Romana?|Maaf, Pak./Aku mengerti.
+16 Oh, saya mohon, tidak bisakah Tuan mempertimbangkannya lagi?|Aku mengerti./Maaf, Pak.
+17 Terima kasih, Tuan.
+18 Begitu... Yah, semua ini akibat kecerobohan saya sendiri, jadi saya harus menanggungnya.
+19 Ya, Nyonya Romana?
+20 Baik, Nyonya Romana. Segera saya laksanakan.|Permisi, Tuan.
+21 Sudah saya antarkan, Nyonya Romana.
+22 Saya taruh di rak di <$1] Tuan.
+23 =| Sekarang saya permisi.
+24 Tuan $1... Tak pernah saya bayangkan Tuan $1 pergi mendahului saya.|Serahkan $2 pada saya.|Saya akan membantu sekuat tenaga di masa sulit ini.
+25 Tuan $1, sudikah Anda menyanyikan satu lagu untuk mengenang Tuan $2?|Saya yakin Tuan $2 pasti senang sekali...
+26 Oh, permisi, Tuan.
+27 Tuan $1, boleh saya merepotkan sebentar?
+28 Aduh. Sepertinya dagangan Tuan sudah habis semua.
+29 Sebaiknya saya kembali lain waktu.|Bagaimanapun, kata orang, siapa yang sabar akan mendapat yang baik.
+30 =|Saya cuma ingin tahu apa Tuan punya makanan yang disukai Nyonya Romana.
+31 Jangan hiraukan saya, Tuan. Saya cuma lihat-lihat.
+32 =|Sepertinya tak ada makanan yang disukai Nyonya Romana. Sayang sekali.
+33 Apa Tuan punya barang lain? Kata orang, sampah bagi yang satu bisa jadi harta bagi yang lain.
+34 Oh, apa ini? Tidak, tidak, ini tidak cocok. Hmm....
+35 Saya cukup suka $1 ini. Harganya berapa?|=
+36 $1 ini berapa harganya, Tuan?|=
+37 Wah, murah juga. Terima kasih, Tuan. Hohoho...
+38 Baiklah kalau begitu. Saya ambil.
+39 Begitu. Sayang sekali...
+40 Uh, maafkan saya, Tuan... Sepertinya saya berubah pikiran. Permisi, Tuan.
+41 Wah, Tuan $1. Semoga pertanian Tuan lancar. Saya sehat-sehat saja, seperti biasa.
+43 Maaf, Tuan. Oh, dasar tulang tua. Hari ini saya kurang enak badan, Tuan...
+45 Maaf sekali, tapi sekarang saya sedang sibuk. Bisa Tuan kembali nanti?
+46 Selamat pagi, Tuan.
+47 Selamat siang, Tuan.
+48 Selamat malam, Tuan.
+49 Wah, Tuan $1, sudah agak larut, bukan?
+50 Wah, Tuan $1... Apa Tuan ada perlu jam segini?
+51 Wah, Tuan $1. Selamat datang.
+52 Ada yang bisa saya bantu selarut ini, Tuan?|Haha.| Kata orang, sejarah tercipta di malam hari.|Atau saya berlebihan? 
+53 Wah, Tuan $1... Selamat siang.
+54 Itu untuk saya, Tuan? Harus saya akui, itu salah satu kelemahan saya.
+55 Oh, terima kasih, Tuan! Saya tak sabar memakannya.
+56 Begitu... Oh, tidak apa-apa, Tuan. Jangan hiraukan saya...
+57 Wah, ya, itu salah satu kesukaan saya, Tuan.|Tiap hari saya menyiapkan makanan Nyonya Romana, jadi saya agak pilih-pilih soal makanan.
+58 Kelihatannya menggugah selera sekali, Tuan. Ya, benar-benar menggoda, Tuan.
+59 Segeralah mampir ke Vila, Tuan. Akan saya siapkan hidangan lezat.
+60 Memasak itu bisa rumit sekali, Tuan. Saya selalu berusaha memilih bahan terbaik.
+61 Oh... Tuan punya barang yang bagus sekali. Ya, saya tahu.
+62 Itu salah satu kelemahan saya. Ya, malu saya mengatakannya...
+63 Hmm... Saya bukan orang yang pilih-pilih, Tuan, tapi saya benar-benar tidak tahan yang itu.
+64 Hmm. Sayangnya saya tetap tidak suka.
+65 Bukannya saya belum pernah mencobanya... Tapi sayangnya perut saya menolak.|Tapi tolong jangan ceritakan pada Nyonya Romana. Saya selalu bilang pada beliau jangan pilih-pilih makanan.
+66 Aduh... Sayangnya saya tidak tertarik pada itu, Tuan. Saya tak akan bisa menghargainya.
+67 Sayangnya saya kurang tertarik pada hal seperti itu, Tuan. Sia-sia saja kalau untuk saya.
+68 Wah, wah... Lucu sekali anak Tuan. Jelas sekali miripnya dengan Nona Celia.
+69 Tapi kalau saya lihat baik-baik, ada miripnya dengan Tuan juga.
+70 Nona Lumina lucu sekali waktu seumur ini, Tuan. Ya, benar...
+71 Wah, wah... Anak yang kelihatan sehat sekali. Jelas sekali miripnya dengan Nona Muffy.
+72 =|Ya, anak yang sangat sehat.
+73 Nona Lumina sehat dan nakal waktu seumur ini, Tuan. Ya, benar...
+74 Tentu saja! Anak ini cocok sekali jadi model lukisan saya, Tuan!|Tapi itu harus menunggu karya saya yang sekarang, "Bunga-Bunga Lembah Forget-Me-Not", selesai.
+75 Wah, wah. Sopan sekali anak Tuan. Jelas miripnya dengan Nona Nami.
+76 =|Ya, anak yang kelihatan suka berpikir.
+77 Nona Lumina tidak terlalu tenang waktu seumur ini, Tuan. Sama sekali tidak...
+78 Oh! Anjing yang kelihatan cerdas sekali!
+79 Sejak zaman dulu anjing hidup bersama manusia, kadang sebagai penjaga, kadang peliharaan, kadang sahabat.|Saya yakin kelak anjing ini jadi rekan yang hebat bagi Tuan.
+80 Anjing itu hebat, ya, Tuan? Saya terutama menghargai kesetiaan mereka pada tuannya.
+81 Lucunya. Saya lebih suka anjing, tapi saya suka segala jenis hewan.
+82 Kadang saya iri pada Tuan, tiap hari dikelilingi hewan.|Saya bisa mengurus hewan dan sesekali melukis. Ya.
+83 Ya, hewan memang menyenangkan, tapi saya puas melayani Nyonya Romana, jadi tolong jangan ceritakan obrolan ini pada beliau.
+84 Itu ayam dari pertanian Tuan? Bagus sekali. Saya yakin telurnya banyak dan lezat.
+85 Kalau ayam terlalu stres, mutu telurnya terpengaruh.|Kata orang, telur dari ayam yang stres kurang baik untuk kesehatan. Jadi tolong rawat mereka baik-baik, Tuan.
+86 Ayam yang bagus.
+87 Wah, anak ayam yang lucu. Rawat dia baik-baik, Tuan.
+89 Wah, wah. Bebek yang gemuk dan bagus.
+90 Dahulu kala di negeri yang jauh, orang menggemukkan bebek lalu memanggangnya di atas api.|Saya belum pernah mencicipinya, tapi kata Nyonya Romana rasanya luar biasa. Suatu hari saya ingin menyiapkannya untuk beliau.
+91 Bebek yang lucu, Tuan.
+92 Benih itu kelihatannya bagus, Tuan. Sayangnya pengetahuan saya soal benih terbatas, tapi itu saja saya tahu.
+93 Semoga tumbuh baik, Tuan. Bagaimanapun, hasil panen yang bagus membuat masakan jadi enak.
+94 Itu hasil tanam Tuan? Bagus sekali, kalau boleh saya bilang. Cukup dilihat saja mutunya sudah kelihatan.|Oh, apa itu untuk saya?
+95 Kelihatannya enak sekali.
+96 Hasil panen itu banyak sekali jenisnya, Tuan.|Sekali saja, saya ingin memakai semuanya untuk membuat jamuan bagi Nyonya Romana. Ya, pasti indah sekali...
+97 Wah. Kalau tebakan saya tidak salah, itu pasti susu dari pertanian Tuan. Kelihatannya segar dan lezat.|Astaga, untuk saya? Wah, saya memang suka hasil susu.
+98 Susu yang bagus menghasilkan keju yang bagus, Tuan. Saya ingin sekali mencicipi keju dari susu ini.
+99 Susu itu segar sekali, ya, Tuan?
+100 Keju itu buatan Tuan? Mengesankan. Sungguh mengesankan.|=
+101 Terus terang, Tuan. Membuat keju seperti itu benar-benar luar biasa.|Saya cukup cerewet soal keju, dan saya pun mengakui keju ini kelihatannya tanpa cela.
+102 Rasa keju berbeda tergantung susunya, tapi yang ini contoh yang nyaris sempurna.|Sekali saja, saya ingin sekali membuat fondue dari keju ini untuk Nyonya Romana.
+103 Ehem... Perbedaan cara mematangkan atau jenis jamurnya bisa menghasilkan berbagai macam keju.|Ada Red Leicester, Tilsit, Caerphilly, Bel Paese, Stilton, Emmental, Gruyere, Jarlsberger dari Norwegia, Liptauer...|Lalu ada yang lebih terkenal seperti Camembert, Mozzarella, atau bahkan Gorgonzola...
+104 Keju itu tak terhitung jenisnya, tapi secara garis besar terbagi jadi keju olahan dan keju alami...
+105 Mentega itu buatan Tuan? Ya, mengesankan sekali.|Astaga, untuk saya? Wah, saya memang suka sekali hasil susu...
+106 Ya, ini mentega yang bagus.|Saya ingin sekali memakai mentega seperti ini untuk memasak hidangan Nyonya Romana.
+107 Mentega membuat masakan jadi lezat. Tapi kata orang kurang baik untuk kesehatan, jadi pakailah secukupnya.
+108 Mentega itu kelihatannya enak sekali. Paling cocok untuk masakan apa, ya?
+109 Apa itu telur dari ayam Tuan? Kelihatannya segar dan bagus.|Astaga, untuk saya?
+110 Masakan telur itu banyak macamnya, semuanya lezat.
+111 Nyonya Romana paling suka telur dadar buatan saya.|Beliau juga suka souffle saya, kalau boleh saya bilang sendiri... Tuan suka souffle?
+112 Cara merawat ayam memang memengaruhi mutu telurnya. Tapi ini telur yang bagus. Bagus sekali...
+113 Wah, itu tangkapan Tuan sendiri? Mengesankan sekali.|=
+114 Tidak, saya sendiri tidak memancing, tapi hampir tiap hari saya memilih dan mengolah ikan untuk Nyonya Romana.
+115 Coba lihat... Ikan itu bisa disemur, digoreng, atau bahkan dimakan mentah sebagai sashimi, dan tetap lezat.
+116 Ya, itu ikan yang bagus. Kalau saya, saya buatkan semur ikan yang lezat untuk Nyonya Romana.
+117 Tuan menemukan tanaman liar itu di daerah ini? Bagus sekali. Pasti enak untuk masakan.
+118 Tanaman liar banyak jenisnya, termasuk yang berbahaya. Kita harus hati-hati waktu mengumpulkannya.
+119 Saya yakin sebagian besar jenis di Lembah Forget-Me-Not aman.|Tapi siapa tahu...
+120 Ini bagus sekali. Akan saya buat jadi hidangan nasi yang lezat untuk Nyonya Romana.
+121 Wah, mengesankan sekali, Tuan. Ehem. Saya sendiri juga juru masak, dan ini dimasak dengan baik.|=
+122 Memasak dimulai dari memilih bahan, lalu mengolah, membumbui, dan menyajikannya.
+123 Ya, kelihatannya lezat sekali. Saya ingin Nyonya Romana mencicipi hidangan ini.
+124 Itu yang namanya cangkul, Tuan? Sayangnya saya kurang tahu soal alat.
+125 Mau bekerja di ladang, Tuan? Menyenangkan sekali.
+126 Benarkah makin sering dipakai, alat makin mudah digunakan?
+127 Itu yang namanya sabit, Tuan? Sayangnya saya kurang tahu soal alat.
+128 Benda seperti itu jangan diayunkan di sini, Tuan.
+129 Itu penyiram lama Nyonya Romana. Apa Tuan berkenan?
+130 Bentuknya mungkin agak tidak lazim, tapi saya jamin mudah sekali dipakai, Tuan.
+131 Itu penyiram lama Nyonya Romana. Ya, tentu saja saya kenal, Tuan. Bentuknya khas sekali.
+132 Itu penyiram lama Nyonya Romana. Tolong dirawat baik-baik, Tuan.
+133 Wah, penyiram baru, Tuan? Semoga lancar menyiramnya. Bagaimanapun, bertani itu pekerjaan mulia.
+134 Penyiram itu baru sedikit dipakai. Semoga lancar menyiramnya, Tuan. Bagaimanapun, bertani itu pekerjaan mulia.
+135 Tuan tidak berniat menyiram di sini, kan? Bertani memang mulia, tapi ada waktu dan tempatnya.
+136 Penyiram Tuan sudah sering sekali dipakai. Saya senang Tuan bekerja keras mengurus tanaman.
+137 Itu penyiram tua, ya, Tuan? Tapi saya berani bertaruh mudah sekali dipakai.
+138 Alat itu untuk memerah sapi? Padahal dulu orang memakai tangan...
+139 Susu kaya kalsium dan sangat baik untuk kesehatan. Semoga lancar memerahnya, Tuan.
+140 Sepertinya tak ada sapi di sekitar sini, Tuan...
+141 Alat cukur, Tuan? Kelihatannya cukup sulit dipakai.
+142 Sebenarnya, waktu kecil rambut saya selalu dipotong dengan alat seperti itu. Sulit dipercaya, Tuan?
+143 Itu untuk mencukur domba, Tuan? Hati-hati jangan sampai melukai mereka.
+144 Itu alat cukur baru, ya, Tuan? Untuk mencukur domba?
+145 Sepertinya Tuan sudah terbiasa dengan alat cukur itu.
+146 Alat cukur itu bisa juga dipakai memotong rambut manusia. | Saya terkenang waktu rambut saya dipotong semasa kecil.
+147 Alat cukur itu sudah sering sekali dipakai. Saya heran belum rusak. Pasti Tuan merawatnya dengan baik.
+148 Alat baru awalnya memang sulit dipakai. Dan kalau tak pernah dibiasakan, akan terus begitu, Tuan.
+149 Saya selalu merasa segar kalau dapat alat baru. Tuan juga, kan?
+150 Alat harus dipakai sesering mungkin. Nanti makin mudah digunakan dan kita jadi sayang padanya.
+151 Memakai alat dengan baik membuat pekerjaan jadi lebih baik.
+152 Alat itu sudah kelihatan matang dimakan usia.
+153 Melihat alat yang sering dipakai, kita bisa tahu seberapa terampil pemiliknya, Tuan.
+154 Apa itu batu langka? Maaf, Tuan, saya kurang paham ilmu batuan.
+155 Kalau itu batu langka atau permata, mungkin berharga.
+156 Astaga, itu temuan langka, Tuan. Saya gemar sekali mengumpulkan benda unik seperti ini...
+157 Bolehkah saya meminta Tuan memberikannya pada saya?
+158 Terima kasih, Tuan. Akan selalu saya simpan baik-baik.|Apa menurut Tuan selera saya aneh?
+159 Begitu... Maaf, Tuan, harusnya tidak saya katakan. Tolong jangan dipikirkan.
+160 Tuan menemukan tanaman liar itu di daerah ini? Indah sekali. Mengagumi alam itu baik.
+161 Saya dengar tanaman yang tumbuh di daerah ini punya khasiat aneh. Sayangnya cuma itu yang saya tahu...
+162 Beberapa tanaman liar bisa dimasak, tapi rumput liar tak bisa dimakan, Tuan.
+163 Bunga yang cantik, Tuan.
+164 Rekaman, ya, Tuan? Musik punya daya untuk menenangkan hati yang liar.| Ya, benar.
+165 Boleh saya tahu itu rekaman apa, Tuan? Oh, soalnya saya gemar mengumpulkan barang antik...
+166 Rekaman dan lagu di dalamnya punya sejarah masing-masing. Dengan mendengarkannya, kita bisa mengintip masa lalu.
+167 Waktu muda saya sering mendengarkan rekaman. Sekarang pun saya suka mendengarkan musik klasik...
+168 Wah, itu bumbu yang sangat langka. Di mana Tuan menemukannya?
+169 Saya ingin sekali menghidangkan masakan dengan bumbu itu untuk Nyonya Romana.
+170 Kalau punya bumbu seperti itu, akan saya pakai di berbagai masakan. Misalnya? Coba saya pikir.|Aduh. Membayangkannya saja saya sudah bersemangat...
+171 Wah, bunyi yang agak misterius. Sebenarnya, Tuan, salah satu hobi saya mendengarkan musik klasik.
+172 Entah kenapa bunyi itu membuat kita santai... Ya...
+173 Hmm... Gendang yang tidak biasa. Boleh saya tahu di mana Tuan menemukannya?
+174 Wah, medali yang bagus sekali, Tuan.
+175 Apa Tuan memenangkannya di suatu pertandingan olahraga? Saya sendiri belum pernah seberuntung itu.
+176 Tapi kalau ada lomba kepala pelayan sedunia, sepertinya saya punya peluang cukup baik.|Maaf kalau saya lancang, Tuan. Tapi Tuan setuju, kan?
+177 Hm? Kalau dipikir-pikir, sepertinya saya pernah melihat medali itu.
+178 Astaga. Kalung yang tidak biasa.
+179 Kalung itu banyak jenisnya, masing-masing punya ciri khas daerah dan sejarahnya.|Kalung yang itu asalnya dari mana, ya.
+180 Oh, tentu tidak, Tuan. Saya sendiri tidak berminat memakai benda seperti itu.
+181 Wah. Bukannya itu not musik pemberian Nyonya Romana?
+182 Itu dari Nyonya Romana?|Mungkin beliau memberikannya karena tak bisa memainkannya sendiri.
+183 Sayangnya saya juga tak bisa memainkannya, Tuan. Saya suka mendengarkan musik, tapi tak bisa memainkannya.
+184 Itu petasan, Tuan? Bagus sekali. Pasti indah kalau dinyalakan.
+185 Warna dan bentuk kembang api berbeda tergantung mesiunya. Kalau yang itu jenis apa, ya...
+186 Tolong beri tahu saya kalau Tuan mau menyalakannya.
+187 Apa? Hadiah untuk saya, Tuan? Tidak, tidak. Sia-sia saja kalau untuk saya...
+188 Itu hadiah untuk seseorang, Tuan?|T-tentunya bukan untuk saya?
+189 Jangan-jangan Tuan mau... Tidak, saya cuma bicara sendiri. Jadi, itu hadiah untuk siapa, Tuan?
+190 Itu untuk hadiah, kan, Tuan? Kenapa ditunjukkan pada saya?
+191 Sudah lebih dari sepuluh tahun saya melayani Nyonya Romana, tapi rasanya cuma sekejap mata.
+192 Ayah saya dulu bekerja di rumah keluarga Nyonya Romana, jadi saya mengenal beliau sejak muda.
+193 Saya ingin sekali selalu berada di sisi Nyonya Romana, tapi...|Tapi sepertinya beliau tidak suka saya temani terus, jadi saya mulai jalan-jalan di sekitar Vila.
+194 Di Vila ada beberapa foto yang dipajang. Foto-foto itu diambil dulu oleh orang bernama Canot.
+195 Pemberian Tuan waktu itu benar-benar lezat. Harus saya akui, saya agak terkejut.
+196 Susah mengatakannya, tapi pemberian Tuan itu bukan kesukaan saya.|Maaf sekali, padahal Tuan sudah repot-repot memberikannya.
+197 $1 dari Tuan mungkin masih perlu diperbaiki sedikit. Maafkan kelancangan saya.
+198 $1 dari Tuan cukup enak. Mungkin saya lancang, tapi saya ingin sekali lagi.
+199 $1 dari Tuan nikmat sekali. Belum pernah saya mencicipi yang seperti itu. Saya benar-benar terkesan.
+200 $1 dari Tuan cukup enak. Saya yakin pasti lezat di masakan apa pun.
+201 Susu dari Tuan rasanya bergizi sekali. Ya, saya yakin sangat menyehatkan.
+202 Soal susu dari Tuan itu... Maafkan saya, tapi... Tidak, lupakan saja.
+203 Maaf kalau saya bilang begini, Tuan, tapi susu dari Tuan masih bisa diperbaiki.|Tapi kata orang, perjalanan seribu mil dimulai dari satu langkah. Saya yakin Tuan sudah di jalan yang benar.
+204 Susu dari Tuan rasanya cukup enak, tapi... Mungkin masih bisa diperbaiki.
+205 Susu dari Tuan itu yang terenak yang pernah dicicipi pelayan ini. Saya sampai terharu.
+206 =|Tapi mungkin enak juga kalau dibuat keju.
+207 =|Tapi kata orang, perjalanan seribu mil dimulai dari satu langkah. Mungkin tujuan terbaiknya justru keju?
+208 Susu dari Tuan rasanya istimewa, tapi... Menurut saya masih bisa diperbaiki.|Mungkin paling cocok dipakai untuk keju...
+209 Susu dari Tuan itu yang terenak yang pernah dicicipi pelayan ini. Saya sampai terharu.|Tapi saya jadi berpikir, pasti lebih enak lagi kalau dibuat keju.
+210 Susu dari Tuan rasanya anggun, tapi mungkin sedikit encer.
+211 Susu dari Tuan cukup enak.
+212 Susu dari Tuan kental dan lezat. Saya terkesan.
+213 Susu dari Tuan nikmat sekali. Saya sangat terkesan.
+214 =|Tapi mungkin enak juga kalau dibuat mentega.
+215 =|Tapi kata orang, perjalanan seribu mil dimulai dari satu langkah. Mungkin tujuan terbaiknya justru mentega?
+216 Susu dari Tuan rasanya istimewa, tapi... Mungkin masih bisa diperbaiki.|Mungkin paling cocok dipakai untuk mentega.
+217 =|Tapi mungkin sedikit terlalu kuat.
+218 Susu dari Tuan itu... Baunya agak khas.
+219 Susu dari Tuan cukup enak. Tapi... Baunya memang sepertinya khas.
+220 Keju dari Tuan kental dan lezat. Kata orang Prancis, coup de foudre, cinta pada pandangan pertama!|Sungguh mengesankan.
+221 Keju dari Tuan memang agak bau, tapi justru menambah cita rasa Mediteranianya. Lezat!
+222 Keju dari Tuan itu cukup langka, bukan? Saya paham hal seperti ini, Tuan.
+223 Apa keju dari Tuan itu buatan Tuan sendiri?
+224 Mentega dari Tuan kental dan lezat sekali. Saya sangat terkesan.
+225 Mentega dari Tuan agak bau, tapi cukup lezat. Saya sangat terkesan.
+226 Mentega lezat dari Tuan itu sulit sekali didapat, bukan? Saya paham hal seperti ini, Tuan.
+227 Apa mentega dari Tuan itu buatan Tuan sendiri?
+228 $1 itu luar biasa. Ya, sungguh.|Seperti makanan dari surga. Saya harus mengasah kemampuan memasak saya, demi Nyonya Romana.
+229 Makanan dari Tuan cukup enak. Tapi kata orang, selalu ada yang bisa diperbaiki.
+230 Ikan dari Tuan nikmat sekali.|Ikan jenis itu lezat dimasak dengan cara apa pun.
+231 Ikan dari Tuan rasanya cukup enak. Memancing itu hobi yang mulia.
+232 Bekerja keras, Tuan? Patut dipuji. Sekarang Tuan sudah jadi petani sejati.
+233 Saya dengar Tuan pandai sekali menanam. Tuan pasti menikmatinya. Orang paling berhasil di hal yang disukainya.
+234 Saya dengar Tuan jago masak. Hebat sekali. Saya juga harus mengasah kemampuan saya.
+235 Bekerja keras, Tuan? Patut dipuji. Ya, sekarang Tuan memang kelihatan berbeda.
+236 Apa Tuan suka memasak di rumah? Saya dengar Tuan cukup jago. Saya harus mengasah kemampuan memasak saya.
+237 Sepertinya Tuan sudah agak terbiasa dengan pekerjaan pertanian.|Kata orang, Roma tidak dibangun dalam sehari. Teruslah bekerja keras, Tuan.
+238 Sepertinya Tuan sudah agak terbiasa menanam.|=
+239 Sepertinya Tuan sudah agak terbiasa memasak.|=
+240 Melukis itu hobi saya, Tuan. Tolong katakan... Sejujurnya, bagaimana menurut Tuan?|Aku kurang tahu./Hobi yang mulia.
+241 Ya, begitu. Sayangnya tak banyak yang memahami saya dan hobi saya.|Tapi terima kasih sudah jujur, Tuan.
+242 Oh! Terima kasih banyak, Tuan! Senang hati saya mendengarnya. Saya jadi ingin melukis lagi!
+243 Saya tak pernah belajar seni secara resmi, dan kadang saya sendiri tak yakin mana yang bagus dan jelek...|Tapi melukis membuat saya santai, Tuan.
+244 Mungkin kapan-kapan Tuan harus mencoba melukis. Bisa menenangkan sekali.
+245 Kadang enak juga minum di tempat seperti ini. Apa menurut Tuan saya tidak cocok di sini?
+246 Minuman kesukaan saya [Cherry Pink]. Entah kenapa rasanya itu yang paling cocok untuk saya.
+247 Wah, meriah sekali, ya, Tuan? Tuan $1 harus "minum sampai habis", kata orang.
+248 Ruangan ini enak dan menenangkan, ya, Tuan? Tentu saja ini bukan rumah saya, tapi...
+249 Tuan juga suka ruangan ini? Kalau begitu silakan dipakai. |=
+250 Di sini saya selalu merasa santai. Sekali-sekali saya suka mampir ke sini...
+251 Sepertinya Tuan juga suka tempat ini. Saya paham. |Ya, sungguh.
+252 Musim yang indah, ya, Tuan? Bunga-bunga bermekaran... Saya jadi ingin mulai menggambarnya.
+253 Musim yang indah, ya, Tuan? Kalau perasaan enak, pekerjaan pun jadi lebih baik.
+254 Musim ini bukan kesukaan saya... Panasnya memperlambat pekerjaan...|=|Jangan salah paham, Tuan. Pekerjaan saya sama sekali tidak terganggu. |Tidak.
+255 Anginnya memang enak. Apalagi angin sepoi di antara pepohonan, membuat kita lupa panasnya.
+256 Menurut saya ini musim terbaik. Tidak terlalu panas, tidak terlalu dingin... Paling enak untuk bekerja, Tuan.
+257 Pemandangannya indah sekali waktu daun mulai berubah warna. Saya jadi ingin menggambar.
+258 Agak dingin, ya, Tuan? Dingin begini memperlambat pekerjaan...|=|=|=
+259 Pemandangan salju sepertinya punya keindahan sendiri...
+260 Ibu Nona Lumina juga pandai sekali bermain piano. Beliau pasti berbahagia di surga.
+261 Nona Lumina sedang berlatih, Tuan. Kita harus tenang.
+262 Tolong tenang!
+263 Aduh. Maafkan saya, Tuan. Tidak biasanya saya begini.
+264 Saya sudah berusaha menolak, tapi beliau tak mau dengar...|Bayangkan, Nona Lumina ikut membereskan rumah. Gadis yang baik hati sekali, ya, Tuan?
+265 Nona Lumina gadis yang baik hati sekali, ya, Tuan? Saya bersungguh-sungguh, Tuan.
+266 Nona Kate bilang ingin mendengar kisah hidup saya. Tapi rasanya orang seperti saya tidak menarik...|Tapi kalau saya bisa berguna baginya, tak ada kehormatan yang lebih besar.
+267 Ya, ini k-k-kehormatan besar.
+268 Maaf sekali, Tuan. Bisakah saya menerimanya lain waktu? Mohon maaf yang sebesar-besarnya.
+273 Bekerja di cuaca begini pasti berat, Tuan.
+274 Bekerja di pertanian pasti melelahkan di cuaca seperti ini...
+275 Sayangnya sebentar lagi saya harus kembali ke kamar.
+276 Sayangnya sudah waktunya semua orang beristirahat. Bisa Tuan kembali besok?
+277 Selamat malam, Tuan.
+278 Sayangnya sebentar lagi saya harus pergi.
+279 Sayangnya sekarang saya harus pergi. Permisi, Tuan.
+280 Sampai jumpa, Tuan.
+281 Ada yang bisa saya bantu,|Nona Lumina?
+282 Selamat datang, Tuan $1.|Sayangnya ada yang harus saya kerjakan, tapi anggap saja rumah sendiri.
+283 Saya tak punya dendam pada Tuan, tapi ini demi Nona Lumina!|Bersiaplah!
+284 Rasakan ini! |Aghhhhh!!
+285 =|Tidak... Saya ingin menghadiahi Nona Lumina kuas terbaik, tapi...
+286 Ada apa,|=
+287 =|Silakan.
+288 Apa Tuan berkenan?
+289 Begitu. Terima kasih.
+290 Senang saya mendengarnya. Silakan, tidak usah terburu-buru.
+291 Ada apa, Nona Lumina?
+292 Begitu. Silakan datang lagi kapan saja.
+293 Ada apa, Nona Lumina?
+294 Oh! Tuan $1!
+295 Pas sekali, Tuan! Saya baru mendapat ide menu makan malam baru dan sedang menyiapkannya.|Saya ingin mendengar pendapat orang lain, jadi tolong cicipi, Tuan. Ayo ke dapur!
+296 Tuan $1, tolong cepat ke sini!
+297 Jangan menguping di pintu kamar wanita, Tuan. Silakan ke dapur!
+298 Ini hidangan baru saya. Baunya enak, ya, Tuan? Silakan lewat sini.
+299 Cium aromanya! Silakan dicicipi, Tuan. Tidak usah malu-malu...
+300 Bagaimana menurut Tuan?|Enak!/Rasanya... tidak enak!
+301 Tuan sungguh berpikir begitu?!|Sudah lama sekali saya tidak membuat hidangan baru. Nyonya Romana dan Nona Lumina pasti suka.
+302 Aduh, apa saya salah? Padahal baunya enak sekali, tapi... Harusnya saya cicipi sendiri dulu...|Saya berutang budi pada Tuan.
+303 Begini, alasan saya membuat hidangan baru adalah|karena Nona Lumina tiba-tiba jadi cantik sekali, begitu bercahaya. Saya jadi ingin mencoba hal baru juga.
+304 Ya, belakangan ini Nona Lumina memang cantik. Saya berani bertaruh beliau sedang jatuh cinta. Siapa ya pria beruntung itu?
+305 Nyonya Romana juga tiba-tiba jadi cantik di umur yang sama. Saya cukup khawatir waktu itu.|Yah, itu sudah lama sekali...
+306 Orang sering bilang cinta pertama itu bertepuk sebelah tangan.|Tapi saya ingin cinta pertama Nona Lumina berjalan baik.|Aduh, saya malah bicara terus. Pasti Tuan ada urusan lain.|Saya sendiri harus bersih-bersih sebentar... Terima kasih banyak sudah datang, Tuan.
+307 Nona Lumina! Nona Lumina!!
+308 Nyonya Romana, tolong tenang.
+309 Nyonya Romana!!! Bercandanya keterlaluan!
+310 Benar sekali.
+311 Itu perlu kalau Nona ingin jadi istri yang layak bagi Tuan $1, Nona Lumina.
+312 Tolong jaga beliau baik-baik, Tuan.
+313 Wah, wah, ini $1 kecil? Anak baik. Sedang jalan-jalan bersama Ayah?
+315 Tak terbayang Nona Lumina yang dulu kecil melahirkan bayi sebagus ini...|Rasanya saya mau menangis...
+316 $1 mirip sekali dengan Nona Lumina. Ya, sungguh.
+317 $1 pasti sudah besar sebelum kita sadar. Waktu memang cepat berlalu.
+318 Kalau Tuan memaafkan kelancangan saya, terimalah tanda hormat saya ini.|Cuma rekaman lama, tapi... Saya pikir mungkin Tuan suka. Silakan diterima.
+319 Oh, Tuan $1.|Saya ingin berbagi resep istimewa.|Apa Tuan siap?
+320 Pakai dua dari ini: Keju, Susu, atau Mentega, ditambah Jamur untuk membuat [Gratin Jamur].|Jamurnya bisa [Hackberry], [Matsutake], atau bahkan [Jamur Beracun]. Tapi harus punya oven.|Nona Lumina cukup suka hidangan ini. Enak sekali, jadi silakan dicoba.
+321 Memasak dengan baik itu perlu hati. Jadi saya yakin Tuan bisa membuat [Gratin Jamur] yang lezat.
+322 Tuan $1, mau saya beri tahu cara membuat hidangan penutup kesukaan Nona Lumina?|Lain kali saja./Tolong, ya.
+324 Baik, tolong dengarkan baik-baik. Ini resep [Ubi Manis], salah satu kesukaan Nona Lumina.|Campur [Ubi], Mentega, dan Telur, lalu masak di oven. Cukup mudah, bukan?|Enak sekali, jadi silakan dicoba.
+325 Memasak dengan baik itu perlu hati. Saya selalu berusaha memperbaiki masakan saya.
+326 Kulkas di sini bisa menyimpan banyak sekali bahan, Tuan.
+327 Sudah puluhan tahun saya memasak untuk Nyonya Romana, tapi tetap saja kadang gagal.|Memasak itu bisa rumit sekali, Tuan.
+328 Nyonya Romana selalu tak sabar menunggu acara belanja bulanannya.
+329 Nyonya Romana tak bisa berjalan sekuat dulu, jadi tak bisa jauh-jauh, tapi di hari belanja jalannya lancar.|Kadang saya ragu apa kakinya memang selemah kata beliau... Ya, sungguh...
+330 Apa hari ini tokonya tutup?
+331 Sepertinya kebanyakan wanita suka belanja.
+332 Saya? Saya sendiri cukup suka melihat-lihat barang.
+333 Saya tertarik pada batu indah dan temuan galian...|Tiap kali melihat yang bagus, akhirnya saya beli tanpa pikir panjang...
+334 Apa rambut saya kelihatan aneh, Tuan?|Oh... tidak... Bukan... apa-apa. Saya cuma penasaran.
+335 Soal rambut saya... Memang agak aneh, ya?|Tidak sama sekali./Mungkin sedikit.
+336 Sungguh?! Oh, bukan apa-apa, Tuan. Saya cuma...penasaran...
+337 Begitu... T-terima kasih, Tuan. |Ya. Tolong jangan hiraukan saya, Tuan...
+338 Saya tahu cepat atau lambat hari ini akan tiba, tapi...|Tak saya sangka Nona Lumina meninggalkan kami secepat ini!

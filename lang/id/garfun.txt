@@ -1,0 +1,235 @@
+0 Kalau ada istri menunggu di rumah, tak ada gunanya berlama-lama di tempat seperti ini...
+2 Sebenarnya minum apa saja tak masalah, tapi Muffy sepertinya merasa tahu apa yang kamu suka.
+3 Muffy sudah jadi gadis yang cantik, ya? Maksudku, dari dulu memang manis, tapi sekarang makin cantik.
+4 Tapi mungkin dia kurang cocok jadi istri...
+5 Tapi untuk menemani minum, tak ada perempuan yang lebih baik. Dia ceria dan gembira sekali.
+6 Kami baru saja membicarakanmu.
+7 Ha, ha, ha, ha. $1 bilang dia mau minum apa saja.
+8 Aku harus bersiap untuk kerja besok, jadi sebentar lagi aku pulang.
+9 Ternyata camilan kita masih ada sisanya...
+10 Orang aneh? Mungkin. Tapi aku tak melihat siapa-siapa...|Aku merasa tak enak menyuruhmu beli camilan malam-malam, jadi kuikuti kamu, tapi kamu malah lari sambil menjerit.|Tunggu, jadi ini semua salahku?
+11 $1, jangan jalan sendirian.
+12 Tidak, aku bukan orang yang membiarkan hal seperti itu.
+13 Yah, baiklah.
+14 Jaga $1, ya.
+15 Dan jangan terlalu merepotkan $1] juga.
+16 Aku tahu. Makanya aku tidak melakukan apa-apa.
+17 Akan kuingat itu.
+19 Ayo, ajak dia pergi. Asal jangan biarkan dia kembali, oke?
+20 Pagi, $1.
+21 Cuaca hari ini bagus. Mau pergi ke suatu tempat?
+22 Kamu, eh...... Kamu melamar $1?|Tidak berhasil, ya?
+23 Nah, aku bawa dua kabar baik.|Pertama, aku pribadi merestui kalian berdua.|Kedua, sepertinya dia suka kamu.
+24 Jujur saja, aku ingin dia tetap di sini bersamaku, tapi... Kebahagiaannya yang paling penting.|Kalau kamu masih suka dia... Mau menikahinya?|Lamar dia./Sendiri selamanya.
+26 Ayolah, $1.
+27 Nah, berikan padanya, $1!
+28 Kamu punya Bulu Biru, kan? Iya kan, $1?
+29 Hampir saja. Jadi ayo, $1. Terimalah.
+30 Lambang perasaan $1]..
+31 Hahaha!|Baiklah, ayo pulang, $1.
+32 Kalian belum boleh tinggal bersama sebelum menikah. Baru tunangan.
+33 Pasti kamu tak sabar menantikannya.
+34 Jemput dia di hari pernikahan kalian. Oke?
+35 ...........Sendiri? Penolakan $1 begitu mengejutkanmu? Tapi sampai sendiri selamanya...|Oh, yah... Biar aku yang menjaganya... Selamat tinggal.
+36 Sepertinya kamu membuat kesalahan besar. Dan sekarang sudah terlambat untuk menariknya.
+37 Bukan cuma itu. Katanya dia mau sendiri selamanya.
+38 Kamu tahu, kamu salah satu daya tarik utama bar ini.|Kamu cantik sekali. Yah, kamu sudah seperti putriku sendiri.
+39 Dia suka kamu.|Dia terlalu malu datang sendiri, jadi dia memintaku menemaninya. Manis, bukan?
+40 Langsung saja, sepertinya dia mau menikah denganmu.|Pasti ini yang kamu tunggu-tunggu... Aku iri - maksudku, ikut senang - untukmu.|Menikah./Tetap sendiri.
+41 $1 bilang mau.|Sudah kubilang ke $2, pasti beres.
+42 ............Sendiri....? Orang macam apa yang memilih sendiri padahal bisa menikah dengan $1?|Yah, kurasa tak ada lagi yang bisa dikatakan.
+43 Dia orang baik dan pekerja keras. Tapi mungkin terlalu serius untuknya...
+44 Hei, apa maksudnya itu?
+45 Selamat datang.
+46 Kamu tidak pergi?
+47 Sungguh...?
+48 Hmm. Memangnya ada orang yang benar-benar suka arkeologi...?
+49 $1, $2 itu masih anak-anak.|$2 tak mungkin jadi asistenmu. Iya kan, $3?
+51 Sepertinya aku sudah terlalu lama menahanmu.
+52 Oh, suasana hatiku sedang bagus, jadi kupikir kita mainkan satu lagu.
+53 Datanglah lagi kapan saja. Kita bersenang-senang.
+54 Hei, itu belum bisa disebut konser.
+55 Hei,|aku baru mau memainkan satu lagu. Kalau senggang, dengarkanlah.
+56 Tapi bayar dulu tagihan barmu.
+58 Baiklah,|ini dia...
+59 ...Terima kasih.
+60 Sebentar...
+61 Sebentar lagi aku mau tidur...
+62 Sudah waktunya tidur. Bisa tolong pulang?
+64 Sebentar lagi aku mau pergi...
+65 Aku harus pergi sekarang, jadi kalau tak keberatan...
+67 Jangan buka toko kalau tak punya barang untuk dijual.
+68 Sudah habis terjual? Tak ada lagi yang bisa kamu jual...
+69 Aku suka $1 itu, tapi harganya berapa?|Kuturunkan jadi $2G./Harganya $3G./Ini tidak dijual.
+70 Begitu. Harga yang bagus sekali. Kubeli.
+71 Ya sudah, kubeli.
+72 Oke kalau begitu.
+73 Aku mau $1 itu, tapi harganya berapa?|=
+74 Sepertinya hari ini tidak dulu.
+75 Halo, aku pemilik Blue Bar. Silakan mampir dan bersantai kapan saja.
+77 Halo. Apa kabar?
+80 Itu salah satu kesukaanku. Boleh untukku?
+83 Barangmu bagus juga. Boleh untukku?
+84 Ack! Jauhkan itu dariku!
+85 Kamu berharap aku bilang apa?
+87 Anak yang lucu. Mirip sekali dengan Celia.
+88 Wajahnya lucu...
+89 Anak yang lucu. Mirip sekali dengan Muffy.
+90 Anak yang lucu. Mirip sekali dengan Nami.
+91 Mau kamu bawa ke mana anjing itu?
+92 Anjingnya lumayan lucu...
+93 Mau kamu bawa ke mana kucing itu?
+94 Kucingnya lumayan lucu.
+96 Anak ayamnya lucu.
+98 Kudengar kalau ayammu dirawat baik-baik, mereka bisa bertelur emas. Aku ingin melihatnya.
+99 Itu bebek dari pertanianmu.
+100 Bebek yang lucu.
+102 Apa itu?
+103 Itu benih tanaman?
+104 Itu hasil pertanianmu? ...Kamu rajin juga, ya.
+105 Di barku tidak ada makanan...
+106 Hei, itu susu segar? Pasti enak.
+107 Di menu kami ada yang namanya [Susu Moo-moo]....|Tapi mungkin itu lain ceritanya...
+108 Di sini kami tidak menyajikan susu.
+109 Itu keju dari pertanianmu? Kamu rajin juga, ya.
+111 Mentega itu buatan pertanianmu? ...Kamu rajin juga, ya.
+112 Kalau jalan-jalan sambil bawa telur begitu, pasti nanti jatuh.
+113 Hati-hati jangan sampai jatuh.
+114 Ikan itu tangkapanmu? Bagus.
+115 Ikanmu bagus.
+116 Itu tanaman liar dari sekitar sini? Enak kalau dimasak.
+117 Tanaman liar paling enak itu Toadstool. Atau Matsutake, ya...? Bukan, kayaknya Hackberry...
+118 Itu masakanmu? Kelihatannya enak.
+119 Untukku?
+120 Makanan itu kelihatan enak.
+121 Mau kamu apakan itu?
+122 Percuma menunjukkan itu padaku.
+123 Batu yang unik. Mungkin bisa dijual mahal...
+124 Batu yang cantik.
+125 Apa itu? Kamu temukan di suatu tempat?
+126 Bentuknya aneh sekali.
+127 Bunga itu mekar di mana-mana di sini.
+128 Bunga yang cantik.
+129 Oh, piringan hitam. Ada musik di jiwaku, tahu.
+130 Menurutmu konyol tidak kalau hanya mendengarkan aliran tertentu?
+131 Itu semacam bumbu?|Baunya enak.
+132 Aku ingin makan masakan yang pakai itu.
+133 Bunyinya bagus.
+134 Gendang ini sepertinya cocok dipadukan dengan gitar...
+135 Kalung yang bagus. Sedikit aneh, tapi...
+137 Itu not untuk gitar? Kelihatannya cukup sulit.
+138 Aku tak bisa memainkannya.
+139 Itu kembang api? Pasti buatan Kassey. Atau Patrick, ya?
+140 Besar juga, ya?
+141 Itu hadiah untuk seseorang? Aku sendiri tidak perlu, tapi...
+142 Tidak tertarik. Maaf.
+143 Aku tak suka melayani tamu, jadi kenapa aku punya bar, tanyamu? Kadang aku sendiri juga tidak yakin...
+144 Kalau sedang ingin, kadang aku main gitar di bar. Mungkin kamu akan mendengarnya.
+145 Dulu aku suka berkeliling kota malam-malam membawa gitar, tapi keluargaku tak suka. Akhirnya aku terdampar di sini.
+148 Kudengar petani di Mineral Town itu cukup kaya... Menurutmu benar?
+149 Kudengar petani di Mineral Town disukai sekali oleh warganya. Menurutmu benar?
+150 Pasti sulit beternak dan bertanam sekaligus.... Oh, maksudku petani dari Mineral Town...
+151 Kudengar petani di Mineral Town merawat hewannya dengan sangat baik.
+152 Kudengar petani di Mineral Town seharian menggali di gunung.
+153 Kudengar $1 di Mineral Town sudah menangkap banyak ikan. Tapi pasti ada ikan sini yang belum dia tangkap.
+154 Kudengar petani di Mineral Town sudah berjalan satu juta langkah. Memangnya kenapa?
+155 Pertanian $1 di Mineral Town sudah berjalan 50 tahun. Kamu juga harus rajin.
+156 Kudengar petani di Mineral Town jago memancing.
+157 Kudengar selera petani di Mineral Town jelek sekali.
+158 Kudengar petani di Mineral Town punya tiga pondok.
+159 Kudengar Pertanian $1 di Mineral Town punya alat-alat luar biasa.
+160 Makanan darimu waktu itu enak sekali. Kok kamu tahu itu salah satu kesukaanku?
+161 Makanan darimu waktu itu... Maaf... Parah sekali.
+162 $1 darimu rasanya agak aneh.
+163 $1 darimu cukup enak. Kalau tak keberatan, aku mau lagi.
+164 $1 itu yang paling enak yang pernah kumakan. Sungguh.
+165 Soal $1 darimu... Rasanya pas dengan seleraku.
+166 Susu darimu enak.
+167 Keju itu agak bau. Tapi lama-lama mungkin aku suka.
+168 Keju yang kamu berikan itu dari pertanianmu, kan? Enak.
+169 Mentega itu gurih dan lezat sekali. Aku mau lagi...
+170 Mentega itu agak bau.
+171 Mentega yang kamu berikan itu dari pertanianmu, kan? Enak.
+172 $1 darimu enak sekali. Aku suka yang pedas seperti itu.
+173 Masakanmu cukup enak.
+174 Ikan tangkapanmu luar biasa enak.
+175 Ikan tangkapanmu cukup enak.
+176 Tanaman liar darimu luar biasa.
+177 Tanaman liar darimu enak, sepertinya...
+178 Pemberianmu itu... Yah, aku kehabisan kata-kata.
+179 Belakangan ini kerjamu makin bagus. Kamu sudah jadi petani sejati.
+180 Kelihatan kalau kamu rajin. Entah kenapa kamu tampak lebih dewasa.
+181 Sudah terbiasa dengan pekerjaan pertanian, ya?
+182 Tempat ini memang kecil, tapi entah kenapa membuatku santai.
+183 Kamu menikmati hidupmu?|Tentu./Tidak, tidak asyik./Entahlah.
+184 Bagus kalau kamu menikmati hari ini. Lebih bagus lagi kalau kamu menantikan hari esok.
+185 Begitu... Kalau begitu pikirkan hal menyenangkan dan lakukan hal menyenangkan.|Kalau tak menikmati hidup, pikirkan saja sesuatu yang asyik. Lalu lakukan. Mudah, kan?
+186 Kamu benar-benar tak tahu? Kalau tidak merasa susah, berarti kamu menikmatinya. Ya...
+187 Mendengarkan aku bicara pasti tak menarik... Tak ada hal lain yang lebih baik?
+188 Kalau mau pesan minum, tunggu aku di belakang meja bar.
+189 Santai saja.
+190 Ada apa? Perlu sesuatu?
+191 Kalau cuma mau bersenang-senang, barku yang terbaik.
+192 Bagus kamu datang ke sini, tapi toko lain juga jangan dilupakan.
+193 Memangnya kamu punya waktu untuk dibuang di tempat seperti ini? Bukan hakku bicara begitu sih, tapi...
+194 Bekerja itu bagus, tapi kapan-kapan mampirlah minum di tempatku.
+195 Di luar hangat dan nyaman.
+196 Aku di dalam bar terus, jadi kadang ingin keluar.
+197 Di cuaca panas begini, nikmatilah minuman dingin di Blue Bar.
+198 Aku tak tahan cuaca panas...
+199 Musim ini selalu membuatku sendu... Bisakah pemandangan begitu indah sampai membuat sedih?
+200 Musim yang indah dan sendu... Bulan panennya bagus, ya?
+201 Mau ke mana?
+202 Cukup dingin untukmu? Aku sendiri suka musim ini.
+203 Bintang-bintang cantik di musim ini. Ayo, pandanglah bintang. Kamu akan lupa segalanya.
+204 Kamu tahu, aku berpikir... Apa Grant libur kerja hari ini? Atau dia menyerah dan berhenti, ya?
+205 Mau minum sesuatu? Atau?|Aku mau minum./Cuma mau mengobrol.
+206 Oke, mau minum apa?
+207 $1, ya? Sebentar. ......................... Ini dia. Silakan.
+208 Maaf. Sepertinya uangmu kurang.
+209 Semua orang di Lembah Forget-Me-Not menjalani hidup dengan caranya sendiri. Semoga kamu juga menikmati hidupmu.
+210 Semua minuman di sini racikan sendiri. Pasti membuatmu segar.
+211 Minuman enak, musik bagus, dan obrolan seru. Semuanya ada di sini.
+212 Nah, santai saja.
+213 Ada apa dengan Muffy, ya... Belakangan ini dia serius sekali.
+214 Kalau dipikir-pikir, dia jadi aneh sejak kamu menikah.
+215 Kenapa tidak bicara dengan Muffy?
+216 Tanganmu penuh. Kalau begitu tak bisa minum.
+217 Kalau mau minum, tanganmu harus kosong.
+218 Kamu tak bisa minum sambil memegang itu.
+219 Tahu tidak, kemarin $1 pulang bawa bahan makanan yang tidak kusuruh beli. Kutanya apa dia mau masak,|katanya jangan konyol.
+220 Hati-hati. Kita tak pernah tahu apa yang bisa membuat perempuan marah...
+221 $1 sepertinya senang sekali sejak kencan denganmu.
+222 Kalian pacaran, kan? Yah, jangan terburu-buru, ya.
+223 Kamu benar-benar mau menikahi $1? Kamu tahu apa yang kamu lakukan?
+224 Kamu memilih kapal yang susah dilayarkan, kawan. Yah, jangan sampai karam...
+225 Begitu... ...tapi sekarang tidak dulu.
+226 Kudengar orang bernama $1 punya anjing yang jago sekali menangkap cakram.
+227 Kudengar $1 dari Mineral Town punya kuda yang menang balapan sepuluh kali...
+228 Pernah dengar Festival Ayam? Katanya di Mineral Town orang yang sama sudah menang 10 kali.
+230 Pernah dengar Festival Domba? Kudengar ada orang di Mineral Town yang menang 10 kali.
+231 Oh, kamu, $1. Sekarang tempat ini sedang disewa.
+232 Kenapa? Hari ini...
+233 Oh, itu mereka datang.
+234 Selamat datang di Blue Bar.
+235 Jangan tanya aku soal laki-laki dan perempuan.
+236 Muffy.
+237 Oh, cuma, kamu tampak agak sedih sepulang dari kota. Aku khawatir...
+238 Sungguh?
+239 Apa maksudnya itu?
+240 Anak yang lucu. Mirip sekali dengan Lumina...
+241 Oh iya. Ada sesuatu yang mau kuberikan padamu.|Ini salah satu kesukaanku. Coba putar.
+242 Kuberi kamu resep minuman enak yang bisa kamu buat sendiri. Siap? Begini.|Ambil dua dari ini: [Stroberi], [Persik], atau [Pisang], tambahkan [Susu Star], jadilah [Jus Kental].|[Susu Star] dari sapi Star, ya. Enak sekali. Cobalah.
+243 Gustafa main gitarnya jauh lebih hebat dariku. Aku ingin dia main di sini kapan-kapan, tapi...
+244 Rekaman yang diputar ini keluaran salah satu teman band-ku dulu.|Sedang apa ya si Simon sekarang...
+245 Tamu yang datang dengan wajah murung pulang dengan wajah senang dan puas...|Melihat itu, entah kenapa aku ikut gembira.
+246 Nah, selamat bersenang-senang.
+247 Kamu mau aku main? Yah, mungkin kalau sedang ingin.
+248 Halo... Kamu juga datang mendengarkan Gustafa main gitar?
+249 Di hari libur aku suka ke sini.
+250 Apa? Menurutmu aku tak cocok di pantai ini?
+251 Aku suka laut, tahu.
+252 Ladang ini kupakai bersama Tim dari Inner Inn.
+253 Tapi kadang sepertinya Vesta yang datang merawat ladangnya.
+254 Hari ini sudah tutup?
+255 Kalau ada ikan segar, dengan senang hati kubeli.

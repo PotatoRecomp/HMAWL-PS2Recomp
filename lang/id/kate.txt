@@ -1,0 +1,201 @@
+1 Terima kasih banyak. Ceritanya seru sekali.
+2 ...... Bukan itu maksudku... Aku cuma ingin dengar ceritamu, $1.
+3 Betul. Kamu sudah lama datang ke <$1], $2, dan sejak itu terus di sini.|Tidak ingin kembali ke <$3]? Maksudku, bagaimana dengan cinta atau mode? Benar-benar tidak rindu?
+4 Bukan, maksudku...|Kamu sudah menggali selama ini, $1, dan aku baru sadar kamu tak pernah melakukan hal-hal itu. Maaf.
+6 Makasih, $1
+7 Ya, aku belajar banyak.
+8 Hei, kamu mendengar kami bicara, ya? Aduh!
+9 Baru saja mau kulakukan.
+10 Makasih. Tadi itu bagus.
+11 Tapi wortel rasanya tidak enak...
+12 Tapi kenapa? Aku masih mau dengar ceritamu.
+13 $1, ada lagu yang cocok untuk saat ini?
+14 Hei, er, permisi...
+15 Ehem--permisi!
+16 Tapi tidak ada barangnya.
+17 Bawalah sesuatu yang bisa dijual.
+18 Aku cuma lihat-lihat...
+19 ...Cuma lihat-lihat, seperti kubilang tadi.
+21 Wah, murah!|Sayang aku tidak bawa uang.
+23 Bercanda ya! Ya sudahlah.
+25 =|Makasih!
+26 Kubeli.
+29 Hari ini cukup segitu.
+30 Halo! Kamu yang mengurus pertanian, kan? Rajin bekerja?
+32 Aku sedang malas bicara...
+33 Mau apa?
+34 Pagi! Mau ke mana?
+36 Halo. Cepat pulang sana. Istrimu menunggu.
+37 Sedang apa jam segini?
+39 Hai! Datang menemuiku?
+41 Hei, itu kesukaanku! Boleh untukku?
+42 Asyik! Makasih! Kamu keren.
+43 Jahat!
+44 Mmm, kelihatannya enak.
+45 Apa itu? Boleh untukku?
+46 Asyik! Bagus sekali!
+47 Kamu menyuruhku makan itu?|Tidak, makasih.
+48 Tapi aku benci itu...
+49 Ih, apa itu?|Singkirkan dari sini, dong.
+50 Oh, lucunya! Kalau kamu sudah lebih besar, kita bisa main bersama.
+51 Anak itu lucu sekali. Tapi masih lebih lucu aku dulu.
+52 Anjing kecil yang manis!
+53 Andai kami juga punya anjing kecil...
+54 Kucing yang lucu!
+55 Kucing itu santai sekali, ya...
+56 =|Aku kurang suka ayam.
+57 Aw, lucunya!
+58 Anak ayam yang menggemaskan!
+59 Dengar ya, aku tidak suka ayam, oke?
+60 Bebek jarang terlihat di sini.
+61 Bebek yang lucu!
+62 Aku suka sekali bebek--lucu banget sih.
+63 Apa itu? Benih bunga, ya?
+65 Ibu pasti mau sayuran.
+66 Ibu pasti mau itu.
+67 Itu susu dari pertanianmu? Tak ada yang mengalahkan susu segar.
+68 Perutku selalu berbunyi kalau minum susu.
+69 Ibu mungkin perlu mentega...
+70 Mentega, ya? Sayang tak bisa dimakan begitu saja.
+71 Aku benci telur.
+72 Kubilang aku benci!
+73 Apa-apaan itu?
+74 Itu bisa dimakan...?
+75 Ini buatanmu? Hei, lumayan!
+76 Boleh kumakan?
+77 Kelihatannya enak.
+78 Terus aku harus apakan itu?
+79 Aku tidak perlu itu.
+80 Nanti ada yang kena matanya!
+81 Itu...penyiram? Kelihatannya lucu.
+82 Penyiram yang aneh.
+83 Ada airnya tidak?
+84 Hei, aku tidak perlu disiram!
+85 Apa itu? Mesin yang aneh.
+87 Mesin potong rambut, ya? Potong saja rambut Hugh...?|Ha ha ha!
+88 Er, sepertinya aku tidak perlu itu...
+91 Hei...kelihatannya bagus. Kamu temukan di mana?
+92 Aku agak suka yang seperti itu.
+93 Bunga itu... Jangan-jangan hadiah? Untukku?
+94 Bunganya cantik sekali.
+95 Ayah punya banyak sekali rekaman.
+96 Aku juga suka mendengarkan musik.
+97 Er... apa itu? Untuk memasak, ya? Mungkin Ibu bisa memakainya...
+98 Mmm, baunya enak.
+99 Bunyinya lucu!
+100 Gendang yang aneh...
+101 Medali, ya?
+102 Pasti cuma lapisan emas.
+103 Nah, itu kalung yang lain dari biasanya. Eh... itu hadiah untukku?
+104 Kalungnya cantik sekali.
+105 Apa itu? Aku tidak tahu itu apa...
+107 Wah, kembang api...
+108 Beri tahu aku kalau mau dinyalakan, ya?
+109 Itu hadiah untuk seseorang?
+110 Aku tidak perlu itu.
+111 Orang bilang aku tomboi, tapi begini-begini aku kadang feminin juga, lho.
+112 Hugh sebelah rumah itu lumayan manis, tapi kalau main bersama aku selalu tergoda menggodanya.
+113 Di sini tak banyak kegiatan, tapi itu juga yang kusuka. Aku suka kota juga sih...
+114 Kata Ibu petani di Mineral Town mata duitan.
+115 Kata Ayah petani di Mineral Town terkenal sekali. Benar tidak, ya...
+116 Katanya pertanian $1 lumayan hebat.
+117 Hewan-hewan $1 bahagia sekali. Pasti dirawat dengan baik...
+118 Kata Ibu petani di Mineral Town kerjanya cuma menggali lubang di gunung.
+119 Kata Ayah petani di Mineral Town jago memancing.
+120 Kudengar $1 di Mineral Town sudah berjalan satu juta langkah... Terus kenapa, ya?
+121 Kudengar Pertanian $1 di Mineral Town sudah ada selama 50 tahun. Kamu juga harus terus rajin!
+122 Kata Ayah petani di Mineral Town gila memancing.
+123 Kata Ibu selera petani di Mineral Town jelek.
+124 Kudengar petani di Mineral Town punya tiga pondok! Ibu tidak percaya, kamu percaya?
+125 Kata Ayah di Mineral Town ada pandai besi yang membuat alat paling keren.
+126 Pemberianmu yang terakhir enak sekali. Kalau ada lagi aku tidak menolak!
+127 $1 yang terakhir itu yang terbaik! Rasanya tajam, tak ada tandingannya.
+128 Masakanmu yang terakhir enak.
+129 Kamu pasti bekerja keras. Kata Ibu kamu petani hebat.
+130 Namamu mulai dikenal. Pertahankan, ya?
+131 Bagaimana pekerjaanmu? Pasti sudah mulai terbiasa...
+132 Aku tidak bakal suka kalau harus tinggal di sini. Membosankan.
+133 Mungkin aku cocok dengan hidup seperti ini.|Tak banyak hiburan, jadi aku bakal banyak berpikir. Menurutku itu keren juga.
+134 Hiburanku? Di sini? Main dengan Hugh, mungkin... Sebenarnya aku yang berbaik hati.|...Tidak, aku tidak mengganggunya! Aku main dengannya, oke?!
+135 Belakangan ini Hugh kugoda sepuasnya pun tidak menangis lagi. Dia selalu menggerutu pelan.|Pasti sedang masa pemberontakan, ya? Keren juga.
+136 Banyak orang aneh di sini, jadi tak pernah bosan mendengar cerita mereka. Aku mengumpulkan kabar menarik seperti itu.|Sepertinya aku mau menulis cerita dari semua hal gila yang kudengar... Sekarang sedang kubumbui sedikit...
+137 Hei, apa aku benar-benar tomboi?|Pasti./Tidak sama sekali.
+138 Ya... Menurutku juga begitu.|Harusnya aku jadi laki-laki saja. Laki-laki tidak disebut tomboi.
+139 Sungguh? Atau cuma bilang begitu saja?|Menurutku jadi tomboi tidak seburuk itu... Lagi pula, aku tidak bisa apa-apa soal itu.
+140 Hei, mau dengar cerita yang sedang kutulis?|Mau, dong!/Tidak mau!/Terserah.
+141 Sungguh? Oke, kalau begitu... Begini...|Tidak, tidak jadi. Belum selesai. Nanti kuceritakan kalau sudah selesai.
+142 Oh, begitu. Ya sudah.|Tapi kalau nanti mau dengar, bilang saja langsung padaku. Mengerti?
+143 Hmm... yah, belum benar-benar selesai... Nanti saja, ya?
+144 Andai hidupku lebih mendebarkan...
+145 Aku ingin jadi penulis novel...
+146 Kamu kelihatannya tidak sibuk.
+147 Ibu di rumah cerewet sekali-- mending aku main di luar.
+148 Ibu di rumah cerewet sekali-- mending aku pergi ke suatu tempat...
+149 Bosaaan!
+150 Berpikir itu paling enak di luar. Khayalanmu jadi bebas...
+151 Tak ada kejadian menarik, ya?
+152 Cuaca hangat begini enak sekali.
+153 Kalau pulang Ibu pasti cerewet.
+155 Waktu di pantai malam itu, aku melihat ke langit dan ada bintang merah yang cantik.
+156 Hari ini ngapain, ya...?
+157 Belakangan ini panas sekali.
+158 Kenapa ibuku selalu banyak maunya, sih?
+159 =|Maksudku, aku kan sudah dewasa.
+160 Aku suka sekali musim ini. Jalan-jalan saja sudah bisa melihat pemandangan indah.
+161 Waktu melihat ke atas air terjun malam itu, ada bintang biru yang cantik.
+162 Brrrr.
+163 Iik!|Aku tidak sedang apa-apa. Cuma...melamun. Sungguh!
+164 Tempat ini membuatku tenang. Cocok untuk memikirkan macam-macam hal.
+165 Ada apa? Kamu bosan juga?
+166 Biarkan aku melamun sendiri!
+167 Aku sedang berpikir.
+168 Duh, aku sudah tidak tahan.
+169 Ibu di rumah menyebalkan, jadi aku bersembunyi di sini.
+170 Tempat ini membuatku tenang. Tapi kadang aku harus berebut dengan Rock.
+171 Hugh itu cengeng sekali... Padahal laki-laki!
+172 Hugh harusnya senang aku mau repot-repot main dengannya.
+173 Hugh mulai berani-- menantangku lomba lari segala. Itu kan tugas-KU!
+174 Mendengar air terjun membuat macam-macam bayangan muncul di kepalaku. Membangkitkan ide sekali.
+175 Jangan ganggu aku--aku sibuk.
+177 Entah kenapa di sisi air terjun yang ini rasanya nyaman... Mungkin karena dekat situs galian?
+178 Aku baru mendengarkan cerita Gustafa. Pasti berguna waktu aku menulis buku.
+179 Gustafa itu penyair sekaligus musisi. Memanjakan indra sekali!
+181 Makasih. Tapi aku berubah pikiran. Mungkin lain kali.
+182 Hugh tetap lari di hari seperti ini.
+183 Di hari seperti ini lebih baik mengarang cerita di rumah...
+184 Enak di hutan, meski hujan.
+185 ...Di rumah aku tak dapat ide bagus sama sekali.
+186 Aku mau tidur sekarang...
+187 Sudah waktunya tidur, jadi sebaiknya kamu pulang.
+188 Selamat tidur!
+189 Sebenarnya aku mau keluar...
+190 Aku harus keluar sekarang. Sampai nanti...
+191 Sampai nanti...
+192 Aku punya sesuatu untukmu! Ini penting sekali buatku. Nih.
+193 Aku punya hadiah untukmu. Semoga kamu suka.
+194 Kata Hugh sebelah rumah, di sini mau dibuka toko.
+195 Enak kalau mereka menjual [Melon] yang tidak terlalu manis... Bukannya aku punya uang juga sih.
+196 Sepertinya tokomu sudah tutup hari ini...
+197 Kalau ada barang langka, mungkin langsung kubeli...
+198 Kudengar rumah ini dulu bukan milik Dr. Hardy.
+199 Dulu Galen tinggal di sini bersama istrinya. Setelah istrinya meninggal, Dr. Hardy pindah ke sini.
+200 Menurutku pindah rumah itu seru. Mendebarkan sekali, kan?
+201 Istri Galen itu orangnya seperti apa, ya... Andai aku bisa bertemu dengannya.
+202 Menurutku pohon bonsai Dr. Hardy bagus sekali.
+203 Dr. Hardy mengajakku ke Klub Bonsai-nya.
+204 Mungkin tak banyak anak perempuan yang suka bonsai, ya?
+205 Kadang aku menganggap Lumina kakak kandungku. Andai benar begitu.
+206 Tapi aku tidak ada setengahnya anggunnya Lumina.
+207 Sepertinya Ibu juga suka Lumina.
+208 Ide-ide Lumina benar-benar membuatku berpikir.
+209 Suatu hari aku akan menulis cerita yang membuat Lumina menangis!
+210 Mungkin aku coba membaca puisi sambil Lumina main piano.
+211 Hei, kalau musim dingin ini saljunya banyak, seru kan main kereta luncur?|Kedengarannya seru!/Itu terlalu bahaya.
+212 Iya, kan? Aku suka sekali yang begitu-- mendebarkan!|Tapi Ibu tidak mengizinkan.
+213 Semua orang dewasa bilang begitu.|Tapi kalau tak pernah mencicipi bahaya, kita tidak bakal tahu harus bagaimana kalau benar-benar terjadi sesuatu.
+214 Aku suka sekali bukit ini.
+215 Aku juga suka pemandangan dari sini.
+216 Sepertinya aku mau berbaring di sini sebentar. Atau seru juga kalau berguling sampai ke bawah.
+217 Romana dan Sebastian pasti susah mendaki bukit ini...
+218 Lautnya indah sekali dari sini.
+219 Dan saat gadis yang patah hati itu berpaling, laut zamrud bergelora di hadapannya.|Kalimatnya lumayan, kan?

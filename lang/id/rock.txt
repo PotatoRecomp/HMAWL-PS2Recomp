@@ -1,0 +1,431 @@
+0 Aku benci kalau ada orang yang lebih populer dariku!
+1 Jadi akhirnya kamu memutuskan, ya? Yakin? Cuma bercanda.
+2 Sudah, sudah. Jangan sedih begitu.
+3 Aku tak tahu banyak soal piano, tapi...|Menurutmu kenapa musik sampai ditulis?
+4 Betul!| Karena pencipta lagu ingin menyampaikan melodi indah di kepalanya ke banyak orang!
+5 Not itu cuma simbol, cuma alat supaya kita bisa menikmati musik.|Aku tak tahan melihatmu diperbudak not di kertas, padahal harusnya kamu menikmati permainanmu.
+6 Bagus! Aku mendukungmu sepenuhnya!
+7 Bagi wanita, beda tipis antara memberi saran dan menceramahi. Hati-hati.
+8 Cepat dong. Kalau tak segera mendengar musik, rasanya aku mau mati!
+9 Aku tak sabar! Aku harus mendengar musik sekarang! Terutama gitar $1...
+10 Alunan merdu gitar itu pas sekali dengan perasaanku sekarang.|=|biar kutraktir kamu minum.
+11 Gitar $1 memang selalu yang terbaik! Biar kutraktir kamu minum!
+12 $1 cuma bercanda, $2.
+13 Hari ini $1 jahat, nih. Tentu saja dia mau dengar.
+14 Iya kan, $1? |=
+15 Oh, aku lupa soal itu...|Hahaha...
+16 .......................... .......................... Makasih untuk semuanya, $1.
+17 $1, bisa nyanyikan sesuatu? Untuk $2.
+18 Sebentar lagi waktunya aku tidur.
+19 Sudah waktunya aku tidur, jadi bisa tolong pulang?
+20 Nah, aku mau tidur. Sampai nanti.
+21 Sebentar lagi aku mau keluar.
+22 Sekarang aku harus keluar, jadi permisi dulu...
+23 Nah, dah. Lain kali peka dikit, ya.
+24 Permisi.
+25 $1, ada waktu?
+26 Yah. Sepertinya barangmu sudah habis semua.
+27 Hmm... Sepertinya lain kali saja aku kembali.
+28 Hmm. Kukira ada barang menarik yang dijual, tapi...
+29 Jangan hiraukan aku, Bro. Uangku tak banyak, jadi cuma lihat-lihat.
+30 Hmm. Sepertinya tak ada yang benar-benar kumau di sini.
+31 Aku suka $1 ini, tapi harganya berapa, Bro?|Untuk kamu, $2G./Harganya $3G, Bro./Ini tidak dijual.
+32 Oh, sungguh? Murah juga. Keren!
+34 Agak mahal. Tapi, oke.
+35 Kalau begitu tidak jadi, deh.
+36 Aku mau $1 ini, tapi harganya berapa, Bro?|=
+37 Hmm. Maaf. Ternyata tak ada yang kumau di sini.
+38 Oh iya. $1, kan? Aku ini orangnya berjiwa bebas, jadi kalau ada acara seru, ajak aku ya!
+40 Aku cuma sedang tidak... Hmm...
+41 Grr!
+42 Ada perlu? Kalau tidak, tinggalkan aku sendiri!
+43 Halo. Semoga hari ini ada yang seru.
+44 Halo. Ada apa?
+45 Halo. Sekaranglah kehidupan malam benar-benar dimulai.
+46 Hei, $1. Ada apa keluar selarut ini?
+47 Hei, $1. Selamat datang. Ada apa selarut ini? Mau menginap?
+48 Hei, $1. Selamat datang. Kita bikin pesta, yuk?
+49 Wah, kebetulan sekali malam-malam begini. Kamu bertamu juga?
+50 Hei, $1. Kamu bertamu juga?
+51 Hei, itu untukku?|Wow! Itu salah satu kesukaanku!
+52 Makasih, Bro! Kelihatannya enak sekali. Aku tak sabar!
+53 Oh, begitu. Yah.
+54 Aku suka sekali itu. Kelihatannya enak. Tentu saja aku sering memakannya, tapi...
+55 Wow, barangmu bagus juga. Hei, itu untukku?
+56 Makasih, Bro! Keren. Aku suka sekali ini!
+57 Itu salah satu kelemahanku, Bro. Wah, kelihatannya mantap. 
+58 Uh, begini Bro, aku tak mau cari ribut, tapi... TIDAK. Paham? Itu satu hal yang aku tak tahan.
+59 Ugh. Jauhkan itu dariku, Bro.
+60 Apa-apaan itu, Bro? Jelas aku tak mau.
+61 Tidak, aku tak mau itu. Jujur saja, aku benci.
+62 Hei. Anak laki-laki yang lucu. Atau perempuan? Pokoknya anaknya lucu.
+63 Jujur saja, aku kurang pandai menghadapi anak-anak.
+64 Anjing, ya? Ya, memang lucu sih, tapi aku lebih pilih kucing.
+65 Aku ini lebih suka kucing, jadi tidak tertarik pada anjing. Maaf, Bro.
+66 Hei, kucing yang lucu. Hmm... Ya, aku memang suka sekali kucing.
+67 Entahlah, sifat kucing yang egois mengingatkanku pada wanita. Aku suka sekali.
+68 A-ayam? Aku suka yang digoreng, pakai selada kol, makasih.
+69 Bro, kenapa dengan ayam itu? Kenapa terus kamu tunjukkan padaku?
+70 A-anak ayam? Yah, agak lucu sih...
+71 Memang lucu, tapi kenapa ditunjukkan padaku?
+72 B-bebek? Hmm... Yang teringat cuma lelucon soal bebek masuk ke bar.
+73 Begini, aku benar-benar tak perlu bebek, Bro.
+75 Apa-apaan itu, Bro? Kamu suka menunjukkan barang aneh ke orang, ya.
+76 Wow. Susu dari pertanianmu, ya? Pasti lumayan enak.
+77 Ya. Susu itu memang kelihatan segar dan enak.
+78 Itu keju buatanmu, Bro? Aku cuma makan keju enak, dan yang itu kelihatannya enak sekali...|Boleh untukku?
+79 Keren. Kelihatannya enak sekali. Pasti dibuat dari susu yang bagus, ya?
+80 Itu mentega buatanmu, Bro? Aku cuma makan mentega enak, dan itu kelihatannya enak sekali...|=
+81 Keren. Kelihatannya enak sekali. Pasti enak untuk roti atau untuk memasak.
+82 Wow. Telur itu dari pertanianmu? Kelihatannya enak. Segar dan bagus.
+83 Ya, telur itu memang kelihatan enak. Kamu suka telur orak-arik atau mata sapi?
+84 Wow, ya... ikan. Ada ya syukur, tak ada ya sudah, tapi kalau disajikan tetap kumakan.
+85 Ikan bisa enak juga kalau digoreng. Mungkin pakai sedikit saus tartar.
+86 Hei Bro, kamu suka memancing? Katanya banyak bintang terkenal yang memancing. Mungkin sekarang sedang keren.
+87 Hei, kelihatannya enak juga.|=
+88 Hmm. Melihat makanan itu aku jadi agak lapar.
+89 Itu semacam alat pertanian, ya? Maaf, tidak cocok dengan citra yang sedang kubangun.
+90 Kamu kira aku berdandan begini cuma untuk mandi keringat di ladang? Tidak.
+91 Bro, benda itu bisa mencolok mata orang.
+92 Pasti bisa dipakai setelah berenang di laut. Seperti pancuran jinjing!
+93 Itu semacam alat peternakan? Maaf, tidak cocok dengan citra yang sedang kubangun.
+94 Kamu kira aku berdandan begini cuma untuk mandi keringat membersihkan kotoran hewan? Tidak.
+95 Bukannya aku benci hewan, tapi aku tak mau mengurusnya. Tak akan.
+96 Kelihatannya baru sekali. Kamu juga suka dapat barang baru, ya?
+97 Dapat barang baru memang selalu seru, tapi kadang susah dipakainya.
+98 Itu sudah cukup sering kamu pakai. Sudah terbiasa, ya?
+99 Itu sudah sering kamu pakai. Alat yang sering kupakai cuma sisirku.
+100 Wow. Kamu pasti suka sekali benda itu, Bro. Sampai dipakai habis-habisan.
+101 Ya, kamu pasti sayang sekali pada benda itu, tapi kalau aku, aku beli yang baru.
+102 Hei, batunya tidak biasa. Kalau itu permata atau semacamnya, aku mau.
+103 Kamu sungguh memberikannya padaku?!|Makasih, Bro!
+104 Kalau kubuat jadi kalung atau apa, pasti ada gadis yang suka sekali.|Oh, sepertinya di sini tak ada toko yang bisa membuatnya. Yah!
+105 Hei, apa itu, Bro? Kelihatannya agak menarik. Boleh untukku?
+106 Kamu mengumpulkan yang seperti itu? Aku juga! Berarti kita punya kesamaan.
+107 Kelihatannya menarik.
+108 Apa itu, semacam tanaman liar? Mau kamu apakan?
+109 Itu tumbuh di mana-mana di sini, lho.
+111 Aku tak bisa hidup tanpa musik!♪
+112 =|Hei, namaku saja Rock!
+113 Aku juga ingin mendengarkan rekaman, tapi kami tak punya pemutarnya.|Mungkin aku harus beli di kota.
+114 Hei, itu salah satu bumbu Mama, ya?
+115 Kamu bisa membuat masakan hebat pakai itu.
+116 Itu dari Mama, kan?
+117 Hmm. Bunyinya tidak biasa.
+118 Gendangnya aneh, Bro. Aku sudah lihat banyak alat musik, tapi belum pernah yang seperti itu.
+119 Setelah kudengarkan, lumayan keren.
+120 Hei, keren juga. Tapi aku ini lebih ke gaya "anting" dan "tato", tahu kan?
+121 Aku suka perhiasan dan aksesori, tapi tidak tertarik pada medali.
+122 Mungkin itu cocok untuk gadis manis.
+123 Kalungnya tidak biasa.
+124 Desain kalung itu agak liar, ya?
+125 Lumayan. Lumayan sekali.
+126 Hmm... Itu not musik, tapi kelihatannya agak aneh.
+127 Entahlah... Itu bukan musik biasa.
+128 Hei, itu petasan? Pasti seru kalau dinyalakan.
+129 Kembang api selalu ada di acara seru seperti festival dan pawai.
+130 Sepertinya petasan sebesar itu tak boleh dinyalakan di sini, Bro.
+131 Itu hadiah untukku? Maaf, tidak tertarik.
+132 Itu mau kamu apakan?
+133 Tim dan Ruby itu Papa dan Mamaku.|Tapi kata semua orang aku tidak mirip keduanya.|Mungkin ini yang namanya buah jatuh jauh dari pohonnya.
+134 Hm? Tiap hari aku ngapain? Yah, er... Itu... Kurasa kebanyakan orang tak akan paham...|Jujur saja, diam-diam aku merencanakan hal besar. Jadi aku bukannya bermalas-malasan seharian.
+135 Sepertinya cepat atau lambat aku harus cari kerja. Kurasa aku lebih condong ke "lambat"...
+136 Hei Bro... Kudengar petani di Mineral Town itu... kaya sekali...
+137 Hei Bro... Kudengar petani di Mineral Town populer sekali. Tapi pasti tidak sepopuler aku!
+138 Kudengar $1 dari Mineral Town sudah mengirim semua jenis hasil panen. Dia gila kerja, ya?
+139 Hei Bro... Kudengar petani di Mineral Town baik sekali pada hewannya. Kelihatannya orang baik.
+140 Hei Bro... Kudengar petani di Mineral Town seharian cuma menggali lubang. Kedengarannya berat.
+141 Hei Bro... Kudengar petani di Mineral Town itu jago memancing.
+142 Kudengar $1 dari Mineral Town sudah berjalan satu juta langkah... Memangnya apa hebatnya?
+143 Petani dari Mineral Town itu panjang umur sekali. Dia sudah mengurus pertaniannya lebih dari 50 tahun...
+144 Hei Bro... Kudengar petani di Mineral Town mengabaikan pekerjaannya dan memancing seharian. Itu baru orang yang kusuka!
+145 Kudengar petani dari Mineral Town suka semuanya dari emas. Keren juga, ya?
+146 Hei Bro... Kudengar petani di Mineral Town punya tiga pondok. Wow.
+147 Kudengar di Pertanian $1 di Mineral Town ada alat-alat luar biasa. Menurutmu alat itu bisa apa?
+148 Bro, pemberianmu itu mantap sekali! Makasih, Bro! Kamu memang asyik!
+149 Bro, pemberianmu itu menjijikkan sekali... Aku tak tahan yang begitu...
+150 Bro, $1 darimu itu... Kurang enak. Maaf, Bro.
+151 Bro, $1 darimu itu lumayan enak. Boleh beri aku lagi, lho!
+152 Bro, $1 darimu itu luar biasa! Makasih, Bung! Aku mau lagi!
+153 Jangan bilang siapa-siapa, tapi $1 darimu itu salah satu kesukaanku. Luar biasa! Makasih, Bro!
+154 Susu darimu itu kurang enak, Bro. Lain kali yang lebih bagus, ya?
+155 Soal susu darimu itu... Maaf, Bro. Masih harus diperbaiki. Lain kali yang lebih bagus, ya?
+156 Susu darimu itu lumayan enak. Makasih, Bro.
+157 Susu darimu itu luar biasa! Makasih, Bro! Aku mau lagi!
+158 Keju darimu itu kental dan enak sekali! Makasih, Bro! Aku mau lagi!
+159 Keju darimu itu lumayan enak. Makasih, Bro.
+160 Hei, keju darimu itu buatanmu sendiri, kan?
+161 Mentega darimu itu kental dan enak sekali! Makasih, Bro! Aku mau lagi!
+162 Soal mentega darimu itu... Maaf Bro, tapi memang bukan seleraku, tahu kan?
+163 Mentega darimu itu lumayan enak. Makasih, Bro.
+164 Hei, mentega darimu itu buatanmu sendiri, kan?
+165 Masakan buatanmu untukku itu lumayan enak. Makasih, Bro.
+166 Jangan bilang siapa-siapa, tapi ikan darimu itu salah satu kesukaanku. Terbaik! Makasih, Bro!
+167 Ikan darimu itu lumayan enak. Makasih, Bro.
+168 Jangan bilang siapa-siapa, tapi tanaman liar darimu itu salah satu kesukaanku! Terbaik! Makasih, Bro!
+169 Tanaman liar darimu itu lebih enak dari dugaanku. Yah, pokoknya tidak buruk.
+170 Pemberianmu itu lebih enak dari dugaanku. Yah, pokoknya tidak buruk.
+171 Tiap hari kamu bekerja keras, ya? Berarti sekarang kamu petani sukses, kan? Kalau begitu traktir aku minum, dong?
+172 Tiap hari kamu bekerja keras, ya? Kudengar kamu lebih fokus ke hasil panen daripada hasil ternak.
+173 Kamu rajin memasak, ya? Kata semua orang kamu cukup jago. Buka saja restoran merangkap kelab malam.
+174 Kudengar kamu bekerja keras tiap hari. Sekarang kamu memang kelihatan agak beda. Kapan-kapan traktir aku minum, ya?
+175 Kudengar kamu bekerja keras tiap hari. Belakangan ini kamu memang kelihatan beda. Kapan-kapan traktir aku minum, ya?
+176 Kudengar tiap hari kamu banyak memasak. Pasti enak punya sesuatu untuk ditekuni.
+177 Sudah terbiasa dengan pekerjaan pertanian?|Kelihatannya berat. Aku pasti tak sanggup.
+178 Sudah terbiasa menanam?|=
+179 Sudah terbiasa memasak?|Nanti kamu mau jadi koki atau apa?
+180 Tahu tidak, aku sedang berpikir. Kalau saja aku bisa menerbitkan buku berisi semua pengetahuanku soal|pesta dan mode, pasti laku. Bagaimana menurutmu?|Mungkin saja./Mungkin tidak.
+181 Menurutmu juga begitu? Buku seperti itu pasti populer sekali di kalangan anak muda!|Tapi menerbitkan buku perlu banyak uang, ya? Aku hampir bangkrut.
+182 Apa? Kenapa? Buku seperti itu pasti populer sekali di kalangan anak muda!|Yah, sebenarnya aku tahu tak akan berhasil. Menerbitkan buku itu perlu uang,|dan lagi pula aku tak akan sanggup menulis satu buku penuh.
+183 Ya, sayang juga kalau semua rahasia pesta dan modeku kuberi tahu ke semua orang.
+184 Mungkin aku bisa membuat merek baju yang menunjukkan selera modeku yang unik... Ya, akan kupikirkan dulu.
+185 Minum, Bro! Sepertinya sebentar lagi kita mulai berdansa!
+186 Kesukaanku mungkin [Punch Campur]. Tapi semua orang juga suka itu.
+187 Ayo, Bro! Minum! Akan kubuat kamu tumbang duluan! Cuma bercanda.
+188 Santai saja, Bro! Itu semboyanku.
+189 Anggap saja rumah sendiri. Mau menginap? Cuma bercanda.
+190 Di sini cukup menarik. Iya, kan?
+191 Kamu juga suka di sini?|Aku paham. Lumayan enak.
+192 Aku suka sekali musim ini. Mau mencium bunga bersamaku?
+193 Di luar enak sekali. Mungkin aku harus mendaki atau apa.
+194 Ada kegiatan yang memang cuma bisa dilakukan di musim tertentu. Tapi di sini agak sulit.|Yah, kamu bisa memancing sih. Kamu suka memancing, Bro?
+195 Aku ingin habis-habisan bikin pesta besar. Tapi urusan uang, aku kurang.
+196 Fiuh, panas sekali. Di musim ini paling enak berenang di pantai.
+197 Di musim ini aku suka ke pantai mendekati gadis-gadis cantik-- maksudku, berselancar. Ya.
+198 Di musim ini enak berjalan-jalan di luar. Tidak terlalu panas, tidak terlalu dingin.
+199 Di musim ini sejuk dan enak. Kalau sedang kencan dengan gadis cantik pasti lebih enak lagi, tapi...
+200 Di musim ini memang agak dingin. Tapi cuma sekarang kita bisa main ski atau papan salju.
+201 Aku ingin main papan salju.|Mungkin tak kelihatan, tapi aku cukup jago. Hampir setingkat profesional.
+202 Wah, kamu kelihatan sibuk sekali, Bro.
+203 Menurutku, orang perlu waktu untuk sekadar menatap awan dan berpikir.|Banyak yang bisa didapat, lho. Apa aku terlalu filosofis untukmu?
+204 Aku baru saja memikirkan mode.|Aku berusaha mengikuti semua tren terbaru. Dan menurutku aku cukup keren.|Bajuku ini ada temanya, jadi mungkin kamu tak sadar, tapi tiap hari aku pakai yang beda.|Aksesori dan paduan warnanya selalu kuubah sedikit-sedikit, tapi sepertinya tak ada yang sadar atau membahasnya.
+205 Andai ada hal menarik yang terjadi. Iya, kan?
+206 =|Yah, kadang aku malah ketiduran dan jadi masuk angin sih, tapi...
+207 ..............Aku sedang berpikir.........
+208 Tahu tidak, Sebastian itu... Dari dulu kupikir dia pakai rambut palsu.|Rambutnya itu ada yang aneh, tidak alami. Aku tak bisa berhenti memikirkannya!
+209 Aku sedang makan. Bisa nanti saja?
+210 Dengar, tadi kubilang aku sedang makan, jadi tolong kembali nanti. Serius, Bro!
+211 Menurutmu kapan mereka datang mengambil sampah ini? Tak mungkin dibiarkan di sini, kan.
+212 Menurutmu kapan Cody sadar aku di sini? Kalau begini terus, aku keburu mati tua!|Kalau kucoret-coret wajahnya, dia sadar tidak, ya?
+213 Wah! Akhirnya Cody sadar juga. Heh, heh... Itu rekor terbaikku!
+214 =|=|Fiuh!!|Yes! Aku menahan napas 3 menit!
+215 =|=|=|=|Yes! Aku menahan napas 5 menit!
+216 =|=|=|=|.......................... ...Ya? Menahan napas?|Tidak, tadi aku cuma melamun.
+217 Sepertinya kamu tak ada kerjaan. Bagaimana kalau lomba minum susu?
+218 Baiklah! Ayo!
+219 Oke kalau begitu. Kembalilah kalau sudah siap. Kutunggu.
+220 Di sini kami sering lomba minum susu.
+221 Uh, maaf Bro. Sekarang tidak dulu. Ya pokoknya...
+222 Hari seperti ini biasanya aku tidak keluar kalau tidak terpaksa.
+223 Mungkin kita harus cari tempat berteduh...
+228 Sial!|Lain kali kamu tak akan menang!
+229 Hahaha! Aku menang!|Lain kali kamu juga tak akan menang!
+230 Hei Lumina.
+231 Pas sekali kamu datang.
+232 Ada yang sedang kupikirkan dan mau kutanyakan padamu.
+233 Ini soal Sebastian.|Susah mengatakannya, tapi menurut sumberku.
+234 Dia...| memakai rambut palsu.
+235 Sudah lama kupikirkan, dan menurutku dia pasti menderita,|tak bisa menceritakan rahasianya pada siapa pun.
+236 Jadi kuputuskan mencukur habis rambutku demi mendukungnya.
+237 Hei! Lumina!
+238 Beda tipis antara saran dan ceramah. Hati-hati.
+239 =|Hei, hei, hei!|=
+240 Lumina!♪ Sedang apa di sini?
+241 Jangan bicara begitu. Kamu sedang ada pikiran, kan?
+242 Aha!♪ Pasti...| Masalah cinta, kan?
+243 Tidak apa-apa! Lumina! Pandanganku padamu tak akan berubah.|Katakan saja!
+244 Gampang! Tanya saja ke seseorang?
+246 Lupakan saja?
+247 =|mungkin lebih baik kamu tidak tahu.
+248 Pokoknya,|Sepertinya mereka tidak mau memberitahumu.
+249 Percuma dipikirkan sampai sedih.
+250 Lagi pula, ada Romana dan Sebastian bersamamu!
+251 Kalau aku jadi kamu, aku berhenti mencari tahu soal masa lalu.|Dan mulai memikirkan masa depan!
+252 =|Ya!| Itu saran yang bagus!|Aku sekali...
+253 =|Aku ini calon idaman, biarpun aku sendiri yang bilang. Ya, begitulah!
+254 =|Lumina!
+255 Hutan...?|Tidak! Akan kuajak kamu ke tempat yang jauh lebih bagus dari hutan!
+256 Ayo, kita pergi!
+257 Itu cuma khayalanmu!♪
+258 Alasannya...
+259 Laut| memanggilku!♪
+260 Kamu terlalu serius menanggapiku.
+261 Tapi jujur soal perasaanmu itu|salah satu sifat terbaikmu!
+262 Oh, kamu juga tidur siang?|Tidak juga./Tentu tidak!
+263 Yah, terserahlah.
+264 Tidur siang itu enak, ya?|Baik untuk badan, dan rasanya juga enak.|Aku suka sekali rasa mengantuk itu...
+265 Aku sedang berpikir. Apa gunanya bekerja, ya?|Maksudku, biarpun punya semua uang di dunia, kita tak akan bahagia.
+266 Kurasa aku jauh lebih bahagia tidur siang di sini daripada bekerja apa pun.|Kenapa orang mau bekerja, ya?
+267 Kamu setuju, kan?|Tentu./Kamu ini keterlaluan.
+268 Sudah kuduga! Aku tahu kamu pasti paham.|Mungkin kita memang lebih pintar dari orang lain, ya?
+269 Tak banyak orang yang paham arti kebebasan seperti kita.|Tahu tidak, aku agak kasihan pada mereka.
+270 Dan soal pertanianmu itu.|Entah bagaimana kamu memulainya, tapi kamu kan tidak HARUS melakukannya.
+271 Namanya memang Lembah Forget-Me-Not, tapi lupakan saja semua urusan itu!
+272 Wah, ucapanku lebih masuk akal dari biasanya...
+273 Hari ini otakku tajam sekali.|Ya./Setajam spons, bodoh.
+274 Hei, kamu dan aku pasti sepikiran, ya?
+275 Nah, aku bosan tidur siang. Mungkin jalan-jalan sebentar.
+276 Dah.
+277 K-Kamu barusan bilang aku bodoh?! Yah... Yang bilang yang bodoh! Ya!
+278 Tak kusangka kamu bicara begitu padaku!
+279 Hm? Ada apa?
+280 Wanita memang sulit dipahami...
+281 Hei. Hari ini sedang kesal?
+282 Dengar, aku tak tahu ada apa, tapi jangan marah-marah ke orang begitu.
+283 Yah, sudahlah. Aku mau pergi mencari cinta.
+285 Kamu datang cuma untuk menemuiku?|Wow. Susahnya jadi orang populer.
+286 Hei, kok wajahnya murung semua?
+287 Nah, aku mau keluar sebentar.|Pergi bersamanya./Tidak ikut.
+288 Sebenarnya, tadi aku dengar kalian bicara.
+289 Soal Marlin dari pertanian Vesta, kan?|Kasihan dia. Sepertinya tak ada yang mau padanya.
+290 Menurutku jelas sekali dia jatuh cinta pada Celia.|Tapi karena tak bisa mendapatkan Celia, dia mendekatimu.|Biar aku yang minta maaf atas ulah Mamaku.
+291 Bersamaku kan sejuta kali lebih baik daripada bersama Marlin?|Tentu saja./Tunggu dulu, Tuan Sombong.
+292 Aku cuma bercanda. Aku tak tahan terikat pernikahan dan komitmen.
+293 Tapi mungkin denganmu bisa seru.
+294 Hahaha. Kamu kira aku serius?
+295 Nah, aku mau jalan-jalan.
+296 Kamu kira itu menyakitiku?|Hei, aku tahu kamu suka padaku. Jelas tertulis di wajahmu.
+297 Pura-pura jual mahal, ya?|Sayangnya, itu tak pernah mempan padaku.
+298 Orang tuaku memang suka ikut campur. Mereka mau menjodohkanmu dengan si malang Marlin?|Aku ikut prihatin.
+299 Hei, diam. Crusher.
+300 Oke, oke. Aku bangun.
+301 Hei, sedang apa kamu?|KAMU yang sedang apa?/Pulang sana.
+302 Aku? Ceritanya agak panjang.
+303 Mau dengar pertarungan sengitku melawan Crusher?|Judulnya, "Super Rock Vs. Crusher si anjing biasa."|Ceritakan!/Tidak, makasih.
+304 Aku pertama kali bertemu Crusher baru saja tadi.
+305 Jadi ini pertaniannya, ya?
+306 Kira-kira laku berapa, ya...
+307 Yah, sudahlah.
+308 Dia pasti kaget. Dia tak akan menyangka pria yang disukainya datang berkunjung begini.
+309 Aku sudah repot-repot jauh-jauh datang menemuinya, dia pasti memasakkanku makan malam.
+311 Lucu. Aku suka anjing.
+312 Mungkin aku harus memelihara anjing.
+313 Tapi aku bokek, jadi...
+314 Yah, itu risiko berjiwa bebas.
+315 ...Dia kira-kira laku berapa, ya...
+316 Hei! Tenang!
+317 Wah wah. Jadi begini caramu memperlakukanku?
+318 Baiklah Crusher! Cuma kamu dan aku!
+319 Mau dengar lanjutannya?|Dengarkan./Tidak usah.
+320 Jangan curang, ya.
+321 Baiklah, mulai!
+322 Rock menang telak. Yah, memangnya kamu mengira apa? Aku menang tiga kali berturut-turut.
+323 Hei, Crusher kelihatan agak kesal.
+324 Kalau begitu sepertinya aku harus pergi.
+326 Padahal di sinilah bagian serunya.
+328 Crusher! Kapan-kapan aku mau tanding ulang! Bersiaplah!
+329 Nanti kamu tanya pun tak akan kuceritakan.
+330 Crusher! Ini rahasia kita berdua, ya!
+331 Hei, kenapa kamu marah?
+332 Crusher! Lain kali aku pasti menang!
+333 Ha!
+334 Akhirnya tiba juga waktunya.
+335 Kamu benar-benar jatuh cin...
+336 Yah, sepertinya tak perlu kukatakan.
+337 Bulu Biru di tanganku ini sudah cukup jadi bukti perasaanmu.
+338 Tapi biar kukatakan ini.
+339 Aku tak akan bekerja.
+340 Kamu tak keberatan, kan?
+341 Nah, setelah kamu memberiku ini, tak bisa mundur lagi.
+342 Jadi sepertinya kita menikah.
+343 Bulu Biru?
+344 Jangan-jangan maksudmu...
+352 =|Kita harus tunjukkan <$2] pada mereka.
+353 .......Huaaaaah....
+354 Huaah... Pagi. Kamu bangun pagi sekali.
+356 Pagi!♪ Kamu bangun pagi sekali!
+357 $1, sudah pagi! Waktunya bangun!
+358 =|Aku capek sekali, jadi sepertinya aku tidur dulu.|Malam!
+359 Wah! Sudah jam segini? $1, sebaiknya kamu tidur.
+360 =|Anak-anak harus tidur cepat.
+361 Tidak!! Kamu harus tidur, kalau tidak aku tak bisa|bebas! Tidur!
+362 Benar.♪ Bagus sekali.♪ Bilang "selamat tidur" ke Mama.
+364 Hei, anak kita belum pulang?|=|=|Aku mau keluar mencarinya!
+365 Hei, sudah malam sekali tapi anakmu belum pulang juga.|Aku mau lihat ke sekitar sini.
+366 Hei! Sudah malam sekali!|$1 belum pulang juga, kan?
+367 $1! Jangan-jangan terjadi sesuatu pada $2...?|$2 persis kamu...|Kurang bertanggung jawab... Aku mau lihat ke sekitar sini!
+368 Hei $1! Kami khawatir!|Kamu dengar tidak, $1?
+369 Kalau kamu membuatku sekhawatir ini, lain kali aku tak akan mencarimu!|Biar ibumu saja yang pergi! Hati-hati!
+370 Baiklah... $1, waktunya tidur.
+371 Selamat tidur♥ $1!
+372 Oh! Sebentar lagi waktunya $1 tidur! Kita harus menidurkan anak itu!
+373 Hei, kamu lihat kerupukku?
+375 Menyerah? Menyerah apa?|=|=|=|=|Seumur kamu masih minta uang?|Tak akan kuberi.|Pergi sana./Kami sedang bicara soal cinta.
+376 Kubilang tak akan kuberi uang ya tidak! Sungguh! $1 egois sekali! Tak bisa dipercaya!
+377 =|Itu dia!|Siapa yang menaruhnya di sini.|=|. Kerupukku!♪|Hu hu!♪
+378 Aha.|Sudah kuduga.|Jadi akhirnya $1 jatuh cinta. Aku sudah mulai agak khawatir.
+379 Dumdumdedum!|Aku dengar, lho!
+380 Heh heh...|Sepertinya ini saatnya aku beraksi.|Tanya apa saja!|Akan kuberi tahu semuanya.|=| orang yang kamu suka itu...|=|Jangan-jangan Kate?
+381 $1 dan Kate, ehem ehem!|Tapi berarti Hugh bakal jadi sainganmu, kan?|=|Tak usah khawatir!|Yah, Hugh memang tampan, jago olahraga, dan |jantan...
+382 Hu hu!|Jadi lelaki sejati sepertiku tak bisa dalam semalam! |=|Berusahalah. Pasti berhasil!
+383 $1, kamu pasti jadi|lelaki sejati sebentar lagi.♪
+384 Lelaki sejati...?
+385 Astaga, aku lupa!| Acara kesukaanku, "Roda Pertanian" sudah mulai!
+386 Jangan bicara begitu.
+387 Ayo kita cari kegiatan.
+389 Haaah... Padahal pasti seru sekali...
+391 Ada orang lain tidak, ya?
+393 Mau pergi ke mana gitu bersamaku?|Aku mau pulang./Kamu merayuku?
+395 Memangnya aku kelihatan seperti pria begitu?|Ya. Aku pulang./Kamu mau apa?
+397 Yah, aku paham kamu gugup karena kudekati dan kuajak bicara.
+399 Tak ada apa-apa di sini.
+400 Jadi kupikir aku mau mengajarimu. Soal ini dan itu.
+401 Jangan pasang wajah begitu.
+402 Masa depan kita masih panjang. Ayo kita nikmati.
+403 Yah, prinsipku, aku tak pernah bawa uang.|Jadi tak banyak yang bisa kita lakukan.
+404 Aku tahu! Ada yang menarik untuk dilihat.
+405 Ikut aku!
+407 Mati...|Dasar anak-anak itu. Pasti ulah mereka.
+408 Dulu kamu pernah dengar cerita seperti itu, kan?
+409 Pasti itu! Aku seperti Urashima-taro dari cerita itu!
+410 Padahal aku bisa bertemu Dewi Panen... Haaah...
+411 Anak-anak yang tinggal di sini cuma...
+412 Pasti si Hugh itu.
+413 Padahal wajahnya manis begitu!
+414 Tak kusangka aku tinggal di kota yang sama!
+415 Dewi Panenku...
+416 Ada hal yang tak boleh dilakukan anak-anak. Anak zaman sekarang...| Mengerikan.
+418 Hm? Aku baru saja memikirkanmu.
+419 Boleh aku ikut? Jadi tadi bicara soal apa?
+421 Begitu.............. Kedengarannya agak rumit...
+422 Yah, mungkin lebih baik aku tidak di sini. Silakan lanjutkan.
+423 Kamu kenapa, sih?
+424 Pas sekali!|Aku tak tahu ada apa, tapi $1 kelihatannya marah sekali.
+425 Aku melakukan yang perlu kulakukan untuk hidup. Jalan-jalan, tidur siang...
+426 Bicara apa kamu? Justru itu yang paling penting!
+427 $1♪ Mama mau memandikanmu sampai bersih!♪
+428 Sekarang sudah bersih?
+429 Mandikan saja anak malang itu!
+430 Pagi!! Ini aku. $1.
+431 Maaf datang mendadak begini.
+432 Ada yang mau kubicarakan.
+433 Belakangan ini orang tuaku agak cerewet. Katanya aku harus berhenti bermalas-malasan dan cari kerja.
+434 Jadi kupikir kalau aku bisa tinggal di sini, semuanya beres! Kamu suka sekali bersamaku, kan?|Ya. Ayo bertani bersama./Sepertinya kamu salah paham.
+435 Makasih!!!
+436 Nah, urusan bertaninya kamu saja, ya! Aku kurang suka bekerja, tahu kan! Dah!
+437 =|Menolak AKU? Cepat atau lambat kamu pasti menyesal!
+438 Nah, selamat tinggal!
+441 Tepat setahun sejak kamu datang ke sini.
+442 Dan baru-baru ini aku menyadari sesuatu yang luar biasa!!
+443 Kamu Juliet-ku! Dan aku Romeo! Kita ditakdirkan bersama!|=
+444 Ya! Juliet, akan kubuat kamu bahagia! Janji!
+445 Pasti hebat!
+446 Tapi Juliet, itu tidak ada di naskahku.|=
+447 Selamat tinggal!
+449 Rasanya aku ingin terbang seperti burung.
+450 Aha!!!
+452 Papa!!|Apa maksudnya itu!|Ampun!
+453 Aku lupa bilang satu hal...|Jangan tambah gemuk! Harus langsing, seperti aku!
+454 Dah, Mama. Nanti aku datang lagi untuk makan masakanmu.|Mama pasti sedih kutinggal, tapi...|=
+455 Aku tahu. Ampun!
+456 Nah, sampai nanti!
+457 Lagi pula,| kamu pria tertampan nomor dua di sini! Setelah aku, tentu saja!|Sepertinya...| kamu memang kalah|=|Harapanmu cuma satu:|darahku mengalir di tubuhmu. Kamu keturunan unggul!
+458 Hei hei hei! Apa kabar?
+459 Festival Malam Bintang sudah mulai. Aku jauh-jauh datang menjemputmu, jadi kamu harus ikut.
+460 Ayo!
+461 Hei Bro, ada hadiah kecil untukmu. Kamu sahabat sejati, jadi aku ingin kamu menerimanya.
+462 Menurutmu ruangan ini agak polos, tidak? Yah, ini bukan seleraku, tapi mau bagaimana lagi.
+463 Jadi bagaimana rasanya menikah? Punya keluarga itu seru tidak?|Masih banyak yang ingin kulakukan, jadi sementara ini aku melajang dulu.
+464 Membesarkan anak itu repot sekali, kan?|Mereka lari ke mana-mana dan tak pernah mendengarkanmu. Kenapa sih orang ingin punya anak?
+465 Mungkin aku harus mulai berpikir cari kerja. Paling tidak begitu kata orang-orang.|Memang benar, kalau aku diam saja, seumur hidup aku cuma jadi benalu. Aku harus cari pekerjaan keren.
+466 Aku suka berdandan bukan karena ingin dilirik gadis-gadis. Itu gaya hidup, Bro.|Tapi kalau kebetulan jadi kenal gadis-gadis cantik, aku tak akan mengeluh...
