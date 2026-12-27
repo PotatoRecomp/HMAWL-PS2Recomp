@@ -41,7 +41,7 @@ Touch controls made for this game, with buttons that say what they do and menus 
 - **More Settings** - Opens the SDK's overlay for the rest: keyboard setup, patches, textures, memory card import and export, and the debug overlay. The same overlay opens during movies.
 
 ### Cheats
-All off by default, on the Cheats page of the menu.
+All off by default, on the Cheats page of the menu. On a phone, those that stay on are also under `Settings > Gameplay`; `Time` is called `Stop or slow time` there.
 - **Infinite Gold** - Nothing you pay for takes gold. You still need enough to buy it.
 - **Never Tired / Never Hungry** - Stamina and fullness stay full.
 - **Happy Animals** - Affection, condition, and health of all your animals stay full.
@@ -59,7 +59,7 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 - **Widescreen** - The 3D camera shows more to the sides, up to 32:9, and the HUD keeps its shape. Follows the window by default, or pick `4:3`, `16:9`, `16:10`, `21:9`, or `32:9`. The bag, map, title, and other full-screen menus stay 4:3.
 - **Render Scale** - Internal PS2 resolution from 0.75x to 6x.
 - **60 FPS** - Shows 60 pictures a second instead of the game's 30, by making one halfway between every two, indoors and outdoors. The game's speed does not change. Off by default. Arms and legs still move at 30, and so do the HUD and other 2D parts. On a phone the switch is also under `Settings > Gameplay`. The picture comes one or two sixtieths of a second later, and the GPU has twice the work, so a phone gets warmer and its battery lasts less long.
-- **V-Sync, Frame Skip & Frame Rate Cap** - Toggle V-Sync and frame skip, and set an FPS cap.
+- **V-Sync & Frame Skip** - Toggle V-Sync and frame skip. There is no higher frame rate limit to choose: the game counts its time in frames, so it would only run faster.
 - **Debug Overlay** - FPS and speed, or a full view with frametime graph, VRAM, and GS/VU load.
 
 ### Graphics
@@ -134,6 +134,8 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 
 ### Release
 `release.bat` builds both and packs them into `out/release/`. The zip for Windows holds no game code: it brings the compiler, and `HMAWL.exe` makes `HMAWL.dll` from the player's own disc image. The APK does hold the recompiled code.
+
+With `ORG_GRADLE_PROJECT_testBuild=1` set, `build_android.bat` makes an APK for testers: it always shows "Test build by PotatoRecomp Team. Do not share this build." at the bottom of the screen.
 
 ### Layout
 

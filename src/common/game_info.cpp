@@ -43,6 +43,7 @@ const app::GameInfo app::kGame = {
     .pad = settings_pad,
     .rumble = nullptr,
     .widescreen_2d = true,
+    .fixed_rate = true,
     .picture_4_3 = picture_4_3,
     .storage_folder = "HMAWL",
 #ifdef PS2RECOMP_ANDROID
@@ -56,7 +57,7 @@ const app::GameInfo app::kGame = {
                 {"never_tired", "NEVER TIRED", "CHEATS", &cheats.never_tired, false},
                 {"never_hungry", "NEVER HUNGRY", "CHEATS", &cheats.never_hungry, false},
                 {"happy_animals", "HAPPY ANIMALS", "CHEATS", &cheats.happy_animals, false}},
-    .choices = {{"clock", "TIME", "CHEATS", &cheats.time, 0, {"NORMAL", "HALF", "STOPPED"}},
+    .choices = {{"clock", "STOP OR SLOW TIME", "CHEATS", &cheats.time, 0, {"NORMAL", "HALF", "STOPPED"}},
                 {"run_speed", "RUN SPEED", "CHEATS", &cheats.run_speed, 0, {"NORMAL", "2X", "3X"}},
                 {"aspect_mode", "ASPECT RATIO", "PICTURE", &app::Get().aspect_mode, 2,
                  {"4:3", "16:9", "WINDOW", "16:10", "21:9", "32:9"}}}, // in the SDK's order

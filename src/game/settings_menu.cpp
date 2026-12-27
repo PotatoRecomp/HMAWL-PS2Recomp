@@ -166,12 +166,6 @@ std::string render_scale(int step) {
     return pick(app::Get().resolution_scale, kScales, step);
 }
 
-std::string max_frame_rate(int step) {
-    constexpr Named<uint32_t> kCaps[] = {{60, "60"}, {75, "75"}, {90, "90"}, {120, "120"}, {144, "144"}, {165, "165"},
-                                         {240, "240"}, {app::kFpsCapRefresh, "Display"}, {0, "No Limit"}};
-    return pick(app::Get().fps_cap, kCaps, step);
-}
-
 std::string fps_overlay(int step) {
     constexpr Named<uint32_t> kKinds[] = {{0, "Off"}, {1, "Minimum"}, {2, "Full"}};
     return pick(app::Get().debug_overlay, kKinds, step);
@@ -229,7 +223,6 @@ constexpr Row kDisplayRows[] = {
     {"Render Scale", render_scale},
     {"Vertical Sync", [](int step) { return on_off(app::Get().vsync, step); }},
     {"60 FPS", [](int step) { return on_off(sixty_fps, step); }},
-    {"Max Frame Rate", max_frame_rate},
     {"FPS Overlay", fps_overlay},
 };
 constexpr Row kGraphicsRows[] = {
