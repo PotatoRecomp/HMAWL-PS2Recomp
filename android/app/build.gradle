@@ -63,8 +63,8 @@ android {
         applicationId "com.ps2recomp.${gameInfoField("log")}"
         minSdk 29
         targetSdk 34
-        versionCode 6
-        versionName "0.1.5"
+        versionCode 7
+        versionName "0.1.6"
         resValue "string", "app_name", gameInfoField("short_title")
         resValue "string", "storage_folder", gameInfoField("storage_folder")
         resValue "string", "report_url", reportServer.url
