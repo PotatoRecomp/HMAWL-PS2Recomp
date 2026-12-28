@@ -28,11 +28,11 @@ constexpr uint32_t kVifMark = 0x07000000;
 
 using Matrix = std::array<double, 16>; // in rows, the last one the place; a point is a row, times it
 struct Drawn {
-    uint32_t what;     // mesh, or who draws; 0 the camera
-    uint32_t next = 0; // of the first with this what: how far behind it to look first
+    uint32_t what; // mesh, or who draws; 0 the camera
     Matrix at;
+    std::pair<uint32_t, double> key() const { return {what, what && at[12] == at[12] ? at[12] : 0}; }
 };
-std::vector<Drawn> last, now; // last is sorted by what, and else as drawn
+std::vector<Drawn> last, now; // last is sorted by what and x
 bool halfway = false; // the step being drawn is to be shown twice
 uint32_t mesh = 0;    // being drawn
 uint32_t marks = 0;   // given out so far
@@ -98,16 +98,20 @@ double apart(uint32_t what, const Matrix& a, const Matrix& b) {
 
 // Where it was half a step before, or false if it has not moved.
 bool before(uint32_t what, const Matrix& at, Matrix& half) {
-    now.push_back({what, 0, at});
-    // A field has thousands of things, many of one mesh. Most stand still and are drawn in the order they were.
-    const auto same = std::ranges::equal_range(last, what, {}, &Drawn::what);
-    const uint32_t count = uint32_t(same.size());
+    now.push_back({what, at});
+    // A field has thousands of things, many of one mesh. Most stand still, at the very same x; for the others it goes out
+    // from there both ways, until x alone is further than the nearest so far.
+    const auto key = now.back().key();
+    const auto from = std::ranges::lower_bound(last, key, {}, &Drawn::key);
     const Matrix* was = nullptr;
-    double nearest = INFINITY;
-    for (uint32_t i = 0, k = count ? same[0].next : 0; i < count && nearest > 0; ++i, ++k) {
-        if (k >= count) k = 0;
-        if (const double a = apart(what, at, same[k].at); a < nearest) nearest = a, was = &same[k].at, same[0].next = k + 1;
-    }
+    double nearest = square(4) + 2; // more than apart ever says of two that belong together
+    const auto look = [&](const Drawn& d) {
+        if (d.what != what || square(d.key().second - key.second) > nearest) return false;
+        if (const double a = apart(what, at, d.at); a < nearest) nearest = a, was = &d.at;
+        return nearest > 0;
+    };
+    for (auto i = from; i != last.end() && look(*i);) ++i;
+    for (auto i = from; i != last.begin() && look(*--i);) {}
     half = at;
     if (!was || nearest == 0) return false;
     for (size_t i = 0; i < 16; ++i) half[i] = (at[i] + (*was)[i]) / 2;
@@ -127,7 +131,7 @@ void smooth_step(ps2::CpuContext&, bool on) {
     ps2::hw::g_motion.on = halfway;
     last.swap(now);
     now.clear();
-    std::ranges::stable_sort(last, {}, &Drawn::what);
+    std::ranges::stable_sort(last, {}, &Drawn::key);
 }
 
 EE_FUNC(sub_0010A540) { // draw a mesh(mesh)
