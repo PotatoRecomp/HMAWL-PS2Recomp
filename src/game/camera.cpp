@@ -22,6 +22,7 @@ constexpr uint32_t kPad = 0x5D9828;                           // pointer: the pa
 constexpr uint32_t kPressed = 8, kL1 = 4;                     // in there: what went down just now
 constexpr uint32_t kStickY = 0x76F52B;                        // what the game made of the right stick, a signed byte, up is more
 constexpr uint32_t kVblanks = 0x5C598C;
+constexpr uint32_t kSceneState = 0x5C5E78, kSceneNow = 0x50, kOutdoors = 4;
 constexpr uint32_t kPitch = 24, kYaw = 28, kSlope = 140, kFree = 152; // in the camera: radians, and whether it may turn
 
 constexpr float kOwnView = -0.5f;                 // the pitch of places with their own view is below this
@@ -41,6 +42,10 @@ std::atomic<int32_t> swiped_x = 0, swiped_y = 0; // since then, in 1/kUnits
 float get(ps2::CpuContext& ctx, uint32_t address) { return std::bit_cast<float>(read32(ctx, address)); }
 void put(ps2::CpuContext& ctx, uint32_t address, float value) {
     ps2::mem::write32(ctx, address, std::bit_cast<uint32_t>(value));
+}
+bool outdoors(ps2::CpuContext& ctx) {
+    const uint32_t state = read32(ctx, kSceneState);
+    return state != 0 && read32(ctx, state + kSceneNow) == kOutdoors;
 }
 } // namespace
 
@@ -67,7 +72,7 @@ EE_FUNC(sub_00226650) { // turn with the right stick(camera)
 
 EE_FUNC(sub_001BB2E0) { // set the pitch(camera, radians), at every step
     const float pitch = std::bit_cast<float>(ctx.fpr[12]);
-    if (pitch > kOwnView) {
+    if (pitch > kOwnView && outdoors(ctx)) {
         tilt = std::clamp(tilt, kLowest - pitch, kHighest - pitch);
         ctx.fpr[12] = std::bit_cast<uint32_t>(pitch + tilt);
     }
@@ -94,7 +99,7 @@ EE_FUNC(sub_001BAEF0) { // follow the player(kind, position), at every step
 EE_FUNC(sub_003DE9A0) { // keep the eye where the place allows(camera, eye)
     const uint32_t camera = ctx.gpr[4].u32[0], eye = ctx.gpr[5].u32[0];
     __imp__sub_003DE9A0(ctx);
-    if (!following || get(ctx, camera + kPitch) <= kOwnView) return;
+    if (!following || !outdoors(ctx) || get(ctx, camera + kPitch) <= kOwnView) return;
 
     float ex = get(ctx, eye), ey = get(ctx, eye + 4), ez = get(ctx, eye + 8);
     if (tilt > 0.01f) {
