@@ -4,6 +4,7 @@
 #include "../common/cheats.h"
 #include "../common/guest_call.h"
 #include "../common/language.h"
+#include "../common/minimap.h"
 #include "../common/settings_menu.h"
 #include "../common/smooth.h"
 #include "app/app.h"
@@ -169,13 +170,37 @@ std::string aspect_ratio(int step) {
 }
 
 std::string render_scale(int step) {
+#ifdef PS2RECOMP_ANDROID
+    uint32_t& pct = app::Get().render_percent;
+    int val = int(std::clamp(pct, 35u, 150u));
+    val = (val / 5) * 5;
+    if (step) {
+        val = std::clamp(val + step * 5, 35, 150);
+        pct = uint32_t(val);
+    }
+    return std::to_string(val);
+#else
     constexpr Named<float> kScales[] = {{0.75f, "0.75x"}, {1.0f, "1x"}, {1.5f, "1.5x"}, {2.0f, "2x"}, {2.5f, "2.5x"},
                                         {3.0f, "3x"}, {3.5f, "3.5x"}, {4.0f, "4x"}, {4.5f, "4.5x"}, {5.0f, "5x"}, {6.0f, "6x"}};
     return pick(app::Get().resolution_scale, kScales, step);
+#endif
+}
+
+std::string night_bright(int step) {
+    int percent = int(std::lround(night_brightness * 20.0f)) * 5;
+    if (step) {
+        percent = std::clamp(percent + step * 5, 100, 200);
+        night_brightness = float(percent) / 100.0f;
+    }
+    return std::to_string(percent);
 }
 
 std::string fps_overlay(int step) {
+#ifdef PS2RECOMP_ANDROID
+    constexpr Named<uint32_t> kKinds[] = {{0, "Off"}, {1, "Minimum"}, {2, "Full"}, {3, "Custom"}};
+#else
     constexpr Named<uint32_t> kKinds[] = {{0, "Off"}, {1, "Minimum"}, {2, "Full"}};
+#endif
     return pick(app::Get().debug_overlay, kKinds, step);
 }
 
@@ -237,6 +262,8 @@ constexpr Row kDisplayRows[] = {
     {"Render Scale", render_scale},
     {"Vertical Sync", [](int step) { return on_off(app::Get().vsync, step); }},
     {"60 FPS", [](int step) { return on_off(sixty_fps, step); }},
+    {"Minimap", [](int step) { return on_off(minimap_enabled, step); }},
+    {"Night Brightness", night_bright},
     {"FPS Overlay", fps_overlay},
 };
 constexpr Row kGraphicsRows[] = {
@@ -401,6 +428,9 @@ void change(ps2::CpuContext& ctx, int step) {
     {
         std::lock_guard lock(app::UiLock());
         kPages[page].rows[size_t(row)].value(step);
+#ifdef PS2RECOMP_ANDROID
+        ps2::android_host::ApplySettings();
+#endif
         app::Save();
     }
     stale = true;
