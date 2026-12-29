@@ -19,6 +19,7 @@
 
 bool movie_showing();
 bool sixty_fps = true;
+float night_brightness = 1.0f;
 
 namespace {
 using ps2::mem::read32;
@@ -149,6 +150,39 @@ EE_FUNC(sub_0010D600) { // packet: where it is drawn from (shared) and where it 
     const uint32_t what = mesh ? mesh : ctx.gpr[31].u32[0];
     const bool new_camera = read32(ctx, kShared) == 0;
     __imp__sub_0010D600(ctx);
+    if (new_camera && night_brightness > 1.001f) {
+        const uint32_t mgr = read32(ctx, 0x5C5E78u);
+        const bool is_outdoors = (mgr != 0u && read32(ctx, mgr + 0x50u) == 4u);
+        const uint32_t spkt = read32(ctx, kShared);
+        if (is_outdoors && spkt >= 0x100000u && spkt < 0x2000000u) {
+            auto rd_f = [&](uint32_t a) { return std::bit_cast<float>(read32(ctx, a)); };
+            auto wr_f = [&](uint32_t a, float v) { write32(ctx, a, std::bit_cast<uint32_t>(v)); };
+            // kShared + 384 (0x180): VU1 ambient light RGB; +336 (0x150) & +416 (0x1A0): directional light 0 RGB.
+            float ar = rd_f(spkt + 384u), ag = rd_f(spkt + 388u), ab = rd_f(spkt + 392u);
+            if (std::isfinite(ar) && std::isfinite(ag) && std::isfinite(ab) &&
+                ar >= 0.0f && ar <= 1.2f && ag >= 0.0f && ag <= 1.2f && ab >= 0.0f && ab <= 1.2f) {
+                const float luma = (ar + ag + ab) * (1.0f / 3.0f);
+                // Smoothly engages only when outdoor lighting gets dim (dusk/night/dark rain); 0% at noon (luma ~0.67).
+                const float darkness = std::clamp((0.58f - luma) / 0.30f, 0.0f, 1.0f);
+                if (darkness > 0.0f) {
+                    const float boost = std::clamp(night_brightness - 1.0f, 0.0f, 1.5f) * darkness;
+                    wr_f(spkt + 384u, std::min(0.82f, ar * (1.0f + boost * 1.15f) + boost * 0.06f));
+                    wr_f(spkt + 388u, std::min(0.85f, ag * (1.0f + boost * 1.15f) + boost * 0.07f));
+                    wr_f(spkt + 392u, std::min(0.92f, ab * (1.0f + boost * 1.05f) + boost * 0.08f));
+
+                    float lr = rd_f(spkt + 336u), lg = rd_f(spkt + 340u), lb = rd_f(spkt + 344u);
+                    if (std::isfinite(lr) && std::isfinite(lg) && std::isfinite(lb) &&
+                        lr >= 0.0f && lr <= 1.5f && lg >= 0.0f && lg <= 1.5f && lb >= 0.0f && lb <= 1.5f) {
+                        const float nlr = std::min(0.95f, lr * (1.0f + boost * 0.85f));
+                        const float nlg = std::min(0.98f, lg * (1.0f + boost * 0.85f));
+                        const float nlb = std::min(1.00f, lb * (1.0f + boost * 0.25f));
+                        wr_f(spkt + 336u, nlr); wr_f(spkt + 340u, nlg); wr_f(spkt + 344u, nlb);
+                        wr_f(spkt + 416u, nlr); wr_f(spkt + 420u, nlg); wr_f(spkt + 424u, nlb);
+                    }
+                }
+            }
+        }
+    }
     if (!halfway) return;
     Matrix half, back;
     if (new_camera) {

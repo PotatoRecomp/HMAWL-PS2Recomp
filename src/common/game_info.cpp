@@ -55,9 +55,11 @@ const app::GameInfo app::kGame = {
     .picture_4_3 = picture_4_3,
     .picture_stretched = picture_stretched,
     .storage_folder = "HMAWL",
+    .sliders = {{"night_brightness", "NIGHT BRIGHTNESS", "PICTURE", &night_brightness, 1.0f, 1.0f, 2.0f, 0.05f, true},
 #ifdef PS2RECOMP_ANDROID
-    .sliders = {{"swipe_speed", "SWIPE SPEED", "CONTROLS", &swipe_speed, 1.0f, 0.25f, 3.0f, 0.05f, true}},
+                {"swipe_speed", "SWIPE SPEED", "CONTROLS", &swipe_speed, 1.0f, 0.25f, 3.0f, 0.05f, true},
 #endif
+    },
     .toggles = {{"fps60", "60 FPS", "PICTURE", &sixty_fps, true},
                 {"minimap", "MINIMAP", "PICTURE", &minimap_enabled, true},
 #ifdef PS2RECOMP_ANDROID

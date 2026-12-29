@@ -14,6 +14,7 @@
 
 #ifdef PS2RECOMP_ANDROID
 #include "android/android_host.h"
+#include "android/touch.h"
 #endif
 #ifdef _WIN32
 #define NOMINMAX
@@ -35,6 +36,7 @@
 
 bool movie_showing();
 bool picture_4_3();
+extern std::atomic<uint32_t> g_last_walk_vblank;
 
 namespace {
 // Between the game's thread, the window's and whoever reads the pads.
@@ -488,6 +490,17 @@ EE_FUNC(sub_00184320) { // skip this frame?()
     apply_cheats(ctx);
     set_time(ctx, time_asked.exchange(-1));
     do_asked(ctx);
+#ifdef PS2RECOMP_ANDROID
+    {
+        const uint32_t mgr = ps2::mem::read32(ctx, 0x5C5E78u);
+        const uint32_t scene = mgr ? ps2::mem::read32(ctx, mgr + 0x50u) : 0u;
+        const uint32_t now_vb = ps2::mem::read32(ctx, 0x5C598Cu);
+        const uint32_t walk_vb = g_last_walk_vblank.load(std::memory_order_relaxed);
+        const bool in_world_or_room = (scene == 4u || scene == 6u);
+        const bool in_cutscene = in_world_or_room && !shown && (now_vb - walk_vb > 12u);
+        touch::SetCutsceneActive(in_cutscene);
+    }
+#endif
     smooth_step(ctx, state == State::Closed && !toggle);
     if (state == State::Closed) {
         if (toggle.exchange(false)) {
