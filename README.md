@@ -30,7 +30,7 @@ There is no public release yet. Testers get a zip for Windows and an APK; to mak
 ### Touch controls (Android)
 The SDK's on-screen PlayStation 2 pad: the left stick, the D-pad and every button. It goes away while a gamepad is used.
 - **Swipe for the camera** - Outdoors, draw a finger over the right half of the screen to look around, up and down too. Turn it off under `Settings > Controls` to have the right stick back, or change how fast it goes.
-- **Layout editor** - Move, resize, and hide each button. `L3` and `R3` are hidden at first; show them to open the in-game settings menu with both.
+- **Layout editor** - Move, resize, and hide each button as well as the **Minimap**. `L3` and `R3` are hidden at first; show them to open the in-game settings menu with both.
 - **Opacity, floating stick, vibration** - In the settings.
 
 Touch controls made for this game, with buttons that say what they do and menus that are tapped, are on the [`android-touch-ui`](https://github.com/PotatoRecomp/HMAWL-PS2Recomp/tree/android-touch-ui) branch.
@@ -46,13 +46,13 @@ Touch controls made for this game, with buttons that say what they do and menus 
 
 ### Cheats
 All off by default, on the Cheats page of the menu. They are also under `Settings > Gameplay` on a phone and under `More Settings` on PC; `Time` is called `Stop or slow time` there.
-- **Infinite Gold** - Nothing you pay for takes gold. You still need enough to buy it.
+- **Infinite Gold** - Keeps your gold at `9,999,999 G` and prevents purchases from reducing it (capped safely below the script engine's signed fixed-point limit so all shops accept it).
 - **Never Tired / Never Hungry** - Stamina and fullness stay full.
 - **Happy Animals** - Affection, condition, and health of all your animals stay full.
 - **Run Speed** - `Normal`, `1.5x`, `2x`, or `3x` on foot, indoors and outdoors. Riding is not faster.
 - **Time** - `Normal`, `Half` speed, or `Stopped`. A stopped day lasts until you go to bed.
 - **R3 Stops Time, L3 Starts** - Changes `Time` without opening the menu, on letting go of the button. On a phone the two buttons appear while this is on. On PC it needs a gamepad: the keyboard has no `L3` or `R3`.
-- **Get Max Gold, Get All Tools, Master All Tools, Befriend Everyone** - Done once, each time you choose them.
+- **Get Max Gold, Get All Tools, Master All Tools, Befriend Everyone** - Done once, each time you choose them (works from both the in-game menu and Android `Settings > Gameplay`). `Get Max Gold` sets gold to `9,999,999 G`; `Befriend Everyone` maxes both friendship and bachelorette affection.
 
 > [!WARNING]
 > What a cheat has changed is saved with the game and stays after you turn it off. Keep a separate save if you want to go back.
@@ -63,7 +63,8 @@ Most display, graphics, and texture options come from the SDK. Not every combina
 - **Display Mode** - Switch between Fullscreen, Borderless, and Windowed.
 - **Widescreen** - The 3D camera shows more to the sides, up to 32:9, and the HUD keeps its shape. Follows the window by default, or pick `4:3`, `16:9`, `16:10`, `21:9`, or `32:9`. The bag, map, title, and other full-screen menus stay 4:3, except the one for typing a name, which is stretched to 16:9.
 - **Render Scale** - Internal PS2 resolution from 0.75x to 6x.
-- **60 FPS** - Shows 60 pictures a second instead of the game's 30, by making one halfway between every two, indoors and outdoors. The game's speed does not change. Off by default. Arms and legs still move at 30, and so do the HUD and other 2D parts. On a phone the switch is also under `Settings > Gameplay`. The picture comes one or two sixtieths of a second later, and the GPU has twice the work, so a phone gets warmer and its battery lasts less long.
+- **60 FPS** - Shows 60 pictures a second instead of the game's 30 across all 3D scenes (title, indoors, outdoors, and 4:3 3D scenes), by making one halfway between every two. The game's speed does not change. On by default. Arms and legs still move at 30, and so do the HUD and other 2D parts. On a phone the switch is also under `Settings > Gameplay`. The picture comes one or two sixtieths of a second later, and the GPU has twice the work, so a phone gets warmer and its battery lasts less long.
+- **Minimap** - An outdoor Forget-Me-Not Valley minimap in a rustic wooden frame matching the game's HUD. Uses a single static top-down map texture with real-time player position, camera view cone, nearby landmarks, and outdoor villagers; hides automatically indoors and in full-screen menus. On by default, toggleable in Settings, and movable/resizable in the Android touch layout editor.
 - **V-Sync & Frame Skip** - Toggle V-Sync and frame skip. There is no higher frame rate limit to choose: the game counts its time in frames, so it would only run faster.
 - **Debug Overlay** - FPS and speed, or a full view with frametime graph, VRAM, and GS/VU load.
 
@@ -148,6 +149,7 @@ With `ORG_GRADLE_PROJECT_testBuild=1` set, `build_android.bat` makes an APK for 
 |---|---|
 | `config/game.toml` | Recompiler input: symbols, extra functions, jump table hints |
 | `src/common/game_info.cpp` | Title, disc check, and hooks into the SDK app |
+| `src/common/minimap.cpp` | Outdoor minimap overlay and its static valley map texture |
 | `src/common/modsd_sound.cpp` | The game's sound driver on top of the SDK synthesizer |
 | `src/game/movie.cpp` | Sofdec movies: FFmpeg, or libmpeg2 on Android, behind the game's own movie library calls |
 | `src/game/widescreen.cpp` | Widescreen: the camera, what it culls, and the 2D sky effects |
