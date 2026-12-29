@@ -16,6 +16,7 @@ struct Cheats {
 extern Cheats cheats;
 
 void apply_cheats(ps2::CpuContext& ctx); // once a frame
+bool cheats_ready(ps2::CpuContext& ctx); // save loaded and not on title/load/naming screens
 
 // Done once. Saving the game keeps what they did.
 void max_gold(ps2::CpuContext& ctx);

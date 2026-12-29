@@ -466,7 +466,7 @@ void set_time(ps2::CpuContext& ctx, int time) {
 }
 
 void do_asked(ps2::CpuContext& ctx) {
-    if (picture_4_3()) return; // at the title there is no save yet to change
+    if (!cheats_ready(ctx)) return; // at the title/load screen there is no active save yet to change
     std::vector<void (*)(ps2::CpuContext&)> now;
     {
         std::lock_guard lock(asked_lock);

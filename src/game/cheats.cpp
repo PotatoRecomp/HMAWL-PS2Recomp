@@ -13,8 +13,12 @@ Cheats cheats;
 
 namespace {
 constexpr uint32_t kSave = 0x5C5E24;
+constexpr uint32_t kSceneMgr = 0x5C5E78; // current scene id at +0x50
 constexpr uint32_t kClockStep = 0x5C5ABC; // how far the clock went this frame: what dries and grows goes by it
 constexpr uint32_t kGold = 17704, kPlayer = 18064, kPeople = 20448, kToolShed = 12324; // from there
+// All 227 game scripts use signed 32-bit Q24.7 fixed-point (gold << 7, max positive 16,777,215).
+// Setting gold to the wallet cap (99,999,999) overflows to -84,902,016 in Celia/Vesta/Van/Marlin shops.
+constexpr uint32_t kSafeMaxGold = 9999999;
 constexpr uint32_t kStamina = kPlayer + 4, kFullness = kPlayer + 20;
 constexpr uint32_t kSkill = kPlayer + 64, kSkills = 8; // meters, one for each kind of tool
 constexpr uint32_t kPerson = 292, kPersons = 33;       // size, number
@@ -43,9 +47,19 @@ void fill_animals(ps2::CpuContext& ctx, uint32_t animals) {
 }
 } // namespace
 
+bool cheats_ready(ps2::CpuContext& ctx) {
+    if (!read32(ctx, kSave)) return false;
+    const uint32_t mgr = read32(ctx, kSceneMgr);
+    if (!mgr) return false;
+    const uint32_t scene = read32(ctx, mgr + 0x50);
+    // Block Init (0, 1), Naming (39), Title (41), Load/Save boot (43); allow all in-game scenes and menus.
+    return scene != 0 && scene != 1 && scene != 39 && scene != 41 && scene != 43;
+}
+
 void apply_cheats(ps2::CpuContext& ctx) {
+    if (!cheats_ready(ctx)) return;
     const uint32_t save = read32(ctx, kSave);
-    if (!save) return;
+    if (cheats.infinite_gold && read32(ctx, save + kGold) != kSafeMaxGold) write32(ctx, save + kGold, kSafeMaxGold);
     if (cheats.never_tired) fill(ctx, save + kStamina);
     if (cheats.never_hungry) fill(ctx, save + kFullness);
     if (cheats.happy_animals) {
@@ -54,22 +68,24 @@ void apply_cheats(ps2::CpuContext& ctx) {
 }
 
 void max_gold(ps2::CpuContext& ctx) {
-    if (const uint32_t save = read32(ctx, kSave)) fill(ctx, save + kGold);
+    if (!cheats_ready(ctx)) return;
+    write32(ctx, read32(ctx, kSave) + kGold, kSafeMaxGold);
 }
 
 void max_friendship(ps2::CpuContext& ctx) {
+    if (!cheats_ready(ctx)) return;
     const uint32_t save = read32(ctx, kSave);
-    if (!save) return;
     for (uint32_t i = 0; i < kPersons; i++) {
         const uint32_t person = save + kPeople + i * kPerson;
         if (!ps2::mem::read16(ctx, person + 4)) continue; // no one yet
-        call_guest(ctx, 0x211840, {person, 0, 100u - read8(ctx, person + 15)}); // likes the player more, by so much
+        call_guest(ctx, 0x211840, {person, 0, 100u - read8(ctx, person + 15)}); // friendship (+15) -> 100
+        call_guest(ctx, 0x211E70, {person, 100});                              // affection / hearts (+7) -> 100
     }
 }
 
 void all_tools(ps2::CpuContext& ctx) {
+    if (!cheats_ready(ctx)) return;
     const uint32_t save = read32(ctx, kSave);
-    if (!save) return;
     for (uint32_t slot = 0; slot < kToolSlots; slot++) {
         if (read8(ctx, save + kToolShed + 8 + slot) & 0x80) continue; // had it already: in the shed, in hand or sold
         call_guest(ctx, 0x1E21A0, {save + kToolShed, slot});
@@ -77,8 +93,8 @@ void all_tools(ps2::CpuContext& ctx) {
 }
 
 void master_tools(ps2::CpuContext& ctx) {
+    if (!cheats_ready(ctx)) return;
     const uint32_t save = read32(ctx, kSave);
-    if (!save) return;
     for (uint32_t i = 0; i < kSkills; i++) fill(ctx, save + kSkill + i * 12);
 }
 
