@@ -28,12 +28,13 @@ constexpr uint32_t kPitch = 24, kYaw = 28, kSlope = 140, kFree = 152; // in the 
 constexpr float kOwnView = -0.5f;                 // the pitch of places with their own view is below this
 constexpr float kLowest = -1.22f, kHighest = 0.14f; // from 70 degrees down to 8 up, where the camera is on the ground
 constexpr float kStraightDown = -1.48f;           // any further and the picture turns over
-constexpr float kOffGround = 0.5f;                // lower than this, the bottom of the picture looks under the ground
+constexpr float kOffGround = 0.85f;               // lower than this, the bottom of the picture clips into sloped ground
 constexpr float kStickPart = 0.25f;               // of the speed the stick turns at: there is less way to go
 constexpr float kSwipe = 2.2f;                    // radians for a finger's way as long as the screen is high
 constexpr float kUnits = 65536.0f;
 
 float tilt = 0.0f; // on top of the game's pitch
+bool was_swipe_camera = true;
 uint32_t moved = 0; // the vblank the camera last could move
 uint32_t followed = 0; // and last followed the player
 bool following = false; // it is doing so now
@@ -59,20 +60,26 @@ bool camera_swipe(float x, float y) {
 EE_FUNC(sub_00226650) { // turn with the right stick(camera)
     const uint32_t camera = ctx.gpr[4].u32[0], now = read32(ctx, kVblanks);
     __imp__sub_00226650(ctx);
+    const bool free = read8(ctx, camera + kFree) != 0;
     if (read32(ctx, read32(ctx, kPad) + kPressed) & kL1) tilt = 0.0f; // it also goes behind the player
-    const float up = float(int8_t(read8(ctx, kStickY))) / 256.0f;
-    tilt -= up * std::fabs(up) * kStickPart; // the camera goes where the stick does, as the game has it for left and right
+    if (was_swipe_camera && !swipe_camera) tilt = 0.0f;
+    was_swipe_camera = swipe_camera;
     const float x = float(swiped_x.exchange(0)) / kUnits, y = float(swiped_y.exchange(0)) / kUnits;
-    if (now - moved < 30) { // else it is from a menu or a house
-        if (read8(ctx, camera + kFree)) put(ctx, camera + kYaw, get(ctx, camera + kYaw) - x * kSwipe * swipe_speed);
-        tilt -= y * kSwipe * swipe_speed;
+    if (free) {
+        const float up = float(int8_t(read8(ctx, kStickY))) / 256.0f;
+        tilt -= up * std::fabs(up) * kStickPart; // the camera goes where the stick does, as the game has it for left and right
+        if (now - moved < 30 && swipe_camera) { // else it is from a menu or a house
+            put(ctx, camera + kYaw, get(ctx, camera + kYaw) - x * kSwipe * swipe_speed);
+            tilt -= y * kSwipe * swipe_speed;
+        }
     }
     moved = now;
 }
 
 EE_FUNC(sub_001BB2E0) { // set the pitch(camera, radians), at every step
+    const uint32_t camera = ctx.gpr[4].u32[0];
     const float pitch = std::bit_cast<float>(ctx.fpr[12]);
-    if (pitch > kOwnView && outdoors(ctx)) {
+    if (pitch > kOwnView && outdoors(ctx) && read8(ctx, camera + kFree) != 0) {
         tilt = std::clamp(tilt, kLowest - pitch, kHighest - pitch);
         ctx.fpr[12] = std::bit_cast<uint32_t>(pitch + tilt);
     }
@@ -99,13 +106,13 @@ EE_FUNC(sub_001BAEF0) { // follow the player(kind, position), at every step
 EE_FUNC(sub_003DE9A0) { // keep the eye where the place allows(camera, eye)
     const uint32_t camera = ctx.gpr[4].u32[0], eye = ctx.gpr[5].u32[0];
     __imp__sub_003DE9A0(ctx);
-    if (!following || !outdoors(ctx) || get(ctx, camera + kPitch) <= kOwnView) return;
+    if (!following || !outdoors(ctx) || read8(ctx, camera + kFree) == 0 || get(ctx, camera + kPitch) <= kOwnView) return;
 
     float ex = get(ctx, eye), ey = get(ctx, eye + 4), ez = get(ctx, eye + 8);
+    const float tx = get(ctx, camera) + get(ctx, camera + 12);
+    const float ty = get(ctx, camera + 4) + get(ctx, camera + 16);
+    const float tz = get(ctx, camera + 8) + get(ctx, camera + 20);
     if (tilt > 0.01f) {
-        const float tx = get(ctx, camera) + get(ctx, camera + 12);
-        const float ty = get(ctx, camera + 4) + get(ctx, camera + 16);
-        const float tz = get(ctx, camera + 8) + get(ctx, camera + 20);
         constexpr int kSteps = 12;
         constexpr float kMinT = 0.12f;
         float best_t = 1.0f;
@@ -129,12 +136,32 @@ EE_FUNC(sub_003DE9A0) { // keep the eye where the place allows(camera, eye)
         put(ctx, eye + 8, ez);
     }
 
-    float g_cam = 0.0f, g_walk = 0.0f;
-    call_guest(ctx, 0x19F5B0, {0, eye}, &g_cam);  // height of the terrain(, position)
-    call_guest(ctx, 0x19F4D0, {0, eye}, &g_walk); // height of the walkable floor (bridges, decks, stairs)
-    float ground = g_cam;
-    if (std::isfinite(g_walk) && std::fabs(g_walk - g_cam) < 20.0f) ground = std::max(ground, g_walk);
+    auto sample_ground = [&](float px, float py, float pz) -> float {
+        put(ctx, eye, px);
+        put(ctx, eye + 4, py);
+        put(ctx, eye + 8, pz);
+        float g_cam = 0.0f, g_walk = 0.0f;
+        call_guest(ctx, 0x19F5B0, {0, eye}, &g_cam);  // height of the terrain(, position)
+        call_guest(ctx, 0x19F4D0, {0, eye}, &g_walk); // height of the walkable floor (bridges, decks, stairs)
+        float g = g_cam;
+        if (std::isfinite(g_walk) && std::fabs(g_walk - g_cam) < 20.0f) g = std::max(g, g_walk);
+        return g;
+    };
+
+    float ground = sample_ground(ex, ey, ez);
+    // Also probe slightly ahead of the lens so sloped hills don't clip the bottom of the near plane.
+    const float dx = tx - ex, dz = tz - ez;
+    const float hdist = std::sqrt(dx * dx + dz * dz);
+    if (hdist > 1.5f) {
+        const float step = std::min(1.25f, hdist * 0.25f) / hdist;
+        const float g_ahead = sample_ground(ex + dx * step, ey, ez + dz * step);
+        if (std::isfinite(g_ahead) && std::fabs(g_ahead - ground) < 10.0f) {
+            ground = std::max(ground, g_ahead);
+        }
+    }
+    put(ctx, eye, ex);
     put(ctx, eye + 4, std::max(ey, ground + kOffGround));
+    put(ctx, eye + 8, ez);
 }
 
 // The nearer the sun is to the middle of the picture, the whiter all of it gets, up to half. That is for the game's own
