@@ -18,8 +18,7 @@
 #include <vector>
 
 bool movie_showing();
-bool picture_4_3();
-bool sixty_fps = false;
+bool sixty_fps = true;
 
 namespace {
 using ps2::mem::read32;
@@ -133,7 +132,7 @@ uint32_t smooth_mark() { return vif1 ? vif1->mark() : 0; }
 
 void smooth_step(ps2::CpuContext& ctx, bool on) {
     vif1 = ctx.rt->vif[1].get();
-    halfway = on && sixty_fps && !picture_4_3() && !movie_showing();
+    halfway = on && sixty_fps && !movie_showing();
     ps2::hw::g_motion.on = halfway;
     last.swap(now);
     now.clear();

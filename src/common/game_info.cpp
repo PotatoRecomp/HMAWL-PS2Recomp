@@ -52,7 +52,7 @@ const app::GameInfo app::kGame = {
 #ifdef PS2RECOMP_ANDROID
     .sliders = {{"swipe_speed", "SWIPE SPEED", "CONTROLS", &swipe_speed, 1.0f, 0.25f, 3.0f, 0.05f, true}},
 #endif
-    .toggles = {{"fps60", "60 FPS", "PICTURE", &sixty_fps, false},
+    .toggles = {{"fps60", "60 FPS", "PICTURE", &sixty_fps, true},
 #ifdef PS2RECOMP_ANDROID
                 {"swipe_camera", "SWIPE FOR CAMERA", "CONTROLS", &swipe_camera, true},
 #endif

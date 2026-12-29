@@ -89,14 +89,47 @@ EE_FUNC(sub_001BAEF0) { // follow the player(kind, position), at every step
 }
 
 // The game keeps the eye out of the ground too, but only after it has made the matrix to draw with. At its own angle the
-// eye never gets that low.
+// eye never gets that low. When tilted below the game's -18 degrees, pull the eye in before solid obstacles (buildings,
+// porches, shipping bins, off-bridge drops) and clamp above both terrain (0x19F5B0) and walkable floors (0x19F4D0).
 EE_FUNC(sub_003DE9A0) { // keep the eye where the place allows(camera, eye)
     const uint32_t camera = ctx.gpr[4].u32[0], eye = ctx.gpr[5].u32[0];
     __imp__sub_003DE9A0(ctx);
     if (!following || get(ctx, camera + kPitch) <= kOwnView) return;
-    float ground = 0.0f;
-    call_guest(ctx, 0x19F5B0, {0, eye}, &ground); // height of the ground(, position)
-    put(ctx, eye + 4, std::max(get(ctx, eye + 4), ground + kOffGround));
+
+    float ex = get(ctx, eye), ey = get(ctx, eye + 4), ez = get(ctx, eye + 8);
+    if (tilt > 0.01f) {
+        const float tx = get(ctx, camera) + get(ctx, camera + 12);
+        const float ty = get(ctx, camera + 4) + get(ctx, camera + 16);
+        const float tz = get(ctx, camera + 8) + get(ctx, camera + 20);
+        constexpr int kSteps = 12;
+        constexpr float kMinT = 0.12f;
+        float best_t = 1.0f;
+        for (int i = 1; i <= kSteps; ++i) {
+            const float t = kMinT + (1.0f - kMinT) * (float(i) / float(kSteps));
+            put(ctx, eye, tx + (ex - tx) * t);
+            put(ctx, eye + 4, ty + (ey - ty) * t);
+            put(ctx, eye + 8, tz + (ez - tz) * t);
+            if ((call_guest(ctx, 0x19F570, {0, eye}) & 0xFFu) == 0u) {
+                best_t = kMinT + (1.0f - kMinT) * (float(i - 1) / float(kSteps));
+                break;
+            }
+        }
+        if (best_t < 1.0f) {
+            ex = tx + (ex - tx) * best_t;
+            ey = ty + (ey - ty) * best_t;
+            ez = tz + (ez - tz) * best_t;
+        }
+        put(ctx, eye, ex);
+        put(ctx, eye + 4, ey);
+        put(ctx, eye + 8, ez);
+    }
+
+    float g_cam = 0.0f, g_walk = 0.0f;
+    call_guest(ctx, 0x19F5B0, {0, eye}, &g_cam);  // height of the terrain(, position)
+    call_guest(ctx, 0x19F4D0, {0, eye}, &g_walk); // height of the walkable floor (bridges, decks, stairs)
+    float ground = g_cam;
+    if (std::isfinite(g_walk) && std::fabs(g_walk - g_cam) < 20.0f) ground = std::max(ground, g_walk);
+    put(ctx, eye + 4, std::max(ey, ground + kOffGround));
 }
 
 // The nearer the sun is to the middle of the picture, the whiter all of it gets, up to half. That is for the game's own
