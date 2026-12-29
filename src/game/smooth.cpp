@@ -29,10 +29,12 @@ constexpr uint32_t kShared = 0x5C8AE8; // the packet with the camera, for all th
 constexpr uint32_t kVifMark = 0x07000000;
 
 using Matrix = std::array<double, 16>; // in rows, the last one the place; a point is a row, times it
+using MatrixF = std::array<float, 16>;
 struct Drawn {
     uint32_t what; // mesh, or who draws; 0 the camera
-    Matrix at;
-    std::pair<uint32_t, double> key() const { return {what, what && at[12] == at[12] ? at[12] : 0}; }
+    float sort_x;  // cached key x (0 for camera or NaN)
+    MatrixF at;
+    std::pair<uint32_t, float> key() const { return {what, sort_x}; }
 };
 std::vector<Drawn> last, now; // last is sorted by what and x
 bool halfway = false; // the step being drawn is to be shown twice
@@ -55,6 +57,35 @@ Matrix operator*(const Matrix& a, const Matrix& b) {
 
 // False if there is none: a thing pressed flat, as shadows are.
 bool invert(Matrix a, Matrix& out) {
+    // Fast path for affine 3x4 transforms (row-vector convention: last column is [0, 0, 0, 1]).
+    if (a[3] == 0.0 && a[7] == 0.0 && a[11] == 0.0 && a[15] == 1.0) {
+        const double c00 = a[5] * a[10] - a[6] * a[9];
+        const double c01 = a[6] * a[8]  - a[4] * a[10];
+        const double c02 = a[4] * a[9]  - a[5] * a[8];
+        const double det = a[0] * c00 + a[1] * c01 + a[2] * c02;
+        const double scale = std::fmax(std::fmax(std::fabs(a[0]), std::fabs(a[5])), std::fabs(a[10]));
+        if (std::fabs(det) > scale * scale * scale * 1e-9 && std::fabs(det) > 1e-12) {
+            const double inv_det = 1.0 / det;
+            out[0] = c00 * inv_det;
+            out[1] = (a[2] * a[9]  - a[1] * a[10]) * inv_det;
+            out[2] = (a[1] * a[6]  - a[2] * a[5])  * inv_det;
+            out[3] = 0.0;
+            out[4] = c01 * inv_det;
+            out[5] = (a[0] * a[10] - a[2] * a[8])  * inv_det;
+            out[6] = (a[2] * a[4]  - a[0] * a[6])  * inv_det;
+            out[7] = 0.0;
+            out[8] = c02 * inv_det;
+            out[9] = (a[1] * a[8]  - a[0] * a[9])  * inv_det;
+            out[10] = (a[0] * a[5] - a[1] * a[4])  * inv_det;
+            out[11] = 0.0;
+            out[12] = -(a[12] * out[0] + a[13] * out[4] + a[14] * out[8]);
+            out[13] = -(a[12] * out[1] + a[13] * out[5] + a[14] * out[9]);
+            out[14] = -(a[12] * out[2] + a[13] * out[6] + a[14] * out[10]);
+            out[15] = 1.0;
+            return true;
+        }
+        return false;
+    }
     out = {1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1};
     for (size_t c = 0; c < 4; ++c) {
         size_t p = c;
@@ -84,40 +115,53 @@ Matrix load(ps2::CpuContext& ctx, uint32_t address) {
     return m;
 }
 
-double square(double x) { return x * x; }
+MatrixF load_f(ps2::CpuContext& ctx, uint32_t address) {
+    MatrixF m;
+    for (uint32_t i = 0; i < 16; ++i) m[i] = std::bit_cast<float>(read32(ctx, address + 4 * i));
+    return m;
+}
+
+Matrix widen(const MatrixF& f) {
+    Matrix m;
+    for (size_t i = 0; i < 16; ++i) m[i] = f[i];
+    return m;
+}
+
+float square_f(float x) { return x * x; }
 
 // How far apart, too far for one step: a cut, or another thing of the same shape.
-double apart(uint32_t what, const Matrix& a, const Matrix& b) {
+float apart(uint32_t what, const MatrixF& a, const MatrixF& b) {
     // the camera's place is not in its matrix, only where the world's origin is from there
-    const auto place = [&](const Matrix& m, size_t i) {
+    const auto place = [&](const MatrixF& m, size_t i) {
         return what ? m[12 + i] : m[4 * i] * m[12] + m[4 * i + 1] * m[13] + m[4 * i + 2] * m[14];
     };
-    double turned = 0, moved = 0;
-    for (size_t i = 0; i < 3; ++i) moved += square(place(a, i) - place(b, i));
-    if (moved > square(4)) return INFINITY; // most of a field
-    for (size_t i = 0; i < 12; ++i) turned += square(a[i] - b[i]);
-    return turned > 1 ? INFINITY : turned + moved;
+    float turned = 0, moved = 0;
+    for (size_t i = 0; i < 3; ++i) moved += square_f(place(a, i) - place(b, i));
+    if (moved > 16.0f) return INFINITY; // most of a field
+    for (size_t i = 0; i < 12; ++i) turned += square_f(a[i] - b[i]);
+    return turned > 1.0f ? INFINITY : turned + moved;
 }
 
 // Where it was half a step before, or false if it has not moved.
-bool before(uint32_t what, const Matrix& at, Matrix& half) {
-    now.push_back({what, at});
+bool before(uint32_t what, const MatrixF& at, Matrix& half) {
+    const float sx = (what && at[12] == at[12]) ? at[12] : 0.0f;
+    now.push_back({what, sx, at});
     // A field has thousands of things, many of one mesh. Most stand still, at the very same x; for the others it goes out
     // from there both ways, until x alone is further than the nearest so far.
-    const auto key = now.back().key();
-    const auto from = std::ranges::lower_bound(last, key, {}, &Drawn::key);
-    const Matrix* was = nullptr;
-    double nearest = square(4) + 2; // more than apart ever says of two that belong together
+    const auto key = std::pair<uint32_t, float>{what, sx};
+    const auto from = std::lower_bound(last.begin(), last.end(), key,
+        [](const Drawn& d, const std::pair<uint32_t, float>& k) { return d.key() < k; });
+    const MatrixF* was = nullptr;
+    float nearest = 18.0f; // more than apart ever says of two that belong together (4^2 + 2)
     const auto look = [&](const Drawn& d) {
-        if (d.what != what || square(d.key().second - key.second) > nearest) return false;
-        if (const double a = apart(what, at, d.at); a < nearest) nearest = a, was = &d.at;
-        return nearest > 0;
+        if (d.what != what || square_f(d.sort_x - sx) > nearest) return false;
+        if (const float a = apart(what, at, d.at); a < nearest) nearest = a, was = &d.at;
+        return nearest > 0.0f;
     };
     for (auto i = from; i != last.end() && look(*i);) ++i;
     for (auto i = from; i != last.begin() && look(*--i);) {}
-    half = at;
-    if (!was || nearest == 0) return false;
-    for (size_t i = 0; i < 16; ++i) half[i] = (at[i] + (*was)[i]) / 2;
+    if (!was || nearest == 0.0f) return false;
+    for (size_t i = 0; i < 16; ++i) half[i] = (double(at[i]) + double((*was)[i])) * 0.5;
     return true;
 }
 
@@ -137,7 +181,7 @@ void smooth_step(ps2::CpuContext& ctx, bool on) {
     ps2::hw::g_motion.on = halfway;
     last.swap(now);
     now.clear();
-    std::ranges::stable_sort(last, {}, &Drawn::key);
+    std::sort(last.begin(), last.end(), [](const Drawn& a, const Drawn& b) { return a.key() < b.key(); });
 }
 
 EE_FUNC(sub_0010A540) { // draw a mesh(mesh)
@@ -187,15 +231,16 @@ EE_FUNC(sub_0010D600) { // packet: where it is drawn from (shared) and where it 
     Matrix half, back;
     if (new_camera) {
         const uint32_t packet = read32(ctx, kShared);
-        const Matrix at = load(ctx, packet + 16), to_picture = load(ctx, packet + 80);
-        const bool moved = before(0, at, half);
+        const MatrixF at_f = load_f(ctx, packet + 16);
+        const Matrix at = widen(at_f), to_picture = load(ctx, packet + 80);
+        const bool moved = before(0, at_f, half);
         invert(at * to_picture, camera.from_picture);
-        camera.to_picture = half * to_picture;
+        camera.to_picture = (moved ? half : at) * to_picture;
         camera.mark = moved ? give_mark(camera.from_picture * camera.to_picture) : 0;
     }
     const uint32_t packet = ctx.gpr[2].u32[0];
-    const Matrix at = load(ctx, packet + 32);
+    const MatrixF at_f = load_f(ctx, packet + 32);
     uint32_t mark = camera.mark;
-    if (before(what, at, half) && invert(at, back)) mark = give_mark(camera.from_picture * back * half * camera.to_picture);
+    if (before(what, at_f, half) && invert(widen(at_f), back)) mark = give_mark(camera.from_picture * back * half * camera.to_picture);
     write32(ctx, packet + 8, kVifMark | mark);
 }
