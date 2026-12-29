@@ -153,6 +153,7 @@ With `ORG_GRADLE_PROJECT_testBuild=1` set, `build_android.bat` makes an APK for 
 | `src/game/widescreen.cpp` | Widescreen: the camera, what it culls, and the 2D sky effects |
 | `src/game/settings_menu.cpp` | The in-game settings menu |
 | `src/game/smooth.cpp` | 60 FPS |
+| `src/game/offscreen.cpp` | Leaves out what lies outside the picture |
 | `src/game/language.cpp` | The game's text in another language |
 | `lang/id/` | The Indonesian text, a file for each of the game's. After a change, run `python tools/lang.py pack`; its notes say how the lines are written |
 | `src/game/cheats.cpp` | The cheats |

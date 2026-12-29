@@ -7,6 +7,8 @@
 #include "cpu/ee_abi.h"
 #include "cpu/ee_ops.h"
 #include "hw/gs_hw_stream.h"
+#include "hw/vif.h"
+#include "kernel/runtime.h"
 
 #include <algorithm>
 #include <array>
@@ -36,6 +38,7 @@ std::vector<Drawn> last, now; // last is sorted by what and x
 bool halfway = false; // the step being drawn is to be shown twice
 uint32_t mesh = 0;    // being drawn
 uint32_t marks = 0;   // given out so far
+ps2::hw::Vif* vif1 = nullptr;
 
 struct Camera {
     Matrix from_picture; // to the world
@@ -126,7 +129,10 @@ uint32_t give_mark(const Matrix& m) {
 }
 } // namespace
 
-void smooth_step(ps2::CpuContext&, bool on) {
+uint32_t smooth_mark() { return vif1 ? vif1->mark() : 0; }
+
+void smooth_step(ps2::CpuContext& ctx, bool on) {
+    vif1 = ctx.rt->vif[1].get();
     halfway = on && sixty_fps && !picture_4_3() && !movie_showing();
     ps2::hw::g_motion.on = halfway;
     last.swap(now);
