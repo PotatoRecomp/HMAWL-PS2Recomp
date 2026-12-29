@@ -5,6 +5,7 @@
 #include "cheats.h"
 #include "kernel/kernel.h"
 #include "language.h"
+#include "minimap.h"
 #include "settings_menu.h"
 #include "smooth.h"
 
@@ -20,6 +21,11 @@ static bool waits_for_vblank(ps2::CpuContext& c, uint32_t pc) {
 static void init() {
     install_modsd_sound();
     ps2::kernel::idle_loop = waits_for_vblank;
+}
+
+static void draw_ui(double fps, int frame_w, int frame_h, const char* backend_name) {
+    app::menu::Draw(fps, frame_w, frame_h, backend_name);
+    minimap_draw(fps, frame_w, frame_h, backend_name);
 }
 
 const app::GameInfo app::kGame = {
@@ -41,7 +47,7 @@ const app::GameInfo app::kGame = {
 #else
     .message = nullptr,
 #endif
-    .ui = app::menu::Draw,
+    .ui = draw_ui,
     .pad = settings_pad,
     .rumble = nullptr,
     .widescreen_2d = true,
@@ -53,6 +59,7 @@ const app::GameInfo app::kGame = {
     .sliders = {{"swipe_speed", "SWIPE SPEED", "CONTROLS", &swipe_speed, 1.0f, 0.25f, 3.0f, 0.05f, true}},
 #endif
     .toggles = {{"fps60", "60 FPS", "PICTURE", &sixty_fps, true},
+                {"minimap", "MINIMAP", "PICTURE", &minimap_enabled, true},
 #ifdef PS2RECOMP_ANDROID
                 {"swipe_camera", "SWIPE FOR CAMERA", "CONTROLS", &swipe_camera, true},
 #endif
@@ -72,4 +79,5 @@ const app::GameInfo app::kGame = {
                 {"BEFRIEND EVERYONE", "CHEATS", [] { ask_game(max_friendship); }}},
     .look = camera_swipe,
     .touch_buttons = settings_touch_buttons,
+    .ui_fonts = minimap_load_fonts,
 };
