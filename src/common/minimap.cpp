@@ -8,6 +8,7 @@
 
 #include <algorithm>
 #include <array>
+#include <atomic>
 #include <chrono>
 #include <cmath>
 #include <cstdint>
@@ -61,6 +62,7 @@ struct State {
 };
 
 State g_state;
+std::atomic<bool> g_open_native_map{false};
 ImFont* g_map_font = nullptr;
 bool g_map_atlas_ready = false;
 float g_map_u0 = 0.0f, g_map_v0 = 0.0f, g_map_u1 = 0.0f, g_map_v1 = 0.0f;
@@ -456,5 +458,14 @@ void minimap_draw(double, int, int, const char*) {
         dl->AddRect(ImVec2(outer0.x - 2.0f, outer0.y - 2.0f),
                     ImVec2(outer1.x + 2.0f, outer1.y + 2.0f),
                     sel_col, 8.0f, 0, picked_layout ? 3.0f : 1.5f);
+    } else if (ImGui::IsMouseClicked(ImGuiMouseButton_Left)) {
+        const ImVec2 mp = io.MousePos;
+        if (mp.x >= outer0.x && mp.x <= outer1.x && mp.y >= outer0.y && mp.y <= outer1.y) {
+            g_open_native_map.store(true, std::memory_order_relaxed);
+        }
     }
+}
+
+bool minimap_consume_open_map() {
+    return g_open_native_map.exchange(false, std::memory_order_relaxed);
 }

@@ -520,17 +520,27 @@ EE_FUNC(sub_00184320) { // skip this frame?()
     apply_cheats(ctx);
     set_time(ctx, time_asked.exchange(-1));
     do_asked(ctx);
-#ifdef PS2RECOMP_ANDROID
     {
         const uint32_t mgr = ps2::mem::read32(ctx, 0x5C5E78u);
         const uint32_t scene = mgr ? ps2::mem::read32(ctx, mgr + 0x50u) : 0u;
+        const uint32_t start_menu = ps2::mem::read32(ctx, 0x5C5AE4u);
+        const uint32_t hud = ps2::mem::read32(ctx, 0x5C5E10u);
+        const bool quick_item_open = (hud >= 0x100000u && hud < 0x2000000u && ps2::mem::read32(ctx, hud + 0x58u) != 0u);
         const uint32_t now_vb = ps2::mem::read32(ctx, 0x5C598Cu);
         const uint32_t walk_vb = g_last_walk_vblank.load(std::memory_order_relaxed);
         const bool in_world_or_room = (scene == 4u || scene == 6u);
-        const bool in_cutscene = in_world_or_room && !shown && (now_vb - walk_vb > 12u);
+        const bool in_cutscene = in_world_or_room && !shown && (start_menu == 0u) && !quick_item_open && (now_vb - walk_vb > 12u);
+#ifdef PS2RECOMP_ANDROID
         touch::SetCutsceneActive(in_cutscene);
-    }
 #endif
+        bool want_map = minimap_consume_open_map();
+#ifdef PS2RECOMP_ANDROID
+        if (touch::ConsumeOverlayTap("minimap")) want_map = true;
+#endif
+        if (want_map && minimap_enabled && mgr && scene == 4u && !shown && start_menu == 0u && !in_cutscene) {
+            ps2::mem::write32(ctx, mgr + 0x4Cu, 18u); // open the game's native Forget-Me-Not Valley map
+        }
+    }
     smooth_step(ctx, state == State::Closed && !toggle);
     if (state == State::Closed) {
         if (toggle.exchange(false)) {
