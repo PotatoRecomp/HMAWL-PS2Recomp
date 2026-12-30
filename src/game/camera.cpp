@@ -122,6 +122,8 @@ EE_FUNC(sub_003DE9A0) { // keep the eye where the place allows(camera, eye)
     if (now - last_eye_vblank > 15) {
         smooth_pull = 1.0f;
         has_smooth_eye_y = false;
+        swiped_x.store(0, std::memory_order_relaxed);
+        swiped_y.store(0, std::memory_order_relaxed);
     }
     last_eye_vblank = now;
 

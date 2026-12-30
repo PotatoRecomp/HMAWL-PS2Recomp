@@ -5,12 +5,9 @@
 #include "cpu/ee_abi.h"
 #include "cpu/ee_ops.h"
 
-#include <atomic>
 #include <bit>
 #include <cmath>
 #include <iterator>
-
-std::atomic<uint32_t> g_last_walk_vblank{0};
 
 using ps2::mem::read32;
 using ps2::mem::read8;
@@ -27,7 +24,6 @@ constexpr float kRunSpeeds[] = {1.0f, 1.5f, 2.0f, 3.0f};
 } // namespace
 
 EE_FUNC(sub_001BA0B0) { // walk as the stick says(player, ...)
-    g_last_walk_vblank.store(read32(ctx, 0x5C598Cu), std::memory_order_relaxed);
     const uint32_t pad = read32(ctx, kPad);
     const auto x = int8_t(read8(ctx, kStick)), y = int8_t(read8(ctx, kStick + 1));
     const float length = std::hypot(float(x), float(y));

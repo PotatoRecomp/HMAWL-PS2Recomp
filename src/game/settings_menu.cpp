@@ -37,7 +37,6 @@
 
 bool movie_showing();
 bool picture_4_3();
-extern std::atomic<uint32_t> g_last_walk_vblank;
 
 namespace {
 // Between the game's thread, the window's and whoever reads the pads.
@@ -49,6 +48,7 @@ std::vector<void (*)(ps2::CpuContext&)> asked; // in the SDK's menu, not done ye
 std::atomic<uint16_t> held = 0;     // buttons, and the left stick as the D-pad
 std::atomic<uint16_t> presses = 0;  // since the menu last looked: a quick tap can be over within a frame of the game's
 std::atomic<uint64_t> frame_ms = 0; // when the game last began a frame of its own
+std::atomic<int> map_select_frames = 0; // brief DS2 SELECT pulse when minimap is tapped (uses game's own map transition)
 
 uint64_t now_ms() {
     using namespace std::chrono;
@@ -524,21 +524,22 @@ EE_FUNC(sub_00184320) { // skip this frame?()
         const uint32_t mgr = ps2::mem::read32(ctx, 0x5C5E78u);
         const uint32_t scene = mgr ? ps2::mem::read32(ctx, mgr + 0x50u) : 0u;
         const uint32_t start_menu = ps2::mem::read32(ctx, 0x5C5AE4u);
-        const uint32_t hud = ps2::mem::read32(ctx, 0x5C5E10u);
-        const bool quick_item_open = (hud >= 0x100000u && hud < 0x2000000u && ps2::mem::read32(ctx, hud + 0x58u) != 0u);
-        const uint32_t now_vb = ps2::mem::read32(ctx, 0x5C598Cu);
-        const uint32_t walk_vb = g_last_walk_vblank.load(std::memory_order_relaxed);
-        const bool in_world_or_room = (scene == 4u || scene == 6u);
-        const bool in_cutscene = in_world_or_room && !shown && (start_menu == 0u) && !quick_item_open && (now_vb - walk_vb > 12u);
+        // EventManager singleton (sub_00192B20 -> 0x5C5E14) and !EventManager::IsIdle (sub_00195CF0):
+        // event_id at +1628 (!= -1) or queued event count at +1396 (!= 0), verified on SLUS_211.71 PC build.
+        const uint32_t ev = ps2::mem::read32(ctx, 0x5C5E14u);
+        const bool in_event = (scene == 4u || scene == 6u) && !shown && start_menu == 0u &&
+                              ev >= 0x100000u && ev < 0x1F00000u &&
+                              (int32_t(ps2::mem::read32(ctx, ev + 1628u)) != -1 ||
+                               ps2::mem::read32(ctx, ev + 1396u) != 0u);
 #ifdef PS2RECOMP_ANDROID
-        touch::SetCutsceneActive(in_cutscene);
+        touch::SetCutsceneActive(in_event);
 #endif
         bool want_map = minimap_consume_open_map();
 #ifdef PS2RECOMP_ANDROID
         if (touch::ConsumeOverlayTap("minimap")) want_map = true;
 #endif
-        if (want_map && minimap_enabled && mgr && scene == 4u && !shown && start_menu == 0u && !in_cutscene) {
-            ps2::mem::write32(ctx, mgr + 0x4Cu, 18u); // open the game's native Forget-Me-Not Valley map
+        if (want_map && minimap_enabled && mgr && scene == 4u && !shown && start_menu == 0u && !in_event) {
+            map_select_frames.store(4, std::memory_order_relaxed);
         }
     }
     smooth_step(ctx, state == State::Closed && !toggle);
@@ -607,6 +608,12 @@ void settings_pad(int port, input::Pad& pad) {
     if (shown || release) {
         pad.buttons = 0xFFFF;
         pad.lx = pad.ly = pad.rx = pad.ry = 0x80;
+    } else if (port == 0) {
+        const int f = map_select_frames.load(std::memory_order_relaxed);
+        if (f > 0) {
+            map_select_frames.store(f - 1, std::memory_order_relaxed);
+            pad.buttons &= static_cast<uint16_t>(~ds2::kSelect);
+        }
     }
 }
 
