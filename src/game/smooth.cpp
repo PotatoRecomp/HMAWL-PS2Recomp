@@ -177,18 +177,7 @@ uint32_t smooth_mark() { return vif1 ? vif1->mark() : 0; }
 
 void smooth_step(ps2::CpuContext& ctx, bool on) {
     vif1 = ctx.rt->vif[1].get();
-    static uint32_t prev_scene = ~0u;
-    static int scene_settle = 0;
-    const uint32_t mgr = read32(ctx, 0x5C5E78u);
-    const uint32_t scene = mgr ? read32(ctx, mgr + 0x50u) : 0u;
-    if (scene != prev_scene) {
-        prev_scene = scene;
-        scene_settle = 4;
-        last.clear();
-        now.clear();
-    }
-    if (scene_settle > 0) --scene_settle;
-    halfway = on && sixty_fps && !movie_showing() && (scene_settle == 0);
+    halfway = on && sixty_fps && !movie_showing();
     ps2::hw::g_motion.on = halfway;
     last.swap(now);
     now.clear();
