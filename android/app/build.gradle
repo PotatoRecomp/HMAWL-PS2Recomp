@@ -63,12 +63,15 @@ android {
         applicationId "com.ps2recomp.${gameInfoField("log")}"
         minSdk 29
         targetSdk 34
-        versionCode 12
-        versionName "0.5.0"
+        versionCode 13
+        versionName "1.0.0"
         resValue "string", "app_name", gameInfoField("short_title")
         resValue "string", "storage_folder", gameInfoField("storage_folder")
         resValue "string", "report_url", reportServer.url
         resValue "string", "report_key", reportServer.key
+        resValue "string", "update_repo", "PotatoRecomp/HMAWL-PS2Recomp"
+        resValue "string", "support_url", "https://sociabuzz.com/chizuui/tribe"
+        resValue "string", "project_url", "https://github.com/PotatoRecomp/HMAWL-PS2Recomp"
         resValue "string", "build_rev", buildRev
         resValue "string", "pgo_mode", pgoMode
         if (project.hasProperty("testBuild")) { // ORG_GRADLE_PROJECT_testBuild=1: written on the screen all the time
